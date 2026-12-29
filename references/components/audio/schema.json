@@ -7,7 +7,287 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "5026:7599",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-10-27"
+    "figmaAudit": "done-2026-10-27",
+    "components": {
+      "Audio_Bar": {
+        "nodeId": "5026:7663",
+        "componentKey": "98b2b9ca5701f8b744c95c96617e9181198b4c5f",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-audio-bar"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Audio_controller_mini": {
+      "nodeId": "5026:7803",
+      "componentSetKey": "c90c0b93cd0c6fad70a512cfad88825bbb3fad48",
+      "defaultVariantId": "5026:7664",
+      "componentProperties": {
+        "date#5404:3": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "time#5404:6": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "close#5404:9": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5026:7664",
+          "componentKey": "0688f836b3d5fc73d5d3b7fe03034207bd82ecf6",
+          "properties": {
+            "State": "Paused"
+          }
+        },
+        {
+          "nodeId": "5026:7665",
+          "componentKey": "9aa21996175f88333c396fbb1a5f16711db1a366",
+          "properties": {
+            "State": "Playing"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-audio-mini",
+        "classMap": {
+          "State": {
+            "is-playing": "Playing",
+            "_default": "Paused"
+          }
+        },
+        "textMap": {
+          "text:2025-04-22 08:56:44": ".gj-audio-time",
+          "text:0:01/0:16": ".gj-audio-duration"
+        },
+        "boolMap": {
+          "date#5404:3": "has:.gj-audio-time",
+          "time#5404:6": "has:.gj-audio-duration",
+          "close#5404:9": "has:.gj-audio-close"
+        }
+      }
+    },
+    "Audio_Listitem": {
+      "nodeId": "5404:659",
+      "componentSetKey": "a94455b523356a0b071bd7d1398e4b15838cf5f5",
+      "defaultVariantId": "5404:658",
+      "componentProperties": {
+        "title#5404:0": {
+          "type": "TEXT",
+          "default": "音频名称"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5404:658",
+          "componentKey": "1143f54b2563d6eed25b7878a3cb14a1d8e71068",
+          "properties": {
+            "State": "Default"
+          }
+        },
+        {
+          "nodeId": "5404:660",
+          "componentKey": "ccb73c3eacbc84da031f9eef21fa046d2224b7c3",
+          "properties": {
+            "State": "hover"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-audio-list-item",
+        "classMap": {
+          "State": {
+            "is-hover": "hover",
+            "_default": "Default"
+          }
+        },
+        "textMap": {
+          "title#5404:0": ".gj-audio-list-item-title",
+          "text:2025-04-22": "time:1",
+          "text:08:56:44": "time:2"
+        }
+      }
+    },
+    "Audio_List": {
+      "nodeId": "5404:700",
+      "componentSetKey": "d8d1021a2f9c013d7a4dd60e72d9570c12eb6bbb",
+      "defaultVariantId": "5404:693",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5404:693",
+          "componentKey": "2307040bc9fa9bf8d65c25886c0245047ce4d179",
+          "properties": {
+            "Property 1": "Default"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-audio-list",
+        "classMap": {
+          "Property 1": {
+            "_default": "Default"
+          }
+        },
+        "fallbackComposition": "缺少真实 Items Slot 或内容无法安全映射时保留真实组合；默认五行不作为数量上限。",
+        "native": {
+          "texts": [],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "slots": [
+            {
+              "target": {
+                "reference": "Items#5947:0"
+              },
+              "from": "@self"
+            }
+          ]
+        },
+        "note": "当前列表根内部的条目放入真实 Items Slot；Audio_Listitem 各自保留真实 Key、标题、日期时间和 Default/hover 状态。Mini/Full 播放器不属于本插槽。"
+      },
+      "componentProperties": {
+        "Items#5947:0": {
+          "type": "SLOT",
+          "default": null,
+          "description": "可变数量的 Audio_Listitem 音频条目；不包含 Mini/Full 播放器。保留标题、日期时间与 Default/hover 状态。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "a94455b523356a0b071bd7d1398e4b15838cf5f5"
+            }
+          ]
+        }
+      },
+      "nativeTargets": {
+        "5404:693": {
+          "id": "5404:693",
+          "nodes": [
+            {
+              "id": "5404:693",
+              "n": "Property 1=Default",
+              "t": "COMPONENT",
+              "p": "5404:700",
+              "refs": {}
+            },
+            {
+              "id": "5947:119",
+              "n": "Items",
+              "t": "SLOT",
+              "p": "5404:693",
+              "refs": {
+                "slotContentId": "Items#5947:0"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Audio_controller_full": {
+      "nodeId": "5404:933",
+      "componentSetKey": "c04af6a2332cc675d17cf518ac5e9b9949d15527",
+      "defaultVariantId": "5404:932",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5404:932",
+          "componentKey": "f5228481243413e62c92654618c3b457253062c2",
+          "properties": {
+            "State": "Default"
+          }
+        },
+        {
+          "nodeId": "5404:957",
+          "componentKey": "9301d866d1fe5e7a7c850897ab6fe37c62b28edd",
+          "properties": {
+            "State": "Playing"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-audio-full",
+        "classMap": {
+          "State": {
+            "is-playing": "Playing",
+            "_default": "Default"
+          }
+        },
+        "textMap": {
+          "text:0:01/0:16": ".gj-audio-full-duration"
+        }
+      }
+    },
+    "Audio_item_button": {
+      "nodeId": "5404:1179",
+      "componentSetKey": "ffce393dc365b25f0e02a2727507cf7976336e60",
+      "defaultVariantId": "5404:1178",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5404:1178",
+          "componentKey": "ba14bdb565307e7a2dcbe9c7bfa2077b55863445",
+          "properties": {
+            "type": "play",
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "5404:1177",
+          "componentKey": "af0921b0355e3e47d688c74c061815ac3bf69e31",
+          "properties": {
+            "type": "pause",
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "5416:1254",
+          "componentKey": "d5189b12b7fb1bf3e73c880a4ee34485a95a545d",
+          "properties": {
+            "type": "play",
+            "state": "Hover"
+          }
+        },
+        {
+          "nodeId": "5416:1256",
+          "componentKey": "2cbae1bb8ab07ca78533f126a627ebc05d854df2",
+          "properties": {
+            "type": "pause",
+            "state": "Hover"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-audio-item-button",
+        "classMap": {
+          "type": {
+            "is-playing": "pause",
+            "[data-state=pause]": "pause",
+            "_default": "play"
+          },
+          "state": {
+            "is-hover": "Hover",
+            "_default": "Default"
+          }
+        }
+      }
+    }
   },
   "category": {
     "level1": "业务组件 Business",
@@ -284,5 +564,22 @@
   "tokens": "references/tokens/components/audio.tokens.json",
   "mapping": "references/components/audio/mapping.json",
   "audit": "references/components/audio/audit.md",
-  "preview": "preview/audio/index.html"
+  "preview": "preview/audio/index.html",
+  "htmlCoverage": {
+    "roots": [
+      "gj-audio-mini",
+      "gj-audio-full",
+      "gj-audio-list-item",
+      "gj-audio-item-button",
+      "gj-audio-bar",
+      "gj-audio-list"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-audio-list",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

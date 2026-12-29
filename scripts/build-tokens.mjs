@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import refs from './lib/references.cjs';
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -71,7 +72,7 @@ const output = {
   css: "assets/styles/gj-b2b-tokens.css"
 };
 
-const readJson = relativePath => JSON.parse(fs.readFileSync(path.join(projectRoot, relativePath), "utf8"));
+const readJson = relativePath => JSON.parse(refs.readFileSync(path.join(projectRoot, relativePath), "utf8"));
 const data = Object.fromEntries(Object.entries(input).map(([key, value]) => [key, readJson(value)]));
 
 const slug = value => value
@@ -342,24 +343,24 @@ const cssLines = [
   "   Edit the source JSON files and rebuild; do not hand-edit this file. */",
   "",
   "@font-face {",
-  "  font-family: \"GJType\";",
-  "  src: url(\"../fonts/GJType-Regular.ttf\") format(\"truetype\");",
+  "  font-family: \"GJTypeDisplay\";",
+  "  src: url(\"../fonts/GJTypeDisplay-Regular.ttf\") format(\"truetype\");",
   "  font-style: normal;",
   "  font-weight: 400;",
   "  font-display: swap;",
   "}",
   "",
   "@font-face {",
-  "  font-family: \"GJType\";",
-  "  src: url(\"../fonts/GJType-Medium.ttf\") format(\"truetype\");",
+  "  font-family: \"GJTypeDisplay\";",
+  "  src: url(\"../fonts/GJTypeDisplay-Medium.ttf\") format(\"truetype\");",
   "  font-style: normal;",
   "  font-weight: 500;",
   "  font-display: swap;",
   "}",
   "",
   "@font-face {",
-  "  font-family: \"GJType\";",
-  "  src: url(\"../fonts/GJType-Bold.ttf\") format(\"truetype\");",
+  "  font-family: \"GJTypeDisplay\";",
+  "  src: url(\"../fonts/GJTypeDisplay-Bold.ttf\") format(\"truetype\");",
   "  font-style: normal;",
   "  font-weight: 700;",
   "  font-display: swap;",

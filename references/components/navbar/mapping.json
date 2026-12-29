@@ -1,26 +1,155 @@
 {
-  "$schema":"gj-design-skill/component-mapping/v1",
-  "component":"Navbar",
-  "figmaToContract":{"style":"surface","Menu":"showMenu","Avatar":"showAvatar","Bulletin":"showBulletin","IconGroup":"showActions","LogButton":"showSessionAction","SearchBox":"showSearch","Menu_item.status":"menuState","collapseIcon":"hasChildren","Menu_group.count":"menuCount"},
-  "figmaDefaults":{"surface":"white","showMenu":false,"showAvatar":true,"showBulletin":false,"showActions":true,"showSessionAction":false,"showSearch":true,"menuState":"default","hasChildren":true,"menuCount":3},
-  "composition":{"search":"Search","avatar":"Avatar","actions":"IconButton","menuPopup":"Dropdown","divider":"Divider","logButton":"Button","bulletin":"Bulletin"},
-  "layout":{"height":60,"paddingBlock":12,"paddingInline":16,"functionalGroupGap":20,"iconButtonGap":12,"menuItemPaddingBlock":8},
-  "tokenMap":{
-    "surface":{
-      "white":{"background":"Background/Container","border":"Border/default"},
-      "background":{"background":"Background/Background","border":"none"}
-    },
-    "menuItem":{
-      "default":{"text":"Text/Primary","textStyle":"中文/S8-CN-R"},
-      "active":{"background":"Background/Hover_2","text":"Text/Primary","textStyle":"中文/S5-CN-S"}
-    },
-    "menuDropdown":{
-      "title":{"text":"Text/Secondary","textStyle":"中文/S5-CN-S"},
-      "row":{"text":"Text/Primary","textStyle":"中文/S5-CN-S","hoverBackground":"Background/Hover_2"}
-    },
-    "logButton":{"background":"Button/Primary/Bg-default","text":"#ffffff"},
-    "bulletin":{"text":"#999（未绑定 Token，待设计确认）"}
+  "$schema": "gj-design-skill/component-mapping/v1",
+  "component": "Navbar",
+  "figmaToContract": {
+    "style": "surface",
+    "Menu": "showMenu",
+    "Avatar": "showAvatar",
+    "Bulletin": "showBulletin",
+    "IconGroup": "showActions",
+    "LogButton": "showSessionAction",
+    "SearchBox": "showSearch",
+    "Menu_item.status": "menuState",
+    "collapseIcon": "hasChildren",
+    "Menu_group.count": "menuCount"
   },
-  "responsivePolicy":{"provenance":"local-generation-rule","notFigmaProperties":["collapseOrder","maxVisibleMenuItems","overflowToMore","switchToSidebar","positioningMode"],"collapseOrder":["bulletin","search","horizontalMenu"],"persistent":["notification","userEntry"]},
-  "accessibility":{"root":"header or nav","menu":"navigation landmark with current item","actions":"named buttons","user":"named account entry","expandedMenu":"trigger uses aria-expanded and aria-controls; popup uses menu semantics"}
+  "figmaDefaults": {
+    "surface": "white",
+    "showMenu": false,
+    "showAvatar": true,
+    "showBulletin": false,
+    "showActions": true,
+    "showSessionAction": false,
+    "showSearch": true,
+    "menuState": "default",
+    "hasChildren": true,
+    "menuCount": 3
+  },
+  "composition": {
+    "search": "Search",
+    "avatar": "Avatar",
+    "actions": "IconButton",
+    "menuPopup": "Dropdown",
+    "divider": "Divider",
+    "logButton": "Button",
+    "bulletin": "Bulletin"
+  },
+  "layout": {
+    "height": 60,
+    "paddingBlock": 12,
+    "paddingInline": 16,
+    "functionalGroupGap": 20,
+    "iconButtonGap": 12,
+    "menuItemPaddingBlock": 8
+  },
+  "tokenMap": {
+    "surface": {
+      "white": {
+        "background": "Background/Container",
+        "border": "Border/default"
+      },
+      "background": {
+        "background": "Background/Background",
+        "border": "none"
+      }
+    },
+    "menuItem": {
+      "default": {
+        "text": "Text/Primary",
+        "textStyle": "中文/S8-CN-R"
+      },
+      "active": {
+        "background": "Background/Hover_2",
+        "text": "Text/Primary",
+        "textStyle": "中文/S5-CN-S"
+      }
+    },
+    "menuDropdown": {
+      "title": {
+        "text": "Text/Secondary",
+        "textStyle": "中文/S5-CN-S"
+      },
+      "row": {
+        "text": "Text/Primary",
+        "textStyle": "中文/S5-CN-S",
+        "hoverBackground": "Background/Hover_2"
+      }
+    },
+    "logButton": {
+      "background": "Button/Primary/Bg-default",
+      "text": "#ffffff"
+    },
+    "bulletin": {
+      "text": "#999（未绑定 Token，待设计确认）"
+    }
+  },
+  "responsivePolicy": {
+    "provenance": "local-generation-rule",
+    "notFigmaProperties": [
+      "collapseOrder",
+      "maxVisibleMenuItems",
+      "overflowToMore",
+      "switchToSidebar",
+      "positioningMode"
+    ],
+    "collapseOrder": [
+      "bulletin",
+      "search",
+      "horizontalMenu"
+    ],
+    "persistent": [
+      "notification",
+      "userEntry"
+    ]
+  },
+  "accessibility": {
+    "root": "header or nav",
+    "menu": "navigation landmark with current item",
+    "actions": "named buttons",
+    "user": "named account entry",
+    "expandedMenu": "trigger uses aria-expanded and aria-controls; popup uses menu semantics"
+  },
+  "menuGroupSlot": {
+    "contract": "references/components/navbar/schema.json#/variantSets/Menu_group",
+    "mapping": "当前 gj-navbar-menu 根内部 HTML 对应真实 Items Slot；菜单项各自带 Key",
+    "legacyCount": "3/4/5/6 项继续选择既有变体；其它数量使用 Default + Slot",
+    "layout": "横向HUG，菜单项按内容宽度；不等宽拉伸，不改变Logo、搜索与右侧操作",
+    "nestedNavbar": "Navbar 的 Menu_group 映射显式启用 forwardSlotContent，保留嵌套Slot内条目扫描"
+  },
+  "slotCompatibilityConstraints": {
+    "actions": "NAV-008: retain original mapping and parent Boolean controls; no Actions Slot address registered.",
+    "Menu_dropdown": "NAV-009: retain original four-row mapping and composition fallback beyond safe source capacity; no Rows Slot address registered.",
+    "authority": "See schema slotCompatibility and audit.md; already accepted Menu_group Items Slot is unchanged."
+  },
+  "extensionSlots": {
+    "audit": "NAV-010",
+    "usage": "Menu_dropdown 开启「显示下拉扩展」后在「下拉菜单扩展区」追加自定义行。Title、Menu1–4 和 Icon 仍控制原内容。Navbar 开启「显示右侧扩展」后在「右侧扩展区」追加操作，四种 style × Menu 共用内容。原有布尔开关只控制原图层，Menu_group 的 Items 保持独立。 开关默认关闭。移除最后一项后关闭相应开关，避免空槽占位。仅登记 Figma 源地址，HTML 仍执行原绑定与组合回退。",
+    "targets": {
+      "3233:256": {
+        "nodeId": "6102:13065",
+        "visible": "显示下拉扩展#6102:133",
+        "slotContentId": "下拉菜单扩展区#6102:132"
+      },
+      "3025:317": {
+        "nodeId": "6102:13068",
+        "visible": "显示右侧扩展#6102:139",
+        "slotContentId": "右侧扩展区#6102:134"
+      },
+      "3025:395": {
+        "nodeId": "6102:13074",
+        "visible": "显示右侧扩展#6102:139",
+        "slotContentId": "右侧扩展区#6102:134"
+      },
+      "3143:3600": {
+        "nodeId": "6102:13075",
+        "visible": "显示右侧扩展#6102:139",
+        "slotContentId": "右侧扩展区#6102:134"
+      },
+      "3143:3542": {
+        "nodeId": "6102:13076",
+        "visible": "显示右侧扩展#6102:139",
+        "slotContentId": "右侧扩展区#6102:134"
+      }
+    }
+  }
 }

@@ -6,7 +6,5595 @@
     "figmaPage": "2401:13",
     "inventoryPage": "DatePicker",
     "status": "figma-audited",
-    "figmaAudit": "2026-09-08; re-verified-2026-09-10-DTP-002; re-verified-2026-09-10-DTP-011"
+    "figmaAudit": "2026-09-08; re-verified-2026-09-10-DTP-002; re-verified-2026-09-10-DTP-011",
+    "components": {
+      "Input-Seperator/Picker-Separator": {
+        "nodeId": "3042:4592",
+        "componentKey": "613551f4311dc8a57a6da27b3fe1c08491ba085c",
+        "note": "页面顶层独立主组件",
+        "htmlMapping": {
+          "mode": "part",
+          "roots": [
+            "gj-date-trigger"
+          ],
+          "reason": "日期范围触发器内分隔箭头；由 Date-Picker 整件母版包含。",
+          "evidence": {
+            "nodeId": "3042:4592",
+            "verification": "figma-read",
+            "checkedAt": "2026-12-10"
+          }
+        }
+      },
+      "Input-Seperator/Input-Split": {
+        "nodeId": "3042:4596",
+        "componentKey": "0ed81936f6047413bb033941a516bd9f463e3a6d",
+        "note": "页面顶层独立主组件",
+        "htmlMapping": {
+          "mode": "part",
+          "roots": [
+            "gj-date-trigger"
+          ],
+          "reason": "日期范围分隔文本，保留实际字符与所在位置。",
+          "evidence": {
+            "nodeId": "3042:4596",
+            "verification": "figma-read",
+            "checkedAt": "2026-12-10"
+          }
+        }
+      },
+      "Input-Seperator/Input-slash": {
+        "nodeId": "3042:4597",
+        "componentKey": "2efefe9654161cb3930b84fda549e3eeb2b16f07",
+        "note": "页面顶层独立主组件",
+        "htmlMapping": {
+          "mode": "part",
+          "roots": [
+            "gj-date-trigger"
+          ],
+          "reason": "日期文本中的斜杠由实际日期字符串承载，不重复生成分隔组件。",
+          "evidence": {
+            "nodeId": "3042:4597",
+            "verification": "figma-read",
+            "checkedAt": "2026-12-10"
+          }
+        }
+      },
+      "Calendar_Range_2": {
+        "nodeId": "3056:4517",
+        "componentKey": "2677bd8ee5181c13d5c8d2d83c3006030a7e4609",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3056:4517": {
+            "id": "3056:4517",
+            "nodes": [
+              {
+                "id": "3056:4517",
+                "n": "Calendar_Range_2",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3056:4438",
+                "n": "Frame 11",
+                "t": "FRAME",
+                "p": "3056:4517",
+                "refs": {}
+              },
+              {
+                "id": "3056:4155",
+                "n": "Frame 9",
+                "t": "FRAME",
+                "p": "3056:4438",
+                "refs": {}
+              },
+              {
+                "id": "3056:1623",
+                "n": "header",
+                "t": "FRAME",
+                "p": "3056:4155",
+                "refs": {}
+              },
+              {
+                "id": "3056:1624",
+                "n": "icf_Arrow_tarrows-left-regular",
+                "t": "INSTANCE",
+                "p": "3056:1623",
+                "refs": {},
+                "main": "2889:3540",
+                "set": "icf_Arrow_tarrows-left-regular"
+              },
+              {
+                "id": "3056:1625",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3056:1623",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3056:1626",
+                "n": "Jan 2022",
+                "t": "TEXT",
+                "p": "3056:1623",
+                "refs": {},
+                "role": "calendar-title"
+              },
+              {
+                "id": "3056:1627",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3056:1623",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3056:1628",
+                "n": "icf_Arrow_arrows-right-regular",
+                "t": "INSTANCE",
+                "p": "3056:1623",
+                "refs": {},
+                "main": "2889:3542",
+                "set": "icf_Arrow_arrows-right-regular"
+              },
+              {
+                "id": "3056:1629",
+                "n": "body",
+                "t": "FRAME",
+                "p": "3056:4155",
+                "refs": {}
+              },
+              {
+                "id": "3056:1630",
+                "n": "tr",
+                "t": "FRAME",
+                "p": "3056:1629",
+                "refs": {}
+              },
+              {
+                "id": "3056:1631",
+                "n": "Mon",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1632",
+                "n": "Tue",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1633",
+                "n": "Wed",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1634",
+                "n": "Thu",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1635",
+                "n": "Fri",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1636",
+                "n": "Sat",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1637",
+                "n": "Sun",
+                "t": "TEXT",
+                "p": "3056:1630",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:1638",
+                "n": "Frame 6",
+                "t": "FRAME",
+                "p": "3056:1629",
+                "refs": {}
+              },
+              {
+                "id": "3056:1639",
+                "n": "Component 6",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1640",
+                "n": "Component 7",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1641",
+                "n": "Component 8",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1642",
+                "n": "Component 9",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1643",
+                "n": "Component 10",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1644",
+                "n": "Component 11",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1645",
+                "n": "Component 12",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1646",
+                "n": "Component 13",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1068",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1647",
+                "n": "Component 14",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1648",
+                "n": "Component 15",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1649",
+                "n": "Component 16",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1650",
+                "n": "Component 17",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1651",
+                "n": "Component 18",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1652",
+                "n": "Component 19",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1653",
+                "n": "Component 20",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1654",
+                "n": "Component 21",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1655",
+                "n": "Component 22",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1656",
+                "n": "Component 23",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1657",
+                "n": "Component 24",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1658",
+                "n": "Component 25",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1659",
+                "n": "Component 26",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1660",
+                "n": "Component 27",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1661",
+                "n": "Component 28",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1662",
+                "n": "Component 29",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1663",
+                "n": "Component 30",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1664",
+                "n": "Component 31",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1066",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1665",
+                "n": "Component 32",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1666",
+                "n": "Component 33",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1667",
+                "n": "Component 34",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1668",
+                "n": "Component 35",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1366",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1669",
+                "n": "Component 36",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1670",
+                "n": "Component 37",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1671",
+                "n": "Component 38",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1672",
+                "n": "Component 39",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1418",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:1673",
+                "n": "Component 40",
+                "t": "INSTANCE",
+                "p": "3056:1638",
+                "refs": {},
+                "main": "3055:1418",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4344",
+                "n": "Frame 10",
+                "t": "FRAME",
+                "p": "3056:4438",
+                "refs": {}
+              },
+              {
+                "id": "3056:4345",
+                "n": "header",
+                "t": "FRAME",
+                "p": "3056:4344",
+                "refs": {}
+              },
+              {
+                "id": "3056:4346",
+                "n": "icf_Arrow_tarrows-left-regular",
+                "t": "INSTANCE",
+                "p": "3056:4345",
+                "refs": {},
+                "main": "2889:3540",
+                "set": "icf_Arrow_tarrows-left-regular"
+              },
+              {
+                "id": "3056:4347",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3056:4345",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3056:4348",
+                "n": "Feb 2022",
+                "t": "TEXT",
+                "p": "3056:4345",
+                "refs": {},
+                "role": "calendar-title"
+              },
+              {
+                "id": "3056:4349",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3056:4345",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3056:4350",
+                "n": "icf_Arrow_arrows-right-regular",
+                "t": "INSTANCE",
+                "p": "3056:4345",
+                "refs": {},
+                "main": "2889:3542",
+                "set": "icf_Arrow_arrows-right-regular"
+              },
+              {
+                "id": "3056:4351",
+                "n": "body",
+                "t": "FRAME",
+                "p": "3056:4344",
+                "refs": {}
+              },
+              {
+                "id": "3056:4352",
+                "n": "tr",
+                "t": "FRAME",
+                "p": "3056:4351",
+                "refs": {}
+              },
+              {
+                "id": "3056:4353",
+                "n": "Mon",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4354",
+                "n": "Tue",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4355",
+                "n": "Wed",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4356",
+                "n": "Thu",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4357",
+                "n": "Fri",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4358",
+                "n": "Sat",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4359",
+                "n": "Sun",
+                "t": "TEXT",
+                "p": "3056:4352",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3056:4360",
+                "n": "Frame 6",
+                "t": "FRAME",
+                "p": "3056:4351",
+                "refs": {}
+              },
+              {
+                "id": "3056:4361",
+                "n": "Component 6",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1418",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4362",
+                "n": "Component 7",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1418",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4363",
+                "n": "Component 8",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4364",
+                "n": "Component 9",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1381",
+                "set": "Datepicker_item/Date_item/selected/false/false/false/true/false"
+              },
+              {
+                "id": "3056:4365",
+                "n": "Component 10",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4366",
+                "n": "Component 11",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4367",
+                "n": "Component 12",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4368",
+                "n": "Component 13",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1068",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4369",
+                "n": "Component 14",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4370",
+                "n": "Component 15",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4371",
+                "n": "Component 16",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4372",
+                "n": "Component 17",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4373",
+                "n": "Component 18",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4374",
+                "n": "Component 19",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4375",
+                "n": "Component 20",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4376",
+                "n": "Component 21",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4377",
+                "n": "Component 22",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4378",
+                "n": "Component 23",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4379",
+                "n": "Component 24",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4380",
+                "n": "Component 25",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4381",
+                "n": "Component 26",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4382",
+                "n": "Component 27",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4383",
+                "n": "Component 28",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4384",
+                "n": "Component 29",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4385",
+                "n": "Component 30",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4386",
+                "n": "Component 31",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4387",
+                "n": "Component 32",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4388",
+                "n": "Component 33",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4389",
+                "n": "Component 34",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4390",
+                "n": "Component 35",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4391",
+                "n": "Component 36",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4392",
+                "n": "Component 37",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4393",
+                "n": "Component 38",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4394",
+                "n": "Component 39",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4395",
+                "n": "Component 40",
+                "t": "INSTANCE",
+                "p": "3056:4360",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4439",
+                "n": "button",
+                "t": "FRAME",
+                "p": "3056:4517",
+                "refs": {}
+              },
+              {
+                "id": "3056:4440",
+                "n": "Button",
+                "t": "INSTANCE",
+                "p": "3056:4439",
+                "refs": {},
+                "main": "3042:6854",
+                "set": "Button"
+              },
+              {
+                "id": "3056:4492",
+                "n": "Button",
+                "t": "INSTANCE",
+                "p": "3056:4439",
+                "refs": {},
+                "main": "3042:7106",
+                "set": "Button"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar-group",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": {
+                  "role": "calendar-title"
+                },
+                "from": ".gj-calendar-title",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "role": "calendar-weekday"
+                },
+                "from": ".gj-calendar-weekdays span",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "setPrefix": "Datepicker_item/Date_item"
+                },
+                "from": ".gj-calendar-day",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_tarrows-left-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-12\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_arrows-right-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"12\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "Button"
+                },
+                "from": ".gj-calendar-footer .gj-btn",
+                "repeat": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Calendar_Range": {
+        "nodeId": "3056:4516",
+        "componentKey": "d121b9e10d742c7d6c7736097d048f87c2a65884",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3056:4516": {
+            "id": "3056:4516",
+            "nodes": [
+              {
+                "id": "3056:4516",
+                "n": "Calendar_Range",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3055:1259",
+                "n": "header",
+                "t": "FRAME",
+                "p": "3056:4516",
+                "refs": {}
+              },
+              {
+                "id": "3055:1260",
+                "n": "icf_Arrow_tarrows-left-regular",
+                "t": "INSTANCE",
+                "p": "3055:1259",
+                "refs": {},
+                "main": "2889:3540",
+                "set": "icf_Arrow_tarrows-left-regular"
+              },
+              {
+                "id": "3055:1261",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3055:1259",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3055:1262",
+                "n": "Jan 2022",
+                "t": "TEXT",
+                "p": "3055:1259",
+                "refs": {},
+                "role": "calendar-title"
+              },
+              {
+                "id": "3055:1263",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3055:1259",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3055:1264",
+                "n": "icf_Arrow_arrows-right-regular",
+                "t": "INSTANCE",
+                "p": "3055:1259",
+                "refs": {},
+                "main": "2889:3542",
+                "set": "icf_Arrow_arrows-right-regular"
+              },
+              {
+                "id": "3055:1265",
+                "n": "body",
+                "t": "FRAME",
+                "p": "3056:4516",
+                "refs": {}
+              },
+              {
+                "id": "3055:1266",
+                "n": "tr",
+                "t": "FRAME",
+                "p": "3055:1265",
+                "refs": {}
+              },
+              {
+                "id": "3055:1267",
+                "n": "Mon",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1268",
+                "n": "Tue",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1269",
+                "n": "Wed",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1270",
+                "n": "Thu",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1271",
+                "n": "Fri",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1272",
+                "n": "Sat",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1273",
+                "n": "Sun",
+                "t": "TEXT",
+                "p": "3055:1266",
+                "refs": {},
+                "role": "calendar-weekday"
+              },
+              {
+                "id": "3055:1274",
+                "n": "Frame 6",
+                "t": "FRAME",
+                "p": "3055:1265",
+                "refs": {}
+              },
+              {
+                "id": "3055:1275",
+                "n": "Component 6",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1276",
+                "n": "Component 7",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1277",
+                "n": "Component 8",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1278",
+                "n": "Component 9",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1279",
+                "n": "Component 10",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1280",
+                "n": "Component 11",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1281",
+                "n": "Component 12",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1282",
+                "n": "Component 13",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1068",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1283",
+                "n": "Component 14",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1284",
+                "n": "Component 15",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1285",
+                "n": "Component 16",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1286",
+                "n": "Component 17",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1287",
+                "n": "Component 18",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1288",
+                "n": "Component 19",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1289",
+                "n": "Component 20",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1290",
+                "n": "Component 21",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1366",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1291",
+                "n": "Component 22",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1292",
+                "n": "Component 23",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1293",
+                "n": "Component 24",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1294",
+                "n": "Component 25",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1413",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1295",
+                "n": "Component 26",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1381",
+                "set": "Datepicker_item/Date_item/selected/false/false/false/true/false"
+              },
+              {
+                "id": "3055:1296",
+                "n": "Component 27",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1297",
+                "n": "Component 28",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1298",
+                "n": "Component 29",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1299",
+                "n": "Component 30",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1300",
+                "n": "Component 31",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1066",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1301",
+                "n": "Component 32",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1302",
+                "n": "Component 33",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1303",
+                "n": "Component 34",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1304",
+                "n": "Component 35",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1305",
+                "n": "Component 36",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1306",
+                "n": "Component 37",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1307",
+                "n": "Component 38",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1070",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1308",
+                "n": "Component 39",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3055:1309",
+                "n": "Component 40",
+                "t": "INSTANCE",
+                "p": "3055:1274",
+                "refs": {},
+                "main": "3055:1060",
+                "set": "Datepicker_item/Date_item"
+              },
+              {
+                "id": "3056:4503",
+                "n": "button",
+                "t": "FRAME",
+                "p": "3056:4516",
+                "refs": {}
+              },
+              {
+                "id": "3056:4504",
+                "n": "Button",
+                "t": "INSTANCE",
+                "p": "3056:4503",
+                "refs": {},
+                "main": "3042:6854",
+                "set": "Button"
+              },
+              {
+                "id": "3056:4505",
+                "n": "Button",
+                "t": "INSTANCE",
+                "p": "3056:4503",
+                "refs": {},
+                "main": "3042:7106",
+                "set": "Button"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": {
+                  "role": "calendar-title"
+                },
+                "from": ".gj-calendar-title",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "role": "calendar-weekday"
+                },
+                "from": ".gj-calendar-weekdays span",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "setPrefix": "Datepicker_item/Date_item"
+                },
+                "from": ".gj-calendar-day",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_tarrows-left-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-12\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_arrows-right-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"12\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "Button"
+                },
+                "from": ".gj-calendar-footer .gj-btn",
+                "repeat": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "when": "[data-type=date]&&has:.gj-calendar-footer"
+        }
+      },
+      "Calendar_Month": {
+        "nodeId": "3056:4518",
+        "componentKey": "8a0efebe943efec2a1ba57d780ae8a92cb5f9bbb",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3056:4518": {
+            "id": "3056:4518",
+            "nodes": [
+              {
+                "id": "3056:4518",
+                "n": "Calendar_Month",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3056:1718",
+                "n": "header",
+                "t": "FRAME",
+                "p": "3056:4518",
+                "refs": {}
+              },
+              {
+                "id": "3056:1719",
+                "n": "icf_Arrow_tarrows-left-regular",
+                "t": "INSTANCE",
+                "p": "3056:1718",
+                "refs": {},
+                "main": "2889:3540",
+                "set": "icf_Arrow_tarrows-left-regular"
+              },
+              {
+                "id": "3056:1720",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3056:1718",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3056:1721",
+                "n": "2024",
+                "t": "TEXT",
+                "p": "3056:1718",
+                "refs": {}
+              },
+              {
+                "id": "3056:1722",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3056:1718",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3056:1723",
+                "n": "icf_Arrow_arrows-right-regular",
+                "t": "INSTANCE",
+                "p": "3056:1718",
+                "refs": {},
+                "main": "2889:3542",
+                "set": "icf_Arrow_arrows-right-regular"
+              },
+              {
+                "id": "3056:1734",
+                "n": "body",
+                "t": "FRAME",
+                "p": "3056:4518",
+                "refs": {}
+              },
+              {
+                "id": "3056:1735",
+                "n": "Frame 8",
+                "t": "FRAME",
+                "p": "3056:1734",
+                "refs": {}
+              },
+              {
+                "id": "3056:1715",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1769",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1512",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1729",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1732",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1736",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1739",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1742",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1745",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1748",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1751",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1754",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:1757",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:1735",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": {},
+                "from": ".gj-calendar-title",
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Datepicker_item/Month_item"
+                },
+                "from": ".gj-calendar-cell",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_tarrows-left-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-12\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_arrows-right-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"12\"]",
+                "asset": true,
+                "repeat": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "when": "[data-type=month]"
+        }
+      },
+      "Calendar_Year": {
+        "nodeId": "3056:4519",
+        "componentKey": "7ee1eb31b640c0d70c9edd55eb7af8d24502066f",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3056:4519": {
+            "id": "3056:4519",
+            "nodes": [
+              {
+                "id": "3056:4519",
+                "n": "Calendar_Year",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3056:3863",
+                "n": "header",
+                "t": "FRAME",
+                "p": "3056:4519",
+                "refs": {}
+              },
+              {
+                "id": "3056:3864",
+                "n": "icf_Arrow_tarrows-left-regular",
+                "t": "INSTANCE",
+                "p": "3056:3863",
+                "refs": {},
+                "main": "2889:3540",
+                "set": "icf_Arrow_tarrows-left-regular"
+              },
+              {
+                "id": "3056:3865",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3056:3863",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3056:3866",
+                "n": "2014-2024",
+                "t": "TEXT",
+                "p": "3056:3863",
+                "refs": {}
+              },
+              {
+                "id": "3056:3867",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3056:3863",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3056:3868",
+                "n": "icf_Arrow_arrows-right-regular",
+                "t": "INSTANCE",
+                "p": "3056:3863",
+                "refs": {},
+                "main": "2889:3542",
+                "set": "icf_Arrow_arrows-right-regular"
+              },
+              {
+                "id": "3056:3869",
+                "n": "body",
+                "t": "FRAME",
+                "p": "3056:4519",
+                "refs": {}
+              },
+              {
+                "id": "3056:3870",
+                "n": "Frame 8",
+                "t": "FRAME",
+                "p": "3056:3869",
+                "refs": {}
+              },
+              {
+                "id": "3056:3871",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3872",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1512",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3873",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3874",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3875",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3876",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3877",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3878",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3879",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3880",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3881",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1511",
+                "set": "Datepicker_item/Month_item"
+              },
+              {
+                "id": "3056:3882",
+                "n": "Datepicker_item/Month_item",
+                "t": "INSTANCE",
+                "p": "3056:3870",
+                "refs": {},
+                "main": "3055:1510",
+                "set": "Datepicker_item/Month_item"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": {},
+                "from": ".gj-calendar-title",
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Datepicker_item/Month_item"
+                },
+                "from": ".gj-calendar-cell",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_tarrows-left-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-12\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"1\"]",
+                "asset": true,
+                "repeat": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_arrows-right-regular"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"12\"]",
+                "asset": true,
+                "repeat": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "when": "[data-type=year]"
+        }
+      },
+      "Calendar_item/head": {
+        "nodeId": "3495:2353",
+        "componentKey": "ebfb9bd343817832be590a17219dec7ab1c169f8",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-calendar-weekday",
+          "textLayer": "日"
+        }
+      },
+      "Calendar_item/large": {
+        "nodeId": "3495:2913",
+        "componentKey": "67e42e6172e84a31a1fa7af79a76f0b54f913765",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3495:2913": {
+            "id": "3495:2913",
+            "nodes": [
+              {
+                "id": "3495:2913",
+                "n": "Calendar_item/large",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3495:2479",
+                "n": "Frame 1312315021",
+                "t": "FRAME",
+                "p": "3495:2913",
+                "refs": {}
+              },
+              {
+                "id": "3495:2474",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2476",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2480",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2483",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2486",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2489",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2492",
+                "n": "Calendar_item/head",
+                "t": "INSTANCE",
+                "p": "3495:2479",
+                "refs": {},
+                "main": "3495:2353",
+                "set": "Calendar_item/head"
+              },
+              {
+                "id": "3495:2500",
+                "n": "Frame 1312315022",
+                "t": "FRAME",
+                "p": "3495:2913",
+                "refs": {}
+              },
+              {
+                "id": "3495:2495",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2379",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2497",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2379",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2501",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2379",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2504",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2507",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2510",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2513",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2516",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2519",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2381",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2522",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2525",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2528",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2531",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2534",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2537",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2540",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2543",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2546",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2549",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2552",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2455",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2555",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2558",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2561",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2564",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2567",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2570",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2573",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2576",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2579",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2582",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2412",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2585",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2588",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2591",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2594",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2377",
+                "set": "Calendar_item/content"
+              },
+              {
+                "id": "3495:2597",
+                "n": "Calendar_item/content",
+                "t": "INSTANCE",
+                "p": "3495:2500",
+                "refs": {},
+                "main": "3495:2379",
+                "set": "Calendar_item/content"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar-large-grid",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Calendar_item/head"
+                },
+                "from": ".gj-calendar-weekday",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "Calendar_item/content"
+                },
+                "from": ".gj-calendar-content",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Calendar_item/header": {
+        "nodeId": "3495:3066",
+        "componentKey": "29943aa425140ec0d491ca65b85e51a50966cfeb",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3495:3066": {
+            "id": "3495:3066",
+            "nodes": [
+              {
+                "id": "3495:3066",
+                "n": "Calendar_item/header",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3495:2856",
+                "n": "July 2026",
+                "t": "TEXT",
+                "p": "3495:3066",
+                "refs": {}
+              },
+              {
+                "id": "3495:2904",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3495:3066",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3495:2906",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3495:3066",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3495:2927",
+                "n": "Button",
+                "t": "INSTANCE",
+                "p": "3495:3066",
+                "refs": {},
+                "main": "3042:6854",
+                "set": "Button"
+              },
+              {
+                "id": "3495:2930",
+                "n": "Frame 1312315026",
+                "t": "FRAME",
+                "p": "3495:3066",
+                "refs": {}
+              },
+              {
+                "id": "3495:2920",
+                "n": "Search-Box",
+                "t": "INSTANCE",
+                "p": "3495:3066",
+                "refs": {},
+                "main": "2982:4910",
+                "set": "Search-Box"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar-large-header",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "July 2026",
+                "from": ".gj-calendar-large-title",
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Button"
+                },
+                "from": ".gj-btn"
+              },
+              {
+                "target": {
+                  "set": "Search-Box"
+                },
+                "from": ".gj-search"
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"-1\"]",
+                "asset": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-calendar-nav[data-nav=\"1\"]",
+                "asset": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Calendar_large": {
+        "nodeId": "3495:3218",
+        "componentKey": "612b761230e67bbc94eaeccfafffccf76ae4c5b9",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3495:3218": {
+            "id": "3495:3218",
+            "nodes": [
+              {
+                "id": "3495:3218",
+                "n": "Calendar_large",
+                "t": "COMPONENT",
+                "p": "2401:13",
+                "refs": {}
+              },
+              {
+                "id": "3495:3203",
+                "n": "Calendar_item/header",
+                "t": "INSTANCE",
+                "p": "3495:3218",
+                "refs": {},
+                "main": "3495:3066",
+                "set": "Calendar_item/header"
+              },
+              {
+                "id": "3495:2931",
+                "n": "Calendar_item/large",
+                "t": "INSTANCE",
+                "p": "3495:3218",
+                "refs": {},
+                "main": "3495:2913",
+                "set": "Calendar_item/large"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-calendar-large",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Calendar_item/header"
+                },
+                "from": ".gj-calendar-large-header",
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "Calendar_item/large"
+                },
+                "from": ".gj-calendar-large-grid",
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Date-Picker": {
+      "nodeId": "3042:4720",
+      "componentSetKey": "81d2cf039427adf81e875ff369ab1b34eec96f57",
+      "defaultVariantId": "3042:4715",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:4715",
+          "componentKey": "39b55a9c6e10a61ccd8328cff50d94a70f1350cf",
+          "properties": {
+            "Size": "Medium",
+            "Status": "default",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4710",
+          "componentKey": "d9e7606d9ee10ee1a0134d77cac75cfca0da2aea",
+          "properties": {
+            "Size": "Large",
+            "Status": "default",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4718",
+          "componentKey": "6c43756dbbe331f01375fd99cb55100dfd05bfef",
+          "properties": {
+            "Size": "Small",
+            "Status": "default",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:195",
+          "componentKey": "2dbe2e3304fb80896927a137bfc1151a6b7bd720",
+          "properties": {
+            "Size": "Medium",
+            "Status": "hover",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:255",
+          "componentKey": "b30f33aa07694097857e6d1e17712366a3f029d8",
+          "properties": {
+            "Size": "Large",
+            "Status": "hover",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:225",
+          "componentKey": "8e546fd871b0b73f30be0014d44d37c335b0e88e",
+          "properties": {
+            "Size": "Small",
+            "Status": "hover",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:200",
+          "componentKey": "7c576d6a737c16ef3841c9715dd8fae29be50ee1",
+          "properties": {
+            "Size": "Medium",
+            "Status": "focus",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:260",
+          "componentKey": "d988f66a500298a8af3c65983fc7fc5980bb28ee",
+          "properties": {
+            "Size": "Large",
+            "Status": "focus",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:230",
+          "componentKey": "71c583853b9632c19d3db54c6c6333aacd28e34e",
+          "properties": {
+            "Size": "Small",
+            "Status": "focus",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:205",
+          "componentKey": "f7ba571240d901ad73e267a5cb8562358e84b6ec",
+          "properties": {
+            "Size": "Medium",
+            "Status": "error",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:265",
+          "componentKey": "4c75b1b4bd544f59243f3914e968c3d9c6789062",
+          "properties": {
+            "Size": "Large",
+            "Status": "error",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:235",
+          "componentKey": "d8e954afa0e3522c32ea3ad6374784bc2dfc1cff",
+          "properties": {
+            "Size": "Small",
+            "Status": "error",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4712",
+          "componentKey": "06054b7a5798b2483bdf5bfee4cf6c2882d59232",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4708",
+          "componentKey": "24df8f85960a1be8c0afa39001715601e4aecffe",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4711",
+          "componentKey": "dfe7af542921e88eed80d7815f20e23cd5cc002e",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:210",
+          "componentKey": "acfd7979c3e914b1e321616151d35172f7b09e6b",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled-hover",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:270",
+          "componentKey": "948e8fd71b898bd97872e2e58426c11a5f426e3e",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled-hover",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:240",
+          "componentKey": "c54449792d97725a132caef23f31c2fb9b7ddf9c",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled-hover",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:215",
+          "componentKey": "cf149c209bc16a42a5db75fab0cc29e9305b4bc7",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled-focus",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:275",
+          "componentKey": "71930ac88a9d65f062043215d208e1ef4641bc65",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled-focus",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:245",
+          "componentKey": "af91997dded3fb5e274b7ab0392ea3984ba9d083",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled-focus",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:220",
+          "componentKey": "253cab0b268e05026d750c729bbf7ac1f0c8e4d0",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled-error",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:280",
+          "componentKey": "6f16fa8ebf6c8d2f913645b539ebd88d8a6616d3",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled-error",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:250",
+          "componentKey": "aca936a8da2f6a84091057a0d7f859dfd4db5942",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled-error",
+            "Range": "false",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4796",
+          "componentKey": "a66577989729446692ec4f59065d088bed1c7c2a",
+          "properties": {
+            "Size": "Medium",
+            "Status": "default",
+            "Range": "false",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4806",
+          "componentKey": "1ba1522b1e49b43a21cb5121c819e6198528dee2",
+          "properties": {
+            "Size": "Large",
+            "Status": "default",
+            "Range": "false",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4801",
+          "componentKey": "a91c2905925bc637b830edcb9104c940d5097826",
+          "properties": {
+            "Size": "Small",
+            "Status": "default",
+            "Range": "false",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4904",
+          "componentKey": "b6c0f454a4d16239b7e2d3222972a5279ffa72f9",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled",
+            "Range": "false",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4914",
+          "componentKey": "3c9a967b6667464476fd17c65085eb295b30c6e5",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled",
+            "Range": "false",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4909",
+          "componentKey": "f06215d4995e41778c78b999166c210efece872b",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled",
+            "Range": "false",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4709",
+          "componentKey": "42f050b313ee78c0b292c8e0fab65cb9f7165cd1",
+          "properties": {
+            "Size": "Medium",
+            "Status": "default",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4716",
+          "componentKey": "2acad141f591951e565120e4a3d6952f64224474",
+          "properties": {
+            "Size": "Large",
+            "Status": "default",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4717",
+          "componentKey": "16a5afd3ccd6d30dcc8d0f8e939b5e2a3e20b766",
+          "properties": {
+            "Size": "Small",
+            "Status": "default",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:51",
+          "componentKey": "1c7f942d6090805ad0d60816a3e90ac5f265c03d",
+          "properties": {
+            "Size": "Medium",
+            "Status": "hover",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:99",
+          "componentKey": "5f8961369322c9d19f3b5321f36d84f5db4e8492",
+          "properties": {
+            "Size": "Large",
+            "Status": "hover",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:147",
+          "componentKey": "61ee89eaa7226777ff88be90e5eab80855569272",
+          "properties": {
+            "Size": "Small",
+            "Status": "hover",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:59",
+          "componentKey": "264efd6d5ed6b90f3d9ab6265b01719f47cbac56",
+          "properties": {
+            "Size": "Medium",
+            "Status": "focus",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:107",
+          "componentKey": "b2eb74d8dee6d995631fb81b4798dc27c71d867f",
+          "properties": {
+            "Size": "Large",
+            "Status": "focus",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:155",
+          "componentKey": "5fe3a989d77f119b53c47b9635397fcef33173cd",
+          "properties": {
+            "Size": "Small",
+            "Status": "focus",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:67",
+          "componentKey": "0ae34eb5c54a51b67dff7025ad728286a29f2e00",
+          "properties": {
+            "Size": "Medium",
+            "Status": "error",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:115",
+          "componentKey": "f8389628a2e07b2310b9f2c18239fbaa9ff00372",
+          "properties": {
+            "Size": "Large",
+            "Status": "error",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:163",
+          "componentKey": "7cd6d7d37d73f3cfc34082e0ef5fe7a245ebcad5",
+          "properties": {
+            "Size": "Small",
+            "Status": "error",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4719",
+          "componentKey": "8cde3c77816405d081f97cf1b58cb185d213bd20",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4714",
+          "componentKey": "4a1cac419e78abaaa27aabc72cb2a5bb3ee131fe",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4713",
+          "componentKey": "bee4e4ed0b5763ca5fb37cf4523e424bda84b891",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:75",
+          "componentKey": "4da7e301472ff7cc95e13a162ecd2e7723f2e7eb",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled-hover",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:123",
+          "componentKey": "1672143c3ed20a9c74ad8a9976ee12413275ad22",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled-hover",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:171",
+          "componentKey": "718cdbf83594e8d472b62678daa212dae1f183ef",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled-hover",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:83",
+          "componentKey": "a0b42a0a0711f14e73bf5d6f8dcb201e87d89831",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled-focus",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:131",
+          "componentKey": "d9fe42148cd1972d46b246c7a446b513e5bdd67d",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled-focus",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:179",
+          "componentKey": "3d0a9494581e2cc67fc24a732aebc5bf74347ad4",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled-focus",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:91",
+          "componentKey": "ddf412ab2f4236802a8585906a92e3468624412c",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled-error",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:139",
+          "componentKey": "0420afaaf133c01c15091ddf104f71e667ad0ada",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled-error",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "4823:187",
+          "componentKey": "65a114787ea737747ee315c19c2bbbc8c97eaf89",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled-error",
+            "Range": "true",
+            "Disable": "false"
+          }
+        },
+        {
+          "nodeId": "3042:4772",
+          "componentKey": "2f96440eb9e2a3bdaa9f828b82778d9ef7e6f350",
+          "properties": {
+            "Size": "Medium",
+            "Status": "default",
+            "Range": "true",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4780",
+          "componentKey": "3e7c1b3942548a6977a7f3cd499ae595542f3940",
+          "properties": {
+            "Size": "Large",
+            "Status": "default",
+            "Range": "true",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4788",
+          "componentKey": "f05ba6828f0bc9a4379ce3cb652fdf85bd58fc93",
+          "properties": {
+            "Size": "Small",
+            "Status": "default",
+            "Range": "true",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4880",
+          "componentKey": "f7575d99d7a47e81ea7c80ecc1d33487b9c98434",
+          "properties": {
+            "Size": "Medium",
+            "Status": "filled",
+            "Range": "true",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4888",
+          "componentKey": "2684be6888eb95b68fe6ec93a9b5f4c6400b5c96",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled",
+            "Range": "true",
+            "Disable": "true"
+          }
+        },
+        {
+          "nodeId": "3042:4896",
+          "componentKey": "39a989b6ae2f2cbf8dbabc863d4e75116d00e9d8",
+          "properties": {
+            "Size": "Small",
+            "Status": "filled",
+            "Range": "true",
+            "Disable": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-date-trigger",
+        "classMap": {
+          "Size": {
+            "gj-date-trigger-small": "Small",
+            "gj-date-trigger-large": "Large",
+            "_default": "Medium"
+          },
+          "Status": {
+            "gj-date-trigger-has-value&&is-error": "filled-error",
+            "gj-date-trigger-has-value&&is-focus": "filled-focus",
+            "gj-date-trigger-has-value&&is-hover": "filled-hover",
+            "gj-date-trigger-has-value": "filled",
+            "is-error": "error",
+            "is-focus": "focus",
+            "is-hover": "hover",
+            "_default": "default"
+          },
+          "Range": {
+            "gj-date-trigger-range": "true",
+            "_default": "false"
+          },
+          "Disable": {
+            "gj-date-trigger-disabled": "true",
+            "[disabled]": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "text:Start": [
+            ".gj-date-part:1",
+            "span!class"
+          ],
+          "text:End": ".gj-date-part:2"
+        },
+        "note": "日期选择触发框。文字图层 2026-11-11 统一命名为 Start / End（范围的第一、二个 .gj-date-part）。"
+      }
+    },
+    "Datepicker_item/Date_item": {
+      "nodeId": "3055:1071",
+      "componentSetKey": "719020ec4487d69b4a7e63c6ccbff27a68ee4d6d",
+      "defaultVariantId": "3055:1070",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3055:1070",
+          "componentKey": "36e9b57d222f196c089d258eff3284266862d964",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1068",
+          "componentKey": "a038decc90d0e4d626f96db9e4377b01ed238f07",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1066",
+          "componentKey": "910185f67dfec1399d01a2f762a6820ff89a3675",
+          "properties": {
+            "status": "default",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1408",
+          "componentKey": "61189e7c0b5ae771bb4e19b1a06be028b5153771",
+          "properties": {
+            "status": "default",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1065",
+          "componentKey": "e6a01db1f720ed137f236b11321e3ff68c6cd4cd",
+          "properties": {
+            "status": "hover",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1433",
+          "componentKey": "9900ee6f4bf53d4eb0494b2eae6c3a9e323b7ec9",
+          "properties": {
+            "status": "hover",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1067",
+          "componentKey": "4e811e2d3e50d6995ef0be9cd80ce19508caa6fd",
+          "properties": {
+            "status": "default",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1410",
+          "componentKey": "4a651c64670dcf412cdc0b1dd12e4dce6d1dcd01",
+          "properties": {
+            "status": "default",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1064",
+          "componentKey": "b492b2b2c16d5af91965835b5ba63accbd0ec181",
+          "properties": {
+            "status": "hover",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1435",
+          "componentKey": "a85a31ccd32e1cd45ab7e18e47c3acabd58e251b",
+          "properties": {
+            "status": "hover",
+            "Today": "true",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1069",
+          "componentKey": "d8d2c8205275699ed8ea271ec894cfe3e16b18dd",
+          "properties": {
+            "status": "hover",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1413",
+          "componentKey": "637cac2bff0c16c499f7feb59e509b0ec3d2818d",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1063",
+          "componentKey": "d3905624bfcd31e7895da610cad016b50180e7e3",
+          "properties": {
+            "status": "hover",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1415",
+          "componentKey": "5b530ab66c9209534dbe852df56284e5be1d30c7",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1060",
+          "componentKey": "5596f31b45dbe2d65db5195bf59f5de92c475d06",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1418",
+          "componentKey": "df7653006f44edc6d8a9da5f8ffb8bc751095b6d",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1062",
+          "componentKey": "bee4eccdffe50ffadac747b98a0467d3f301ba8c",
+          "properties": {
+            "status": "hover",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1420",
+          "componentKey": "2708e65ec81ba325066d3fa0c9ef36e79bb5972e",
+          "properties": {
+            "status": "hover",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1061",
+          "componentKey": "d8c8f009b295a3fbd73a65f11afba5be9188ff2d",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1422",
+          "componentKey": "5f08885c2970b22f1d417cd337f29a9a39422074",
+          "properties": {
+            "status": "default",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1059",
+          "componentKey": "b21a267359fb6cf90442938e8b7c3c020b4b5fc4",
+          "properties": {
+            "status": "hover",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1425",
+          "componentKey": "c482dbf2aeef9daa2a92f3a27a7f9099977323dc",
+          "properties": {
+            "status": "hover",
+            "Today": "false",
+            "Disable": "true",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "true"
+          }
+        },
+        {
+          "nodeId": "3055:1058",
+          "componentKey": "78ef5b237f910fd3390e36233234ab4a822125f8",
+          "properties": {
+            "status": "selected",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1366",
+          "componentKey": "c9399e5f5e8e53f8d484aecd6304e6cdf4fa0091",
+          "properties": {
+            "status": "selected",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "start",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "3055:1057",
+          "componentKey": "5b8d2beb3ce2ab808b24360337121a88b901626a",
+          "properties": {
+            "status": "selected",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "true",
+            "Range_Edge": "none",
+            "In_Range": "false"
+          }
+        },
+        {
+          "nodeId": "5615:2",
+          "componentKey": "c66709d2fa9a412e89d1ffef6e1c31aa82393560",
+          "properties": {
+            "status": "selected",
+            "Today": "false",
+            "Disable": "false",
+            "Notification": "false",
+            "Range_Edge": "end",
+            "In_Range": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-calendar-day",
+        "classMap": {
+          "status": {
+            "[disabled]": "default",
+            "gj-calendar-day-selected": "selected",
+            "gj-calendar-day-start": "selected",
+            "gj-calendar-day-end": "selected",
+            "is-hover": "hover",
+            "_default": "default"
+          },
+          "Today": {
+            "[disabled]": "false",
+            "gj-calendar-day-today": "true",
+            "_default": "false"
+          },
+          "Disable": {
+            "[disabled]": "true",
+            "gj-calendar-day-other&&!gj-calendar-day-selected&&!gj-calendar-day-start&&!gj-calendar-day-end&&!gj-calendar-day-today": "true",
+            "_default": "false"
+          },
+          "Notification": {
+            "gj-calendar-day-notice": "true",
+            "_default": "false"
+          },
+          "Range_Edge": {
+            "[disabled]": "none",
+            "gj-calendar-day-start": "start",
+            "gj-calendar-day-end": "end",
+            "_default": "none"
+          },
+          "In_Range": {
+            "[disabled]": "false",
+            "gj-calendar-day-range": "true",
+            "_default": "false"
+          }
+        },
+        "textLayer": "Day",
+        "note": "日历日期格。范围起点 gj-calendar-day-start → selected + Range_Edge=start；终点 gj-calendar-day-end → selected + Range_Edge=end（2026-11-11 用户删除 Range_End 后，Range_Start 改为 Range_Edge 三值属性并补回终点变体）；范围中间 gj-calendar-day-range → In_Range。非本月日期（gj-calendar-day-other）与禁用同色，对应 Disable=true。文字图层统一命名为 Day。 非本月格子在被选为范围起止点时仍呈选中色，不可按 other 类误映射为 Disable=true；真实 disabled 属性优先于选择/范围/Today 修饰。"
+      }
+    },
+    "Datepicker_item/Month_item": {
+      "nodeId": "3055:1513",
+      "componentSetKey": "0e5a1021fc72fe0b0fc97c40ccba53d4bd8b09e1",
+      "defaultVariantId": "3055:1512",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3055:1512",
+          "componentKey": "363477c862e300f613a8560629347fb6e522d67b",
+          "properties": {
+            "status": "selected"
+          }
+        },
+        {
+          "nodeId": "3055:1511",
+          "componentKey": "c378996b3f1fc360652067c915b1ff426daf37b5",
+          "properties": {
+            "status": "default"
+          }
+        },
+        {
+          "nodeId": "4812:21021",
+          "componentKey": "0742c81b7440fbf4f1153f6ba485fbcaea3a0d8f",
+          "properties": {
+            "status": "hover"
+          }
+        },
+        {
+          "nodeId": "3055:1510",
+          "componentKey": "5d2ef0bb644f77d2461db8c67a7c061d4c3945fd",
+          "properties": {
+            "status": "disable"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-calendar-cell",
+        "classMap": {
+          "status": {
+            "[disabled]": "disable",
+            "gj-calendar-cell-selected": "selected",
+            "is-hover": "hover",
+            "_default": "default"
+          }
+        },
+        "textLayer": "Month",
+        "note": "月份 / 年份面板的格子。"
+      }
+    },
+    "Calendar_item/reminder": {
+      "nodeId": "3276:9678",
+      "componentSetKey": "43d60f68fcf2e2b935a652fc81d69c3e60ad4c1c",
+      "defaultVariantId": "3276:9677",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3276:9677",
+          "componentKey": "a348c67e497a6ba315368162f8ef5f64f356f842",
+          "properties": {
+            "color": "blue"
+          }
+        },
+        {
+          "nodeId": "3276:9679",
+          "componentKey": "fde148d6124a61eb6678577bb2f92ed40f1496cf",
+          "properties": {
+            "color": "red"
+          }
+        },
+        {
+          "nodeId": "3276:9687",
+          "componentKey": "b844910023c7eeb092840728443b0bb3760b9232",
+          "properties": {
+            "color": "green"
+          }
+        },
+        {
+          "nodeId": "3276:9695",
+          "componentKey": "6de149b02f60c581fea5f084e6e19bb0570b163b",
+          "properties": {
+            "color": "orange"
+          }
+        },
+        {
+          "nodeId": "3276:9703",
+          "componentKey": "c8be2c6b70c48bc97802e57f9ec85960cc37eb7c",
+          "properties": {
+            "color": "grey"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3276:9677": {
+          "id": "3276:9677",
+          "nodes": [
+            {
+              "id": "3276:9677",
+              "n": "color=blue",
+              "t": "COMPONENT",
+              "p": "3276:9678",
+              "refs": {}
+            },
+            {
+              "id": "3276:9669",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "3276:9677",
+              "refs": {},
+              "main": "2963:11896",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "3276:9676",
+              "n": "Frame 1312315019",
+              "t": "FRAME",
+              "p": "3276:9677",
+              "refs": {}
+            },
+            {
+              "id": "3276:9668",
+              "n": "您当日有",
+              "t": "TEXT",
+              "p": "3276:9676",
+              "refs": {}
+            },
+            {
+              "id": "3276:9674",
+              "n": "3",
+              "t": "TEXT",
+              "p": "3276:9676",
+              "refs": {}
+            },
+            {
+              "id": "3276:9672",
+              "n": "个预约任务",
+              "t": "TEXT",
+              "p": "3276:9676",
+              "refs": {}
+            }
+          ]
+        },
+        "3276:9679": {
+          "id": "3276:9679",
+          "nodes": [
+            {
+              "id": "3276:9679",
+              "n": "color=red",
+              "t": "COMPONENT",
+              "p": "3276:9678",
+              "refs": {}
+            },
+            {
+              "id": "3276:9680",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "3276:9679",
+              "refs": {},
+              "main": "2963:11894",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "3276:9681",
+              "n": "Frame 1312315019",
+              "t": "FRAME",
+              "p": "3276:9679",
+              "refs": {}
+            },
+            {
+              "id": "3276:9682",
+              "n": "您当日有",
+              "t": "TEXT",
+              "p": "3276:9681",
+              "refs": {}
+            },
+            {
+              "id": "3276:9683",
+              "n": "3",
+              "t": "TEXT",
+              "p": "3276:9681",
+              "refs": {}
+            },
+            {
+              "id": "3276:9684",
+              "n": "个到期任务",
+              "t": "TEXT",
+              "p": "3276:9681",
+              "refs": {}
+            }
+          ]
+        },
+        "3276:9687": {
+          "id": "3276:9687",
+          "nodes": [
+            {
+              "id": "3276:9687",
+              "n": "color=green",
+              "t": "COMPONENT",
+              "p": "3276:9678",
+              "refs": {}
+            },
+            {
+              "id": "3276:9688",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "3276:9687",
+              "refs": {},
+              "main": "2963:11903",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "3276:9689",
+              "n": "Frame 1312315019",
+              "t": "FRAME",
+              "p": "3276:9687",
+              "refs": {}
+            },
+            {
+              "id": "3276:9690",
+              "n": "您当日有",
+              "t": "TEXT",
+              "p": "3276:9689",
+              "refs": {}
+            },
+            {
+              "id": "3276:9691",
+              "n": "3",
+              "t": "TEXT",
+              "p": "3276:9689",
+              "refs": {}
+            },
+            {
+              "id": "3276:9692",
+              "n": "个完成任务",
+              "t": "TEXT",
+              "p": "3276:9689",
+              "refs": {}
+            }
+          ]
+        },
+        "3276:9695": {
+          "id": "3276:9695",
+          "nodes": [
+            {
+              "id": "3276:9695",
+              "n": "color=orange",
+              "t": "COMPONENT",
+              "p": "3276:9678",
+              "refs": {}
+            },
+            {
+              "id": "3276:9696",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "3276:9695",
+              "refs": {},
+              "main": "2963:11901",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "3276:9697",
+              "n": "Frame 1312315019",
+              "t": "FRAME",
+              "p": "3276:9695",
+              "refs": {}
+            },
+            {
+              "id": "3276:9698",
+              "n": "您当日有",
+              "t": "TEXT",
+              "p": "3276:9697",
+              "refs": {}
+            },
+            {
+              "id": "3276:9699",
+              "n": "3",
+              "t": "TEXT",
+              "p": "3276:9697",
+              "refs": {}
+            },
+            {
+              "id": "3276:9700",
+              "n": "个预约任务",
+              "t": "TEXT",
+              "p": "3276:9697",
+              "refs": {}
+            }
+          ]
+        },
+        "3276:9703": {
+          "id": "3276:9703",
+          "nodes": [
+            {
+              "id": "3276:9703",
+              "n": "color=grey",
+              "t": "COMPONENT",
+              "p": "3276:9678",
+              "refs": {}
+            },
+            {
+              "id": "3276:9704",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "3276:9703",
+              "refs": {},
+              "main": "2963:11905",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "3276:9705",
+              "n": "Frame 1312315019",
+              "t": "FRAME",
+              "p": "3276:9703",
+              "refs": {}
+            },
+            {
+              "id": "3276:9706",
+              "n": "您当日有",
+              "t": "TEXT",
+              "p": "3276:9705",
+              "refs": {}
+            },
+            {
+              "id": "3276:9707",
+              "n": "3",
+              "t": "TEXT",
+              "p": "3276:9705",
+              "refs": {}
+            },
+            {
+              "id": "3276:9708",
+              "n": "个预约任务",
+              "t": "TEXT",
+              "p": "3276:9705",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-calendar-reminder",
+        "classMap": {
+          "color": {
+            "is-green": "green",
+            "is-grey": "grey",
+            "is-orange": "orange",
+            "is-red": "red",
+            "_default": "blue"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "您当日有",
+              "from": [
+                ".gj-calendar-reminder-prefix"
+              ]
+            },
+            {
+              "target": "3",
+              "from": ".gj-calendar-reminder-count",
+              "required": true
+            },
+            {
+              "target": "个预约任务",
+              "from": ".gj-calendar-reminder-suffix"
+            }
+          ],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "keepInstances": [
+            "Badge_dot"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Calendar_Date": {
+      "nodeId": "3276:9792",
+      "componentSetKey": "4933d4f32d292dbd7eee93a92b9556c4ed96c9bb",
+      "defaultVariantId": "3056:4515",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3056:4515",
+          "componentKey": "666fbe6650adfaae996e76cb73750258cc20bf53",
+          "properties": {
+            "taskremind": "false"
+          }
+        },
+        {
+          "nodeId": "3276:9793",
+          "componentKey": "235cd56a018976eef8e87da389d801c1aa8e00a2",
+          "properties": {
+            "taskremind": "true"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3056:4515": {
+          "id": "3056:4515",
+          "nodes": [
+            {
+              "id": "3056:4515",
+              "n": "taskremind=false",
+              "t": "COMPONENT",
+              "p": "3276:9792",
+              "refs": {}
+            },
+            {
+              "id": "3042:9053",
+              "n": "header",
+              "t": "FRAME",
+              "p": "3056:4515",
+              "refs": {}
+            },
+            {
+              "id": "3042:9045",
+              "n": "icf_Arrow_tarrows-left-regular",
+              "t": "INSTANCE",
+              "p": "3042:9053",
+              "refs": {},
+              "main": "2889:3540",
+              "set": "icf_Arrow_tarrows-left-regular"
+            },
+            {
+              "id": "3042:9049",
+              "n": "icf_Arrow_left",
+              "t": "INSTANCE",
+              "p": "3042:9053",
+              "refs": {},
+              "main": "2463:1791",
+              "set": "icf_Arrow_left"
+            },
+            {
+              "id": "3042:9044",
+              "n": "Jan 2022",
+              "t": "TEXT",
+              "p": "3042:9053",
+              "refs": {},
+              "role": "calendar-title"
+            },
+            {
+              "id": "3042:9047",
+              "n": "icf_Arrow_right",
+              "t": "INSTANCE",
+              "p": "3042:9053",
+              "refs": {},
+              "main": "2463:1792",
+              "set": "icf_Arrow_right"
+            },
+            {
+              "id": "3042:9051",
+              "n": "icf_Arrow_arrows-right-regular",
+              "t": "INSTANCE",
+              "p": "3042:9053",
+              "refs": {},
+              "main": "2889:3542",
+              "set": "icf_Arrow_arrows-right-regular"
+            },
+            {
+              "id": "3055:1256",
+              "n": "body",
+              "t": "FRAME",
+              "p": "3056:4515",
+              "refs": {}
+            },
+            {
+              "id": "3042:9011",
+              "n": "tr",
+              "t": "FRAME",
+              "p": "3055:1256",
+              "refs": {}
+            },
+            {
+              "id": "3042:9012",
+              "n": "Mon",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3042:9013",
+              "n": "Tue",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3042:9014",
+              "n": "Wed",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3042:9015",
+              "n": "Thu",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3042:9016",
+              "n": "Fri",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3042:9017",
+              "n": "Sat",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3042:9018",
+              "n": "Sun",
+              "t": "TEXT",
+              "p": "3042:9011",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3055:1094",
+              "n": "Frame 6",
+              "t": "FRAME",
+              "p": "3055:1256",
+              "refs": {}
+            },
+            {
+              "id": "3055:1090",
+              "n": "Component 6",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1092",
+              "n": "Component 7",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1095",
+              "n": "Component 8",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1105",
+              "n": "Component 9",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1108",
+              "n": "Component 10",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1111",
+              "n": "Component 11",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1114",
+              "n": "Component 12",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1117",
+              "n": "Component 13",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1068",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1120",
+              "n": "Component 14",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1123",
+              "n": "Component 15",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1126",
+              "n": "Component 16",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1129",
+              "n": "Component 17",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1057",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1132",
+              "n": "Component 18",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1135",
+              "n": "Component 19",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1138",
+              "n": "Component 20",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1141",
+              "n": "Component 21",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1144",
+              "n": "Component 22",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1147",
+              "n": "Component 23",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1150",
+              "n": "Component 24",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1153",
+              "n": "Component 25",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1156",
+              "n": "Component 26",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1159",
+              "n": "Component 27",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1162",
+              "n": "Component 28",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1165",
+              "n": "Component 29",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1168",
+              "n": "Component 30",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1171",
+              "n": "Component 31",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1066",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1174",
+              "n": "Component 32",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1177",
+              "n": "Component 33",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1180",
+              "n": "Component 34",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1183",
+              "n": "Component 35",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1186",
+              "n": "Component 36",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1189",
+              "n": "Component 37",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1192",
+              "n": "Component 38",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1195",
+              "n": "Component 39",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3055:1198",
+              "n": "Component 40",
+              "t": "INSTANCE",
+              "p": "3055:1094",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            }
+          ]
+        },
+        "3276:9793": {
+          "id": "3276:9793",
+          "nodes": [
+            {
+              "id": "3276:9793",
+              "n": "taskremind=true",
+              "t": "COMPONENT",
+              "p": "3276:9792",
+              "refs": {}
+            },
+            {
+              "id": "3276:9794",
+              "n": "header",
+              "t": "FRAME",
+              "p": "3276:9793",
+              "refs": {}
+            },
+            {
+              "id": "3276:9795",
+              "n": "icf_Arrow_tarrows-left-regular",
+              "t": "INSTANCE",
+              "p": "3276:9794",
+              "refs": {},
+              "main": "2889:3540",
+              "set": "icf_Arrow_tarrows-left-regular"
+            },
+            {
+              "id": "3276:9796",
+              "n": "icf_Arrow_left",
+              "t": "INSTANCE",
+              "p": "3276:9794",
+              "refs": {},
+              "main": "2463:1791",
+              "set": "icf_Arrow_left"
+            },
+            {
+              "id": "3276:9797",
+              "n": "Jan 2022",
+              "t": "TEXT",
+              "p": "3276:9794",
+              "refs": {},
+              "role": "calendar-title"
+            },
+            {
+              "id": "3276:9798",
+              "n": "icf_Arrow_right",
+              "t": "INSTANCE",
+              "p": "3276:9794",
+              "refs": {},
+              "main": "2463:1792",
+              "set": "icf_Arrow_right"
+            },
+            {
+              "id": "3276:9799",
+              "n": "icf_Arrow_arrows-right-regular",
+              "t": "INSTANCE",
+              "p": "3276:9794",
+              "refs": {},
+              "main": "2889:3542",
+              "set": "icf_Arrow_arrows-right-regular"
+            },
+            {
+              "id": "3276:9800",
+              "n": "body",
+              "t": "FRAME",
+              "p": "3276:9793",
+              "refs": {}
+            },
+            {
+              "id": "3276:9801",
+              "n": "tr",
+              "t": "FRAME",
+              "p": "3276:9800",
+              "refs": {}
+            },
+            {
+              "id": "3276:9802",
+              "n": "Mon",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9803",
+              "n": "Tue",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9804",
+              "n": "Wed",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9805",
+              "n": "Thu",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9806",
+              "n": "Fri",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9807",
+              "n": "Sat",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9808",
+              "n": "Sun",
+              "t": "TEXT",
+              "p": "3276:9801",
+              "refs": {},
+              "role": "calendar-weekday"
+            },
+            {
+              "id": "3276:9809",
+              "n": "Frame 6",
+              "t": "FRAME",
+              "p": "3276:9800",
+              "refs": {}
+            },
+            {
+              "id": "3276:9810",
+              "n": "Component 6",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9811",
+              "n": "Component 7",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9812",
+              "n": "Component 8",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9813",
+              "n": "Component 9",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9814",
+              "n": "Component 10",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9815",
+              "n": "Component 11",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9816",
+              "n": "Component 12",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9817",
+              "n": "Component 13",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1068",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9818",
+              "n": "Component 14",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9819",
+              "n": "Component 15",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9820",
+              "n": "Component 16",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9821",
+              "n": "Component 17",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1057",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9822",
+              "n": "Component 18",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9823",
+              "n": "Component 19",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9824",
+              "n": "Component 20",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9825",
+              "n": "Component 21",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9826",
+              "n": "Component 22",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9827",
+              "n": "Component 23",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9828",
+              "n": "Component 24",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9829",
+              "n": "Component 25",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9830",
+              "n": "Component 26",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9831",
+              "n": "Component 27",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9832",
+              "n": "Component 28",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9833",
+              "n": "Component 29",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9834",
+              "n": "Component 30",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9835",
+              "n": "Component 31",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1066",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9836",
+              "n": "Component 32",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9837",
+              "n": "Component 33",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9838",
+              "n": "Component 34",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9839",
+              "n": "Component 35",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9840",
+              "n": "Component 36",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9841",
+              "n": "Component 37",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9842",
+              "n": "Component 38",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1070",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9843",
+              "n": "Component 39",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9844",
+              "n": "Component 40",
+              "t": "INSTANCE",
+              "p": "3276:9809",
+              "refs": {},
+              "main": "3055:1060",
+              "set": "Datepicker_item/Date_item"
+            },
+            {
+              "id": "3276:9845",
+              "n": "Frame 1312315020",
+              "t": "FRAME",
+              "p": "3276:9793",
+              "refs": {}
+            },
+            {
+              "id": "3276:9846",
+              "n": "Calendar_item/reminder",
+              "t": "INSTANCE",
+              "p": "3276:9845",
+              "refs": {},
+              "main": "3276:9677",
+              "set": "Calendar_item/reminder"
+            },
+            {
+              "id": "3276:9847",
+              "n": "Calendar_item/reminder",
+              "t": "INSTANCE",
+              "p": "3276:9845",
+              "refs": {},
+              "main": "3276:9679",
+              "set": "Calendar_item/reminder"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-calendar",
+        "classMap": {
+          "taskremind": {
+            "has:.gj-calendar-reminder": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": {
+                "role": "calendar-title"
+              },
+              "from": ".gj-calendar-title",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "role": "calendar-weekday"
+              },
+              "from": ".gj-calendar-weekdays span",
+              "repeat": true,
+              "required": true
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "setPrefix": "Datepicker_item/Date_item"
+              },
+              "from": ".gj-calendar-day",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "icf_Arrow_tarrows-left-regular"
+              },
+              "from": ".gj-calendar-nav[data-nav=\"-12\"]",
+              "asset": true,
+              "repeat": true
+            },
+            {
+              "target": {
+                "set": "icf_Arrow_left"
+              },
+              "from": ".gj-calendar-nav[data-nav=\"-1\"]",
+              "asset": true,
+              "repeat": true
+            },
+            {
+              "target": {
+                "set": "icf_Arrow_right"
+              },
+              "from": ".gj-calendar-nav[data-nav=\"1\"]",
+              "asset": true,
+              "repeat": true
+            },
+            {
+              "target": {
+                "set": "icf_Arrow_arrows-right-regular"
+              },
+              "from": ".gj-calendar-nav[data-nav=\"12\"]",
+              "asset": true,
+              "repeat": true
+            },
+            {
+              "target": {
+                "set": "Button"
+              },
+              "from": ".gj-calendar-footer .gj-btn",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "[data-type=date]&&!has:.gj-calendar-footer"
+      }
+    },
+    "Calendar_item/content": {
+      "nodeId": "3495:2378",
+      "componentSetKey": "c2001bafc75f7052d2e58302e4c8318fc9022cc4",
+      "defaultVariantId": "3495:2412",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3495:2377",
+          "componentKey": "2cd972cd9a17f2fb4b0afada181ee4dfb0740e02",
+          "properties": {
+            "state": "default",
+            "taskremind": "false",
+            "today": "false"
+          }
+        },
+        {
+          "nodeId": "3495:2449",
+          "componentKey": "a96b3a74980a6f5c51bb51f210a243b546e82062",
+          "properties": {
+            "state": "hover",
+            "taskremind": "false",
+            "today": "false"
+          }
+        },
+        {
+          "nodeId": "3495:2412",
+          "componentKey": "76a4daf33f1fe1adce71d0299810f8682354abfb",
+          "properties": {
+            "state": "default",
+            "taskremind": "false",
+            "today": "true"
+          }
+        },
+        {
+          "nodeId": "3495:2451",
+          "componentKey": "f0d5d7968ec39495deff450c2cc36bd2856d5fa5",
+          "properties": {
+            "state": "hover",
+            "taskremind": "false",
+            "today": "true"
+          }
+        },
+        {
+          "nodeId": "3495:2379",
+          "componentKey": "1cc6ed340a1a278e0f639988bc5893ea53f224ee",
+          "properties": {
+            "state": "disable",
+            "taskremind": "false",
+            "today": "false"
+          }
+        },
+        {
+          "nodeId": "3495:2381",
+          "componentKey": "7b4e763c26dc0c3ff9e5de5fbce8d7f5506a2add",
+          "properties": {
+            "state": "default",
+            "taskremind": "true",
+            "today": "false"
+          }
+        },
+        {
+          "nodeId": "3495:2455",
+          "componentKey": "9447c411c0b403c3dae94a21781eca66d246bf8c",
+          "properties": {
+            "state": "hover",
+            "taskremind": "true",
+            "today": "false"
+          }
+        },
+        {
+          "nodeId": "3495:2416",
+          "componentKey": "e7101fe1d4e87332dd71547d051320a01fb971d3",
+          "properties": {
+            "state": "default",
+            "taskremind": "true",
+            "today": "true"
+          }
+        },
+        {
+          "nodeId": "3495:2458",
+          "componentKey": "395c364bb2bfbc12aae0002b0ea07abc5e112dde",
+          "properties": {
+            "state": "hover",
+            "taskremind": "true",
+            "today": "true"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3495:2377": {
+          "id": "3495:2377",
+          "nodes": [
+            {
+              "id": "3495:2377",
+              "n": "state=default, taskremind=false, today=false",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2761",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2377",
+              "refs": {}
+            },
+            {
+              "id": "3495:2762",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2761",
+              "refs": {}
+            }
+          ]
+        },
+        "3495:2449": {
+          "id": "3495:2449",
+          "nodes": [
+            {
+              "id": "3495:2449",
+              "n": "state=hover, taskremind=false, today=false",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2763",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2449",
+              "refs": {}
+            },
+            {
+              "id": "3495:2764",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2763",
+              "refs": {}
+            }
+          ]
+        },
+        "3495:2412": {
+          "id": "3495:2412",
+          "nodes": [
+            {
+              "id": "3495:2412",
+              "n": "state=default, taskremind=false, today=true",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2632",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2412",
+              "refs": {}
+            },
+            {
+              "id": "3495:2413",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2632",
+              "refs": {}
+            }
+          ]
+        },
+        "3495:2451": {
+          "id": "3495:2451",
+          "nodes": [
+            {
+              "id": "3495:2451",
+              "n": "state=hover, taskremind=false, today=true",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2767",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2451",
+              "refs": {}
+            },
+            {
+              "id": "3495:2768",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2767",
+              "refs": {}
+            }
+          ]
+        },
+        "3495:2379": {
+          "id": "3495:2379",
+          "nodes": [
+            {
+              "id": "3495:2379",
+              "n": "state=disable, taskremind=false, today=false",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2769",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2379",
+              "refs": {}
+            },
+            {
+              "id": "3495:2770",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2769",
+              "refs": {}
+            }
+          ]
+        },
+        "3495:2381": {
+          "id": "3495:2381",
+          "nodes": [
+            {
+              "id": "3495:2381",
+              "n": "state=default, taskremind=true, today=false",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2772",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2381",
+              "refs": {}
+            },
+            {
+              "id": "3495:2391",
+              "n": "Calendar_item/reminder",
+              "t": "INSTANCE",
+              "p": "3495:2381",
+              "refs": {},
+              "main": "3276:9677",
+              "set": "Calendar_item/reminder"
+            }
+          ]
+        },
+        "3495:2455": {
+          "id": "3495:2455",
+          "nodes": [
+            {
+              "id": "3495:2455",
+              "n": "state=hover, taskremind=true, today=false",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2773",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2455",
+              "refs": {}
+            },
+            {
+              "id": "3495:2774",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2773",
+              "refs": {}
+            },
+            {
+              "id": "3495:2457",
+              "n": "Calendar_item/reminder",
+              "t": "INSTANCE",
+              "p": "3495:2455",
+              "refs": {},
+              "main": "3276:9677",
+              "set": "Calendar_item/reminder"
+            }
+          ]
+        },
+        "3495:2416": {
+          "id": "3495:2416",
+          "nodes": [
+            {
+              "id": "3495:2416",
+              "n": "state=default, taskremind=true, today=true",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2775",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2416",
+              "refs": {}
+            },
+            {
+              "id": "3495:2776",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2775",
+              "refs": {}
+            },
+            {
+              "id": "3495:2418",
+              "n": "Calendar_item/reminder",
+              "t": "INSTANCE",
+              "p": "3495:2416",
+              "refs": {},
+              "main": "3276:9677",
+              "set": "Calendar_item/reminder"
+            }
+          ]
+        },
+        "3495:2458": {
+          "id": "3495:2458",
+          "nodes": [
+            {
+              "id": "3495:2458",
+              "n": "state=hover, taskremind=true, today=true",
+              "t": "COMPONENT",
+              "p": "3495:2378",
+              "refs": {}
+            },
+            {
+              "id": "3495:2765",
+              "n": "Frame 1312315025",
+              "t": "FRAME",
+              "p": "3495:2458",
+              "refs": {}
+            },
+            {
+              "id": "3495:2766",
+              "n": "１",
+              "t": "TEXT",
+              "p": "3495:2765",
+              "refs": {}
+            },
+            {
+              "id": "3495:2460",
+              "n": "Calendar_item/reminder",
+              "t": "INSTANCE",
+              "p": "3495:2458",
+              "refs": {},
+              "main": "3276:9677",
+              "set": "Calendar_item/reminder"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-calendar-content",
+        "classMap": {
+          "state": {
+            "is-disabled": "disable",
+            "is-hover": "hover",
+            "_default": "default"
+          },
+          "taskremind": {
+            "has:.gj-calendar-reminder": "true",
+            "_default": "false"
+          },
+          "today": {
+            "is-today": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "１",
+              "from": ".gj-calendar-content-date",
+              "required": true
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "Calendar_item/reminder"
+              },
+              "from": ".gj-calendar-reminder",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    }
   },
   "purpose": "选择单日期、日期范围、月份或年份；Calendar 也可作为独立日历展示。",
   "properties": {
@@ -345,5 +5933,61 @@
     "DTP-009",
     "DTP-010"
   ],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-calendar-cell",
+      "gj-calendar-day",
+      "gj-date-trigger",
+      "gj-calendar-weekday",
+      "gj-calendar",
+      "gj-calendar-group",
+      "gj-date-separator",
+      "gj-date-part",
+      "gj-calendar-reminder",
+      "gj-calendar-content",
+      "gj-calendar-large-grid",
+      "gj-calendar-large-header",
+      "gj-calendar-large"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-calendar",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-calendar-group",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-date-separator",
+        "reason": "日期范围触发器内分隔箭头；由 Date-Picker 整件母版包含。"
+      },
+      {
+        "rootClass": "gj-date-part",
+        "reason": "日期文本中的斜杠由实际日期字符串承载，不重复生成分隔组件。"
+      },
+      {
+        "rootClass": "gj-calendar-reminder",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-calendar-content",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-calendar-large-grid",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-calendar-large-header",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-calendar-large",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

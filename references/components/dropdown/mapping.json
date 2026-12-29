@@ -1,9 +1,108 @@
 {
-  "$schema":"gj-design-skill/component-mapping/v1",
-  "component":"Dropdown",
-  "figmaToContract":{"dropdown_singleselect":"mode=single","dropdown_multiselect":"mode=multiple","arrow":"placement!=none","direction":"placement","item.state=hover":"active-descendant only"},
-  "implementation":{"shell":"gj-dropdown-shell","panel":"gj-dropdown","item":"gj-dropdown-item","label":"gj-dropdown-label","singleCheck":"gj-dropdown-check","multipleCheck":"gj-dropdown-checkbox","pointer":"gj-dropdown-pointer"},
-  "stateMap":{"priority":["disabled","selected","focused","hover","default"],"selected":"aria-selected=true","focused":"active descendant; never selected","disabled":"aria-disabled=true"},
-  "boundaryMap":{"collision":"flip vertically before max-height","dynamicOptions":"synchronize by stable value","async":["loading","empty","error"]},
-  "accessibility":{"panel":"role=listbox","single":"aria-multiselectable=false","multiple":"aria-multiselectable=true","keyboard":["ArrowUp","ArrowDown","Home","End","Enter","Space","Escape","Tab"]}
+  "$schema": "gj-design-skill/component-mapping/v1",
+  "component": "Dropdown",
+  "figmaToContract": {
+    "dropdown_singleselect": "mode=single",
+    "dropdown_multiselect": "mode=multiple",
+    "arrow": "placement!=none",
+    "direction": "placement",
+    "item.state=hover": "active-descendant only"
+  },
+  "implementation": {
+    "shell": "gj-dropdown-shell",
+    "panel": "gj-dropdown",
+    "item": "gj-dropdown-item",
+    "label": "gj-dropdown-label",
+    "singleCheck": "gj-dropdown-check",
+    "multipleCheck": "gj-dropdown-checkbox",
+    "pointer": "gj-dropdown-pointer"
+  },
+  "stateMap": {
+    "priority": [
+      "disabled",
+      "selected",
+      "focused",
+      "hover",
+      "default"
+    ],
+    "selected": "aria-selected=true",
+    "focused": "active descendant; never selected",
+    "disabled": "aria-disabled=true"
+  },
+  "boundaryMap": {
+    "collision": "flip vertically before max-height",
+    "dynamicOptions": "synchronize by stable value",
+    "async": [
+      "loading",
+      "empty",
+      "error"
+    ]
+  },
+  "accessibility": {
+    "panel": "role=listbox",
+    "single": "aria-multiselectable=false",
+    "multiple": "aria-multiselectable=true",
+    "keyboard": [
+      "ArrowUp",
+      "ArrowDown",
+      "Home",
+      "End",
+      "Enter",
+      "Space",
+      "Escape",
+      "Tab"
+    ]
+  },
+  "nativeSlot": {
+    "contract": "references/components/dropdown/schema.json#/variantSets/dropdown menu",
+    "content": "htmlBinding.native.slots: @self 表示当前菜单根的内部 HTML",
+    "scope": "仅选项列表；不包含面板内边距、箭头和滚动条",
+    "children": "菜单项单独映射 Cascader-Menu/Item；清空默认内容后按 DOM 顺序插入",
+    "capacity": "不受默认 7 项约束；视口尺寸和滚动仍取网页实际渲染结果"
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2401:12",
+    "sets": 2,
+    "variants": 9,
+    "standalone": 2,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "单选与多选外壳引用 dropdown menu，内部复用 Cascader-Menu/Item 和滚动条。动态选项数、键盘与视口避让按本地规则。",
+    "dependencies": {
+      "dropdown_item/scroll": {
+        "nodeId": "2896:353",
+        "instances": [],
+        "variables": [
+          "Text/disable",
+          "Text/blue"
+        ]
+      },
+      "dropdown menu": {
+        "nodeId": "2896:1464",
+        "instances": [
+          "dropdown_item/scroll",
+          "Cascader-Menu/Item"
+        ],
+        "variables": [
+          "Background/Container",
+          "Background/MK_10"
+        ]
+      },
+      "dropdown_multiselect": {
+        "nodeId": "3271:6785",
+        "instances": [
+          "dropdown menu"
+        ],
+        "variables": []
+      },
+      "dropdown_singleselect": {
+        "nodeId": "3271:6737",
+        "instances": [
+          "dropdown menu"
+        ],
+        "variables": []
+      }
+    }
+  }
 }

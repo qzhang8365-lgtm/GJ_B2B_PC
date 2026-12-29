@@ -116,6 +116,18 @@
       "runWhen": "生成或修改任一页面模式、组件预览页或业务原型之后，按 generation-verification.md 的协议执行；依赖 Playwright，已在仓库根目录 package.json 声明，首次使用前执行一次 npm install。涉及预览页/模式页或共享样式的提交还会被本地提交门禁（scripts/git-hooks/）自动调用一次。",
       "usage": "node scripts/verify-page.mjs <html文件路径> [--width=1440,1280]"
     },
+    "uiAcceptance": {
+      "path": "../scripts/accept-ui.cjs",
+      "audience": "maintenance-script",
+      "runWhen": "共用验收适配器，通常由 verify-page.mjs 加 --task 或 --plan 调用。详见 scripts/ui-acceptance/README.md。",
+      "usage": "node scripts/accept-ui.cjs --plan plan.json"
+    },
+    "uiAcceptanceSync": {
+      "path": "../scripts/sync-ui-acceptance.cjs",
+      "audience": "maintenance-script",
+      "runWhen": "维护共用引擎时同步到移动端，或只读核对两端一致性。",
+      "usage": "node scripts/sync-ui-acceptance.cjs <移动端根目录> [--check]"
+    },
     "localFileDelivery": {
       "path": "../scripts/prepare-file-delivery.mjs",
       "audience": "maintenance-script",
@@ -135,6 +147,21 @@
       "audience": "prototype-delivery-tool",
       "runWhen": "生成原型、验证页或需要通过 Figma Capture design / 网页导入的 HTML 后运行；把实际依赖的图标、图片和转换运行时写入页面本身，并在交付前用 --check 阻断缺失或过期内嵌块。",
       "usage": "node <skill目录>/scripts/embed-icons.cjs <页面.html> [更多页面] [--check]"
+    },
+    "colorAudit": {
+      "path": "../scripts/audit-colors.cjs",
+      "audience": "prototype-delivery-tool",
+      "runWhen": "复核插件提取的颜色 Token，检查无引用的颜色记录。",
+      "usage": "node scripts/audit-colors.cjs 页面.json"
+    },
+    "figmaKeys": {
+      "path": "../scripts/figma-keys.cjs",
+      "audience": "prototype-delivery-tool",
+      "runWhen": "内嵌转换后优先执行整件绑定，以真实源地址写 children/nodes，完整覆盖内容；只有结构/数据或容量不兼容才回退 compose，内部部件写 parts。--check 检查全部元数据，--coverage 校验每个变体的真实地址及状态轴。规则见 references/figma-key-delivery.md。",
+      "usage": "node <skill目录>/scripts/figma-keys.cjs <页面.html> [--check] [--json]；node <skill目录>/scripts/figma-keys.cjs --coverage --json",
+      "dependencies": [
+        "../scripts/figma-native.cjs"
+      ]
     },
     "deliveryRuntimes": {
       "audience": "prototype-delivery-only",
@@ -233,6 +260,23 @@
           "../preview/news/index.html"
         ]
       }
+    },
+    "figmaNativePlanner": {
+      "path": "../scripts/figma-native.cjs",
+      "audience": "prototype-delivery-helper",
+      "usedBy": "scripts.figmaKeys",
+      "runWhen": "由 figma-keys.cjs 自动调用；读取同一组件 schema 中真实 nativeTargets，规划文字、图片、几何、子实例、连续值与表格覆盖，检查容量及未覆盖内容。不是浏览器运行时，不单独运行。"
+    },
+    "coreComponentVisualCheck": {
+      "path": "../scripts/tests/core-component-visual.test.cjs",
+      "audience": "maintenance-script",
+      "usage": "node --test scripts/tests/core-component-visual.test.cjs",
+      "runWhen": "修改 Tag、Tabs、Button 共享CSS、尺寸、字体或状态Token后，使用本机Chromium对照契约实测颜色、字体、几何、Hover和Disabled；维护环境需先安装Playwright Chromium。",
+      "scope": [
+        "Tag",
+        "Tabs",
+        "Button"
+      ]
     }
   },
   "humanPreviewSite": {

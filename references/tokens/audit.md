@@ -19,7 +19,7 @@
 | Primitive 颜色 | 112 | 已写入纯值色盘 |
 | Semantic 颜色 | 130 | 已写入语义映射与使用边界 |
 
-数量关系：`112 + 130 + 23 = 265`。本地 `colors-semantic.json` 另含 `Button/Secondary/Disable`（BTN-002，像素同 `Primitive/Blue/B04`，不计入上表 Figma 130）。
+数量关系：`112 + 130 + 23 = 265`，与本地 `colors-semantic.json` 一致（2026-11-11 删除本地专属的 `Button/Secondary/Disable`，见 BTN-002）。
 
 ## 工程化派生产物
 

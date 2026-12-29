@@ -7,7 +7,533 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "3099:2117",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09；Upload_Dropzone 追加核实-2026-09-09（用户在 Figma 中把该组件从 Image 页面移入 Upload 页面后，经 get_design_context/get_variable_defs 逐状态核实，节点未新建，仅重新归属）"
+    "figmaAudit": "done-2026-09-09；Upload_Dropzone 追加核实-2026-09-09（用户在 Figma 中把该组件从 Image 页面移入 Upload 页面后，经 get_design_context/get_variable_defs 逐状态核实，节点未新建，仅重新归属）",
+    "keyRegistrationExcluded": {
+      "3495:3772": "Upload上传：说明或示例画板，仅含实例（39 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Upload/File_list_Item": {
+      "nodeId": "3509:53",
+      "componentSetKey": "882d293797228fa34701e490d943aa74a271bab1",
+      "defaultVariantId": "3509:11",
+      "componentProperties": {
+        "File name#3509:0": {
+          "type": "TEXT",
+          "default": "示例文件.pdf "
+        },
+        "File icon#3509:4": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "b34da8ca096f250deb24f57b60cfe515c7207be5",
+          "defaultName": "fileicon/24px-pdf"
+        },
+        "Show delete#3509:8": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Delete icon#3509:12": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "e7b57cf80218997f0a2f88f4048938a4eaa3da04",
+          "defaultName": "icf_system_close-md"
+        },
+        "Progress#3522:8": {
+          "type": "TEXT",
+          "default": "48%"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "File icon#3509:4",
+          "name": "24px-pdf",
+          "componentKey": "b34da8ca096f250deb24f57b60cfe515c7207be5",
+          "nodeId": "3495:1703",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 4,
+          "matchedBy": "references/icons/file-manifest.json 同名同 componentKey（2026-11-11 文件图标清单补 key 后登记）"
+        },
+        {
+          "property": "Delete icon#3509:12",
+          "name": "icf_system_close-md",
+          "componentKey": "e7b57cf80218997f0a2f88f4048938a4eaa3da04",
+          "nodeId": "2399:16",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 4,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "3509:11",
+          "componentKey": "89bfd2fd0194f51685f80191ec47a8ed056836c4",
+          "properties": {
+            "State": "Default",
+            "filesize": "false"
+          }
+        },
+        {
+          "nodeId": "3495:4152",
+          "componentKey": "3c4e50afb7fd24681d47e18a7d6b1ccfafb28dcb",
+          "properties": {
+            "State": "Default",
+            "filesize": "true"
+          }
+        },
+        {
+          "nodeId": "3509:25",
+          "componentKey": "01c24d54a34e9c1530d952455d8109f4dcdc423b",
+          "properties": {
+            "State": "Hover",
+            "filesize": "false"
+          }
+        },
+        {
+          "nodeId": "3495:4156",
+          "componentKey": "db838d4b095e199fb4707e4e25dc696eb0fd76e3",
+          "properties": {
+            "State": "Hover",
+            "filesize": "true"
+          }
+        },
+        {
+          "nodeId": "3509:39",
+          "componentKey": "f16840f82a0799806b473d100742e4127d011e9b",
+          "properties": {
+            "State": "Error",
+            "filesize": "false"
+          }
+        },
+        {
+          "nodeId": "3495:4192",
+          "componentKey": "d914d84f50d9fd403cdb58b1120f20c2ca61508f",
+          "properties": {
+            "State": "Error",
+            "filesize": "true"
+          }
+        },
+        {
+          "nodeId": "3522:114",
+          "componentKey": "ea374ffc20cc9e59692831307c680a5380465dca",
+          "properties": {
+            "State": "Uploading",
+            "filesize": "false"
+          }
+        },
+        {
+          "nodeId": "3495:4215",
+          "componentKey": "b1f81ea72506d3ac94cc999d97bd1c7290fe4134",
+          "properties": {
+            "State": "Uploading",
+            "filesize": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-upload-file-item",
+        "classMap": {
+          "State": {
+            "is-error": "Error",
+            "has:.gj-upload-progress": "Uploading",
+            "is-uploading": "Uploading",
+            "is-hover": "Hover",
+            "_default": "Default"
+          },
+          "filesize": {
+            "has-file-size": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "text:file name": ".gj-upload-file-name"
+        },
+        "assetMap": {
+          "swap:file icon": ".gj-upload-file-icon"
+        }
+      }
+    },
+    "Upload_Form": {
+      "nodeId": "3314:12323",
+      "componentSetKey": "1facedeb178b542033ba7f69af54ab203ea46026",
+      "defaultVariantId": "3314:12321",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3314:12321",
+          "componentKey": "a40c25387719f2089a882acd1690679b4054c579",
+          "properties": {
+            "Property 1": "Default"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3314:12321": {
+          "id": "3314:12321",
+          "nodes": [
+            {
+              "id": "3314:12321",
+              "n": "Property 1=Default",
+              "t": "COMPONENT",
+              "p": "3314:12323",
+              "refs": {}
+            },
+            {
+              "id": "3099:2073",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3314:12321",
+              "refs": {}
+            },
+            {
+              "id": "3099:2074",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3099:2073",
+              "refs": {}
+            },
+            {
+              "id": "3099:2075",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3099:2074",
+              "refs": {}
+            },
+            {
+              "id": "3099:2077",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3099:2075",
+              "refs": {}
+            },
+            {
+              "id": "3099:2076",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3099:2075",
+              "refs": {}
+            },
+            {
+              "id": "3099:2078",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3099:2075",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3099:2080",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3099:2075",
+              "refs": {}
+            },
+            {
+              "id": "4295:16581",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "3099:2073",
+              "refs": {},
+              "main": "3042:7025",
+              "set": "Button"
+            },
+            {
+              "id": "3099:2082",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3314:12321",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-upload-form",
+        "classMap": {
+          "Property 1": {
+            "_default": "Default"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "title",
+              "from": ".gj-form-label",
+              "required": true,
+              "trimColon": true
+            },
+            {
+              "target": "message",
+              "from": [
+                ".gj-upload-hint",
+                ".gj-form-help"
+              ]
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "Button"
+              },
+              "from": ".gj-btn",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "icf_system_info"
+              },
+              "from": ".gj-form-tooltip",
+              "asset": true
+            }
+          ],
+          "images": [],
+          "keepTexts": [
+            "*",
+            ":"
+          ],
+          "ignoreHTML": [
+            "input[type=file]"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "upload_item/progress_bar": {
+      "nodeId": "4297:16746",
+      "componentSetKey": "92b2e1d74785a942bb66e00da2ea65032a6c7522",
+      "defaultVariantId": "4297:16744",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4297:16745",
+          "componentKey": "8f8a4fca0ad8a86faaf5d523c72499aa4851b813",
+          "properties": {
+            "state": "inprogress"
+          }
+        },
+        {
+          "nodeId": "4297:16747",
+          "componentKey": "ea7727af494ac7e07463fe34e5f01197153cb2eb",
+          "properties": {
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4297:16744",
+          "componentKey": "c9b038c5a99c4cf36c85c8c17d1892544d5c4765",
+          "properties": {
+            "state": "before"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "4297:16745": {
+          "id": "4297:16745",
+          "nodes": [
+            {
+              "id": "4297:16745",
+              "n": "state=inprogress",
+              "t": "COMPONENT",
+              "p": "4297:16746",
+              "visible": true,
+              "refs": {}
+            },
+            {
+              "id": "4297:16665",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "4297:16745",
+              "visible": true,
+              "refs": {}
+            },
+            {
+              "id": "4297:16666",
+              "n": "Rectangle 3",
+              "t": "RECTANGLE",
+              "p": "4297:16745",
+              "visible": true,
+              "refs": {}
+            }
+          ]
+        },
+        "4297:16747": {
+          "id": "4297:16747",
+          "nodes": [
+            {
+              "id": "4297:16747",
+              "n": "state=finished",
+              "t": "COMPONENT",
+              "p": "4297:16746",
+              "visible": true,
+              "refs": {}
+            },
+            {
+              "id": "4297:16748",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "4297:16747",
+              "visible": true,
+              "refs": {}
+            },
+            {
+              "id": "4297:16749",
+              "n": "Rectangle 3",
+              "t": "RECTANGLE",
+              "p": "4297:16747",
+              "visible": true,
+              "refs": {}
+            }
+          ]
+        },
+        "4297:16744": {
+          "id": "4297:16744",
+          "nodes": [
+            {
+              "id": "4297:16744",
+              "n": "state=before",
+              "t": "COMPONENT",
+              "p": "4297:16746",
+              "visible": true,
+              "refs": {}
+            },
+            {
+              "id": "4297:16668",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "4297:16744",
+              "visible": true,
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-upload-progress",
+        "classMap": {
+          "state": {
+            "is-before": "before",
+            "is-finished": "finished",
+            "_default": "inprogress"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "boxes": [
+            {
+              "target": {
+                "name": "Rectangle 2"
+              },
+              "from": "@self",
+              "required": true
+            },
+            {
+              "target": {
+                "name": "Rectangle 3"
+              },
+              "from": ".gj-upload-progress-value"
+            }
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "unless": "is-indeterminate",
+        "compositionWhen": {
+          "is-indeterminate": "不确定进度包含循环动画，没有对应静态母版状态；保留实际动画截帧。"
+        }
+      }
+    },
+    "Upload_Dropzone": {
+      "nodeId": "3536:11370",
+      "componentSetKey": "79e8efb2b9288d9bbac8f5a1c4f2d243346f59cd",
+      "defaultVariantId": "3535:30",
+      "componentProperties": {
+        "Title#3536:0": {
+          "type": "TEXT",
+          "default": "点击或拖拽文件到此处上传"
+        },
+        "Hint#3536:5": {
+          "type": "TEXT",
+          "default": "支持DOC、TXT，单个文件不超过 10MB"
+        },
+        "Progress label#3536:10": {
+          "type": "TEXT",
+          "default": "文件上传中 68%"
+        },
+        "Retry label#3536:15": {
+          "type": "TEXT",
+          "default": "重新上传"
+        },
+        "Show hint#3536:20": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Upload icon#3536:25": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "270eee023d47ef392a432de32e09cf4f81bd731f",
+          "defaultName": "icf_file_upload"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "Upload icon#3536:25",
+          "name": "icf_file_upload",
+          "componentKey": "270eee023d47ef392a432de32e09cf4f81bd731f",
+          "nodeId": "2399:109",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 2,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "3535:30",
+          "componentKey": "9cf5cf6c70090095fd98f4424a32cd33593bab9a",
+          "properties": {
+            "State": "Default"
+          }
+        },
+        {
+          "nodeId": "3535:35",
+          "componentKey": "70c45726acef737a2864542bac367fc14113b74f",
+          "properties": {
+            "State": "Dragging"
+          }
+        },
+        {
+          "nodeId": "3536:27",
+          "componentKey": "50c2a1c09f0d36fd97b196d51b65a8d5d11fb280",
+          "properties": {
+            "State": "Uploading"
+          }
+        },
+        {
+          "nodeId": "3536:11361",
+          "componentKey": "175d4b7802dbe4c0439e8a29306dd70d8b7615dd",
+          "properties": {
+            "State": "Error"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-upload-dropzone",
+        "classMap": {
+          "State": {
+            "is-dragging": "Dragging",
+            "is-error": "Error",
+            "is-uploading": "Uploading",
+            "_default": "Default"
+          }
+        },
+        "textMap": {
+          "text:title": ".gj-upload-dropzone-title",
+          "text:hint": ".gj-upload-dropzone-hint"
+        },
+        "assetMap": {
+          "swap:upload icon": ".gj-upload-dropzone-icon"
+        }
+      }
+    }
   },
   "purpose": "选择并上传一个或多个本地文件，逐项显示校验、进度、成功与可恢复失败结果。",
   "figma": {
@@ -19,27 +545,57 @@
         "nodeId": "3509:53",
         "name": "Upload/File_list_Item",
         "variants": 8,
-        "axes": {"State": ["Default", "Hover", "Uploading", "Error", "State5", "State6"], "filesize": [false, true]},
+        "axes": {
+          "State": [
+            "Default",
+            "Hover",
+            "Uploading",
+            "Error",
+            "State5",
+            "State6"
+          ],
+          "filesize": [
+            false,
+            true
+          ]
+        },
         "normalization": "State6=Default+filesize；State5=Hover+filesize。发布组合实际为四种语义状态 × filesize。"
       },
       {
         "nodeId": "3314:12323",
         "name": "Upload_Form",
         "variants": 1,
-        "axes": {"Property 1": ["Default"]},
+        "axes": {
+          "Property 1": [
+            "Default"
+          ]
+        },
         "normalization": "实现为 Form label/help + shared Button 的组合，不复制负定位。"
       },
       {
         "nodeId": "4297:16746",
         "name": "upload_item/progress_bar",
         "variants": 3,
-        "axes": {"state": ["before", "inprogress", "finished"]}
+        "axes": {
+          "state": [
+            "before",
+            "inprogress",
+            "finished"
+          ]
+        }
       },
       {
         "nodeId": "3536:11370",
         "name": "Upload_Dropzone",
         "variants": 4,
-        "axes": {"State": ["Default", "Dragging", "Uploading", "Error"]},
+        "axes": {
+          "State": [
+            "Default",
+            "Dragging",
+            "Uploading",
+            "Error"
+          ]
+        },
         "normalization": "归入 Upload 的大面积点击/拖拽入口；与按钮入口共用同一 file input、校验、队列与上传状态机。"
       }
     ],
@@ -47,21 +603,62 @@
     "inventoryCorrection": "旧清单先后漏计 progress_bar 与 Upload_Dropzone；2026-09-09 最新 metadata 为 4 套/16 variants/0 standalone。"
   },
   "properties": {
-    "trigger": {"default": "button", "values": ["button", "dropzone"], "source": "dropzone 为 2026-09-09 新增触发方式，见下方 dropzone 字段；两种触发方式共用同一套选择/校验/队列/进度/重试/安全规则，不是两套交互模型"},
-    "triggerSize": {"default": "Medium", "values": ["Small", "Medium", "Large"], "source": "shared Button，仅适用于 trigger=button"},
+    "trigger": {
+      "default": "button",
+      "values": [
+        "button",
+        "dropzone"
+      ],
+      "source": "dropzone 为 2026-09-09 新增触发方式，见下方 dropzone 字段；两种触发方式共用同一套选择/校验/队列/进度/重试/安全规则，不是两套交互模型"
+    },
+    "triggerSize": {
+      "default": "Medium",
+      "values": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "source": "shared Button，仅适用于 trigger=button"
+    },
     "disabled": "boolean",
     "multiple": "boolean",
     "accept": "string[]",
     "maxSizeBytes": "number|null",
     "maxCount": "number|null",
-    "duplicatePolicy": {"default": "ask", "values": ["skip", "replace", "rename", "ask"]},
-    "showFileSize": {"default": false, "values": [false, true]},
-    "showRemove": {"default": true, "values": [false, true]},
+    "duplicatePolicy": {
+      "default": "ask",
+      "values": [
+        "skip",
+        "replace",
+        "rename",
+        "ask"
+      ]
+    },
+    "showFileSize": {
+      "default": false,
+      "values": [
+        false,
+        true
+      ]
+    },
+    "showRemove": {
+      "default": true,
+      "values": [
+        false,
+        true
+      ]
+    },
     "helpText": "string|null",
     "fileItems": "UploadFile[]"
   },
   "item": {
-    "semanticStates": ["waiting", "uploading", "success", "error", "cancelled"],
+    "semanticStates": [
+      "waiting",
+      "uploading",
+      "success",
+      "error",
+      "cancelled"
+    ],
     "figmaStateMap": {
       "waiting": "Default before request",
       "uploading": "Uploading",
@@ -80,7 +677,12 @@
       "nameTextStyle": "中文/S8-CN-R",
       "metaTextStyle": "中文/S9-CN-R"
     },
-    "content": ["fileIcon", "fileNameOrStatus", "optionalProgressOrFileSize", "removeOrRetryAction"]
+    "content": [
+      "fileIcon",
+      "fileNameOrStatus",
+      "optionalProgressOrFileSize",
+      "removeOrRetryAction"
+    ]
   },
   "progress": {
     "height": 4,
@@ -89,14 +691,38 @@
     "instanceOverrideWidth": 273,
     "implementation": "宽度跟随文件行剩余空间；207/273 仅记录 Figma 母版和实例值。",
     "value": "number 0..100",
-    "states": ["before", "inprogress", "finished"]
+    "states": [
+      "before",
+      "inprogress",
+      "finished"
+    ]
   },
   "stateStyles": {
-    "default": {"background": "transparent", "text": "Text/Primary"},
-    "hover": {"background": "Background/Background", "text": "Text/Primary"},
-    "uploading": {"background": "transparent", "text": "Text/Primary", "progressTrack": "Background/Secondary", "progressFill": "Brand/GJ_Blue"},
-    "error": {"background": "Background/BT_R5", "text": "Feedback/error&rise", "icon": "Feedback/error&rise", "retryAction": "Text/Tertiary", "retryActionHover": "Text/blue"},
-    "success": {"background": "transparent", "text": "Text/Primary"}
+    "default": {
+      "background": "transparent",
+      "text": "Text/Primary"
+    },
+    "hover": {
+      "background": "Background/Background",
+      "text": "Text/Primary"
+    },
+    "uploading": {
+      "background": "transparent",
+      "text": "Text/Primary",
+      "progressTrack": "Background/Secondary",
+      "progressFill": "Brand/GJ_Blue"
+    },
+    "error": {
+      "background": "Background/BT_R5",
+      "text": "Feedback/error&rise",
+      "icon": "Feedback/error&rise",
+      "retryAction": "Text/Tertiary",
+      "retryActionHover": "Text/blue"
+    },
+    "success": {
+      "background": "transparent",
+      "text": "Text/Primary"
+    }
   },
   "composition": {
     "trigger": "共享 Primary Button + 左侧 icf_file_upload；尺寸和所有交互态继承 Button。",
@@ -129,13 +755,51 @@
     "nodeId": "3536:11370",
     "componentName": "Upload_Dropzone",
     "figmaDescription": "用于大面积点击或拖拽上传图片，包含默认、拖拽、上传中及失败重试状态；默认圆角绑定 Radius/SM（6px）。Figma 组件说明原文写的是「图片」，是从 Image 组件移入 Upload 时留下的措辞残留；示例文案是 DOC/TXT 等通用文件，本契约按通用文件上传对待，不局限于图片，见下方 note。",
-    "states": ["Default", "Dragging", "Uploading", "Error"],
-    "dimensions": {"masterWidth": 520, "height": 180, "radius": 6, "radiusToken": "{Radius/Radius-SM}", "gap": 8, "iconDefault": 32, "iconDragging": 32, "iconUploading": 28, "iconError": 32, "progressTrackWidth": 240, "progressHeight": 4, "progressRadius": 2, "widthNote": "520px 只是 Figma 母版示例宽度；运行时应随容器宽度自适应，不是固定值"},
+    "states": [
+      "Default",
+      "Dragging",
+      "Uploading",
+      "Error"
+    ],
+    "dimensions": {
+      "masterWidth": 520,
+      "height": 180,
+      "radius": 6,
+      "radiusToken": "{Radius/Radius-SM}",
+      "gap": 8,
+      "iconDefault": 32,
+      "iconDragging": 32,
+      "iconUploading": 28,
+      "iconError": 32,
+      "progressTrackWidth": 240,
+      "progressHeight": 4,
+      "progressRadius": 2,
+      "widthNote": "520px 只是 Figma 母版示例宽度；运行时应随容器宽度自适应，不是固定值"
+    },
     "stateStyles": {
-      "default": {"border": "dashed 1px Border/hover #b8c0cc", "background": "Background/Tertiary #fafbfc", "title": "Text/Primary #101828", "hint": "Text/Secondary #475467"},
-      "dragging": {"border": "dashed 1px Border/focused #2b73ff", "background": "Background/BT_B5 rgba(43,115,255,.05)", "title": "Text/Primary", "hint": "Text/Secondary"},
-      "uploading": {"border": "同 dragging（Border/focused + Background/BT_B5）", "progressTrack": "Background/Hover_2 rgba(0,0,0,.03)", "progressFill": "Feedback/brand #2b73ff"},
-      "error": {"border": "dashed 1px Border/error #f93838", "background": "Background/BT_R5 rgba(249,56,56,.05)", "title": "Feedback/error&rise #f93838", "hint": "Text/Secondary"}
+      "default": {
+        "border": "dashed 1px Border/hover #b8c0cc",
+        "background": "Background/Tertiary #fafbfc",
+        "title": "Text/Primary #101828",
+        "hint": "Text/Secondary #475467"
+      },
+      "dragging": {
+        "border": "dashed 1px Border/focused #2b73ff",
+        "background": "Background/BT_B5 rgba(43,115,255,.05)",
+        "title": "Text/Primary",
+        "hint": "Text/Secondary"
+      },
+      "uploading": {
+        "border": "同 dragging（Border/focused + Background/BT_B5）",
+        "progressTrack": "Background/Hover_2 rgba(0,0,0,.03)",
+        "progressFill": "Feedback/brand #2b73ff"
+      },
+      "error": {
+        "border": "dashed 1px Border/error #f93838",
+        "background": "Background/BT_R5 rgba(249,56,56,.05)",
+        "title": "Feedback/error&rise #f93838",
+        "hint": "Text/Secondary"
+      }
     },
     "textDefaults": {
       "title.default": "点击或拖拽文件到此处上传",
@@ -147,13 +811,81 @@
       "hint.error": "请检查文件格式或网络后重试",
       "note": "以上均为 Figma 示例文案，不是全局文案；hint 需按真实 accept/maxSize/maxCount 生成，规则同按钮触发模式的 50M 示例文案"
     },
-    "props": ["state", "title", "hint", "showHint", "progressLabel", "uploadIcon", "className"],
+    "props": [
+      "state",
+      "title",
+      "hint",
+      "showHint",
+      "progressLabel",
+      "uploadIcon",
+      "className"
+    ],
     "openItems": {},
     "note": "组件本身只是可视容器（一个 div 加文案、图标、进度条），不含原生 file input 绑定或真实拖拽事件；接入时复用 Upload 已有的选择、校验、队列、进度、重试、安全规则（见 behavior 字段），不是另一套交互模型。Uploading 态显示的是这个 dropzone 自身的整体/当前进度迷你条（240×4，圆角 2），与下方 file-item 内每行文件各自的进度条（母版 207px、实例 273px，运行时按剩余空间自适应，见 UPL-010）是两处独立但同语义（0–100 单调、无法获知总量时用不定进度）的进度展示，不要合并成同一份 DOM。"
   },
-  "dependencies": ["Button", "Form", "Icon", "FileIcon"],
-  "icons": ["icf_file_upload.svg", "icf_file_image.svg", "icf_system_alert.svg", "icf_system_close-md.svg", "icf_system_refresh.svg", "icf_system_close-circle-fill.svg"],
-  "industryRuleSupplements": ["服务端验证与存储安全", "稳定队列标识", "不定进度", "重试/取消幂等", "状态播报", "失败文件身份保留"],
-  "knownFigmaIssues": ["UPL-001", "UPL-002", "UPL-003", "UPL-004", "UPL-005", "UPL-006", "UPL-007", "UPL-008", "UPL-009", "UPL-010", "UPL-011", "UPL-012"],
-  "pendingExtraction": []
+  "dependencies": [
+    "Button",
+    "Form",
+    "Icon",
+    "FileIcon"
+  ],
+  "icons": [
+    "icf_file_upload.svg",
+    "icf_file_image.svg",
+    "icf_system_alert.svg",
+    "icf_system_close-md.svg",
+    "icf_system_refresh.svg",
+    "icf_system_close-circle-fill.svg"
+  ],
+  "industryRuleSupplements": [
+    "服务端验证与存储安全",
+    "稳定队列标识",
+    "不定进度",
+    "重试/取消幂等",
+    "状态播报",
+    "失败文件身份保留"
+  ],
+  "knownFigmaIssues": [
+    "UPL-001",
+    "UPL-002",
+    "UPL-003",
+    "UPL-004",
+    "UPL-005",
+    "UPL-006",
+    "UPL-007",
+    "UPL-008",
+    "UPL-009",
+    "UPL-010",
+    "UPL-011",
+    "UPL-012"
+  ],
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-upload-file-item",
+      "gj-upload-dropzone",
+      "gj-upload-file-list",
+      "gj-upload-form",
+      "gj-upload-progress"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-upload-file-list",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-upload-form",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-upload-file-item",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-upload-progress",
+        "reason": "进度值是连续数据，母版仅三档静态进度；保留实际进度长度，作为 Upload 文件项内部部件。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

@@ -93,3 +93,9 @@ Radio 的 3 个组件集、24 个 variants、状态变量、几何和 SVG 资源
 验证：本地起 http.server 用真实共享 CSS/Token（含 `radio-pc-*.svg` 状态图标）渲染整页，Playwright 截图确认状态矩阵、排列方式、交互演示三处视觉正确；脚本操作互斥选择（切到「基金」）确认事件文案联动正确，控制台无报错。
 
 结论：RAD-006 已关闭。`preview/radio/index.html` 现在使用与 Checkbox 等页面一致的展示框架和背景规则。
+
+## 2026-12-10：RAD-007 未选中按下组合补齐（用户授权，已关闭）
+
+- 在原 Radio 页 `2982:4462`、原 `Radio button` 集 `2982:4003` 增加 `disabled=false, checked=false, animation=mousedown`，节点 `5863:497`。该集由 7 增至 8，原 Key 不变；页共 3 集 / 25 变体。
+- 复用既有按下控件和蓝色变量，保留 16×16 占位、0.96 视觉缩放、8px 标签间距、14/22 字体，文字改绑本文件 Text/Primary。Pressed 与 checked 提交时机分开。
+- 已核对 metadata、截图、布局尺寸和真实 Key，并更新本地映射；未更改前端基座视觉或交互。

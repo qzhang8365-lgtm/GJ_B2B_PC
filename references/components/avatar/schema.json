@@ -5,7 +5,389 @@
     "rulesSection": "Avatar 头像",
     "inventoryPage": "Avatar✅",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09; implemented-2026-09-15-AVT-005(共享 CSS 的角标定位与尺寸 Token 落地实现已核实与 badgeDefault 一致)"
+    "figmaAudit": "done-2026-09-09; implemented-2026-09-15-AVT-005(共享 CSS 的角标定位与尺寸 Token 落地实现已核实与 badgeDefault 一致)",
+    "componentSetKey": "269cae0c0749aa8136febcf6b5dfe1f03c9ddbe0",
+    "defaultVariantId": "2982:619",
+    "components": {
+      "头像组合": {
+        "nodeId": "4320:14971",
+        "componentKey": "6d8c07ceed1d8afbf457f7c4f1f82f464752a725",
+        "note": "位于 头像 Avatar",
+        "nativeTargets": {
+          "4320:14971": {
+            "id": "4320:14971",
+            "nodes": [
+              {
+                "id": "4320:14971",
+                "n": "头像组合",
+                "t": "COMPONENT",
+                "p": "2982:870",
+                "refs": {}
+              },
+              {
+                "id": "2982:1034",
+                "n": "avatarlist",
+                "t": "FRAME",
+                "p": "4320:14971",
+                "refs": {}
+              },
+              {
+                "id": "2982:1018",
+                "n": "Avatar",
+                "t": "INSTANCE",
+                "p": "2982:1034",
+                "refs": {},
+                "main": "2982:860",
+                "set": "Avatar",
+                "image": true
+              },
+              {
+                "id": "2982:1032",
+                "n": "Avatar",
+                "t": "INSTANCE",
+                "p": "2982:1034",
+                "refs": {},
+                "main": "2982:753",
+                "set": "Avatar"
+              },
+              {
+                "id": "2982:1035",
+                "n": "Avatar",
+                "t": "INSTANCE",
+                "p": "2982:1034",
+                "refs": {},
+                "main": "2982:753",
+                "set": "Avatar"
+              },
+              {
+                "id": "2982:1038",
+                "n": "Avatar",
+                "t": "INSTANCE",
+                "p": "2982:1034",
+                "refs": {},
+                "main": "2982:753",
+                "set": "Avatar"
+              },
+              {
+                "id": "2982:1041",
+                "n": "Avatar",
+                "t": "INSTANCE",
+                "p": "2982:1034",
+                "refs": {},
+                "main": "2982:753",
+                "set": "Avatar"
+              },
+              {
+                "id": "2982:1044",
+                "n": "Avatar",
+                "t": "INSTANCE",
+                "p": "2982:1034",
+                "refs": {},
+                "main": "2982:753",
+                "set": "Avatar"
+              },
+              {
+                "id": "2982:1090",
+                "n": "+12",
+                "t": "TEXT",
+                "p": "4320:14971",
+                "refs": {}
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-avatar-group",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "+12",
+                "from": [
+                  ".gj-avatar-more",
+                  ".more"
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Avatar"
+                },
+                "from": ".gj-avatar",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "rootClasses": [
+            "gj-avatar-group",
+            "avatar-group"
+          ],
+          "when": "has:.gj-avatar"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Avatar": {
+      "nodeId": "2982:622",
+      "componentSetKey": "269cae0c0749aa8136febcf6b5dfe1f03c9ddbe0",
+      "defaultVariantId": "2982:619",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2982:621",
+          "componentKey": "2e8f4b017b873ff17489ffaee6accf23c8afb552",
+          "properties": {
+            "Size": "24",
+            "Shape": "circle",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:830",
+          "componentKey": "d5402003e2da11ca6f99405fa555046fd7277899",
+          "properties": {
+            "Size": "24",
+            "Shape": "circle",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:723",
+          "componentKey": "b3eaa5e648cea848c755ba6cd9d01dedc191e370",
+          "properties": {
+            "Size": "24",
+            "Shape": "circle",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:663",
+          "componentKey": "1745da393710f9e411355f020341ce6d9c9aa84d",
+          "properties": {
+            "Size": "24",
+            "Shape": "square",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:835",
+          "componentKey": "d822373681b18ed3880087995cb902ee3ff83dab",
+          "properties": {
+            "Size": "24",
+            "Shape": "square",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:728",
+          "componentKey": "2cd1f7ed2ba2c67c03d71dc6422da218bd32d6c6",
+          "properties": {
+            "Size": "24",
+            "Shape": "square",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:619",
+          "componentKey": "c6a3d40f0cbe8080f13b8531c0fb5ce23d147cca",
+          "properties": {
+            "Size": "64",
+            "Shape": "circle",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:840",
+          "componentKey": "8bfb3cea184e7defbfc2481a1801c20627e2055e",
+          "properties": {
+            "Size": "64",
+            "Shape": "circle",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:733",
+          "componentKey": "cfe87047fb665b98a6873023d98f43ef3adec763",
+          "properties": {
+            "Size": "64",
+            "Shape": "circle",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:668",
+          "componentKey": "593d37db1485825c320b48f576bac0b4051e7396",
+          "properties": {
+            "Size": "64",
+            "Shape": "square",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:845",
+          "componentKey": "34a9120f79d7ad7d0898b785581fa1d19063efdf",
+          "properties": {
+            "Size": "64",
+            "Shape": "square",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:738",
+          "componentKey": "4b11c1f24d11ee32beae018b2d04f43b89e69413",
+          "properties": {
+            "Size": "64",
+            "Shape": "square",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:620",
+          "componentKey": "2a35cb988326f0f1052853df141b6ab8e3aa9140",
+          "properties": {
+            "Size": "40",
+            "Shape": "circle",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:850",
+          "componentKey": "8b829f2d6023239452ee50b2c89097df6a6868c4",
+          "properties": {
+            "Size": "40",
+            "Shape": "circle",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:743",
+          "componentKey": "0fbf6569af5ce70a349a44266730d1dec50f5b18",
+          "properties": {
+            "Size": "40",
+            "Shape": "circle",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:673",
+          "componentKey": "c7e20c5825a2858e2c136e8fc662f9dcf5142cae",
+          "properties": {
+            "Size": "40",
+            "Shape": "square",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:855",
+          "componentKey": "d677875235a4c42386ec3ece0fcb09b436887d35",
+          "properties": {
+            "Size": "40",
+            "Shape": "square",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:748",
+          "componentKey": "fbac1e465a10402e1f73a4a1d652d1f1be972b48",
+          "properties": {
+            "Size": "40",
+            "Shape": "square",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:618",
+          "componentKey": "1d0a56c0be9053e709d57ff26cd9b78059d632b2",
+          "properties": {
+            "Size": "32",
+            "Shape": "circle",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:860",
+          "componentKey": "fa6efb47c60f48522c18060affcdada1baad424d",
+          "properties": {
+            "Size": "32",
+            "Shape": "circle",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:753",
+          "componentKey": "cbf3ac8dfbbc916f71c5436d2481502cac5cef2e",
+          "properties": {
+            "Size": "32",
+            "Shape": "circle",
+            "Style": "Letter"
+          }
+        },
+        {
+          "nodeId": "2982:678",
+          "componentKey": "118ff1cc89c01ecfa69f26e7c7230cc99c2d181d",
+          "properties": {
+            "Size": "32",
+            "Shape": "square",
+            "Style": "default"
+          }
+        },
+        {
+          "nodeId": "2982:865",
+          "componentKey": "d63f2038396fcf624247bd42796d8f57e783abf4",
+          "properties": {
+            "Size": "32",
+            "Shape": "square",
+            "Style": "picture"
+          }
+        },
+        {
+          "nodeId": "2982:758",
+          "componentKey": "cedb593bf0a24a85c9a72210477938d343723da2",
+          "properties": {
+            "Size": "32",
+            "Shape": "square",
+            "Style": "Letter"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-avatar",
+        "classMap": {
+          "Size": {
+            "gj-avatar-24": "24",
+            "gj-avatar-32": "32",
+            "gj-avatar-64": "64",
+            "_default": "40"
+          },
+          "Shape": {
+            "gj-avatar-square": "square",
+            "_default": "circle"
+          },
+          "Style": {
+            "gj-avatar-picture": "picture",
+            "gj-avatar-letter": "Letter",
+            "has:img": "picture",
+            "_default": "default"
+          }
+        },
+        "unsupportedClasses": {},
+        "note": "picture 变体的真实图片写入 image:@self；导入器须读取已内嵌资源并替换根填充。Letter 文字写 U 图层。",
+        "textLayer": {
+          "Style=Letter": "U"
+        },
+        "imageMap": {
+          "@self": "img"
+        }
+      }
+    }
   },
   "purpose": "表示用户或实体身份，并提供稳定的图片失败兜底。",
   "figma": {
@@ -123,5 +505,23 @@
     },
     "confirmedBy": "用户 2026-09-09：无 Figma 依据时优先按通用惯例设置默认值，不必逐项升级确认",
     "implementationVerified": "2026-09-15（AVT-005）：此前共享 CSS 未真正引用 position/dot/number 各 Token 且角标被 .gj-avatar 的 overflow:hidden 裁切，属实现漂移；已改为 .gj-avatar-badge 包裹类并接入全部 Token，Playwright 核实位移、尺寸均与本字段一致"
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-avatar",
+      "gj-avatar-group",
+      "avatar-group"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-avatar-group",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "avatar-group",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
   }
 }

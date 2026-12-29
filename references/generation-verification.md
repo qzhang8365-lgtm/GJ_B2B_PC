@@ -1,5 +1,11 @@
 # 生成后一致性验证
 
+## 共用引擎接入
+
+按 [两端共用说明](../scripts/ui-acceptance/README.md) 确定检查范围，沿用 `node scripts/verify-page.mjs` 加 `--task` 或 `--plan`。单次采集同时供原有页面检查、规范核对与可选的双页对照使用。下文同页面、同画幅、同状态的旧命令无需再跑。保留本端容器、断点、交互、专项检查及人工判定要求。仅当本地输入和环境可复现才启用 `--stable`，强制实测项加 `--force`。不得用局部或历史结果代替整页交付。
+
+记录报告路径、实测与复用范围、异常和未验证项。未声明状态需补齐，未经核对的来源、推断样式、字体或控件语义不得算作已验证。
+
 本文件解决一个反复出现的问题：页面生成完成后，仅靠读代码、看 diff 或肉眼截图很难发现内容溢出、尺寸不准、图标颜色跑偏、间距不合理这类缺陷——`design-system-rules.md`「工程实现踩坑记录」里已经记录过多次这类回归，共同结论是必须用真实浏览器渲染 + 读计算样式实测，不能只读源码。本文件把这条结论固化成生成任一页面模式、组件预览页或业务原型后**必须执行**的验证协议，而不是留在个别事故的事后记录里。
 
 ## 何时必须执行
@@ -37,6 +43,18 @@ node <skill目录>/scripts/embed-icons.cjs <页面.html> [更多页面] --check
 - 转换前后必须在同一视口、同一字体和同一交互状态逐像素对比。默认态、Hover、Selected、Disabled、弹层打开与动态重渲染均不得出现视觉或交互变化。
 - 转换后实测 DOM：图标元素不再依赖 mask；Skill 本地图片不再引用文件路径；不再存在承担边框语义的 inset shadow；HTTP 与 `file://` 均无控制台资源错误。
 - 该转换层只服务原型、验证页和 Figma 网页导入。给前端的真实生产代码是否采用内嵌实现，必须由用户明确确认后再写，不得默认扩散。
+
+### Figma 组件自动映射验收
+
+内嵌转换完成后执行 `node <skill目录>/scripts/figma-keys.cjs <页面.html>`，再以 `--check` 复核。固定顺序为资源归档 → embed-icons → figma-keys，最后两项各跑一次 `--check`。Avatar 等图片填充覆盖会记录当前 `src`，内嵌或替换图片后须重跑映射。
+
+- 查 `figma-keys.cjs --coverage --json`：`unresolved=0`、`registryProblems=[]` 表示全部母版登记了处理策略；`automaticSets / automaticStandalone` 才是有整件实例绑定的数量。组合、内部部件和资源处理不能计作整件实例还原。
+- 重复同名槽位检查 `data-figma-children`：每个子项有独立的源节点地址、真实 Key、文字/状态覆盖；不能只按图层名称覆盖第一个同名 Button、Tag 或 Radio。
+- 数量超出母版范围、同侧标签数量超限等情况应转为 `data-figma-compose`，保留真实业务内容与子组件映射。组合根不能残留 `data-figma-key`。图表不得用母版示例的数值、路径或标签替换实际 SVG。
+- `data-figma-parts` 是内部部件来源，不能另建重复实例；`image:@self` 是当前实例的真实图片填充，导入器必须使用当前页面资源，不能保留头像母版图片。
+- 动态页面先导出已渲染的静态 DOM，并同步 input 当前 value、checked、selected、disabled；检查原始 HTML 不能证明运行时弹层已被覆盖。页面尺寸、自动布局与间距仍需浏览器布局快照和导入后实测；映射门禁通过不等于画板像素还原验收通过。
+- 新增整件映射须验证真实文字/图片/子实例/节点命令，不能以“写了 Key”代替内容覆盖。`data-figma-nodes` 与嵌套 children.nodes 过期同样阻断；未覆盖 SVG、媒体、控件、文字或超容量须回退组合并说明原因。导入器尚未实现节点命令与浏览器几何采集时，不得宣称画板还原验收完成。
+- 维护映射后运行 `node --test scripts/tests/figma-keys.test.cjs scripts/tests/figma-native.test.cjs`、`node scripts/build-coverage.mjs --check`。总看板的 `figmaMapping` 字段由同一份 schema 和映射器生成，不另维护一套 Key 清单。
 
 ### 本地 `file://` 交付的浏览器矩阵
 

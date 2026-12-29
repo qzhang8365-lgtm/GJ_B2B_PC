@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import general from './lib/general-icons.cjs';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -24,7 +25,7 @@ const isExternalMaskSource = value =>
 
 const stripUrl = value => value.trim().replace(/^['"]|['"]$/g, '');
 const toDataUrl = filePath => {
-  const svg = fs.readFileSync(filePath);
+  const svg = general.read(filePath);
   return `data:image/svg+xml;base64,${svg.toString('base64')}`;
 };
 
@@ -39,7 +40,7 @@ html = html.replace(iconPattern, (full, prefix, rawValue, suffix) => {
   const assetPath = path.resolve(htmlDir, value.replace(/[?#].*$/, ''));
   findings.push({ type: '--gj-icon', owner: htmlPath, value, assetPath });
   if (mode === '--check') return full;
-  if (!fs.existsSync(assetPath)) {
+  if (!general.exists(assetPath)) {
     throw new Error(`找不到 SVG: ${assetPath}`);
   }
   return `${prefix}${toDataUrl(assetPath)}${suffix}`;
@@ -93,7 +94,7 @@ function rewriteCss(css, ownerPath, baseDir) {
     const assetPath = path.resolve(baseDir, value.replace(/[?#].*$/, ''));
     findings.push({ type: 'mask', owner: ownerPath, value, assetPath });
     if (mode === '--check') return full;
-    if (!fs.existsSync(assetPath)) {
+    if (!general.exists(assetPath)) {
       throw new Error(`找不到 SVG: ${assetPath}`);
     }
     return `${prefix}${toDataUrl(assetPath)}${suffix}`;

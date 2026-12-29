@@ -26,3 +26,9 @@
 验证：脚本二次扫描确认页面残留死选择器为 0；`<style>` 块大括号计数与逐字符深度校验均通过（与 button.html 同批次校验时一并发现并排除结构性错误）；本文件删除/裁剪的选择器均逐一比对过页面真实 `class="..."` 与 `classList` 调用，确认为未引用的旧代码，属于低风险清理，未单独截图复核。
 
 结论：FRM-002 已关闭。`preview/form/index.html` 内嵌 CSS 现在只包含仍被页面实际使用的选择器。
+
+## PC-P1-01 · 来源复核
+
+2026-12-24 · [Figma Form](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=2638-2418)，组件集 / 变体 / 独立组件 5 / 43 / 0。节点 ID、Key、变体属性逐项一致。横纵 Form_item 组合 Input_outlined，label 和 Addon 有独立变体。整表网格、控件组合与校验时机按本地规则。 保留 local-contract，未验证真实导入。
+
+见 mapping.json 的 sourceReview.dependencies，按母版汇总各变体直接实例来源及非实例层绑定变量并集。空数组不排除样式或嵌套绑定。具体 Key 与属性查 schema.json 的 variantSets 和 source.components。

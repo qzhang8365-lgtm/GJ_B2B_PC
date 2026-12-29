@@ -1,7 +1,7 @@
 {
   "$comment": "静态快照，由 build-package.mjs 从 references/tokens/gj-b2b.tokens.json 自动生成，不要手工编辑。",
   "generatedFrom": "references/tokens/gj-b2b.tokens.json",
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-11-11",
   "hexToTokenNames": {
     "#F2F7FF": [
       "Primitive/Blue/B01"
@@ -16,8 +16,7 @@
     ],
     "#9CC0FF": [
       "Primitive/Blue/B04",
-      "Button/Primary/Bg-disable",
-      "Button/Secondary/Disable"
+      "Button/Primary/Bg-disable"
     ],
     "#6D9FFF": [
       "Primitive/Blue/B05",

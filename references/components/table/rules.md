@@ -2,7 +2,7 @@
 
 > 从 `references/design-system-rules.md` 拆分（2026-09-08）。跨组件的颜色/字体/布局/圆角等基础规范见该文件“基础规范”章节。
 
-- 用于大量结构化行列数据，支持选择、排序、筛选、行内操作和层级展开。第一列通常放序号、展开或 Checkbox，操作放最后一列。
+- 用于大量结构化行列数据，支持选择、排序、筛选、行内操作和层级展开。第一列通常放序号、展开或 Checkbox，操作放最后一列。序号单元格加 `gj-table-serial` 类（`<td class="gj-table-serial">1</td>`），供 Figma 导入识别为序号单元格。
 - `size`：Small/Medium/Large，行高 40/48/52px；水平内边距通常 16px，Large 可 16–20px。最后一行无底部分割线，由容器收口。静态基座中 Medium 为默认档，Small 与 Large 分别使用 `gj-table-small` 和 `gj-table-large`。
 - 页面生成优先复用共享 Table 组件并默认选择 Medium。Small 只用于用户明确要求的高密度场景，Large 只用于用户明确要求的疏松或复杂内容场景；不得根据页面剩余空间擅自改变密度。
 - 表格外框必须使用 `Table/border`，表头列分隔线、行分隔线与子表结构线必须使用 `Table/divider`。当前 PC 模式下两者均引用 `Primitive/Neutral/N04`（`#EBEEF2`）；不得用通用 `Border/secondary`（N05）代替表格结构线。

@@ -1,5 +1,7 @@
 # Selector audit
 
+> 下方 2026-09 章节为历史只读快照；当前制作结果以末尾 2026-12-10 授权补齐记录为准。
+
 - 只读来源：页面 `2638:2419`（`选择器select`）。未修改 Figma。
 - SEL-001（`defaut` / 尺寸大小写 / 重复 Focus）本地 API 已关闭，Figma 命名未改。本轮不重开。
 
@@ -100,3 +102,11 @@ Selector 升级为 `figma-audited`。生成时：Disabled 描边 secondary、有
 **结论**：SEL-005 已关闭。
 
 **涉及文件**：`assets/styles/gj-b2b-components.css`
+
+## 2026-12-10：SEL-006 错误态及禁用焦点补齐（用户授权，已关闭）
+
+- 原选择器页 `2638:2419`、原 `select_basic` 集 `2889:3782` 新增独立 Error 轴。原 15 个变体均为 Error=false，Key 不变；新增三档 × Default/selected/focused 共 9 个 Error=true 变体，合计 24。
+- 新错误变体描边绑定 Feedback/error&rise；高度、圆角和可对应的内边距绑定现有变量。Disabled=true 优先，使用 Error=false。多选 Error 未在本轮制作，仍显式阻断。
+- `select_multiselect` `4208:19225` 的三个 state=disabled 变体 focused 从 true 纠正为 false，Key、视觉和标签结构保留；多选焦点由 state=focused 表达。
+- 按 SEL-004 既有用户确认，将单选及多选全部触发器间距绑定 Interval/space3=8；没有新增 10px Token。
+- 页当前合计 3 集 / 45 变体。已检查原位分类、尺寸、错误描边、禁用状态、属性组合和截图；已回写 schema、mapping、inventory 与 Token 来源说明。

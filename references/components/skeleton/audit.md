@@ -80,3 +80,9 @@ Skeleton 仍为 `local-contract`（未做 Figma 节点级审计，不受本次�
 预览页迁移到统一 `component-docs.css` 结构，阅读顺序调整为“结构与组合形态 → 交互演示 → 尺寸与结构 → 状态边界与选用规则”。四种契约类型 Text / List / Card / Table 均继续使用 `.gj-skeleton*` 共享基座；交互演示补齐 Table，并增加加载完成/重新加载切换，用于核对骨架与终态结构是否接近。
 
 展示层同步修正旧表格残留的文字圆角 6px 描述为已确认的 4px，并将六条重复卡片式规则收敛为状态边界对照表与三张关键规则卡。底层 `rules.md`、schema、mapping 与 componentToken 未删减，组件仍保持 `local-contract`。
+
+## PC-P1-01 · 来源复核
+
+2026-12-24 · [Figma Skeleton](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=2638-3215)，组件集 / 变体 / 独立组件 0 / 0 / 4。节点 ID、Key、变体属性逐项一致。Skeleton 直接引用 Title。Img-Large、Multiline-Text-Blok 另有独立母版。头像、表格占位、行宽与流光行为按本地规则。 保留 local-contract，未验证真实导入。
+
+见 mapping.json 的 sourceReview.dependencies，按母版汇总各变体直接实例来源及非实例层绑定变量并集。空数组不排除样式或嵌套绑定。具体 Key 与属性查 schema.json 的 variantSets 和 source.components。

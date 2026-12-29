@@ -10,8 +10,307 @@
     "figma_file_key": "8b01I1e3TzH1IhYlr3tJzd",
     "read_only": true,
     "preview": "../../../preview/skeleton/index.html",
-    "note": "2026-09-09 用户确认：按通用骨架屏惯例补充即可，不逐项做 Figma 节点核实，走 local-contract（与 Chart、Icon、Drawer 处理方式一致）。"
+    "note": "2026-09-09 用户确认：按通用骨架屏惯例补充即可，不逐项做 Figma 节点核实，走 local-contract（与 Chart、Icon、Drawer 处理方式一致）。",
+    "components": {
+      "Skeleton": {
+        "nodeId": "3666:3852",
+        "componentKey": "21dbfc4b14534694fb5f385a37740dd81783eb49",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3666:3852": {
+            "id": "3666:3852",
+            "nodes": [
+              {
+                "id": "3666:3852",
+                "n": "Skeleton",
+                "t": "COMPONENT",
+                "p": "2638:3215",
+                "refs": {}
+              },
+              {
+                "id": "5058:8779",
+                "n": "skeleton-comps/img",
+                "t": "FRAME",
+                "p": "3666:3852",
+                "refs": {}
+              },
+              {
+                "id": "5058:8795",
+                "n": "img",
+                "t": "FRAME",
+                "p": "5058:8779",
+                "refs": {}
+              },
+              {
+                "id": "5058:8796",
+                "n": "height",
+                "t": "FRAME",
+                "p": "5058:8795",
+                "refs": {}
+              },
+              {
+                "id": "5058:8799",
+                "n": "width",
+                "t": "FRAME",
+                "p": "5058:8795",
+                "refs": {}
+              },
+              {
+                "id": "3666:3819",
+                "n": "content",
+                "t": "FRAME",
+                "p": "3666:3852",
+                "refs": {}
+              },
+              {
+                "id": "5058:8734",
+                "n": "Skeleton-Comps/Title",
+                "t": "INSTANCE",
+                "p": "3666:3819",
+                "refs": {},
+                "main": "3666:3694",
+                "set": "Skeleton-Comps/Title"
+              },
+              {
+                "id": "5058:8768",
+                "n": "Frame 1321316124",
+                "t": "FRAME",
+                "p": "3666:3819",
+                "refs": {}
+              },
+              {
+                "id": "5058:8753",
+                "n": "Skeleton-Comps/Title",
+                "t": "INSTANCE",
+                "p": "5058:8768",
+                "refs": {},
+                "main": "3666:3694",
+                "set": "Skeleton-Comps/Title"
+              },
+              {
+                "id": "5058:8749",
+                "n": "Skeleton-Comps/Title",
+                "t": "INSTANCE",
+                "p": "5058:8768",
+                "refs": {},
+                "main": "3666:3694",
+                "set": "Skeleton-Comps/Title"
+              },
+              {
+                "id": "5058:8745",
+                "n": "Skeleton-Comps/Title",
+                "t": "INSTANCE",
+                "p": "5058:8768",
+                "refs": {},
+                "main": "3666:3694",
+                "set": "Skeleton-Comps/Title"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-skeleton-content",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Skeleton-Comps/Title"
+                },
+                "from": ".gj-skeleton-line",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": [],
+            "boxes": [
+              {
+                "target": {
+                  "name": "skeleton-comps/img"
+                },
+                "from": ".gj-skeleton-avatar",
+                "required": true
+              }
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Skeleton-Comps/Img-Large": {
+        "nodeId": "3666:3851",
+        "componentKey": "af6f4b00b25746766f9da3b76cb8ce55ce796594",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-skeleton-card-cover"
+        }
+      },
+      "Skeleton-Comps/Multiline-Text-Blok": {
+        "nodeId": "3666:3682",
+        "componentKey": "b021e693dfde1271d126ab33a2b181d6199e35d7",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3666:3682": {
+            "id": "3666:3682",
+            "nodes": [
+              {
+                "id": "3666:3682",
+                "n": "Skeleton-Comps/Multiline-Text-Blok",
+                "t": "COMPONENT",
+                "p": "2638:3215",
+                "refs": {}
+              },
+              {
+                "id": "3666:3683",
+                "n": "line-01",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3684",
+                "n": "line-02",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3685",
+                "n": "line-03",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3686",
+                "n": "line-04",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3687",
+                "n": "line-05",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3688",
+                "n": "line-06",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3689",
+                "n": "line-07",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3690",
+                "n": "line-08",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3691",
+                "n": "line-09",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3692",
+                "n": "line-10",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "visible": false,
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              },
+              {
+                "id": "3666:3693",
+                "n": "ending-line",
+                "t": "INSTANCE",
+                "p": "3666:3682",
+                "refs": {},
+                "main": "3666:3651",
+                "set": "Adjuster"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-skeleton-text",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Adjuster"
+                },
+                "from": ".gj-skeleton-line",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "rootClasses": [
+            "gj-skeleton-text",
+            "skeleton-copy"
+          ]
+        }
+      },
+      "Skeleton-Comps/Title": {
+        "nodeId": "3666:3694",
+        "componentKey": "74c19870ad2263ad94d29dfa1ec8dcda81897afc",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-skeleton-line"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3666:3911": "Skeleton / Documentation：说明或示例画板，仅含实例（5 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
   },
+  "variantSets": {},
   "purpose": "在最终结构可预期的首次加载期间保持布局稳定。",
   "preview": "../../../preview/skeleton/index.html",
   "properties": {
@@ -53,5 +352,54 @@
     "SKE-001：assets/styles/gj-b2b-components.css 暂无共享 .gj-skeleton* 组件基座，仅预览页有内联参考实现，见 audit.md。",
     "SKE-002：avatar.size、thumb.width/height、cardCover.height 此前从未定义 CSS 变量默认值，导致 .gj-skeleton-avatar/.gj-skeleton-thumb/.gj-skeleton-card-cover 在未被业务页覆盖时渲染为 0 尺寸；已补齐默认值（40px / 64×64px / 160px），见 audit.md。"
   ],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-skeleton",
+      "gj-skeleton-line",
+      "gj-skeleton-avatar",
+      "gj-skeleton-thumb",
+      "gj-skeleton-card-cover",
+      "gj-skeleton-text",
+      "skeleton-copy",
+      "gj-skeleton-content"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-skeleton",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-skeleton-avatar",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-skeleton-thumb",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-skeleton-text",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "skeleton-copy",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-skeleton-content",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2638:3215",
+    "sets": 0,
+    "variants": 0,
+    "standalone": 4,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "Skeleton 直接引用 Title。Img-Large、Multiline-Text-Blok 另有独立母版。头像、表格占位、行宽与流光行为按本地规则。"
+  }
 }

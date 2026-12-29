@@ -24,7 +24,7 @@
     "Property 1.add": "interaction=add（前置加号图标 icf_system_add）"
   },
   "tokenMap": {
-    "filled.background": "Primitive/<Color>/06（Neutral 例外用 N06，见 TAG-003）",
+    "filled.background": "Primitive/<Color>/06（Neutral 例外用 N07，见 TAG-003）",
     "filled.text": "Primitive/Neutral/N01",
     "light.background": "Primitive/<Color>/02（Neutral 例外用 N04）",
     "light.text": "Primitive/<Color>/07（Neutral 例外用 N09）",
@@ -50,7 +50,7 @@
     "element": "span/button（display 用 span，removable/add/selectable 用 button 或带 role 的可交互元素）",
     "removable": "关闭图标需要独立可聚焦、可通过键盘触发（Enter/Space），并配合 aria-label 说明删除对象",
     "selectable": "选中态需要 aria-pressed 或 aria-selected，具体依单选/多选语义决定",
-    "contrast": "TAG-003：Filled + Neutral 的白字/#b8c0cc 背景组合对比度 1.83:1，未达 WCAG AA；不建议在需要可读性保证的场景使用该组合，或等设计确认替代方案"
+    "contrast": "TAG-003 已关闭：Neutral Filled 当前背景 N07/#8d96a3，白字对比度约2.99:1；N06/#b8c0cc与1.83:1仅为调整前历史值。"
   },
   "cornerTag": {
     "figmaComponent": "Tag_corner",

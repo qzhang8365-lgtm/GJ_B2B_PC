@@ -117,3 +117,35 @@ CH01–CH10 在规范页中固定按从左到右的单行顺序展示，不再�
 ### 2026-09-16：映射原则四条规则改为 2×2 网格（CHA-005）
 
 `.chart-color-rules`（映射原则下的连续取色/映射稳定/语义分离/不只依赖颜色 4 条卡片）此前是 `display:grid` 但未指定列数，实际按单列纵向堆叠展示。按用户要求改为 `grid-template-columns:repeat(2,minmax(0,1fr))`，两行两列；沿用页面已有的 760px 断点回落规则，窄屏下继续回退单列，与页面其余多列区块（`demo-grid`、`foundation-columns` 等）保持一致的响应式处理方式。不影响本页当天早些时候刚完成的"配色规则改为上下结构"调整（色板与映射原则整体仍是上下单列，只是映射原则内部的 4 条规则卡片改为 2×2）。Playwright 截图核实四条规则呈 2 行 2 列排布，零控制台报错、零 404。
+
+## PC-P1-01 · 来源复核
+
+2026-12-24 · [Figma Chart](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3143-5676)，组件集 / 变体 / 独立组件 21 / 110 / 18。节点 ID、Key、变体属性逐项一致。11 类均有图形来源。折线、曲线、柱、百分比、水平进度有固定组合母版，其余六类追溯到图形部件。任意数据路径、比例、碰撞布局、交互和响应式尺寸仍由本地决定。 保留 local-contract，未验证真实导入。
+
+见 mapping.json 的 sourceReview.dependencies，按母版汇总各变体直接实例来源及非实例层绑定变量并集。空数组不排除样式或嵌套绑定。具体 Key 与属性查 schema.json 的 variantSets 和 source.components。
+
+历史 inventory 为 5 / 39 / 16，coverage 的 sourceReview 单列本次结果。fixed-master 只表示固定图形组合，未证明可整件覆盖业务数据。part 表示图形部件。
+
+|类型|预览线索|来源层级|实际母版（含部件）|
+|---|---|---|---|
+|line|.line1–3|fixed-master|[Chart_line-single](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-18421)、[Chart_line-multiple](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-18517)、[Chart_item/line](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4335-17889)|
+|curve|.line1–3（平滑路径）|fixed-master|[Chart_line-smooth-single](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-18991)、[Chart_line-smooth-multiple](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-18995)、[Chart_item/line](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4335-17889)|
+|bar|.bar1–3|fixed-master|[Chart_column_horizontal](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3342-2499)、[Chart_column_group_horizontal](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-18199)、[Chart_column_stacked](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-18076)、[Chart_column_vertical](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4353-17789)、[Chart_ Bi-directional Bar-horizontal](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4368-25951)、[Chart_ Bi-directional Bar-vertical](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4368-25859)、[Chart_item/Bar-item](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4335-18078)|
+|pie|.pie|part|[Chart_item/pie](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4344-14473)|
+|donut|.donut|part|[Chart_item/Ring](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4345-14502)|
+|percentage|.percentage-bar|fixed-master|[Chart_bar_percentage](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4366-24699)、[Chart_item/bar_percentage](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4355-20252)|
+|radar|.radar-preview|part|[Chart_item/Radar](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4347-14682)|
+|gauge|.gauge-wrap|part|[Chart_item/Gauge](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4347-15564)|
+|progress|.progress|fixed-master|[Chart_progress-list](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4361-24212)、[Chart_progress-single](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4366-25049)、[Chart_item/progress-bar](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4349-15783)|
+|progress-ring|.progress-rings|part|[Chart_item/Progress-ring](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=4349-15862)|
+|word-cloud|.bubble|part|[Chart_item/wordcloud](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3347-628)|
+
+共享 .gj-chart 提供轴文字、网格、零线、图例等样式。预览私有 SVG/CSS 不等于 schema.htmlCoverage 的整件入口。折线四套组合引用 line、ChartData-indicator 和 Chart_axis_line。柱图六套引用 Bar-item 和轴，未核实其余方向与堆叠组合的专用母版。百分比仅 2–5 系列。饼环 Default/hover、雷达 Series/hover/fill、仪表 half-circle/75-circle、进度环 single/multiple 都不提供任意数据几何。
+
+chart.tokens.json 与 rules 的 CH01–10 是本地系列策略。母版 line 可见 CH01–03，词云引用品牌与背景，轴含 Text/Tiatery、Text/Tertiary 和 MK_10，图例 style 含 stack。未确认旧名、Block 与 stack 的等价性，也未确认所有模式下的解析色、图例间距和交互。
+
+39 个来源中 25 个有 htmlBinding.rootClass，14 个无直接入口（含四套折线组合和 line 部件）。见 mapping.json 的 htmlRoot，null 表示未登记直接根。1_Chart-card 的 Slot#4359:12 仅证明存在内容槽。未验证真实导入。
+
+### P1 回归范围
+
+2026-12-24，figma-keys 与 figma-native 两套 Node 测试 144/144 通过，coverage --check、validate-tokens 和 git diff --check 通过。直接用 file:// 加载子页出现 SVG 请求失败，改用项目 serve-preview.mjs 的 HTTP 工作台，从 #chart、#sidebar、#navbar、#form、#dropdown、#skeleton、#drawer 进入实际 iframe，七页均无脚本异常、失败请求或 HTTP 错误。Chromium 验证切换 X 轴与雷达维数后预览更新，Sidebar 宽度在 56 和 200 间切换，Navbar 下拉可打开、搜索及菜单开关触发内容变化。未逐像素比对，未运行真实 Figma 导入。

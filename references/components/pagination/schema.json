@@ -7,7 +7,834 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2402:14",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09-PAG-002"
+    "figmaAudit": "done-2026-09-09-PAG-002",
+    "components": {
+      "Pagination_item/arrow/Pagination_item/jump_to": {
+        "nodeId": "4176:18061",
+        "componentKey": "72300ea60b4411f5ad6616b007f1d4dc83f67948",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "4176:18061": {
+            "id": "4176:18061",
+            "nodes": [
+              {
+                "id": "4176:18061",
+                "n": "Pagination_item/arrow/Pagination_item/jump_to",
+                "t": "COMPONENT",
+                "p": "2402:14",
+                "visible": true,
+                "refs": {}
+              },
+              {
+                "id": "2889:3756",
+                "n": "Go to",
+                "t": "TEXT",
+                "p": "4176:18061",
+                "visible": true,
+                "refs": {}
+              },
+              {
+                "id": "2889:3758",
+                "n": "Rectangle 2",
+                "t": "RECTANGLE",
+                "p": "4176:18061",
+                "visible": true,
+                "refs": {}
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-pagination-jump",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "Go to",
+                "from": [
+                  ".gj-pagination-jump-label",
+                  "@own"
+                ]
+              }
+            ],
+            "instances": [],
+            "images": [],
+            "keepTexts": [],
+            "boxes": [
+              {
+                "target": {
+                  "name": "Rectangle 2"
+                },
+                "from": "input",
+                "required": true
+              }
+            ],
+            "ignoreHTML": [
+              "input"
+            ],
+            "constraints": [
+              {
+                "from": "input",
+                "attribute": "value",
+                "allowed": [
+                  ""
+                ]
+              }
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Pagination_item/number": {
+      "nodeId": "2889:3460",
+      "componentSetKey": "3c62a22da5ce41aa8c7940465fa0a26ccc81079d",
+      "defaultVariantId": "2889:3459",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2889:3459",
+          "componentKey": "3c4577c486774791560dc2d1aadd275cb5d86547",
+          "properties": {
+            "Size": "Default",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "2889:3472",
+          "componentKey": "75dae0821560d9907c75c5812e7036101b528db0",
+          "properties": {
+            "Size": "Default",
+            "state": "disabled"
+          }
+        },
+        {
+          "nodeId": "2889:3458",
+          "componentKey": "bb2007be2f05b3c7598996bf30a7da09a498d323",
+          "properties": {
+            "Size": "Default",
+            "state": "hover"
+          }
+        },
+        {
+          "nodeId": "2889:3457",
+          "componentKey": "9226a2b85e91d29adc112a08e98ebcd1f7403416",
+          "properties": {
+            "Size": "Default",
+            "state": "selected"
+          }
+        },
+        {
+          "nodeId": "2889:3461",
+          "componentKey": "a4a89eac03e2d11de9a0d1d1a42da7dc3a00e6a5",
+          "properties": {
+            "Size": "mini",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "2889:3474",
+          "componentKey": "8fec5c51130bf99dcfd989e6fbea855944ad7063",
+          "properties": {
+            "Size": "mini",
+            "state": "disabled"
+          }
+        },
+        {
+          "nodeId": "2889:3463",
+          "componentKey": "fd931088687c6a215b23b74fcdbfe4d1250d6229",
+          "properties": {
+            "Size": "mini",
+            "state": "hover"
+          }
+        },
+        {
+          "nodeId": "2889:3465",
+          "componentKey": "cc5ff3d40b5716ac9ab08a3f8bfc37840c71b71c",
+          "properties": {
+            "Size": "mini",
+            "state": "selected"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-page-btn",
+        "unless": "gj-page-btn-arrow",
+        "classMap": {
+          "Size": {
+            "in:.gj-pagination-mini": "mini",
+            "_default": "Default"
+          },
+          "state": {
+            "[disabled]": "disabled",
+            "gj-page-btn-selected": "selected",
+            "[aria-current=page]": "selected",
+            "is-hover": "hover",
+            "hover-demo": "hover",
+            "_default": "default"
+          }
+        },
+        "textLayer": "1"
+      }
+    },
+    "Pagination_item/arrow": {
+      "nodeId": "2889:3580",
+      "componentSetKey": "35341ad6e8275b63f1c6be4e291402ddc57ae803",
+      "defaultVariantId": "2889:3575",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2889:3575",
+          "componentKey": "146ecf21020478dbe1bbfa3d2356ce4c678a0d80",
+          "properties": {
+            "Size": "Default",
+            "direction": "previous",
+            "State": "Default",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3617",
+          "componentKey": "5e07ad33b958ebfb6d1b0990695f2e7c7c0d989d",
+          "properties": {
+            "Size": "small",
+            "direction": "previous",
+            "State": "Default",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3577",
+          "componentKey": "031e34b2d7b443571d27c05c7034074ea96778db",
+          "properties": {
+            "Size": "Default",
+            "direction": "previous",
+            "State": "Default",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3619",
+          "componentKey": "8d8e848f252ae4cc92117f1d8d57d684f2e75cf8",
+          "properties": {
+            "Size": "small",
+            "direction": "previous",
+            "State": "Default",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3579",
+          "componentKey": "2a784f0cd36dd20026130bca594557071580a63c",
+          "properties": {
+            "Size": "Default",
+            "direction": "previous",
+            "State": "hover",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3621",
+          "componentKey": "5121dd02df5d86b3551e9dfbe65f16b0d23c1276",
+          "properties": {
+            "Size": "small",
+            "direction": "previous",
+            "State": "hover",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3576",
+          "componentKey": "b2b897f260198dd4962bf13d832add223d486a69",
+          "properties": {
+            "Size": "Default",
+            "direction": "previous",
+            "State": "hover",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3623",
+          "componentKey": "4f5694d15e007bdf88d6c9df2dc27644fcc6778a",
+          "properties": {
+            "Size": "small",
+            "direction": "previous",
+            "State": "hover",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3573",
+          "componentKey": "40045db987c7fe3f199cc8ddee999828c45acb6a",
+          "properties": {
+            "Size": "Default",
+            "direction": "previous",
+            "State": "disabled",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3625",
+          "componentKey": "1c6ea3869e095b389fbc972db98a0f5a722c561c",
+          "properties": {
+            "Size": "small",
+            "direction": "previous",
+            "State": "disabled",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3571",
+          "componentKey": "20039b22e09eee117de63941db67bdadb522b287",
+          "properties": {
+            "Size": "Default",
+            "direction": "previous",
+            "State": "disabled",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3627",
+          "componentKey": "4b29cb4500231d0996a8c89712e6e33d9d2d028a",
+          "properties": {
+            "Size": "small",
+            "direction": "previous",
+            "State": "disabled",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3574",
+          "componentKey": "f0915cf1eb17076cd1a20da747300196a4a6a0cf",
+          "properties": {
+            "Size": "Default",
+            "direction": "Next",
+            "State": "Default",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3629",
+          "componentKey": "a3f652d126d1a0058ee4733e0d50ee6bf43e0927",
+          "properties": {
+            "Size": "small",
+            "direction": "Next",
+            "State": "Default",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3578",
+          "componentKey": "e57040050f44f3251a84766c9cfa171e2ab781a2",
+          "properties": {
+            "Size": "Default",
+            "direction": "Next",
+            "State": "Default",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3631",
+          "componentKey": "3092873140daf2fcd872719a6d62ffd2d02bd6f7",
+          "properties": {
+            "Size": "small",
+            "direction": "Next",
+            "State": "Default",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3570",
+          "componentKey": "9b105726d666b2c7021d8ff41d78b6845965270e",
+          "properties": {
+            "Size": "Default",
+            "direction": "Next",
+            "State": "hover",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3633",
+          "componentKey": "ed18536d6c93865ae36249bbc7bd61228c3100a3",
+          "properties": {
+            "Size": "small",
+            "direction": "Next",
+            "State": "hover",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3569",
+          "componentKey": "388a43087e09ed43aa42bf083842d3e5cad1a563",
+          "properties": {
+            "Size": "Default",
+            "direction": "Next",
+            "State": "hover",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3635",
+          "componentKey": "5ee29b0884974c061ce2a62a394d1e2bc065b114",
+          "properties": {
+            "Size": "small",
+            "direction": "Next",
+            "State": "hover",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3568",
+          "componentKey": "ec57db3bd6d560bcb2cc14bf5aa99c21f113b375",
+          "properties": {
+            "Size": "Default",
+            "direction": "Next",
+            "State": "disabled",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3637",
+          "componentKey": "d116287b235eef56bd1d90ef8c9e834cbf0ab91c",
+          "properties": {
+            "Size": "small",
+            "direction": "Next",
+            "State": "disabled",
+            "double": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3572",
+          "componentKey": "12520d648387a513bc5840615c5e1afa680d0aa4",
+          "properties": {
+            "Size": "Default",
+            "direction": "Next",
+            "State": "disabled",
+            "double": "true"
+          }
+        },
+        {
+          "nodeId": "2889:3639",
+          "componentKey": "aa5abc2cc69658cd54c05291f05d0424b67cdbee",
+          "properties": {
+            "Size": "small",
+            "direction": "Next",
+            "State": "disabled",
+            "double": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-page-btn",
+        "when": "gj-page-btn-arrow",
+        "classMap": {
+          "Size": {
+            "in:.gj-pagination-mini": "small",
+            "_default": "Default"
+          },
+          "direction": {
+            "[data-direction=prev]": "previous",
+            "_default": "Next"
+          },
+          "State": {
+            "[disabled]": "disabled",
+            "is-hover": "hover",
+            "hover-demo": "hover",
+            "_default": "Default"
+          },
+          "double": {
+            "[data-step=5]": "true",
+            "_default": "false"
+          }
+        },
+        "note": "data-step=\"5\" 表示跳 5 页的双箭头。"
+      }
+    },
+    "Pagination": {
+      "nodeId": "2889:3755",
+      "componentSetKey": "d413efa48810e49b3eee36ded4e3120457f10f9a",
+      "defaultVariantId": "2889:3753",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2889:3754",
+          "componentKey": "1b61c44a2463a66002dc7c0e8b1f5d8ce3dd6ad1",
+          "properties": {
+            "type": "default"
+          }
+        },
+        {
+          "nodeId": "2889:3753",
+          "componentKey": "5c103617311f03bc543d928fa87557ffd9030763",
+          "properties": {
+            "type": "mini"
+          }
+        },
+        {
+          "nodeId": "2889:3752",
+          "componentKey": "d9106bff2f722c0a6b8fb5148707c314b48ff828",
+          "properties": {
+            "type": "full"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "2889:3754": {
+          "id": "2889:3754",
+          "nodes": [
+            {
+              "id": "2889:3754",
+              "n": "type=default",
+              "t": "COMPONENT",
+              "p": "2889:3755",
+              "refs": {}
+            },
+            {
+              "id": "2889:3690",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3573",
+              "set": "Pagination_item/arrow"
+            },
+            {
+              "id": "2889:3691",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3457",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3692",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3693",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3694",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3695",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3700",
+              "n": "Component 3",
+              "t": "INSTANCE",
+              "p": "2889:3754",
+              "refs": {},
+              "main": "2889:3574",
+              "set": "Pagination_item/arrow"
+            }
+          ]
+        },
+        "2889:3753": {
+          "id": "2889:3753",
+          "nodes": [
+            {
+              "id": "2889:3753",
+              "n": "type=mini",
+              "t": "COMPONENT",
+              "p": "2889:3755",
+              "refs": {}
+            },
+            {
+              "id": "2889:3725",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3625",
+              "set": "Pagination_item/arrow"
+            },
+            {
+              "id": "2889:3726",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3465",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3727",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3461",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3728",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3461",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3729",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3461",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3730",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3461",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3731",
+              "n": "Component 3",
+              "t": "INSTANCE",
+              "p": "2889:3753",
+              "refs": {},
+              "main": "2889:3629",
+              "set": "Pagination_item/arrow"
+            }
+          ]
+        },
+        "2889:3752": {
+          "id": "2889:3752",
+          "nodes": [
+            {
+              "id": "2889:3752",
+              "n": "type=full",
+              "t": "COMPONENT",
+              "p": "2889:3755",
+              "refs": {}
+            },
+            {
+              "id": "2889:3653",
+              "n": "Total 65 items",
+              "t": "TEXT",
+              "p": "2889:3752",
+              "refs": {}
+            },
+            {
+              "id": "2889:3659",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "2889:3752",
+              "refs": {}
+            },
+            {
+              "id": "2889:3656",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3573",
+              "set": "Pagination_item/arrow"
+            },
+            {
+              "id": "2889:3654",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3457",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3660",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3663",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3666",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3669",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3672",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3675",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3721",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3679",
+              "n": "icf_system_more",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2399:27",
+              "set": "icf_system_more"
+            },
+            {
+              "id": "2889:3681",
+              "n": "Pagination_item/number",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3459",
+              "set": "Pagination_item/number"
+            },
+            {
+              "id": "2889:3684",
+              "n": "Component 3",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "2889:3574",
+              "set": "Pagination_item/arrow"
+            },
+            {
+              "id": "4176:18070",
+              "n": "Pagination_item/arrow/Pagination_item/jump_to",
+              "t": "INSTANCE",
+              "p": "2889:3659",
+              "refs": {},
+              "main": "4176:18061",
+              "set": "Pagination_item/arrow/Pagination_item/jump_to"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-pagination",
+        "classMap": {
+          "type": {
+            "has:.gj-pagination-total": "full",
+            "has:.gj-pagination-jump": "default",
+            "_default": "mini"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "Total 65 items",
+              "from": [
+                ".gj-pagination-total"
+              ]
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "Pagination_item/arrow"
+              },
+              "from": ".gj-page-btn-arrow",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Pagination_item/number"
+              },
+              "from": ".gj-page-btn:not(.gj-page-btn-arrow)",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Pagination_item/arrow/Pagination_item/jump_to"
+              },
+              "from": ".gj-pagination-jump"
+            },
+            {
+              "target": {
+                "set": [
+                  "Selector",
+                  "1.Selector",
+                  ".Selector"
+                ]
+              },
+              "from": ".gj-selector-trigger"
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    }
   },
   "purpose": "将大量连续数据拆分为多个页面，表达当前页、可达页和边界状态。",
   "implementation": {
@@ -181,5 +1008,23 @@
     "icf_system_more.svg"
   ],
   "knownFigmaIssues": [],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-page-btn",
+      "gj-pagination",
+      "gj-pagination-jump"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-pagination",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-pagination-jump",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

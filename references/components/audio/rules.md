@@ -51,3 +51,14 @@
 - 播放按钮必须维护 `aria-pressed` 和随状态变化的“播放/暂停”标签。
 - 进度与音量使用 `input[type=range]`，分别提供“播放进度”“音量”标签。
 - 列表项使用 `button` 或等价键盘语义，不允许只绑定不可聚焦的 `div`。
+
+## Figma Audio List 条目 Slot
+
+- 已有 `Audio_List` 原母版内使用真实 `Items` Slot，属性、源节点地址和 Key 统一在 `schema.json` 登记；不新建列表组件、变体、共享基座或预览页。
+- Slot 只包住重复的 `Audio_Listitem` 音频条目，Mini/Full 播放器、控制按钮、进度条均不在其中。原母版与条目 Key、Default/hover 变体、文字、图标和 Token 均保留。
+- 默认仍为原 5 条、357×300px；条目默认高 60px。Slot 纵向 HUG、横向 FILL、padding=0、gap=0，新增条目自动横向填充；数量变化时列表高度随实际内容变化，不能把 5 当成上限。
+- 生成映射使用 `data-figma-nodes` 的 `kind=slot`，`source.selector=@self` 指当前 `gj-audio-list` 根内部内容。导入器须先清空 Slot 默认内容，再按 DOM 顺序放入各自带真实 Key 的条目，保留标题、日期、时间与 Default/hover 状态；不得复制列表外壳进入 Slot。
+- 旧 `instanceSlots/instanceChildren` 固定五行覆盖策略已由真实 Slot 映射替换；不再用缺项占位、截断或仅因超出五行回退组合。缺少真实 Slot 或其他不安全内容仍保留组合并报告。
+- `resetSlot()` 恢复母版默认 5 条，同时清除该实例 Slot 内自定义条目与内容覆盖，不代表保留业务数据；真实播放状态继续由既有播放器和运行时管理。
+- 空 Slot 可用于结构编辑，但不是业务 Empty 界面。业务空态继续引用已有 Empty；Figma 的空 Slot 占位尺寸不能作为网页高度依据。
+- 实际宽高、截断、滚动和播放交互仍以网页渲染及既有共享基座为准；Slot 不等于完整 HTML 导入器。组件库未发布前不声称跨文件导入已更新。

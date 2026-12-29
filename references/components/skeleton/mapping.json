@@ -43,5 +43,48 @@
   "accessibility": {
     "role": "占位区域建议 aria-busy=\"true\"，加载完成后移除；不朗读占位形状本身。",
     "motion": "遵循系统级 reduced motion 偏好，不提供独立的动效开关覆盖系统设置。"
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2638:3215",
+    "sets": 0,
+    "variants": 0,
+    "standalone": 4,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "Skeleton 直接引用 Title。Img-Large、Multiline-Text-Blok 另有独立母版。头像、表格占位、行宽与流光行为按本地规则。",
+    "dependencies": {
+      "Skeleton": {
+        "nodeId": "3666:3852",
+        "instances": [
+          "Skeleton-Comps/Title"
+        ],
+        "variables": [
+          "Background/Background"
+        ]
+      },
+      "Skeleton-Comps/Img-Large": {
+        "nodeId": "3666:3851",
+        "instances": [],
+        "variables": [
+          "Background/Background",
+          "Background/MK_10"
+        ]
+      },
+      "Skeleton-Comps/Multiline-Text-Blok": {
+        "nodeId": "3666:3682",
+        "instances": [
+          "Adjuster"
+        ],
+        "variables": []
+      },
+      "Skeleton-Comps/Title": {
+        "nodeId": "3666:3694",
+        "instances": [],
+        "variables": [
+          "Background/Background"
+        ]
+      }
+    }
   }
 }

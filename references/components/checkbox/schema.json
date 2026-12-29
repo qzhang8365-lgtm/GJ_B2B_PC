@@ -5,7 +5,386 @@
     "rulesSection": "Checkbox 多选框",
     "inventoryPage": "checkbox✅",
     "status": "figma-audited",
-    "figmaAudit": "updated-2026-09-10"
+    "figmaAudit": "updated-2026-09-10",
+    "keyRegistrationExcluded": {
+      "2982:3033": "多选 Checkbox：说明或示例画板，仅含实例（41 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "checkbox": {
+      "nodeId": "2472:198",
+      "componentSetKey": "b9e167785f37e0bc660add151a0485ed0e915631",
+      "defaultVariantId": "2472:199",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2472:199",
+          "componentKey": "afdc453ab8c25649109c393958c585985c838ec0",
+          "properties": {
+            "checked": "false",
+            "disable": "false",
+            "Indeterminate": "off",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "2472:202",
+          "componentKey": "a55729c70c41bbede523de7ecf81ef56dfa0e25e",
+          "properties": {
+            "checked": "false",
+            "disable": "true",
+            "Indeterminate": "off",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "2472:205",
+          "componentKey": "75f4c8ef62918dc8b90ed1b9d42ef5f720535606",
+          "properties": {
+            "checked": "true",
+            "disable": "true",
+            "Indeterminate": "off",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "2472:208",
+          "componentKey": "21fa36b59b5094b1ed8d89003840702268c40263",
+          "properties": {
+            "checked": "false",
+            "disable": "true",
+            "Indeterminate": "on",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "2472:211",
+          "componentKey": "60ebf9a8774ea2cdbdfcf1a678d8d77c3540e805",
+          "properties": {
+            "checked": "false",
+            "disable": "false",
+            "Indeterminate": "off",
+            "hover": "true"
+          }
+        },
+        {
+          "nodeId": "2472:214",
+          "componentKey": "785384d02f7b0f496bf8e3d5fcfacbb0ec51381b",
+          "properties": {
+            "checked": "true",
+            "disable": "false",
+            "Indeterminate": "on",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "2472:217",
+          "componentKey": "88c23f2cdfebbda38362185db0a5e495b51b3604",
+          "properties": {
+            "checked": "true",
+            "disable": "false",
+            "Indeterminate": "off",
+            "hover": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-checkbox-label",
+        "classMap": {
+          "checked": {
+            "has:.gj-checkbox[checked]": "true",
+            "has:.gj-checkbox[aria-checked=mixed]&&!has:.gj-checkbox[disabled]": "true",
+            "_default": "false"
+          },
+          "disable": {
+            "has:.gj-checkbox[disabled]": "true",
+            "_default": "false"
+          },
+          "Indeterminate": {
+            "has:.gj-checkbox[aria-checked=mixed]": "on",
+            "_default": "off"
+          },
+          "hover": {
+            "forced-hover": "true",
+            "is-hover": "true",
+            "_default": "false"
+          }
+        },
+        "textLayer": "选择项",
+        "unsupportedClasses": {},
+        "note": "label.gj-checkbox-label 整体对应 checkbox 组件（方框 + 文字图层“选择项”）；半选用 aria-checked=\"mixed\"。"
+      }
+    },
+    "checkbox item": {
+      "nodeId": "2470:190",
+      "componentSetKey": "7404fecb4ee98803e74562fe8a1c418ecaba267a",
+      "defaultVariantId": "2470:191",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2470:191",
+          "componentKey": "df8e8c20575ab90d25658451bb91c111c2da88a4",
+          "properties": {
+            "Checked": "false",
+            "hover": "off",
+            "Disabled": "off",
+            "Indeterminate": "off"
+          }
+        },
+        {
+          "nodeId": "2470:193",
+          "componentKey": "6b83be3b96c998187ca487d6d29ef92f8a1e1d6c",
+          "properties": {
+            "Checked": "false",
+            "hover": "on",
+            "Disabled": "off",
+            "Indeterminate": "off"
+          }
+        },
+        {
+          "nodeId": "2470:195",
+          "componentKey": "27b49f0575155e35ac28e075af36ed59ebe9d38c",
+          "properties": {
+            "Checked": "True",
+            "hover": "off",
+            "Disabled": "off",
+            "Indeterminate": "off"
+          }
+        },
+        {
+          "nodeId": "2470:198",
+          "componentKey": "afef2834a147d5dba62f19b71d98877122fd566e",
+          "properties": {
+            "Checked": "false",
+            "hover": "off",
+            "Disabled": "on",
+            "Indeterminate": "off"
+          }
+        },
+        {
+          "nodeId": "2470:200",
+          "componentKey": "c5bcd076003ef96560eac535910be1106417d7d0",
+          "properties": {
+            "Checked": "True",
+            "hover": "off",
+            "Disabled": "on",
+            "Indeterminate": "off"
+          }
+        },
+        {
+          "nodeId": "2470:204",
+          "componentKey": "bec946e243a867a797a8ffe62e2ab8c04b8f5b8e",
+          "properties": {
+            "Checked": "True",
+            "hover": "off",
+            "Disabled": "off",
+            "Indeterminate": "on"
+          }
+        },
+        {
+          "nodeId": "2470:207",
+          "componentKey": "d57526cac09f6f2619b8d7060f327d6537ee940d",
+          "properties": {
+            "Checked": "True",
+            "hover": "off",
+            "Disabled": "on",
+            "Indeterminate": "on"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-checkbox",
+        "classMap": {
+          "Checked": {
+            "[checked]": "True",
+            "[aria-checked=mixed]": "True",
+            "_default": "false"
+          },
+          "hover": {
+            "is-hover": "on",
+            "_default": "off"
+          },
+          "Disabled": {
+            "[disabled]": "on",
+            "_default": "off"
+          },
+          "Indeterminate": {
+            "[aria-checked=mixed]": "on",
+            "_default": "off"
+          }
+        },
+        "unsupportedClasses": {},
+        "note": "不在 label 内的单独方框（如表头全选）对应 checkbox item（无文字）。"
+      }
+    },
+    "Checkbox Group": {
+      "nodeId": "2472:256",
+      "componentSetKey": "90065de3e19d2c4e4ef721f60c307e5bd073ba63",
+      "defaultVariantId": "2472:257",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2472:257",
+          "componentKey": "e902a0abf484cd57144cc7143ea5d1b3b8e768a7",
+          "properties": {
+            "Property 1": "1"
+          }
+        },
+        {
+          "nodeId": "2472:259",
+          "componentKey": "b11cfb973ba4a6a42f095255b9117a3ed613dff9",
+          "properties": {
+            "Property 1": "2"
+          }
+        },
+        {
+          "nodeId": "2472:262",
+          "componentKey": "bae0fbdff3c777b429d608f1652d1fc5c612043b",
+          "properties": {
+            "Property 1": "3"
+          }
+        },
+        {
+          "nodeId": "2472:266",
+          "componentKey": "8e3e53cfaa16d9e2a6c9875beca800a76f7f6fe5",
+          "properties": {
+            "Property 1": "4"
+          }
+        },
+        {
+          "nodeId": "2472:271",
+          "componentKey": "6a98cf2321f793d8dfd100773aa720bba78b7734",
+          "properties": {
+            "Property 1": "5"
+          }
+        },
+        {
+          "nodeId": "2472:277",
+          "componentKey": "72e2e2ed907266077e419338c5af929ab4984b80",
+          "properties": {
+            "Property 1": "6"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "2472:257": [
+          {
+            "nodeId": "2472:258",
+            "name": "checkbox"
+          }
+        ],
+        "2472:259": [
+          {
+            "nodeId": "2472:260",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:261",
+            "name": "checkbox"
+          }
+        ],
+        "2472:262": [
+          {
+            "nodeId": "2472:263",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:264",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:265",
+            "name": "checkbox"
+          }
+        ],
+        "2472:266": [
+          {
+            "nodeId": "2472:267",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:268",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:269",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:270",
+            "name": "checkbox"
+          }
+        ],
+        "2472:271": [
+          {
+            "nodeId": "2472:272",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:273",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:274",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:275",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:276",
+            "name": "checkbox"
+          }
+        ],
+        "2472:277": [
+          {
+            "nodeId": "2472:278",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:279",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:280",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:281",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:282",
+            "name": "checkbox"
+          },
+          {
+            "nodeId": "2472:283",
+            "name": "checkbox"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-checkbox-group",
+        "classMap": {},
+        "instanceChildren": {
+          "components": [
+            "Checkbox"
+          ],
+          "layerNames": [
+            "checkbox"
+          ]
+        },
+        "fallbackComposition": "实际子项数量/布局不在固定槽位母版范围内；保留真实容器和每个子项的独立映射。",
+        "countMap": {
+          "Property 1": {
+            "selector": ".gj-checkbox-label"
+          }
+        },
+        "unless": "gj-checkbox-group-vertical"
+      }
+    }
   },
   "purpose": "在独立选项中选择零项、一项或多项，并支持父子全选联动。",
   "figma": {
@@ -222,5 +601,19 @@
       "decision": "不新增 Pressed / Focus Figma variant。当前 Hover 与 Checked 两个已有状态已可满足交互需求；代码侧保留 :focus-visible 键盘焦点环（3px, Background/BT_B20系），不依赖 Figma variant。",
       "source": "用户设计确认"
     }
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-checkbox",
+      "gj-checkbox-label",
+      "gj-checkbox-group"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-checkbox-group",
+        "reason": "保留真实布局和业务内容；支持精确整件映射时优先使用 htmlBinding，否则按子组件组合处理。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

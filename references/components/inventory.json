@@ -541,9 +541,10 @@
       "pages": [
         {
           "page": "Button✅",
-          "sets": 2,
-          "variants": 228,
-          "standalone": 0
+          "sets": 5,
+          "variants": 312,
+          "standalone": 0,
+          "auditNote": "2026-12-10 当前 Button 页：Button 192 + Text_Button 72 + Danger 48；组件家族分别按自身 schema 登记。"
         },
         {
           "page": "Divider✅",
@@ -630,7 +631,7 @@
         {
           "page": "select",
           "sets": 3,
-          "variants": 36,
+          "variants": 45,
           "standalone": 0
         },
         {
@@ -648,7 +649,7 @@
         {
           "page": "radiobutton✅",
           "sets": 3,
-          "variants": 24,
+          "variants": 25,
           "standalone": 0
         },
         {

@@ -7,7 +7,623 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2638:2419",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-10-SEL-002"
+    "figmaAudit": "done-2026-09-10-SEL-002; user-authorized-write-and-verified-2026-12-10",
+    "keyRegistrationExcluded": {
+      "4208:19226": "选择器 select：说明或示例画板，仅含实例（91 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11",
+    "keyUpdatedAt": "2026-12-10",
+    "lastAuthorizedWrite": {
+      "date": "2026-12-10",
+      "pageNodeId": "2638:2419",
+      "reason": "用户确认补齐 5 处 HTML/Figma 变体缺口，按现有 PC Skill 基座制作",
+      "requiresLibraryPublish": true
+    },
+    "keyVerification": {
+      "verifiedAt": "2026-12-10",
+      "method": "Figma use_figma read-back; fnv1a-32",
+      "fingerprint": "56af6dc4",
+      "variantCount": 45,
+      "rowFormat": "JSON.stringify([setName,nodeId,componentKey,sorted property entries]); rows sorted and joined by newline"
+    }
+  },
+  "variantSets": {
+    "select_basic": {
+      "nodeId": "2889:3782",
+      "componentSetKey": "883b3d4291bf48d19e0909694848acd2564a75fd",
+      "defaultVariantId": "2889:3781",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2889:3781",
+          "componentKey": "31e8d94682dbe20cd62f8f4fca59c5ff3cdd847e",
+          "properties": {
+            "Size": "Middle",
+            "State": "Default",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3882",
+          "componentKey": "2c29bf87cd5ecd7ba5c8aed85c5f49961a09e7e5",
+          "properties": {
+            "Size": "Middle",
+            "State": "Default",
+            "Disabled": "true",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3928",
+          "componentKey": "7283cb44ad3c93c222f55d3e86de43341d06d67d",
+          "properties": {
+            "Size": "Middle",
+            "State": "selected",
+            "Disabled": "true",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3803",
+          "componentKey": "4f7150ac6cc0a4f61c529bff08ee83bf91183a81",
+          "properties": {
+            "Size": "Middle",
+            "State": "selected",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3852",
+          "componentKey": "6287dd446ec8f9ad92a43a12bb827436924d2678",
+          "properties": {
+            "Size": "Middle",
+            "State": "focused",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3885",
+          "componentKey": "fcc19e17e2945262c1892b1630d4491935c00da5",
+          "properties": {
+            "Size": "small",
+            "State": "Default",
+            "Disabled": "true",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3787",
+          "componentKey": "e509a5c2457a6c236aa28a917495bd60069230e9",
+          "properties": {
+            "Size": "small",
+            "State": "Default",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3931",
+          "componentKey": "fcd9a49e7cc53b5f1df5072d0e0f6f2e6b36e98e",
+          "properties": {
+            "Size": "small",
+            "State": "selected",
+            "Disabled": "true",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3807",
+          "componentKey": "f61281bcb9497f8789f33a90fd5873bd0d7289d8",
+          "properties": {
+            "Size": "small",
+            "State": "selected",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3888",
+          "componentKey": "c4fbcebda7947994943303e0d00843cf6d16cd77",
+          "properties": {
+            "Size": "Large",
+            "State": "Default",
+            "Disabled": "true",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3855",
+          "componentKey": "183a7a1ffebc60245349e6f2d7fbb54b15910f17",
+          "properties": {
+            "Size": "small",
+            "State": "focused",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3791",
+          "componentKey": "bb5eb88a973909c44e8ce274326d32c8553b29d2",
+          "properties": {
+            "Size": "Large",
+            "State": "Default",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3934",
+          "componentKey": "d8c793f0f07c954630761e4b162a41ae8a76976b",
+          "properties": {
+            "Size": "Large",
+            "State": "selected",
+            "Disabled": "true",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3836",
+          "componentKey": "814ca5be8125c9d97b08d105a3986fad8fca47a7",
+          "properties": {
+            "Size": "Large",
+            "State": "selected",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2889:3858",
+          "componentKey": "c173ca37b0e87b5bdc41f779e2cc09249590b9a3",
+          "properties": {
+            "Size": "Large",
+            "State": "focused",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "5861:296",
+          "componentKey": "9a6600b940c5e80cd43f49a38840c67d4e672c32",
+          "properties": {
+            "Size": "Middle",
+            "State": "Default",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:300",
+          "componentKey": "9d3056924c72fc8c82af2a0725c6cdb0fb55ec57",
+          "properties": {
+            "Size": "Middle",
+            "State": "selected",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:304",
+          "componentKey": "16248ada61b0736c2f7538d7f5c24bc219d7ad26",
+          "properties": {
+            "Size": "Middle",
+            "State": "focused",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:308",
+          "componentKey": "e5cf456f57624385dc3acf9891d6ef6712d1ea67",
+          "properties": {
+            "Size": "small",
+            "State": "Default",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:312",
+          "componentKey": "a5ce60b8c5bcf9ed54eb9549f1150d4ada4415b1",
+          "properties": {
+            "Size": "small",
+            "State": "selected",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:316",
+          "componentKey": "0ee795d806e8b1cce0f2e296002fdae5c986feef",
+          "properties": {
+            "Size": "small",
+            "State": "focused",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:320",
+          "componentKey": "73529f0322b739bb3506750638076f655b4f3b7a",
+          "properties": {
+            "Size": "Large",
+            "State": "Default",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:324",
+          "componentKey": "286a2605fd72286195b1259feae4a2ae7e82a759",
+          "properties": {
+            "Size": "Large",
+            "State": "selected",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "5861:328",
+          "componentKey": "97cc58009271774c829133028ec25cf7aef97e99",
+          "properties": {
+            "Size": "Large",
+            "State": "focused",
+            "Disabled": "false",
+            "Tags": "false",
+            "Error": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-selector-trigger",
+        "unless": "has:.gj-selector-item",
+        "classMap": {
+          "Size": {
+            "gj-selector-trigger-small": "small",
+            "gj-selector-trigger-large": "Large",
+            "_default": "Middle"
+          },
+          "State": {
+            "static-focus": "focused",
+            "is-focused": "focused",
+            "has:.selector-value": "selected",
+            "_default": "Default"
+          },
+          "Disabled": {
+            "[disabled]": "true",
+            "is-disabled": "true",
+            "_default": "false"
+          },
+          "Tags": {
+            "_default": "false"
+          },
+          "Error": {
+            "[disabled]": "false",
+            "is-disabled&&gj-selector-trigger-error": "false",
+            "is-disabled": "false",
+            "gj-selector-trigger-error": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "text:Select": [
+            ".selector-value",
+            ".gj-selector-placeholder"
+          ]
+        },
+        "unsupportedClasses": {}
+      },
+      "propertyMap": {
+        "error": {
+          "figmaProperty": "Error",
+          "values": {
+            "false": "false",
+            "true": "true"
+          }
+        }
+      },
+      "note": "2026-12-10 原位补齐独立 Error 轴：原有 15 个正常变体保持 Key，新增三档 × Default/selected/focused 的 9 个错误变体；Disabled 优先，禁用只使用 Error=false。"
+    },
+    "Selection-Item": {
+      "nodeId": "2889:3999",
+      "componentSetKey": "d81809533663f4bf5fca66cfd3426707b2ea46db",
+      "defaultVariantId": "2889:3998",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2889:3998",
+          "componentKey": "c07fa608ee47b7ff702185713ae56d29da74ccf0",
+          "properties": {
+            "Size": "middle",
+            "Closeicon": "true",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4066",
+          "componentKey": "0b6cd6700301db46c7dd263c640be50d9f6add32",
+          "properties": {
+            "Size": "middle",
+            "Closeicon": "false",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4084",
+          "componentKey": "bf509c3ac527f8583cd3081cdb1f45f969352df3",
+          "properties": {
+            "Size": "middle",
+            "Closeicon": "false",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "2889:4004",
+          "componentKey": "4b31806a55b5e2aa5f90585ae02c6e05e88bb3a5",
+          "properties": {
+            "Size": "Small",
+            "Closeicon": "true",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4069",
+          "componentKey": "dde1fbb573fceac189a0479db785154d69e27d01",
+          "properties": {
+            "Size": "Small",
+            "Closeicon": "false",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4086",
+          "componentKey": "e1c045a629730b2fc780fd64c32a7f9e5a5fb301",
+          "properties": {
+            "Size": "Small",
+            "Closeicon": "false",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "2889:4008",
+          "componentKey": "2bcd60e0910279853dfb368c2b45cf4122c0aca5",
+          "properties": {
+            "Size": "Large",
+            "Closeicon": "true",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4072",
+          "componentKey": "7868164a16bdceb01f8c842561b0d6e32de9b250",
+          "properties": {
+            "Size": "Large",
+            "Closeicon": "false",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4088",
+          "componentKey": "4ca151c92355c1d0f22a95159a6c7992bf3a131d",
+          "properties": {
+            "Size": "Large",
+            "Closeicon": "false",
+            "disabled": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-selector-tag",
+        "classMap": {
+          "Size": {
+            "in:.gj-selector-small": "Small",
+            "in:.gj-selector-large": "Large",
+            "_default": "middle"
+          },
+          "Closeicon": {
+            "has:.gj-selector-tag-close": "true",
+            "_default": "false"
+          },
+          "disabled": {
+            "in:.gj-selector-disabled": "true",
+            "[aria-disabled=true]": "true",
+            "_default": "false"
+          }
+        },
+        "textLayer": "Select"
+      }
+    },
+    "select_multiselect": {
+      "nodeId": "4208:19225",
+      "componentSetKey": "44656f62342224860b3d23d156f82b5bc882272a",
+      "defaultVariantId": "4208:19413",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2889:4195",
+          "componentKey": "d04021ed5c3aa03369449615fc3a834032c3c66f",
+          "properties": {
+            "size": "Middle",
+            "state": "disabled",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4126",
+          "componentKey": "53be61836fcdb8c88c2de8d5e8704fa1141da746",
+          "properties": {
+            "size": "Middle",
+            "state": "selected",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "4208:19413",
+          "componentKey": "e9700c29291ccf9684db1b54588bddf56f0a12c9",
+          "properties": {
+            "size": "Middle",
+            "state": "default",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4304",
+          "componentKey": "6e20fc1acb6143f934ed5ee458f08476a64e214e",
+          "properties": {
+            "size": "Middle",
+            "state": "focused",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4129",
+          "componentKey": "17c04bd60b27164eaa0004d35a69f35c4a251d21",
+          "properties": {
+            "size": "small",
+            "state": "selected",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4198",
+          "componentKey": "d76b26ef6a609187d56fd40b0338b1006a020788",
+          "properties": {
+            "size": "small",
+            "state": "disabled",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "4208:19418",
+          "componentKey": "29eb6d48a84ebe592a5e33728a56f73ca715ad5e",
+          "properties": {
+            "size": "small",
+            "state": "default",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4132",
+          "componentKey": "13c6c768a8c691b5cb9cbf7653346c831bee431c",
+          "properties": {
+            "size": "Large",
+            "state": "selected",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4309",
+          "componentKey": "a64e60926b5369b85da8cfbf3e25788db466ced8",
+          "properties": {
+            "size": "small",
+            "state": "focused",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4201",
+          "componentKey": "4cfd342a452127e44386c753ca76fda2eaef94a6",
+          "properties": {
+            "size": "Large",
+            "state": "disabled",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "4208:19421",
+          "componentKey": "a7f9784a1b16b7f4022b55e7fc16640f6306ca3f",
+          "properties": {
+            "size": "Large",
+            "state": "default",
+            "focused": "false"
+          }
+        },
+        {
+          "nodeId": "2889:4312",
+          "componentKey": "072914f6ed99312835f41cc8a8f0ce75dac97440",
+          "properties": {
+            "size": "Large",
+            "state": "focused",
+            "focused": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-selector-trigger",
+        "when": "has:.gj-selector-item",
+        "classMap": {
+          "size": {
+            "gj-selector-trigger-small": "small",
+            "gj-selector-trigger-large": "Large",
+            "_default": "Middle"
+          },
+          "state": {
+            "is-disabled&&static-focus": "disabled",
+            "is-disabled&&is-focused": "disabled",
+            "[disabled]": "disabled",
+            "is-disabled": "disabled",
+            "static-focus": "focused",
+            "is-focused": "focused",
+            "_default": "selected"
+          },
+          "focused": {
+            "_default": "false"
+          }
+        },
+        "unsupportedClasses": {
+          "gj-selector-trigger-error": "Error 是代码态，Figma 选择器无对应变体"
+        },
+        "note": "母版标签容器 Tags 内有 Tag 1–3 三个标签槽位和 +N 文字（2026-11-11 补齐，未用到的默认隐藏）；HTML 标签依次填入槽位，多出的用 .overflow-count 显示为 +N。超过 3 个标签时脚本报错，应改为 3 个 + overflow。 2026-12-10：三个 state=disabled 变体 focused 已纠正为 false，保留 Key；聚焦由 state=focused 表达，冗余 focused 轴固定 false。",
+        "list": {
+          "items": ".gj-selector-item",
+          "slots": [
+            "Tag 1",
+            "Tag 2",
+            "Tag 3"
+          ],
+          "text": "span",
+          "textLayer": "Select",
+          "props": {
+            "Closeicon": {
+              "has:.gj-selector-item-close": "true",
+              "_default": "false"
+            },
+            "disabled": {
+              "chip-disabled": "true"
+            }
+          },
+          "overflow": {
+            "from": ".overflow-count",
+            "layer": "+N"
+          }
+        }
+      }
+    }
   },
   "purpose": "从已知候选项中选择一个或多个结果。触发器负责当前值与展开入口；选项面板复用 Dropdown。",
   "implementation": {
@@ -23,48 +639,99 @@
     "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "2638:2419",
     "pageName": "选择器select",
-    "inventoryListed": { "sets": 2, "variants": 42, "standalone": 0 },
+    "inventoryListed": {
+      "sets": 3,
+      "variants": 45,
+      "standalone": 0
+    },
     "auditedThisPass": {
       "sets": 3,
-      "variants": 36,
+      "variants": 45,
       "standalone": 0,
-      "note": "2026-09-10 按母版口径。旧 2/42 把两套触发器的笛卡尔积（18+24）当成 variant 数，且漏记 Selection-Item。实收 select_basic 15 + select_multiselect 12 + Selection-Item 9。"
+      "note": "2026-12-10 原页实读：select_basic 24（新增 9 个 Error）+ select_multiselect 12 + Selection-Item 9。"
     },
     "componentSets": [
       {
         "nodeId": "2889:3782",
         "name": "select_basic",
-        "variants": 15,
-        "defaultVariant": { "nodeId": "2889:3781", "name": "Size=Middle, State=Default, Disabled=false, Tags=false" },
-        "axes": {
-          "Size": ["small", "Middle", "Large"],
-          "State": ["Default", "selected", "focused"],
-          "Disabled": ["false", "true"],
-          "Tags": ["false"]
+        "variants": 24,
+        "defaultVariant": {
+          "nodeId": "2889:3781",
+          "name": "Size=Middle, State=Default, Disabled=false, Tags=false, Error=false"
         },
-        "note": "笛卡尔 18，实收 15。缺 focused+Disabled=true 三档。Tags 只有 false。展示宽 198。"
+        "axes": {
+          "Size": [
+            "small",
+            "Middle",
+            "Large"
+          ],
+          "State": [
+            "Default",
+            "selected",
+            "focused"
+          ],
+          "Disabled": [
+            "false",
+            "true"
+          ],
+          "Tags": [
+            "false"
+          ],
+          "Error": [
+            "false",
+            "true"
+          ]
+        },
+        "note": "原有正常态 15 + 新增 Error=true 非禁用态 9，保留缺失的 focused+Disabled=true 组合；禁用优先。"
       },
       {
         "nodeId": "4208:19225",
         "name": "select_multiselect",
         "variants": 12,
-        "defaultVariant": { "nodeId": "4208:19413", "name": "size=Middle, state=defaut, focused=false" },
-        "axes": {
-          "size": ["small", "Middle", "Large"],
-          "state": ["defaut", "selected", "focused", "disable"],
-          "focused": ["false", "true"]
+        "defaultVariant": {
+          "nodeId": "4208:19413",
+          "name": "size=Middle, state=default, focused=false"
         },
-        "note": "笛卡尔 24，实收 12。focused 布尔只出现在 disable=true 的三个 variant 上，与 state=focused 重复。defaut 为拼写错误。"
+        "axes": {
+          "size": [
+            "small",
+            "Middle",
+            "Large"
+          ],
+          "state": [
+            "default",
+            "selected",
+            "focused",
+            "disabled"
+          ],
+          "focused": [
+            "false"
+          ]
+        },
+        "note": "12 个既有变体；三个 disabled 变体 focused 更正 false，原 Key 不变。"
       },
       {
         "nodeId": "2889:3999",
         "name": "Selection-Item",
         "variants": 9,
-        "defaultVariant": { "nodeId": "2889:3998", "name": "Size=middle, Closeicon=true, disabled=false" },
+        "defaultVariant": {
+          "nodeId": "2889:3998",
+          "name": "Size=middle, Closeicon=true, disabled=false"
+        },
         "axes": {
-          "Size": ["Small", "middle", "Large"],
-          "Closeicon": ["true", "false"],
-          "disabled": ["false", "true"]
+          "Size": [
+            "Small",
+            "middle",
+            "Large"
+          ],
+          "Closeicon": [
+            "true",
+            "false"
+          ],
+          "disabled": [
+            "false",
+            "true"
+          ]
         },
         "note": "笛卡尔 12，实收 9。缺 Closeicon=true × disabled=true 三档。禁用标签不画关闭图标。"
       }
@@ -72,12 +739,33 @@
     "standalone": []
   },
   "properties": {
-    "mode": ["single", "multiple", "cascade", "tree"],
-    "size": ["small", "medium", "large"],
-    "status": ["default", "error"],
-    "disabled": [false, true],
-    "searchable": [false, true],
-    "clearable": [false, true]
+    "mode": [
+      "single",
+      "multiple",
+      "cascade",
+      "tree"
+    ],
+    "size": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "status": [
+      "default",
+      "error"
+    ],
+    "disabled": [
+      false,
+      true
+    ],
+    "searchable": [
+      false,
+      true
+    ],
+    "clearable": [
+      false,
+      true
+    ]
   },
   "defaults": {
     "mode": "single",
@@ -88,25 +776,80 @@
     "clearable": false
   },
   "sizes": {
-    "small": { "height": 24, "radius": 4, "paddingInline": 8, "font": "14/22" },
-    "medium": { "height": 32, "radius": 6, "paddingInline": 8, "font": "14/22" },
-    "large": { "height": 40, "radius": 8, "paddingInline": 12, "font": "16/24" },
-    "trigger": { "width": 198, "gap": 10, "icon": 16 },
+    "small": {
+      "height": 24,
+      "radius": 4,
+      "paddingInline": 8,
+      "font": "14/22"
+    },
+    "medium": {
+      "height": 32,
+      "radius": 6,
+      "paddingInline": 8,
+      "font": "14/22"
+    },
+    "large": {
+      "height": 40,
+      "radius": 8,
+      "paddingInline": 12,
+      "font": "16/24"
+    },
+    "trigger": {
+      "width": 198,
+      "gap": 8,
+      "icon": 16
+    },
     "chip": {
-      "small": { "height": 16, "radius": 4, "close": 12 },
-      "medium": { "height": 24, "radius": 4, "close": 12 },
-      "large": { "height": 32, "radius": 6, "close": 16 },
+      "small": {
+        "height": 16,
+        "radius": 4,
+        "close": 12
+      },
+      "medium": {
+        "height": 24,
+        "radius": 4,
+        "close": 12
+      },
+      "large": {
+        "height": 32,
+        "radius": 6,
+        "close": 16
+      },
       "gap": 4,
       "disabledOpacity": 0.5
     }
   },
   "typography": {
-    "trigger.small": { "textStyle": "中文/S8-CN-R", "size": 14, "lineHeight": 22 },
-    "trigger.medium": { "textStyle": "中文/S8-CN-R", "size": 14, "lineHeight": 22 },
-    "trigger.large": { "textStyle": "中文/S7-CN-R", "size": 16, "lineHeight": 24 },
-    "chip.small": { "textStyle": "中文/S9-CN-R", "size": 12, "lineHeight": 18 },
-    "chip.medium": { "textStyle": "中文/S9-CN-R", "size": 12, "lineHeight": 18 },
-    "chip.large": { "textStyle": "中文/S7-CN-R", "size": 16, "lineHeight": 24 }
+    "trigger.small": {
+      "textStyle": "中文/S8-CN-R",
+      "size": 14,
+      "lineHeight": 22
+    },
+    "trigger.medium": {
+      "textStyle": "中文/S8-CN-R",
+      "size": 14,
+      "lineHeight": 22
+    },
+    "trigger.large": {
+      "textStyle": "中文/S7-CN-R",
+      "size": 16,
+      "lineHeight": 24
+    },
+    "chip.small": {
+      "textStyle": "中文/S9-CN-R",
+      "size": 12,
+      "lineHeight": 18
+    },
+    "chip.medium": {
+      "textStyle": "中文/S9-CN-R",
+      "size": 12,
+      "lineHeight": 18
+    },
+    "chip.large": {
+      "textStyle": "中文/S7-CN-R",
+      "size": 16,
+      "lineHeight": 24
+    }
   },
   "colorBindings": {
     "trigger.default.background": "Background/Container",
@@ -121,11 +864,12 @@
     "arrow": "Text/Tertiary",
     "chip.background": "Background/Secondary",
     "chip.text": "Text/Primary",
-    "chip.close": "Text/Tertiary"
+    "chip.close": "Text/Tertiary",
+    "trigger.error.border": "Feedback/error&rise"
   },
   "confirmedDecisions": [
-    "页上 3 套母版 / 36 variants / 0 standalone。旧 inventory 2/42 是两套触发器的笛卡尔积，漏记 Selection-Item。",
-    "select_basic 默认 Size=Middle, State=Default, Disabled=false。select_multiselect 默认 size=Middle, state=defaut。Selection-Item 默认 middle + Closeicon=true。",
+    "页上 3 套母版 / 45 variants / 0 standalone。旧 inventory 2/42 是两套触发器的笛卡尔积，漏记 Selection-Item。",
+    "select_basic 默认 Size=Middle, State=Default, Disabled=false。select_multiselect 默认 size=Middle, state=default。Selection-Item 默认 middle + Closeicon=true。",
     "本地 API 继续归一：Middle/middle→medium，defaut→default，disable→disabled，Closeicon→closeIcon。Figma 拼写不进入代码。",
     "Multiselect 的 focused 布尔与 state=focused 重复；实现只保留单一 Focus 语义（SEL-001）。",
     "Default 空值文字 Text/disable（Placeholder）。selected / focused 有值文字 Text/Primary。箭头始终 Text/Tertiary。",
@@ -133,8 +877,10 @@
     "缺 focused+Disabled。实现 Disabled 优先，不画 Focus 环。",
     "Selection-Item 缺 Closeicon=true×disabled。禁用标签不显示关闭图标，opacity 50%，文字仍 Primary。",
     "颜色与文字样式已绑定。触发器高/圆角/内边距为字面值，与 control-S/M/L 和 Radius-XS/SM/MD 同值，节点未绑 Dimension。Small 芯片圆角绑了 Radius/Radius-XS。",
-    "无 Hover / Error variant。Hover 边框 Border/hover、Error 边框、:focus-visible 2px Background/BT_B8 为本地补充，不假装稿上有。",
-    "展示宽 198。产品宽度仍用 160–240，极窄 120。面板复用 Dropdown，不在 Selector 另开 option 状态矩阵。"
+    "单选 Error=true 变体已于 2026-12-10 补齐，描边绑定 Feedback/error&rise；Hover 和额外 focus-visible 环仍按本地规则。",
+    "展示宽 198。产品宽度仍用 160–240，极窄 120。面板复用 Dropdown，不在 Selector 另开 option 状态矩阵。",
+    "2026-12-10：用户授权在原 select 页面补齐 Error 轴与九个错误变体，三个多选 disabled 变体 focused=false；新增错误态绑定 control/Radius/Interval，触发器 gap 统一绑定已确认的 Interval/space3=8，展示宽 198 保留原规格。",
+    "2026-12-10 按 SEL-004 既有用户确认同步 Figma：单选与多选全部触发器的 itemSpacing=Interval/space3（8px）。"
   ],
   "constraints": [
     "Placeholder 只属于 Trigger，不进入 Dropdown 选项。",
@@ -145,8 +891,16 @@
     "规范页必须复用 gj-selector / gj-selector-item，不得页面私有方块标签。"
   ],
   "selection_model": {
-    "single": { "valueCardinality": "0..1", "selectedOptionCardinality": "0..1", "closeAfterSelect": true },
-    "multiple": { "valueCardinality": "0..n", "selectedOptionCardinality": "0..n", "closeAfterSelect": false },
+    "single": {
+      "valueCardinality": "0..1",
+      "selectedOptionCardinality": "0..1",
+      "closeAfterSelect": true
+    },
+    "multiple": {
+      "valueCardinality": "0..n",
+      "selectedOptionCardinality": "0..n",
+      "closeAfterSelect": false
+    },
     "placeholder": "Trigger-only.",
     "stateSeparation": "Focus is not selection."
   },
@@ -159,17 +913,59 @@
   "layout": {
     "recommendedWidth": 198,
     "minimumWidth": 120,
-    "productWidthRange": [160, 240]
+    "productWidthRange": [
+      160,
+      240
+    ]
   },
   "keyboard": {
     "source": "local-supplement",
-    "open": ["Enter", "Space", "ArrowDown", "ArrowUp"],
-    "navigate": ["ArrowDown", "ArrowUp", "Home", "End"],
-    "select": ["Enter", "Space"],
-    "close": ["Escape", "Tab"]
+    "open": [
+      "Enter",
+      "Space",
+      "ArrowDown",
+      "ArrowUp"
+    ],
+    "navigate": [
+      "ArrowDown",
+      "ArrowUp",
+      "Home",
+      "End"
+    ],
+    "select": [
+      "Enter",
+      "Space"
+    ],
+    "close": [
+      "Escape",
+      "Tab"
+    ]
   },
-  "dependencies": ["Dropdown", "Icon", "Cascader"],
-  "icons": ["icf_Arrow_down.svg", "icf_system_close-md.svg", "icf_system_check.svg"],
-  "knownFigmaIssues": ["SEL-001"],
-  "pendingExtraction": []
+  "dependencies": [
+    "Dropdown",
+    "Icon",
+    "Cascader"
+  ],
+  "icons": [
+    "icf_Arrow_down.svg",
+    "icf_system_close-md.svg",
+    "icf_system_check.svg"
+  ],
+  "knownFigmaIssues": [
+    "SEL-001"
+  ],
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-selector-trigger",
+      "gj-selector-tag"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-selector-trigger",
+        "reason": "保留真实布局和业务内容；支持精确整件映射时优先使用 htmlBinding，否则按子组件组合处理。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

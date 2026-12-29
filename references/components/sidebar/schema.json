@@ -7,7 +7,1614 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2638:1003",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-10-SNB-001"
+    "figmaAudit": "done-2026-09-10-SNB-001",
+    "keyRegistrationExcluded": {
+      "3030:1065": "Sidebar_menu：说明或示例画板，仅含实例（231 个），不是母版",
+      "3134:1789": "Frame 1312324747：说明或示例画板，仅含实例（21 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "sidebar_item": {
+      "nodeId": "4148:17361",
+      "componentSetKey": "97039498905984d8fa16a7a44344857b7ac47235",
+      "defaultVariantId": "4148:17357",
+      "componentProperties": {
+        "collapsebutton#4148:326": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "icon#4148:343": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "e30f276c14106fd494c76ffbaee94d2691163263",
+          "defaultName": "icf_system_home"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#4148:343",
+          "name": "icf_system_home",
+          "componentKey": "e30f276c14106fd494c76ffbaee94d2691163263",
+          "nodeId": "2399:75",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 10,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "4148:17357",
+          "componentKey": "d0e1252dc8b77fe901114e3c9932b84f3b0c397f",
+          "properties": {
+            "mode": "light",
+            "Level": "first",
+            "collapse": "false",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17359",
+          "componentKey": "e40de78013d8750c3e757a93c7b2147d5b3181db",
+          "properties": {
+            "mode": "light",
+            "Level": "first",
+            "collapse": "true",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17355",
+          "componentKey": "ec2cdebf969783fd1fe16af04f882f2062eca0f8",
+          "properties": {
+            "mode": "light",
+            "Level": "first",
+            "collapse": "false",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17358",
+          "componentKey": "e44a86e66016a24a51aadfef9d2520c34f5d5e00",
+          "properties": {
+            "mode": "light",
+            "Level": "first",
+            "collapse": "true",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17353",
+          "componentKey": "7629520f9163d6ac7ea2b7e3423d46835ff1b73d",
+          "properties": {
+            "mode": "dark",
+            "Level": "first",
+            "collapse": "false",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17354",
+          "componentKey": "bf94030b2bcc3664473bbfd59957417b15ed4169",
+          "properties": {
+            "mode": "dark",
+            "Level": "first",
+            "collapse": "true",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17356",
+          "componentKey": "e9a3b9cca546f872dd6ede80971fa999c9cf539e",
+          "properties": {
+            "mode": "dark",
+            "Level": "first",
+            "collapse": "false",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17351",
+          "componentKey": "27b10bbdb0aa3cb4d1b175ff1d9385366c3fbd69",
+          "properties": {
+            "mode": "dark",
+            "Level": "first",
+            "collapse": "true",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17349",
+          "componentKey": "73766fc75af68d091adae762fb2d89656e3bc759",
+          "properties": {
+            "mode": "light",
+            "Level": "second",
+            "collapse": "false",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17360",
+          "componentKey": "1d51cce36801b06567022877a2239bcead545d16",
+          "properties": {
+            "mode": "light",
+            "Level": "third",
+            "collapse": "false",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17352",
+          "componentKey": "716d51754294e4886f86ce1e16609ca25acb4766",
+          "properties": {
+            "mode": "light",
+            "Level": "second",
+            "collapse": "false",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17348",
+          "componentKey": "49d2a5b6de0aa2c6515362c8a98aa765654a7ed5",
+          "properties": {
+            "mode": "light",
+            "Level": "third",
+            "collapse": "false",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17347",
+          "componentKey": "dcb300704e7bae7faad24564bf7adffd6e0dc7df",
+          "properties": {
+            "mode": "dark",
+            "Level": "second",
+            "collapse": "false",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17350",
+          "componentKey": "fded03a2e674b8fcb47c44357574645d19ad887c",
+          "properties": {
+            "mode": "dark",
+            "Level": "third",
+            "collapse": "false",
+            "active": "true",
+            "selected": "true"
+          }
+        },
+        {
+          "nodeId": "4148:17345",
+          "componentKey": "5e1ef34edb4dac3d5b762e9c714fdb48a62379c1",
+          "properties": {
+            "mode": "dark",
+            "Level": "second",
+            "collapse": "false",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:17346",
+          "componentKey": "979496c9eaf92c7fbce0d41a9c2f3a12516ef113",
+          "properties": {
+            "mode": "dark",
+            "Level": "third",
+            "collapse": "false",
+            "active": "false",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:18270",
+          "componentKey": "1b5ddccb62a92eb016672319edd4b045d925b2c0",
+          "properties": {
+            "mode": "light",
+            "Level": "first",
+            "collapse": "false",
+            "active": "true",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:18275",
+          "componentKey": "92d9cdef769de88fbc0819079934177d4ffcb465",
+          "properties": {
+            "mode": "dark",
+            "Level": "first",
+            "collapse": "false",
+            "active": "true",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:18285",
+          "componentKey": "df381fa7a601746e1289e4255994bdb4a6c59596",
+          "properties": {
+            "mode": "light",
+            "Level": "second",
+            "collapse": "false",
+            "active": "true",
+            "selected": "false"
+          }
+        },
+        {
+          "nodeId": "4148:18290",
+          "componentKey": "0f0bbd737b38fb9a1d453e054da185d2da646f61",
+          "properties": {
+            "mode": "dark",
+            "Level": "second",
+            "collapse": "false",
+            "active": "true",
+            "selected": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-sidebar-item",
+        "classMap": {
+          "mode": {
+            "gj-sidebar-item-dark": "dark",
+            "in:.gj-sidebar-blue": "dark",
+            "in:.gj-sidebar-background": "dark",
+            "_default": "light"
+          },
+          "Level": {
+            "gj-sidebar-item-second": "second",
+            "gj-sidebar-item-third": "third",
+            "_default": "first"
+          },
+          "collapse": {
+            "gj-sidebar-item-collapsed": "true",
+            "in:.is-collapsed": "true",
+            "_default": "false"
+          },
+          "active": {
+            "is-expanded": "true",
+            "is-selected": "true",
+            "is-active": "true",
+            "[aria-current=page]": "true",
+            "_default": "false"
+          },
+          "selected": {
+            "is-selected": "true",
+            "is-active": "true",
+            "[aria-current=page]": "true",
+            "_default": "false"
+          }
+        },
+        "icon": {
+          "childClass": "gj-sidebar-item-icon",
+          "slot": "icon#4148:343"
+        },
+        "boolMap": {
+          "collapsebutton#4148:326": "has:.gj-sidebar-item-arrow"
+        },
+        "textMap": {
+          "text:一级导航": [
+            ".gj-sidebar-item-label",
+            "@own"
+          ]
+        },
+        "variantTextMap": {
+          "Level=second": {
+            "text:二级导航": [
+              ".gj-sidebar-item-label",
+              "@own"
+            ]
+          },
+          "Level=third": {
+            "text:三级导航": [
+              ".gj-sidebar-item-label",
+              "@own"
+            ]
+          }
+        }
+      }
+    },
+    "Sidebar_menu_light": {
+      "nodeId": "4148:18584",
+      "componentSetKey": "347fa96089dd155002c652ae52c3261bd888873d",
+      "defaultVariantId": "4148:18563",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4148:18563",
+          "componentKey": "394e45dbb24d1d2141bdb4798e4257c3bfd39234",
+          "properties": {
+            "state": "expanded"
+          }
+        },
+        {
+          "nodeId": "4148:18585",
+          "componentKey": "cc6b7a8eeb57c560b8c92b1b3ce46835b0b1ab80",
+          "properties": {
+            "state": "collapsed"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "4148:18563": {
+          "id": "4148:18563",
+          "nodes": [
+            {
+              "id": "4148:18563",
+              "n": "state=expanded",
+              "t": "COMPONENT",
+              "p": "4148:18584",
+              "refs": {}
+            },
+            {
+              "id": "4148:17362",
+              "n": "logo",
+              "t": "FRAME",
+              "p": "4148:18563",
+              "refs": {}
+            },
+            {
+              "id": "4148:17363",
+              "n": "logo",
+              "t": "RECTANGLE",
+              "p": "4148:17362",
+              "refs": {},
+              "image": true
+            },
+            {
+              "id": "4148:17364",
+              "n": "icf_Arrow_fold",
+              "t": "INSTANCE",
+              "p": "4148:17362",
+              "refs": {},
+              "main": "2463:1774",
+              "set": "icf_Arrow_fold"
+            },
+            {
+              "id": "4148:17390",
+              "n": "Frame 1635095766",
+              "t": "FRAME",
+              "p": "4148:18563",
+              "refs": {}
+            },
+            {
+              "id": "4148:17375",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17382",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17552",
+              "n": "Frame 1635095768",
+              "t": "FRAME",
+              "p": "4148:17390",
+              "visible": false,
+              "refs": {}
+            },
+            {
+              "id": "4148:18179",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "4148:17552",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "4148:18182",
+              "n": "Frame 1635095769",
+              "t": "FRAME",
+              "p": "4148:17552",
+              "refs": {}
+            },
+            {
+              "id": "4148:17532",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18182",
+              "refs": {},
+              "main": "4148:17352",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17540",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18182",
+              "refs": {},
+              "main": "4148:18285",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18310",
+              "n": "Frame 1635095774",
+              "t": "FRAME",
+              "p": "4148:18182",
+              "refs": {}
+            },
+            {
+              "id": "4148:18183",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18310",
+              "refs": {},
+              "main": "4148:17348",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18227",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18310",
+              "refs": {},
+              "main": "4148:17360",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18234",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18310",
+              "refs": {},
+              "main": "4148:17348",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17391",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17399",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17407",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17415",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17423",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:17431",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:17390",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "6102:13047",
+              "n": "展开菜单扩展区",
+              "t": "SLOT",
+              "p": "4148:17390",
+              "refs": {
+                "visible": "显示展开扩展#6102:102",
+                "slotContentId": "展开菜单扩展区#6102:96"
+              }
+            }
+          ]
+        },
+        "4148:18585": {
+          "id": "4148:18585",
+          "nodes": [
+            {
+              "id": "4148:18585",
+              "n": "state=collapsed",
+              "t": "COMPONENT",
+              "p": "4148:18584",
+              "refs": {}
+            },
+            {
+              "id": "4148:18586",
+              "n": "logo",
+              "t": "FRAME",
+              "p": "4148:18585",
+              "refs": {}
+            },
+            {
+              "id": "4148:18588",
+              "n": "icf_Arrow_expand",
+              "t": "INSTANCE",
+              "p": "4148:18586",
+              "refs": {},
+              "main": "2463:1780",
+              "set": "icf_Arrow_expand"
+            },
+            {
+              "id": "4148:18722",
+              "n": "Frame 1635095767",
+              "t": "FRAME",
+              "p": "4148:18585",
+              "refs": {}
+            },
+            {
+              "id": "4148:18723",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18724",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18725",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18726",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18727",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18728",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18729",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4156:2110",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18722",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "6102:13051",
+              "n": "收起菜单扩展区",
+              "t": "SLOT",
+              "p": "4148:18722",
+              "refs": {
+                "visible": "显示收起扩展#6102:105",
+                "slotContentId": "收起菜单扩展区#6102:99"
+              }
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-sidebar",
+        "classMap": {
+          "state": {
+            "is-collapsed": "collapsed",
+            "gj-sidebar-collapsed": "collapsed",
+            "_default": "expanded"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "sidebar_item"
+              },
+              "from": ".gj-sidebar-item",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [
+            {
+              "target": {
+                "name": "logo",
+                "type": "RECTANGLE"
+              },
+              "from": [
+                ".gj-sidebar-logo img",
+                ".gj-sidebar-brand img",
+                ".gj-sidebar-logo"
+              ],
+              "sourceOptional": true
+            }
+          ],
+          "keepTexts": [],
+          "controls": [],
+          "keepInstances": [
+            "icf_Arrow_fold"
+          ],
+          "ignoreHTML": [
+            ".gj-sidebar-fold"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "!gj-sidebar-background&&!gj-sidebar-blue"
+      },
+      "componentProperties": {
+        "展开菜单扩展区#6102:96": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加展开行，宽 184。收起行单独配置。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "收起菜单扩展区#6102:99": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加收起图标行，宽 40。展开行单独配置。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "显示展开扩展#6102:102": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "显示收起扩展#6102:105": {
+          "type": "BOOLEAN",
+          "default": false
+        }
+      }
+    },
+    "Sidebar_menu_background": {
+      "nodeId": "4148:19075",
+      "componentSetKey": "cb4ef461aa1c02805f3db7535f1cc09db7c924a4",
+      "defaultVariantId": "4148:19076",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4148:19076",
+          "componentKey": "a35be9fbec50df7c01345b4e53fa41a05ea3fefa",
+          "properties": {
+            "state": "expanded"
+          }
+        },
+        {
+          "nodeId": "4148:19098",
+          "componentKey": "6ab16d7a51e5561d2f34198c8c25ebcc9edb6774",
+          "properties": {
+            "state": "collapsed"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "4148:19076": {
+          "id": "4148:19076",
+          "nodes": [
+            {
+              "id": "4148:19076",
+              "n": "state=expanded",
+              "t": "COMPONENT",
+              "p": "4148:19075",
+              "refs": {}
+            },
+            {
+              "id": "4148:19077",
+              "n": "logo",
+              "t": "FRAME",
+              "p": "4148:19076",
+              "refs": {}
+            },
+            {
+              "id": "4148:19078",
+              "n": "logo",
+              "t": "RECTANGLE",
+              "p": "4148:19077",
+              "refs": {},
+              "image": true
+            },
+            {
+              "id": "4148:19079",
+              "n": "icf_Arrow_fold",
+              "t": "INSTANCE",
+              "p": "4148:19077",
+              "refs": {},
+              "main": "2463:1774",
+              "set": "icf_Arrow_fold"
+            },
+            {
+              "id": "4148:19080",
+              "n": "Frame 1635095766",
+              "t": "FRAME",
+              "p": "4148:19076",
+              "refs": {}
+            },
+            {
+              "id": "4148:19081",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19082",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19083",
+              "n": "Frame 1635095768",
+              "t": "FRAME",
+              "p": "4148:19080",
+              "visible": false,
+              "refs": {}
+            },
+            {
+              "id": "4148:19084",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "4148:19083",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "4148:19085",
+              "n": "Frame 1635095769",
+              "t": "FRAME",
+              "p": "4148:19083",
+              "refs": {}
+            },
+            {
+              "id": "4148:19086",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19085",
+              "refs": {},
+              "main": "4148:17352",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19087",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19085",
+              "refs": {},
+              "main": "4148:18285",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19088",
+              "n": "Frame 1635095774",
+              "t": "FRAME",
+              "p": "4148:19085",
+              "refs": {}
+            },
+            {
+              "id": "4148:19089",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19088",
+              "refs": {},
+              "main": "4148:17348",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19090",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19088",
+              "refs": {},
+              "main": "4148:17360",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19091",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19088",
+              "refs": {},
+              "main": "4148:17348",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19092",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19093",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19094",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19095",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19096",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19097",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19080",
+              "refs": {},
+              "main": "4148:17357",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "6102:13054",
+              "n": "展开菜单扩展区",
+              "t": "SLOT",
+              "p": "4148:19080",
+              "refs": {
+                "visible": "显示展开扩展#6102:114",
+                "slotContentId": "展开菜单扩展区#6102:108"
+              }
+            }
+          ]
+        },
+        "4148:19098": {
+          "id": "4148:19098",
+          "nodes": [
+            {
+              "id": "4148:19098",
+              "n": "state=collapsed",
+              "t": "COMPONENT",
+              "p": "4148:19075",
+              "refs": {}
+            },
+            {
+              "id": "4148:19099",
+              "n": "logo",
+              "t": "FRAME",
+              "p": "4148:19098",
+              "refs": {}
+            },
+            {
+              "id": "4148:19100",
+              "n": "icf_Arrow_expand",
+              "t": "INSTANCE",
+              "p": "4148:19099",
+              "refs": {},
+              "main": "2463:1780",
+              "set": "icf_Arrow_expand"
+            },
+            {
+              "id": "4148:19101",
+              "n": "Frame 1635095767",
+              "t": "FRAME",
+              "p": "4148:19098",
+              "refs": {}
+            },
+            {
+              "id": "4148:19102",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19103",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19104",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19105",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19106",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19107",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19108",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:19109",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:19101",
+              "refs": {},
+              "main": "4148:17359",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "6102:13056",
+              "n": "收起菜单扩展区",
+              "t": "SLOT",
+              "p": "4148:19101",
+              "refs": {
+                "visible": "显示收起扩展#6102:117",
+                "slotContentId": "收起菜单扩展区#6102:111"
+              }
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-sidebar",
+        "classMap": {
+          "state": {
+            "is-collapsed": "collapsed",
+            "gj-sidebar-collapsed": "collapsed",
+            "_default": "expanded"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "sidebar_item"
+              },
+              "from": ".gj-sidebar-item",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [
+            {
+              "target": {
+                "name": "logo",
+                "type": "RECTANGLE"
+              },
+              "from": [
+                ".gj-sidebar-logo img",
+                ".gj-sidebar-brand img",
+                ".gj-sidebar-logo"
+              ],
+              "sourceOptional": true
+            }
+          ],
+          "keepTexts": [],
+          "controls": [],
+          "keepInstances": [
+            "icf_Arrow_fold"
+          ],
+          "ignoreHTML": [
+            ".gj-sidebar-fold"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "gj-sidebar-background"
+      },
+      "componentProperties": {
+        "展开菜单扩展区#6102:108": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加展开行，宽 184。收起行单独配置。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "收起菜单扩展区#6102:111": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加收起图标行，宽 40。展开行单独配置。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "显示展开扩展#6102:114": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "显示收起扩展#6102:117": {
+          "type": "BOOLEAN",
+          "default": false
+        }
+      }
+    },
+    "Sidebar_menu_blue": {
+      "nodeId": "4148:18773",
+      "componentSetKey": "bb73258630d7323d346186473552f9aa6cea8935",
+      "defaultVariantId": "4148:18772",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4148:18772",
+          "componentKey": "4cc9820827f15515b161476e5614c1115cdadfc4",
+          "properties": {
+            "state": "expanded"
+          }
+        },
+        {
+          "nodeId": "4148:18774",
+          "componentKey": "79891dfe1638ccd8d4ce753abdaf5900aa25707d",
+          "properties": {
+            "state": "collapsed"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "4148:18772": {
+          "id": "4148:18772",
+          "nodes": [
+            {
+              "id": "4148:18772",
+              "n": "state=expanded",
+              "t": "COMPONENT",
+              "p": "4148:18773",
+              "refs": {}
+            },
+            {
+              "id": "4148:18315",
+              "n": "logo",
+              "t": "FRAME",
+              "p": "4148:18772",
+              "refs": {}
+            },
+            {
+              "id": "4148:18316",
+              "n": "logo",
+              "t": "RECTANGLE",
+              "p": "4148:18315",
+              "refs": {},
+              "image": true
+            },
+            {
+              "id": "4148:18317",
+              "n": "icf_Arrow_fold",
+              "t": "INSTANCE",
+              "p": "4148:18315",
+              "refs": {},
+              "main": "2463:1774",
+              "set": "icf_Arrow_fold"
+            },
+            {
+              "id": "4148:18318",
+              "n": "Frame 1635095766",
+              "t": "FRAME",
+              "p": "4148:18772",
+              "refs": {}
+            },
+            {
+              "id": "4148:18319",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18320",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18321",
+              "n": "Frame 1635095768",
+              "t": "FRAME",
+              "p": "4148:18318",
+              "visible": false,
+              "refs": {}
+            },
+            {
+              "id": "4148:18322",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "4148:18321",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "4148:18323",
+              "n": "Frame 1635095769",
+              "t": "FRAME",
+              "p": "4148:18321",
+              "refs": {}
+            },
+            {
+              "id": "4148:18324",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18323",
+              "refs": {},
+              "main": "4148:17345",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18325",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18323",
+              "refs": {},
+              "main": "4148:18290",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18326",
+              "n": "Frame 1635095774",
+              "t": "FRAME",
+              "p": "4148:18323",
+              "refs": {}
+            },
+            {
+              "id": "4148:18327",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18326",
+              "refs": {},
+              "main": "4148:17346",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18328",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18326",
+              "refs": {},
+              "main": "4148:17350",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18329",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18326",
+              "refs": {},
+              "main": "4148:17346",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18330",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18331",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18332",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18333",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18334",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18335",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18318",
+              "refs": {},
+              "main": "4148:17356",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "6102:13061",
+              "n": "展开菜单扩展区",
+              "t": "SLOT",
+              "p": "4148:18318",
+              "refs": {
+                "visible": "显示展开扩展#6102:126",
+                "slotContentId": "展开菜单扩展区#6102:120"
+              }
+            }
+          ]
+        },
+        "4148:18774": {
+          "id": "4148:18774",
+          "nodes": [
+            {
+              "id": "4148:18774",
+              "n": "state=collapsed",
+              "t": "COMPONENT",
+              "p": "4148:18773",
+              "refs": {}
+            },
+            {
+              "id": "4148:18775",
+              "n": "logo",
+              "t": "FRAME",
+              "p": "4148:18774",
+              "refs": {}
+            },
+            {
+              "id": "4148:18777",
+              "n": "icf_Arrow_expand",
+              "t": "INSTANCE",
+              "p": "4148:18775",
+              "refs": {},
+              "main": "2463:1780",
+              "set": "icf_Arrow_expand"
+            },
+            {
+              "id": "4148:18778",
+              "n": "Frame 1635095766",
+              "t": "FRAME",
+              "p": "4148:18774",
+              "refs": {}
+            },
+            {
+              "id": "4148:18779",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18780",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18790",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18791",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18792",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18793",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18794",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "4148:18795",
+              "n": "sidebar_item",
+              "t": "INSTANCE",
+              "p": "4148:18778",
+              "refs": {},
+              "main": "4148:17351",
+              "set": "sidebar_item"
+            },
+            {
+              "id": "6102:13063",
+              "n": "收起菜单扩展区",
+              "t": "SLOT",
+              "p": "4148:18778",
+              "refs": {
+                "visible": "显示收起扩展#6102:129",
+                "slotContentId": "收起菜单扩展区#6102:123"
+              }
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-sidebar",
+        "classMap": {
+          "state": {
+            "is-collapsed": "collapsed",
+            "gj-sidebar-collapsed": "collapsed",
+            "_default": "expanded"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "sidebar_item"
+              },
+              "from": ".gj-sidebar-item",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [
+            {
+              "target": {
+                "name": "logo",
+                "type": "RECTANGLE"
+              },
+              "from": [
+                ".gj-sidebar-logo img",
+                ".gj-sidebar-brand img",
+                ".gj-sidebar-logo"
+              ],
+              "sourceOptional": true
+            }
+          ],
+          "keepTexts": [],
+          "controls": [],
+          "keepInstances": [
+            "icf_Arrow_fold"
+          ],
+          "ignoreHTML": [
+            ".gj-sidebar-fold"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "gj-sidebar-blue"
+      },
+      "componentProperties": {
+        "展开菜单扩展区#6102:120": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加展开行，宽 184。收起行单独配置。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "收起菜单扩展区#6102:123": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加收起图标行，宽 40。展开行单独配置。",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "显示展开扩展#6102:126": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "显示收起扩展#6102:129": {
+          "type": "BOOLEAN",
+          "default": false
+        }
+      }
+    }
   },
   "purpose": "侧栏导航：原子行 sidebar_item + 三套同结构组合容器（light / blue / background）。",
   "implementation": {
@@ -61,33 +1668,66 @@
         "nodeId": "4148:18584",
         "name": "Sidebar_menu_light",
         "variants": 2,
-        "defaultVariant": { "nodeId": "4148:18563", "name": "state=expanded" },
+        "defaultVariant": {
+          "nodeId": "4148:18563",
+          "name": "state=expanded"
+        },
         "note": "组合母版。state=expanded 展开 200×420；state=collapsed 收起 56×420。"
       },
       {
         "nodeId": "4148:18773",
         "name": "Sidebar_menu_blue",
         "variants": 2,
-        "defaultVariant": { "nodeId": "4148:18772", "name": "state=expanded" },
+        "defaultVariant": {
+          "nodeId": "4148:18772",
+          "name": "state=expanded"
+        },
         "note": "与 light 同结构。表面 Primitive/DeepBlue/DB10；行用 item dark。"
       },
       {
         "nodeId": "4148:19075",
         "name": "Sidebar_menu_background",
         "variants": 2,
-        "defaultVariant": { "nodeId": "4148:19076", "name": "state=expanded" },
+        "defaultVariant": {
+          "nodeId": "4148:19076",
+          "name": "state=expanded"
+        },
         "note": "与 light 同结构。表面 Background/Background；行用 item light。"
       }
     ],
     "boardSymbols": [
-      {"nodeId": "4148:18563", "name": "Sidebar_menu_light / state=expanded"},
-      {"nodeId": "4148:18585", "name": "Sidebar_menu_light / state=collapsed"},
-      {"nodeId": "4148:18772", "name": "Sidebar_menu_blue / state=expanded"},
-      {"nodeId": "4148:18774", "name": "Sidebar_menu_blue / state=collapsed"},
-      {"nodeId": "4148:19076", "name": "Sidebar_menu_background / state=expanded"},
-      {"nodeId": "4148:19098", "name": "Sidebar_menu_background / state=collapsed"},
-      {"nodeId": "4156:958", "name": "Sidebar_menu_light instance · first+second expanded"},
-      {"nodeId": "4769:3370", "name": "Sidebar_menu_blue instance · first+second expanded"}
+      {
+        "nodeId": "4148:18563",
+        "name": "Sidebar_menu_light / state=expanded"
+      },
+      {
+        "nodeId": "4148:18585",
+        "name": "Sidebar_menu_light / state=collapsed"
+      },
+      {
+        "nodeId": "4148:18772",
+        "name": "Sidebar_menu_blue / state=expanded"
+      },
+      {
+        "nodeId": "4148:18774",
+        "name": "Sidebar_menu_blue / state=collapsed"
+      },
+      {
+        "nodeId": "4148:19076",
+        "name": "Sidebar_menu_background / state=expanded"
+      },
+      {
+        "nodeId": "4148:19098",
+        "name": "Sidebar_menu_background / state=collapsed"
+      },
+      {
+        "nodeId": "4156:958",
+        "name": "Sidebar_menu_light instance · first+second expanded"
+      },
+      {
+        "nodeId": "4769:3370",
+        "name": "Sidebar_menu_blue instance · first+second expanded"
+      }
     ],
     "pageDocuments": [
       {
@@ -114,10 +1754,24 @@
     ]
   },
   "properties": {
-    "surface": ["light", "blue", "background"],
-    "state": ["expanded", "collapsed"],
-    "mode": ["light", "dark"],
-    "Level": ["first", "second", "third"],
+    "surface": [
+      "light",
+      "blue",
+      "background"
+    ],
+    "state": [
+      "expanded",
+      "collapsed"
+    ],
+    "mode": [
+      "light",
+      "dark"
+    ],
+    "Level": [
+      "first",
+      "second",
+      "third"
+    ],
     "collapse": "boolean",
     "active": "boolean",
     "selected": "boolean",
@@ -141,7 +1795,10 @@
     "brandHeight": 56,
     "brandPaddingInline": 16,
     "brandPaddingBlock": 12,
-    "logo": {"width": 110, "height": 24},
+    "logo": {
+      "width": 110,
+      "height": 24
+    },
     "fold": 24,
     "menuPadding": 8,
     "menuGap": 4,
@@ -169,14 +1826,39 @@
     "thirdSelected": "中文/S6-CN-S"
   },
   "structure": {
-    "shell": ["brand", "menu"],
-    "brand": ["logo-slot-110x24", "fold-or-expand-24"],
-    "menu": ["sidebar_item-list", "optional-expanded-subtree"],
-    "subtree": ["1px-rail", "second-list", "optional-third-list"],
-    "first": ["optional-16px-icon", "label", "optional-collapse-arrow"],
-    "second": ["4px-dot", "label", "optional-collapse-arrow"],
-    "third": ["label"],
-    "collapsedItem": ["16px-icon"]
+    "shell": [
+      "brand",
+      "menu"
+    ],
+    "brand": [
+      "logo-slot-110x24",
+      "fold-or-expand-24"
+    ],
+    "menu": [
+      "sidebar_item-list",
+      "optional-expanded-subtree"
+    ],
+    "subtree": [
+      "1px-rail",
+      "second-list",
+      "optional-third-list"
+    ],
+    "first": [
+      "optional-16px-icon",
+      "label",
+      "optional-collapse-arrow"
+    ],
+    "second": [
+      "4px-dot",
+      "label",
+      "optional-collapse-arrow"
+    ],
+    "third": [
+      "label"
+    ],
+    "collapsedItem": [
+      "16px-icon"
+    ]
   },
   "behavior": {
     "surface": "Three separate component sets, same geometry. light=Container + item light; blue=DB10 + item dark; background=Background + item light.",
@@ -203,7 +1885,9 @@
     "Page inventory is 4 sets / 26 variants / 0 standalone. Showcase frame, annotation frame, and instance 4769:3370 are not sets.",
     "Component column geometry is always 200 expanded / 56 collapsed from the three menu masters. Do not apply layout.sider 208/240/288 or collapsed 64/80 from node 3987:994."
   ],
-  "dependencies": ["Icon"],
+  "dependencies": [
+    "Icon"
+  ],
   "knownFigmaIssues": [],
   "pendingExtraction": [],
   "confirmedDecisions": [
@@ -263,5 +1947,24 @@
     "Default 变体内 Frame 1635095768 hidden=true。可见展开样本是实例 4156:958（light）与 4769:3370（blue），高 612。",
     "样本 Default 高 420 = 品牌 56 + 菜单 364，随条目数变化，不是固定栏高。",
     "标注表 3987:994 原文：1280/1366/1440→200/64；1536→208/64；1920→240/80；2560+→288/80。2026-09-10 确认不采用，column tokens 仍是 200/56。"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-sidebar",
+      "gj-sidebar-item",
+      "gj-sidebar-menu"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-sidebar",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-sidebar-menu",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      }
+    ],
+    "strategyVersion": 2
+  },
+  "slotCompatibility": "SNB-009 整组转换受限。SNB-010 独立追加已验证。三主题菜单只在原行末尾追加独立槽。展开时开启「显示展开扩展」并在「展开菜单扩展区」放置 184px 行，收起时开启「显示收起扩展」并在「收起菜单扩展区」放置 40px 图标行。两种状态分别配置，切换时保留自己的内容，不自动转换。 开关默认关闭。移除最后一项后关闭相应开关，避免空槽占位。仅登记 Figma 源地址，HTML 仍执行原绑定与组合回退。"
 }

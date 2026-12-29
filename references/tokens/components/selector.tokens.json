@@ -20,7 +20,9 @@
     "componentSchema": "references/components/selector/schema.json",
     "componentMapping": "references/components/selector/mapping.json",
     "confirmedRules": "references/components/selector/rules.md",
-    "implementation": "assets/styles/gj-b2b-components.css#.gj-selector"
+    "implementation": "assets/styles/gj-b2b-components.css#.gj-selector",
+    "errorVariantAudit": "2026-12-10 select_basic 原位补齐 Error=true 九个变体；错误描边的 Figma 实际绑定为 Feedback/error&rise，与现有 Border/error Token 同源色。",
+    "disabledFocusAudit": "2026-12-10 select_multiselect 三档 state=disabled 的 focused 已改 false，保留 Key。"
   },
   "properties": {
     "mode": {

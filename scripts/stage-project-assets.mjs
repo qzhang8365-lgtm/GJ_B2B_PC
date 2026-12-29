@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import general from './lib/general-icons.cjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -146,7 +147,7 @@ function stageResolved(resolvedPath, owner, raw) {
     if (!fs.existsSync(resolvedPath)) {
       const relative = path.relative(projectAssets, resolvedPath);
       const source = path.join(skillAssets, relative);
-      if (mode === 'write' && fs.existsSync(source)) copyDependency(source, resolvedPath, owner);
+      if (mode === 'write' && general.exists(source)) copyDependency(source, resolvedPath, owner);
       else findings.push({ level: 'error', owner, message: `项目资源缺失 assets/${toPosix(relative)}` });
     } else if (/\.css$/i.test(resolvedPath)) {
       inspectProjectCss(resolvedPath, owner);
@@ -181,13 +182,13 @@ function copyDependency(source, target, owner) {
   if (visited.has(key)) return;
   visited.add(key);
 
-  if (!fs.existsSync(source)) {
+  if (!general.exists(source)) {
     findings.push({ level: 'error', owner, message: `Skill 源资源不存在 ${path.relative(skillRoot, source)}` });
     return;
   }
 
   if (fs.existsSync(target)) {
-    const sourceBuffer = fs.readFileSync(source);
+    const sourceBuffer = general.read(source);
     const targetBuffer = fs.readFileSync(target);
     if (!sourceBuffer.equals(targetBuffer)) {
       findings.push({ level: 'error', owner, message: `项目已有不同内容，未覆盖 assets/${toPosix(path.relative(projectAssets, target))}` });
@@ -195,7 +196,8 @@ function copyDependency(source, target, owner) {
     }
   } else if (mode === 'write') {
     fs.mkdirSync(path.dirname(target), { recursive: true });
-    fs.copyFileSync(source, target);
+    if (general.virtual(source)) fs.writeFileSync(target, general.read(source), {flag:'wx'});
+    else fs.copyFileSync(source, target);
     copied.push(target);
   }
 
@@ -291,6 +293,14 @@ function buildBasenameIndex(root) {
     }
   };
   walk(root);
+  for (const name of general.entries().keys()) {
+    const file = path.join(general.dir, name);
+    if (general.virtual(file)) index.set(name, [...(index.get(name) || []), file]);
+  }
+  for (const file of general.packedFiles()) {
+    const name = path.basename(file);
+    if (general.virtual(file)) index.set(name, [...(index.get(name) || []), file]);
+  }
   return index;
 }
 

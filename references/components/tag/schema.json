@@ -5,7 +5,2431 @@
     "rulesSection": "Tag 标签",
     "inventoryPage": "标签Tag✅",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-08"
+    "figmaAudit": "done-2026-09-08",
+    "components": {
+      "研报/列表项": {
+        "nodeId": "4102:15846",
+        "componentKey": "933c032a42df1b93dbc8bedbd43d7263f9023493",
+        "note": "位于 标签",
+        "nativeTargets": {
+          "4102:15846": {
+            "id": "4102:15846",
+            "nodes": [
+              {
+                "id": "4102:15846",
+                "n": "研报/列表项",
+                "t": "COMPONENT",
+                "p": "2946:6455",
+                "refs": {}
+              },
+              {
+                "id": "4102:15847",
+                "n": "封面容器",
+                "t": "FRAME",
+                "p": "4102:15846",
+                "refs": {}
+              },
+              {
+                "id": "4102:15849",
+                "n": "Tag_corner/研报行业",
+                "t": "INSTANCE",
+                "p": "4102:15847",
+                "refs": {},
+                "main": "3217:9157",
+                "set": "Tag_corner"
+              },
+              {
+                "id": "4102:15851",
+                "n": "标题行",
+                "t": "FRAME",
+                "p": "4102:15846",
+                "refs": {}
+              },
+              {
+                "id": "4102:15852",
+                "n": "Tag/研报分类",
+                "t": "INSTANCE",
+                "p": "4102:15851",
+                "refs": {},
+                "main": "2950:952",
+                "set": "Tag"
+              },
+              {
+                "id": "4102:15853",
+                "n": "标题",
+                "t": "TEXT",
+                "p": "4102:15851",
+                "refs": {}
+              },
+              {
+                "id": "4102:15854",
+                "n": "Frame 23",
+                "t": "FRAME",
+                "p": "4102:15846",
+                "refs": {}
+              },
+              {
+                "id": "4102:15855",
+                "n": "元信息",
+                "t": "TEXT",
+                "p": "4102:15854",
+                "refs": {}
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-report-list-item",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "标题",
+                "from": ".gj-report-title",
+                "required": true
+              },
+              {
+                "target": "元信息",
+                "from": ".gj-report-meta",
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Tag_corner"
+                },
+                "from": ".gj-tag-corner"
+              },
+              {
+                "target": {
+                  "set": "Tag"
+                },
+                "from": ".gj-tag"
+              }
+            ],
+            "images": [
+              {
+                "target": "封面",
+                "from": ".gj-report-cover img"
+              }
+            ],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Tag": {
+      "nodeId": "2950:1080",
+      "componentSetKey": "6414aea91f669284c66a12ba1e77be56fd2e3948",
+      "defaultVariantId": "2950:948",
+      "componentProperties": {
+        "Label#2950:66": {
+          "type": "TEXT",
+          "default": "标签"
+        },
+        "iconvisible#4102:0": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "icon#4102:67": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "f280419bb5c922265de6a7ba98d980f9cd12a0e3",
+          "defaultName": "icf_data_chart6-fill"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#4102:67",
+          "name": "icf_data_chart6-fill",
+          "componentKey": "f280419bb5c922265de6a7ba98d980f9cd12a0e3",
+          "nodeId": "4026:10276",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 66,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "2950:948",
+          "componentKey": "4e222f95aa3cd65d255cabe038a839dab56d2dd0",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Blue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:950",
+          "componentKey": "7c4a3dec3547f85322b364297b5dcedea32ef47b",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Blue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:952",
+          "componentKey": "c4875df8c3a5789d08a8a96501decc9f819f5151",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Blue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:954",
+          "componentKey": "56babec9793eb1631f3518c9c7f8efa5c135fdc5",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Blue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:956",
+          "componentKey": "b984acb39867de3aec67638007f00a23be1070a9",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Blue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:958",
+          "componentKey": "ec0fa904ed27c60e35dd01fbd52f2b8da64b238a",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Blue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:960",
+          "componentKey": "77a487a5fb223eadcef575c5e3c1a3b6cf899cbd",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Neutral",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:962",
+          "componentKey": "623b2782980a28b8d82451948886ad31d5d787bb",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Neutral",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:964",
+          "componentKey": "985cbee08d7c33e9876a18cbbc4abb2d8d63e666",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Neutral",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:966",
+          "componentKey": "11c9fbe202fc9c76651de5f07335590084bea085",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Neutral",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:968",
+          "componentKey": "51452ea05f915ea2e836ba1cde0639a54fc8848b",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Neutral",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:970",
+          "componentKey": "71dc388b6c59abe80244a64b8bc87273ef325353",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Neutral",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:972",
+          "componentKey": "9408fccdf1dfbb046be1359e52e8f5f71b227963",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Red",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:974",
+          "componentKey": "ef1900b409d019684ac403cc715e765aa5480690",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Red",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:976",
+          "componentKey": "0c1b9007d0edd2a645d16869d84b072d54d5ad28",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Red",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:978",
+          "componentKey": "8be68fcd05f78642bf52d4e15e53d486b1d0b048",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Red",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:980",
+          "componentKey": "ecb308d7bb8f5c9271475712033c576732dda1ef",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Red",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:982",
+          "componentKey": "523083379a46e0bfa0ffcd1e5f19dd9e0304cb6a",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Red",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:984",
+          "componentKey": "fc803a615978783a15f7cdf7caa110cf7ca46f5a",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Green",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:986",
+          "componentKey": "f878d380470d38a2fe5a45a55d2dd3eebbec270d",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Green",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:988",
+          "componentKey": "b5d3115445156aac7d774fc64e3a004acffa1822",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Green",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:990",
+          "componentKey": "0033611d8f937b9b47814fc71fae3b5433a42b15",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Green",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:992",
+          "componentKey": "44bd703b13932aea5851be30d6acdb921ddfba63",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Green",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:994",
+          "componentKey": "e1839d67cb820b023fe7a8c394c5f9fa41aa31e3",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Green",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:996",
+          "componentKey": "a09eba6aaea065d7c95917cc878e2914b796f201",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Orange",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:998",
+          "componentKey": "095dab101827578dc1fe4055b0cb4564b2ca18b1",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Orange",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1000",
+          "componentKey": "cae0debd0006308cb37bcbcd73ee9395036e7cbf",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Orange",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1002",
+          "componentKey": "4a316993fbbb8f4e402772075430dc3f6ec5ab49",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Orange",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1004",
+          "componentKey": "c8e47aa5260de236da45409918b648794f3281b2",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Orange",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1006",
+          "componentKey": "deb5fbcb6f22be8b7fd51cc05447536362b2023f",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Orange",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1008",
+          "componentKey": "858bf2a23ab0a024a5f5d23d5cdb9e1e50d9d0f4",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Yellow",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1010",
+          "componentKey": "416557ea29a9ea4dc478b79117e7549118032eaa",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Yellow",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1012",
+          "componentKey": "a340f1088c0bf4f22b2f91a60ef0b22f13995385",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Yellow",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1014",
+          "componentKey": "495e0abb70cdb56b6042d950d94b3ac03c72bcdd",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Yellow",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1016",
+          "componentKey": "e94caf00e77812b880723dbd4a08e4aeb363b98f",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Yellow",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1018",
+          "componentKey": "0052d96d22b78eb953e6ce8d36b66511b8bbea3c",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Yellow",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1020",
+          "componentKey": "a732ef8e7d9712b73e96b85211a13ed3e8768d6a",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Cyan",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1022",
+          "componentKey": "c9e90b7efc4e968df7095cd3370eec6e40e02dae",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Cyan",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1024",
+          "componentKey": "1d6a3e72f3db5f8cf205e7e96b64ec2d5c17cd46",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Cyan",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1026",
+          "componentKey": "31796f040a66fc2dc3a954f0d824966254b7286c",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Cyan",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1028",
+          "componentKey": "20b180bb93c2d2e65057de1f1ebf61fb5f62b45f",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Cyan",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1030",
+          "componentKey": "85a2972bd59c74046ca5319600727d8a971dcc33",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Cyan",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1032",
+          "componentKey": "0e2342db8f924e5f4248d3092401ca3eb35dee2b",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Sky",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1034",
+          "componentKey": "227fcbee630b49948304cfb1f60feb6722fc4413",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Sky",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1036",
+          "componentKey": "f742d1b16f3b37324506759735add6925880eec9",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Sky",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1038",
+          "componentKey": "af7681bd50bc3eb866aecd808224734190de8426",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Sky",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1040",
+          "componentKey": "436a43511e0498725e91990cbdcbd8beacd46b81",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Sky",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1042",
+          "componentKey": "094c52a97a23a5ba1bad6bfe615a50fc2a3f8bf9",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Sky",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1044",
+          "componentKey": "9380825bf553fc83c4557bfa6a8d8f2e66360d59",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "DeepBlue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1046",
+          "componentKey": "59d518e689c884bd9e5d3e9745c894834b8a3045",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "DeepBlue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1048",
+          "componentKey": "7098580679ac304d8920ad294d62cb333af94e75",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "DeepBlue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1050",
+          "componentKey": "e4fe087f29f5a00fcdc522dfd09c17638e57ee46",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "DeepBlue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1052",
+          "componentKey": "22db89a48062eea069dc5e56a67d7d76b34a0147",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "DeepBlue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1054",
+          "componentKey": "1d72151e39f6f20dff0e1051e17e030ad27ef311",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "DeepBlue",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1056",
+          "componentKey": "82f0be2d7e7890972ca426a99f8ded734b5a979c",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Purple",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1058",
+          "componentKey": "db8c0c463ba5d6f29fafec6121510ae4fb1ccc82",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Purple",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1060",
+          "componentKey": "37ae411ddc3ba92d1d3ca346456da203c10662b2",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Purple",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1062",
+          "componentKey": "bf3b1bf499ae1cf4e3226c0e17cb65e650a31b0e",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Purple",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1064",
+          "componentKey": "4275d5ea4783aa467876262b544281ca95530a9f",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Purple",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1066",
+          "componentKey": "629f23ef2e3f19f2767fc2673306234b6c5baad5",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Purple",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1068",
+          "componentKey": "829b7e15fc02f6fc40833dbb6e982706c93c3077",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Pink",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1070",
+          "componentKey": "bff4bb5ed8107c619cffbf8432cd3f7b902f6e03",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Pink",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1072",
+          "componentKey": "56c7cdb617c42a218c48d2100ff6ddfe989a05a1",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Pink",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1074",
+          "componentKey": "6c8e8bcfb377efc3ac8d860de033d6596ecba5d2",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Pink",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1076",
+          "componentKey": "f2b4bd3091ed569319e1e881c1f142f70b243907",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Pink",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "2950:1078",
+          "componentKey": "e3068e5c33379c5e14632abfa5340d6160002b5b",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Pink",
+            "shape": "default"
+          }
+        },
+        {
+          "nodeId": "4125:16232",
+          "componentKey": "91d60d0e43b24b1173a684706a8b8a242a8ad8a1",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Blue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16234",
+          "componentKey": "1647035928d369df00c320e0200aa68ceadae091",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Blue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16236",
+          "componentKey": "25f0cc1cd9279d743bbd8113b6df47f311818e49",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Blue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16238",
+          "componentKey": "6f5dfaf402016d3574678d2d0570d3cdde9b899f",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Blue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16240",
+          "componentKey": "8e1b241cc3e50f54ff9bde40e3742a1a37d08a4a",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Blue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16242",
+          "componentKey": "0c20d383993630f75f4d9f9a03550da0517a0ae2",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Blue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16244",
+          "componentKey": "8ad5cbe4346beec929be6601c0d7cbbdea75c4e3",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Neutral",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16246",
+          "componentKey": "242d4113b0e114920e560e53f699904921a37067",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Neutral",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16248",
+          "componentKey": "b3c587421aa621bb27ebef42fa2f7e542a6f51bf",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Neutral",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16250",
+          "componentKey": "8149dcdc3ca9a8937087f1a84031f7ba9ef58875",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Neutral",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16252",
+          "componentKey": "b040c7b96c1cdcc0252d59fb48dfeaeb82164a20",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Neutral",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16254",
+          "componentKey": "d6323df1e10eb61c5b7df76915a589995d1bf39b",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Neutral",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16256",
+          "componentKey": "527b66adba1f0688a04751deed33ca14ccdb2d83",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Red",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16258",
+          "componentKey": "590cbc20354b6bb16aa295d94033a48106c14f3a",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Red",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16260",
+          "componentKey": "1e38e14dd1b0494eed43f5b0a39a2e8a89e74676",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Red",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16262",
+          "componentKey": "84eb55a40daedbcb8a69b11b26869b5dca2949b7",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Red",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16264",
+          "componentKey": "4756284a40a4aa69469ce029844750e43eeae2de",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Red",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16266",
+          "componentKey": "fde2b705765b26c621bd8c43dcda6b0b3680fd44",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Red",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16268",
+          "componentKey": "80de65b94db33646adf2ab3b24af0ed46ad66cc4",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Green",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16270",
+          "componentKey": "462522a791a1f58f5a3273bdd95b8c952a26b555",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Green",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16272",
+          "componentKey": "c47a68af9f5ccef2c6c52857043f0de4dc8f28e2",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Green",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16274",
+          "componentKey": "14dde977508df9854d6e3d8fdaee28d14883f333",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Green",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16276",
+          "componentKey": "40711304b6bd7f629bbde1794854f78f42caed4d",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Green",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16278",
+          "componentKey": "310f173f6232c34498da9381b2e45aefc0339424",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Green",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16280",
+          "componentKey": "1cc2531804e2da0a370fe9be56ef062ed344b39d",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Orange",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16282",
+          "componentKey": "e3e689f1fb9fddc5ed43a8ed30702a8decb128f8",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Orange",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16284",
+          "componentKey": "526253d7a3bd46f64166b5ba59b28923f172f3b9",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Orange",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16286",
+          "componentKey": "0a678ffc84e489b414b0d94afb6dfaeebbf24bec",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Orange",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16288",
+          "componentKey": "6b7d6780b742539f344fdbff36d9e454b1b81bae",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Orange",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16290",
+          "componentKey": "75b5d1fcdf44f14e394d728423c6d8c9ca229e78",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Orange",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16292",
+          "componentKey": "ebc06520b48dec21490bc70e8db9eb778f4b5c0e",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Yellow",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16294",
+          "componentKey": "67ca47538e8e8344c06667401ff11fffad34260b",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Yellow",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16296",
+          "componentKey": "2776c84fcd68e26622e9f9bcedb02c782ca31241",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Yellow",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16298",
+          "componentKey": "4e86e4068798c9e758999fd8e90016162b030078",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Yellow",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16300",
+          "componentKey": "97d7e70cabd1143cc69aec2ca94214daca85e9ae",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Yellow",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16302",
+          "componentKey": "ac1f0e3f1e8ce2a2cb64d5475421b19d8fc4bb9e",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Yellow",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16304",
+          "componentKey": "552c87cc3a84fee77a9f715c02b1066f57529259",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Cyan",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16306",
+          "componentKey": "404bdfafee6a643f3052b99ee93f827308860413",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Cyan",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16308",
+          "componentKey": "9c0b232897f433c6c3e84cb305a5fc2482ddb1b8",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Cyan",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16310",
+          "componentKey": "5df0ab070dd63b512c0339af071d9686fbba96bd",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Cyan",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16312",
+          "componentKey": "a1c4f667588d6c877c0bfd90284151c3d9008982",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Cyan",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16314",
+          "componentKey": "982cf99512f5c283a238ebeb77ff98cd7160ad51",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Cyan",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16316",
+          "componentKey": "bcfc4d44fbef1f6b5bfd0efa22db42cb74c98a89",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Sky",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16318",
+          "componentKey": "e242053ab9f4863bd08fc9d01261f446629e0be4",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Sky",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16320",
+          "componentKey": "521c5b9cc29d0cffac57751d610b41a6514836a2",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Sky",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16322",
+          "componentKey": "34b16b9461ad6d184d8d7df66833e51d15791fdb",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Sky",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16324",
+          "componentKey": "1f198e66f54f32c3c404964114d543898f98b117",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Sky",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16326",
+          "componentKey": "3d6dc58a7a441872da7a1c9c0b08743a29b513b9",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Sky",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16328",
+          "componentKey": "dcc669cac4cdf4b169f6ea8b5eaefeae77388387",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "DeepBlue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16330",
+          "componentKey": "da01b2e818b2ed310a986d64c5cb28cf07bcadbb",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "DeepBlue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16332",
+          "componentKey": "a5f48e95eb0c5d31b170b570b90efb6a04eaae3a",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "DeepBlue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16334",
+          "componentKey": "c08f37e28edb92fcba07c4d94213aa5dbd9c5fe6",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "DeepBlue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16336",
+          "componentKey": "019128f7f801ab37aa74c8d07f4ed30ebbd15ef8",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "DeepBlue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16338",
+          "componentKey": "c61c534283bd0a5eafd54e863443402e8d7e5a78",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "DeepBlue",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16340",
+          "componentKey": "bc9568760eb8060cc6b367c0cdf430dadc92656f",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Purple",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16342",
+          "componentKey": "b8c3d07ac198e49d9914271866f1dd534aa80d4d",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Purple",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16344",
+          "componentKey": "1023f6bca2334128a70b6fa9a766b69f9820d925",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Purple",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16346",
+          "componentKey": "90e01da9e869278397f7e2c1bf76538c23fd06ed",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Purple",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16348",
+          "componentKey": "a304953cb5d9a46a8bd599dc317cd5c71272489c",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Purple",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16350",
+          "componentKey": "86edf958198c40a7f1f74b95d39512aac9886f0c",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Purple",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16352",
+          "componentKey": "65949de0fe85eb51ee14dfdfb499cac970c02e01",
+          "properties": {
+            "Style": "filled",
+            "Size": "Regular",
+            "Color": "Pink",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16354",
+          "componentKey": "d4eee9e1470ed267f7e1f82d74942a5556598bee",
+          "properties": {
+            "Style": "filled",
+            "Size": "Small",
+            "Color": "Pink",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16356",
+          "componentKey": "a767495b5f7f70f77c9e28bdc7407175a0e734e0",
+          "properties": {
+            "Style": "light",
+            "Size": "Regular",
+            "Color": "Pink",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16358",
+          "componentKey": "3f07f9008a4669a21abe445e8a5de538642348a9",
+          "properties": {
+            "Style": "light",
+            "Size": "Small",
+            "Color": "Pink",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16360",
+          "componentKey": "a12228909b6957e8152918114dfb6f812170618b",
+          "properties": {
+            "Style": "line",
+            "Size": "Regular",
+            "Color": "Pink",
+            "shape": "pill"
+          }
+        },
+        {
+          "nodeId": "4125:16362",
+          "componentKey": "cce09f93dc6135f54d6e24bde0e52aac0bff9416",
+          "properties": {
+            "Style": "line",
+            "Size": "Small",
+            "Color": "Pink",
+            "shape": "pill"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-tag",
+        "unless": "has:.gj-tag-close",
+        "classMap": {
+          "Style": {
+            "gj-tag-filled": "filled",
+            "gj-tag-line": "line",
+            "gj-tag-light": "light",
+            "_default": "light"
+          },
+          "Size": {
+            "gj-tag-small": "Small",
+            "_default": "Regular"
+          },
+          "Color": {
+            "gj-tag-blue": "Blue",
+            "gj-tag-neutral": "Neutral",
+            "gj-tag-red": "Red",
+            "gj-tag-error": "Red",
+            "gj-tag-green": "Green",
+            "gj-tag-success": "Green",
+            "gj-tag-orange": "Orange",
+            "gj-tag-warning": "Orange",
+            "gj-tag-yellow": "Yellow",
+            "gj-tag-cyan": "Cyan",
+            "gj-tag-sky": "Sky",
+            "gj-tag-deepblue": "DeepBlue",
+            "gj-tag-purple": "Purple",
+            "gj-tag-pink": "Pink",
+            "_default": "Blue"
+          },
+          "shape": {
+            "gj-tag-pill": "pill",
+            "_default": "default"
+          }
+        },
+        "label": "Label#2950:66",
+        "boolMap": {
+          "iconvisible#4102:0": "has:.gj-tag-icon"
+        },
+        "icon": {
+          "childClass": "gj-tag-icon",
+          "slot": "icon#4102:67"
+        },
+        "unsupportedClasses": {},
+        "note": ".gj-tag 默认为浅底蓝色（light / Blue）；success / warning / error 是 green / orange / red 的语义别名。"
+      }
+    },
+    "Tagclose": {
+      "nodeId": "2969:4514",
+      "componentSetKey": "aa37a58d8d40876b12a18965526b6796e9100f12",
+      "defaultVariantId": "2963:12124",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2963:12124",
+          "componentKey": "3784d630d540bda04ed80b031b1e983782b11fc1",
+          "properties": {
+            "Property 1": "Default"
+          }
+        },
+        {
+          "nodeId": "2969:4515",
+          "componentKey": "da7a37cf7ec774044dae3d90e8e999abe2c5e3f4",
+          "properties": {
+            "Property 1": "add"
+          }
+        }
+      ],
+      "htmlBinding": [
+        {
+          "rootClass": "gj-tag",
+          "when": "has:.gj-tag-close",
+          "classMap": {
+            "Property 1": {
+              "_default": "Default"
+            }
+          },
+          "textLayer": "Label",
+          "unsupportedClasses": {},
+          "note": "带关闭按钮的标签对应 Tagclose Default；Figma 仅 Regular 尺寸、无颜色变体，HTML 中的颜色/尺寸类不会还原。"
+        },
+        {
+          "rootClass": "gj-tag-add",
+          "classMap": {
+            "Property 1": {
+              "_default": "add"
+            }
+          },
+          "textLayer": "Label",
+          "unsupportedClasses": {}
+        }
+      ]
+    },
+    "Tag_group": {
+      "nodeId": "2998:210",
+      "componentSetKey": "8af958b045d0e4da9d58e29f2aacceec338e267c",
+      "defaultVariantId": "2998:289",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2998:289",
+          "componentKey": "c9b94aca7f4b4330d016e38af53bac6d0cd0494e",
+          "properties": {
+            "style": "light",
+            "count": "2"
+          }
+        },
+        {
+          "nodeId": "2998:683",
+          "componentKey": "b3eae0c18d398ed65e2b69ca7576ee1486a5d00a",
+          "properties": {
+            "style": "lined",
+            "count": "2"
+          }
+        },
+        {
+          "nodeId": "2998:209",
+          "componentKey": "0a452ff657dcc9867d9f8c89529f4d4ab0d7f2da",
+          "properties": {
+            "style": "light",
+            "count": "3"
+          }
+        },
+        {
+          "nodeId": "2998:686",
+          "componentKey": "58242fa3fa93008a98607c9bf6288484aea63697",
+          "properties": {
+            "style": "lined",
+            "count": "3"
+          }
+        },
+        {
+          "nodeId": "2998:220",
+          "componentKey": "9fc17040643bd20e5b69a4e2b517025ed38f1a46",
+          "properties": {
+            "style": "light",
+            "count": "4"
+          }
+        },
+        {
+          "nodeId": "2998:690",
+          "componentKey": "66e1b171b649c400a9e5d726598992df3e776625",
+          "properties": {
+            "style": "lined",
+            "count": "4"
+          }
+        },
+        {
+          "nodeId": "2998:229",
+          "componentKey": "ad10daca8f937b66b3b13d0c8f5e1e9ee050a721",
+          "properties": {
+            "style": "light",
+            "count": "5"
+          }
+        },
+        {
+          "nodeId": "2998:695",
+          "componentKey": "3704d136882569c7e88b29fdd120e5744ffbf1ff",
+          "properties": {
+            "style": "lined",
+            "count": "5"
+          }
+        },
+        {
+          "nodeId": "2998:238",
+          "componentKey": "3c7f88bef14e812d1904dbb198a81e924f6ea356",
+          "properties": {
+            "style": "light",
+            "count": "6"
+          }
+        },
+        {
+          "nodeId": "2998:701",
+          "componentKey": "dc9a6946ea1123586c4189506a1a76bb03cb050c",
+          "properties": {
+            "style": "lined",
+            "count": "6"
+          }
+        },
+        {
+          "nodeId": "2998:247",
+          "componentKey": "c570c1a54996cf7f4fb054c6692b479f42ebd375",
+          "properties": {
+            "style": "light",
+            "count": "7"
+          }
+        },
+        {
+          "nodeId": "2998:708",
+          "componentKey": "137741362e2caf237383825984c09bbcd2fdab24",
+          "properties": {
+            "style": "lined",
+            "count": "7"
+          }
+        },
+        {
+          "nodeId": "2998:256",
+          "componentKey": "1e89aa9fd2b2d451c0bfcb8ccfe17f1cde63c5f0",
+          "properties": {
+            "style": "light",
+            "count": "8"
+          }
+        },
+        {
+          "nodeId": "2998:716",
+          "componentKey": "52febade534ea3bba4c4e88169eaad61c2762d89",
+          "properties": {
+            "style": "lined",
+            "count": "8"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "2998:289": [
+          {
+            "nodeId": "2998:290",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:291",
+            "name": "Tag"
+          }
+        ],
+        "2998:683": [
+          {
+            "nodeId": "2998:684",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:685",
+            "name": "Tag"
+          }
+        ],
+        "2998:209": [
+          {
+            "nodeId": "2998:200",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:202",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:204",
+            "name": "Tag"
+          }
+        ],
+        "2998:686": [
+          {
+            "nodeId": "2998:687",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:688",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:689",
+            "name": "Tag"
+          }
+        ],
+        "2998:220": [
+          {
+            "nodeId": "2998:221",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:222",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:223",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:224",
+            "name": "Tag"
+          }
+        ],
+        "2998:690": [
+          {
+            "nodeId": "2998:691",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:692",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:693",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:694",
+            "name": "Tag"
+          }
+        ],
+        "2998:229": [
+          {
+            "nodeId": "2998:230",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:231",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:232",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:233",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:286",
+            "name": "Tag"
+          }
+        ],
+        "2998:695": [
+          {
+            "nodeId": "2998:696",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:697",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:698",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:699",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:700",
+            "name": "Tag"
+          }
+        ],
+        "2998:238": [
+          {
+            "nodeId": "2998:239",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:240",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:241",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:242",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:281",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:282",
+            "name": "Tag"
+          }
+        ],
+        "2998:701": [
+          {
+            "nodeId": "2998:702",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:703",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:704",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:705",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:706",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:707",
+            "name": "Tag"
+          }
+        ],
+        "2998:247": [
+          {
+            "nodeId": "2998:248",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:249",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:250",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:251",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:274",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:275",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:276",
+            "name": "Tag"
+          }
+        ],
+        "2998:708": [
+          {
+            "nodeId": "2998:709",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:710",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:711",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:712",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:713",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:714",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:715",
+            "name": "Tag"
+          }
+        ],
+        "2998:256": [
+          {
+            "nodeId": "2998:257",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:258",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:259",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:260",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:265",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:266",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:267",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:268",
+            "name": "Tag"
+          }
+        ],
+        "2998:716": [
+          {
+            "nodeId": "2998:717",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:718",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:719",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:720",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:721",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:722",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:723",
+            "name": "Tag"
+          },
+          {
+            "nodeId": "2998:724",
+            "name": "Tag"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-tag-group",
+        "classMap": {
+          "style": {
+            "has:.gj-tag-light": "light",
+            "_default": "lined"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "Tag"
+          ],
+          "layerNames": [
+            "Tag"
+          ]
+        },
+        "fallbackComposition": "实际子项数量/布局不在固定槽位母版范围内；保留真实容器和每个子项的独立映射。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-tag"
+          }
+        },
+        "unless": "has:.gj-tag-close"
+      }
+    },
+    "Tagclose_group": {
+      "nodeId": "2998:961",
+      "componentSetKey": "d764d49080b9b25bd66c2dcb686759bf32e9ca9b",
+      "defaultVariantId": "2998:960",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2998:960",
+          "componentKey": "c79c9185d0f7aba6002222bbd13d8604ee976d08",
+          "properties": {
+            "count": "2"
+          }
+        },
+        {
+          "nodeId": "2998:979",
+          "componentKey": "4c9d6b6d72f8f447aa3ad7cbe6190f0a6e8a8c0d",
+          "properties": {
+            "count": "3"
+          }
+        },
+        {
+          "nodeId": "2998:996",
+          "componentKey": "f02b72f79e53971012b1f9525a4d91d5e86470d5",
+          "properties": {
+            "count": "4"
+          }
+        },
+        {
+          "nodeId": "2998:1018",
+          "componentKey": "6953e1e1b7aaf30c190d0465f01c59d8da68a739",
+          "properties": {
+            "count": "5"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "2998:960": [
+          {
+            "nodeId": "2998:937",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:946",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:954",
+            "name": "Tagclose"
+          }
+        ],
+        "2998:979": [
+          {
+            "nodeId": "2998:980",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:981",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:982",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:983",
+            "name": "Tagclose"
+          }
+        ],
+        "2998:996": [
+          {
+            "nodeId": "2998:997",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:998",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:999",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1013",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1000",
+            "name": "Tagclose"
+          }
+        ],
+        "2998:1018": [
+          {
+            "nodeId": "2998:1019",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1020",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1021",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1022",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1039",
+            "name": "Tagclose"
+          },
+          {
+            "nodeId": "2998:1023",
+            "name": "Tagclose"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-tag-group",
+        "classMap": {},
+        "instanceChildren": {
+          "components": [
+            "Tag"
+          ],
+          "layerNames": [
+            "Tagclose"
+          ]
+        },
+        "fallbackComposition": "实际子项数量/布局不在固定槽位母版范围内；保留真实容器和每个子项的独立映射。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-tag"
+          }
+        },
+        "when": "has:.gj-tag-close"
+      }
+    },
+    "Tag_corner": {
+      "nodeId": "3217:9158",
+      "componentSetKey": "c239ac1782fa12cedbbf8080e2fb4c567abd9b62",
+      "defaultVariantId": "3217:9157",
+      "componentProperties": {
+        "icon#4102:134": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "Icon#4102:159": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "150f7dd4c44ed881d9d8f8fba0b2af286068cea1",
+          "defaultName": "icf_business_stock-fill"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "Icon#4102:159",
+          "name": "icf_business_stock-fill",
+          "componentKey": "150f7dd4c44ed881d9d8f8fba0b2af286068cea1",
+          "nodeId": "4026:10670",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 12,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "3217:9157",
+          "componentKey": "3bbbf303495b50e459708ae790631da14ad0e084",
+          "properties": {
+            "position": "top_left",
+            "Size": "medium",
+            "color": "black"
+          }
+        },
+        {
+          "nodeId": "3217:9167",
+          "componentKey": "2216cd51efdfd1a5629191af1cd34c72ff4ededb",
+          "properties": {
+            "position": "top_left",
+            "Size": "medium",
+            "color": "red"
+          }
+        },
+        {
+          "nodeId": "3217:9183",
+          "componentKey": "9f9c3a677d91376859c272e38be47aad729a9bba",
+          "properties": {
+            "position": "top_left",
+            "Size": "medium",
+            "color": "blue"
+          }
+        },
+        {
+          "nodeId": "3217:9199",
+          "componentKey": "55eb6dab1593d24cee7223847eda51b4aa908eff",
+          "properties": {
+            "position": "top_left",
+            "Size": "medium",
+            "color": "green"
+          }
+        },
+        {
+          "nodeId": "3217:9215",
+          "componentKey": "f353fa33698a0e969a0529a08581dc38ba5a312f",
+          "properties": {
+            "position": "top_left",
+            "Size": "medium",
+            "color": "grey"
+          }
+        },
+        {
+          "nodeId": "3217:9231",
+          "componentKey": "7d57d7479dde5f60f8fb09e9abe8b6ab1e966a15",
+          "properties": {
+            "position": "top_left",
+            "Size": "medium",
+            "color": "orange"
+          }
+        },
+        {
+          "nodeId": "3217:9156",
+          "componentKey": "6e38ea638741847021ef073de12ed784ace49016",
+          "properties": {
+            "position": "top_right",
+            "Size": "medium",
+            "color": "black"
+          }
+        },
+        {
+          "nodeId": "3217:9169",
+          "componentKey": "2112ddf1dd1d76f23b1e273c9deaaeb96e784915",
+          "properties": {
+            "position": "top_right",
+            "Size": "medium",
+            "color": "red"
+          }
+        },
+        {
+          "nodeId": "3217:9185",
+          "componentKey": "7ed3feb0ba0a1dbbe27c517a9133da2fcc86a13d",
+          "properties": {
+            "position": "top_right",
+            "Size": "medium",
+            "color": "blue"
+          }
+        },
+        {
+          "nodeId": "3217:9201",
+          "componentKey": "a138df76b4d6b5de87596bf23911b86322dbb5fa",
+          "properties": {
+            "position": "top_right",
+            "Size": "medium",
+            "color": "green"
+          }
+        },
+        {
+          "nodeId": "3217:9217",
+          "componentKey": "e4eb608651ea60f796a1bc91735ba8cd82eb1372",
+          "properties": {
+            "position": "top_right",
+            "Size": "medium",
+            "color": "grey"
+          }
+        },
+        {
+          "nodeId": "3217:9233",
+          "componentKey": "e6fd42278e5455f07321d2b8b733722f41155858",
+          "properties": {
+            "position": "top_right",
+            "Size": "medium",
+            "color": "orange"
+          }
+        },
+        {
+          "nodeId": "3217:9155",
+          "componentKey": "1e491875975b77fa1d30131fa024b0b61aeff4d8",
+          "properties": {
+            "position": "top_left",
+            "Size": "small",
+            "color": "black"
+          }
+        },
+        {
+          "nodeId": "3217:9171",
+          "componentKey": "e68709635425bf24714bd025ac620350109572fe",
+          "properties": {
+            "position": "top_left",
+            "Size": "small",
+            "color": "red"
+          }
+        },
+        {
+          "nodeId": "3217:9187",
+          "componentKey": "17db7d98717282e98117912ec21850ea2a8628f9",
+          "properties": {
+            "position": "top_left",
+            "Size": "small",
+            "color": "blue"
+          }
+        },
+        {
+          "nodeId": "3217:9203",
+          "componentKey": "296bdd5e19a13713eed38aa3c31622dace177f16",
+          "properties": {
+            "position": "top_left",
+            "Size": "small",
+            "color": "green"
+          }
+        },
+        {
+          "nodeId": "3217:9219",
+          "componentKey": "15bf05b7bb5ebb3f2be00edb5e20dfc1e719f2f4",
+          "properties": {
+            "position": "top_left",
+            "Size": "small",
+            "color": "grey"
+          }
+        },
+        {
+          "nodeId": "3217:9235",
+          "componentKey": "723904e610175ed3734e449125056f179317eaae",
+          "properties": {
+            "position": "top_left",
+            "Size": "small",
+            "color": "orange"
+          }
+        },
+        {
+          "nodeId": "3217:9154",
+          "componentKey": "5bd44c340e9ece278284d238576549d242dbca96",
+          "properties": {
+            "position": "top_right",
+            "Size": "small",
+            "color": "black"
+          }
+        },
+        {
+          "nodeId": "3217:9173",
+          "componentKey": "870226693eddde2848391e16ff0ca2a080a71e0f",
+          "properties": {
+            "position": "top_right",
+            "Size": "small",
+            "color": "red"
+          }
+        },
+        {
+          "nodeId": "3217:9189",
+          "componentKey": "cb1d0f715122ba3bfa6955681996230fff39c5d3",
+          "properties": {
+            "position": "top_right",
+            "Size": "small",
+            "color": "blue"
+          }
+        },
+        {
+          "nodeId": "3217:9205",
+          "componentKey": "693dd2ae4aa7d330bbfc0ec59feab8f488a43ed5",
+          "properties": {
+            "position": "top_right",
+            "Size": "small",
+            "color": "green"
+          }
+        },
+        {
+          "nodeId": "3217:9221",
+          "componentKey": "25d004c374707bed2d3e2e87e4f34b0b87b63ce6",
+          "properties": {
+            "position": "top_right",
+            "Size": "small",
+            "color": "grey"
+          }
+        },
+        {
+          "nodeId": "3217:9237",
+          "componentKey": "cdb8c182409f7e3ab39f4c713531fbd073f8d23c",
+          "properties": {
+            "position": "top_right",
+            "Size": "small",
+            "color": "orange"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-tag-corner",
+        "classMap": {
+          "position": {
+            "gj-tag-corner-tr": "top_right",
+            "_default": "top_left"
+          },
+          "Size": {
+            "gj-tag-corner-small": "small",
+            "_default": "medium"
+          },
+          "color": {
+            "gj-tag-corner-red": "red",
+            "gj-tag-corner-blue": "blue",
+            "gj-tag-corner-green": "green",
+            "gj-tag-corner-grey": "grey",
+            "gj-tag-corner-orange": "orange",
+            "_default": "black"
+          }
+        },
+        "textLayer": "Label",
+        "unsupportedClasses": {},
+        "note": ".gj-tag-corner 默认为半透明黑底（black / medium）。"
+      }
+    }
   },
   "purpose": "标识、分类或突出信息属性与状态。",
   "figma": {
@@ -106,19 +2530,21 @@
       "minWidth": 40,
       "paddingInline": 8,
       "radius": 4,
-      "radiusPill": 12,
+      "radiusPill": 999,
       "font": "12/18/600",
       "icon": 12,
-      "gap": 4
+      "gap": 4,
+      "sourceRadiusPill": 12
     },
     "Small": {
       "height": 18,
       "minWidth": 36,
       "paddingInline": 8,
       "radius": 4,
-      "radiusPill": 12,
+      "radiusPill": 999,
       "font": "10/14/400",
-      "icon": null
+      "icon": null,
+      "sourceRadiusPill": 12
     }
   },
   "states": [
@@ -132,7 +2558,7 @@
     "Display tags are not clickable and Tag has no disabled state.",
     "Text remains one line.",
     "TAG-002：边角标签（Tag_corner）是独立组件，不复用本组件的 11 色色阶；不得把边角标签当作本组件的 shape 变体来生成。",
-    "TAG-003 待设计确认：Filled + Neutral 组合（白字 #ffffff / 背景 #b8c0cc）实测对比度 1.83:1，不满足 WCAG AA 12px 文本 4.5:1 的要求，小字号正文场景需谨慎使用或等设计给出替代色。",
+    "TAG-003 调整前历史记录（当前已关闭，背景已改N07）：Filled + Neutral 组合（白字 #ffffff / 背景 #b8c0cc）实测对比度 1.83:1，不满足 WCAG AA 12px 文本 4.5:1 的要求，小字号正文场景需谨慎使用或等设计给出替代色。",
     "TAG-002 已关闭：Tag_corner 已完成真审计（见 cornerTag 字段），与主 Tag 组件并列展示，不作为本组件的 shape 变体。",
     "TAG-003 已关闭：Filled+Neutral 背景 2026-09-08 随 Figma 由 N06 改为 N07（已独立核实），对比度提升到 2.99:1，仍短于 12px 常规文本 4.5:1 的完整 AA 标准，如需完全达标需设计侧进一步调整。",
     "TAG-004 已关闭：Tag 不需要 hover/pressed 交互态；selectable 场景通过切换 style/color 属性表达选中，不新增设计状态。",
@@ -205,5 +2631,25 @@
     },
     "text": "Primitive/Neutral/N01（白字），字体同主 Tag 对应尺寸",
     "figmaVerification": "black/blue/green 三色已用 get_design_context 逐 variant 直接核实（medium+small 各至少一次）；red/grey/orange 按 get_variable_defs 汇总的语义色列表类推，未逐一用 get_design_context 复核。"
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-tag",
+      "gj-tag-add",
+      "gj-tag-corner",
+      "gj-tag-group",
+      "gj-report-list-item"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-tag-group",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-report-list-item",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
   }
 }

@@ -5,7 +5,112 @@
     "rulesSection": "Switch 开关",
     "inventoryPage": "switch",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-08"
+    "figmaAudit": "done-2026-09-08",
+    "componentSetKey": "5dc1cd55ac9082b6a834ead38dfc88ab9c151487",
+    "defaultVariantId": "3014:1926",
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Switch": {
+      "nodeId": "3014:1927",
+      "componentSetKey": "5dc1cd55ac9082b6a834ead38dfc88ab9c151487",
+      "defaultVariantId": "3014:1926",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3014:1926",
+          "componentKey": "785518595495c5f2800d88fa3193301fa9e88294",
+          "properties": {
+            "Size": "medium",
+            "on": "true",
+            "disable": "false"
+          }
+        },
+        {
+          "nodeId": "3014:1925",
+          "componentKey": "0ad3e8e390040a1426ebd7c710a7266649938555",
+          "properties": {
+            "Size": "medium",
+            "on": "true",
+            "disable": "true"
+          }
+        },
+        {
+          "nodeId": "3014:1924",
+          "componentKey": "18132d971ffd525916a8f9c3a2b26a88edffa2f3",
+          "properties": {
+            "Size": "medium",
+            "on": "false",
+            "disable": "false"
+          }
+        },
+        {
+          "nodeId": "3014:1922",
+          "componentKey": "8c1a25edc23d721d165155fd8cf445648e2d0670",
+          "properties": {
+            "Size": "medium",
+            "on": "false",
+            "disable": "true"
+          }
+        },
+        {
+          "nodeId": "3014:1923",
+          "componentKey": "919c4df38c1ef10992dc2453a31757b8aff203df",
+          "properties": {
+            "Size": "small",
+            "on": "true",
+            "disable": "false"
+          }
+        },
+        {
+          "nodeId": "3014:1921",
+          "componentKey": "e9a6c3e10534dad00209a963e0b19a2f03d96a51",
+          "properties": {
+            "Size": "small",
+            "on": "true",
+            "disable": "true"
+          }
+        },
+        {
+          "nodeId": "3014:1920",
+          "componentKey": "38d72109a982739eba675e807d317c2ec41251ff",
+          "properties": {
+            "Size": "small",
+            "on": "false",
+            "disable": "false"
+          }
+        },
+        {
+          "nodeId": "3014:1919",
+          "componentKey": "ad5f9175abff79688a9a070f6abe27479f704100",
+          "properties": {
+            "Size": "small",
+            "on": "false",
+            "disable": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-switch",
+        "classMap": {
+          "Size": {
+            "gj-switch-small": "small",
+            "_default": "medium"
+          },
+          "on": {
+            "has:input[checked]": "true",
+            "_default": "false"
+          },
+          "disable": {
+            "has:input[disabled]": "true",
+            "_default": "false"
+          }
+        },
+        "unsupportedClasses": {},
+        "note": "开关本身无文字；旁边说明文字由导入插件按普通文本处理。"
+      }
+    }
   },
   "purpose": "控制立即生效的布尔设置。",
   "figma": {
@@ -149,5 +254,12 @@
       "decision": "thumb 正式语义确认为 Background/Container，而非 Figma 当前节点绑定的 Text/reversal。两者视觉值相同（#FFFFFF），componentToken 已统一为 Background/Container；建议 Figma 侧后续同步，不阻塞当前实现。",
       "source": "用户设计确认"
     }
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-switch"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
+  }
 }

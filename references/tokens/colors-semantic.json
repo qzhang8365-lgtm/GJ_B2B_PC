@@ -20,7 +20,6 @@
     "Button/Primary/Bg-hover": { "value": "{Primitive/Blue/B05}", "resolved": "#6D9FFF", "usage": "主按钮-hover" },
     "Button/Primary/Bg-pressed": { "value": "{Primitive/Blue/B07}", "resolved": "#1F63F0", "usage": "主按钮-按下" },
     "Button/Primary/Bg-disable": { "value": "{Primitive/Blue/B04}", "resolved": "#9CC0FF", "usage": "主按钮-不可用" },
-    "Button/Secondary/Disable": { "value": "{Primitive/Blue/B04}", "resolved": "#9CC0FF", "usage": "次按钮禁用文字与描边；像素同 Primary disable，本地专属语义（BTN-002），不再借用 Primary token" },
     "Button/Red/Bg-default": { "value": "{Primitive/Red/R06}", "resolved": "#F93838", "usage": "红色按钮-默认" },
     "Button/Red/Bg-hover": { "value": "{Primitive/Red/R05}", "resolved": "#F96666", "usage": "红色按钮-hover" },
     "Button/Red/Bg-pressed": { "value": "{Primitive/Red/R07}", "resolved": "#D92020", "usage": "红色按钮-按下" },

@@ -21,18 +21,49 @@
     "Icon.icon_only": "only"
   },
   "variableScopes": {
-    "Background/*": ["FRAME_FILL", "SHAPE_FILL"],
-    "Button/*": ["FRAME_FILL", "SHAPE_FILL"],
-    "Border/*": ["STROKE_COLOR"],
-    "Text/*": ["TEXT_FILL", "SHAPE_FILL"],
-    "Components/control-*": ["WIDTH_HEIGHT"],
-    "Radius/*": ["CORNER_RADIUS"],
-    "Interval/*": ["GAP"]
+    "Background/*": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+    ],
+    "Button/*": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+    ],
+    "Border/*": [
+      "STROKE_COLOR"
+    ],
+    "Text/*": [
+      "TEXT_FILL",
+      "SHAPE_FILL"
+    ],
+    "Components/control-*": [
+      "WIDTH_HEIGHT"
+    ],
+    "Radius/*": [
+      "CORNER_RADIUS"
+    ],
+    "Interval/*": [
+      "GAP"
+    ]
   },
   "accessibility": {
     "element": "button",
     "iconOnly": "aria-label is required; omit visible text; square hit area; padding-block 0 via Interval/space1; do not mix with gj-icon-button",
     "disabled": "native disabled attribute",
     "focus": "native :focus-visible only; not a Figma or spec showcase state; no Prototype Reaction"
+  },
+  "danger": {
+    "componentSets": [
+      "Button_Danger/Medium",
+      "Button_Danger/Large",
+      "Button_Danger/Small"
+    ],
+    "schema": "schema.json#variantSets",
+    "runtimeClasses": [
+      "gj-btn-danger",
+      "gj-btn-delete"
+    ],
+    "mapping": "按尺寸选择组件集，再按 State / Icon 选择真实 Key；Label 与 icon 属性名逐集读取，禁止沿用普通 Button 的属性后缀。",
+    "sourcePage": "861:828"
   }
 }

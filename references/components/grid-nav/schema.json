@@ -7,7 +7,292 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2638:1000",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "keyRegistrationExcluded": {
+      "2938:2212": "GridNav：说明或示例画板，仅含实例（24 个），不是母版",
+      "4142:16648": "GridNav：说明或示例画板，仅含实例（16 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "GridNav-item": {
+      "nodeId": "2938:3783",
+      "componentSetKey": "7985047f6a1e07655860de3ebc52f2e93784b86c",
+      "defaultVariantId": "2938:3782",
+      "componentProperties": {
+        "Text#2943:0": {
+          "type": "TEXT",
+          "default": "最多6个字…"
+        },
+        "Icon#4142:316": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "8cad2f3088098b5797dc4f75aa368a5caffb0a7b",
+          "defaultName": "badge=false"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2938:3782",
+          "componentKey": "44e6dc4845426569ebde1ec97b503e17c8e3529c",
+          "properties": {
+            "badge": "false",
+            "number_badge": "false"
+          }
+        },
+        {
+          "nodeId": "2942:539",
+          "componentKey": "7714f90f6e93b0c438e5d93880f610f7a4bda496",
+          "properties": {
+            "badge": "true",
+            "number_badge": "false"
+          }
+        },
+        {
+          "nodeId": "3372:4331",
+          "componentKey": "4ba970978675b61440f5e7d70ad8f86685c2deea",
+          "properties": {
+            "badge": "true",
+            "number_badge": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-gridnav-item",
+        "classMap": {
+          "badge": {
+            "has:.gj-badge-dot": "true",
+            "_default": "false"
+          },
+          "number_badge": {
+            "has:.gj-badge-count": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "Text#2943:0": ".gj-gridnav-label"
+        },
+        "assetMap": {
+          "Icon#4142:316": ".gj-gridnav-icon"
+        }
+      }
+    },
+    "GridNav": {
+      "nodeId": "2942:532",
+      "componentSetKey": "e87049cdd762c478b5db5b9f1a8de33fe228b991",
+      "defaultVariantId": "2942:531",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2942:531",
+          "componentKey": "ab2cd6d26678a25406e192699a613585d04f9c47",
+          "properties": {
+            "grid": "4*1"
+          }
+        },
+        {
+          "nodeId": "2943:2411",
+          "componentKey": "96ff60994cd0281d023989ec3bb93f13ee9e390c",
+          "properties": {
+            "grid": "5*1"
+          }
+        },
+        {
+          "nodeId": "2942:603",
+          "componentKey": "9db10d751f818dc8be5b87ceea547e06dea3c657",
+          "properties": {
+            "grid": "4*2"
+          }
+        },
+        {
+          "nodeId": "2943:2443",
+          "componentKey": "9e7e4796a37a7f4ba0c5705a2edaaa9be69f541a",
+          "properties": {
+            "grid": "5*2"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "2942:531": [
+          {
+            "nodeId": "2938:3820",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:512",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:518",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:629",
+            "name": "GridNav-item"
+          }
+        ],
+        "2943:2411": [
+          {
+            "nodeId": "2943:2412",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2413",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2414",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2415",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2436",
+            "name": "GridNav-item"
+          }
+        ],
+        "2942:603": [
+          {
+            "nodeId": "2942:604",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:605",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:606",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:622",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:686",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:693",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:700",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2942:707",
+            "name": "GridNav-item"
+          }
+        ],
+        "2943:2443": [
+          {
+            "nodeId": "2943:2444",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2445",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2446",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2447",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2448",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2449",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2450",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2451",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2492",
+            "name": "GridNav-item"
+          },
+          {
+            "nodeId": "2943:2499",
+            "name": "GridNav-item"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-gridnav",
+        "classMap": {
+          "grid": {
+            "gj-gridnav-cols-5&&count:.gj-gridnav-item=5": "5*1",
+            "gj-gridnav-cols-5&&count:.gj-gridnav-item=10": "5*2",
+            "gj-gridnav-cols-4&&count:.gj-gridnav-item=4": "4*1",
+            "gj-gridnav-cols-4&&count:.gj-gridnav-item=8": "4*2",
+            "_default": "unrepresented"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "GridNav"
+          ],
+          "layerNames": [
+            "GridNav-item"
+          ]
+        },
+        "fallbackComposition": "实际子项数量或布局与固定母版不同，保留真实容器和子项映射。"
+      }
+    },
+    "Placeholder/placeholder": {
+      "nodeId": "2938:3784",
+      "componentSetKey": "6072cc727df2904a9c2bbbe5280dfb55989c0b57",
+      "defaultVariantId": "2936:1709",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2936:1709",
+          "componentKey": "8cad2f3088098b5797dc4f75aa368a5caffb0a7b",
+          "properties": {
+            "badge": "false"
+          }
+        },
+        {
+          "nodeId": "2938:3785",
+          "componentKey": "e004e9705fe17defd9c060370d357f9c4e292931",
+          "properties": {
+            "badge": "dot"
+          }
+        },
+        {
+          "nodeId": "3372:4362",
+          "componentKey": "c0fe4b72f3313f5c5493f710c189fc1276e89af2",
+          "properties": {
+            "badge": "number"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-gridnav-item"
+        ],
+        "reason": "母版占位图包含固定 Logo，实际入口资源保留原图；由 GridNav-item 的图标/徽标和资源映射处理。",
+        "evidence": {
+          "nodeId": "2936:1709",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    }
   },
   "purpose": "聚合平级快捷功能入口，不代替产品主导航。",
   "implementation": {
@@ -50,17 +335,38 @@
       }
     ],
     "boardSymbols": [
-      {"nodeId": "2938:2212", "name": "规范说明画板 GridNav", "role": "documentation"},
-      {"nodeId": "2976:765", "name": "说明画板内 5*2 实例，宽 372，列距被挤成 8", "role": "documentation-instance"},
-      {"nodeId": "4142:16648", "name": "母版旁 4*2 实例 308×148", "role": "loose-instance"}
+      {
+        "nodeId": "2938:2212",
+        "name": "规范说明画板 GridNav",
+        "role": "documentation"
+      },
+      {
+        "nodeId": "2976:765",
+        "name": "说明画板内 5*2 实例，宽 372，列距被挤成 8",
+        "role": "documentation-instance"
+      },
+      {
+        "nodeId": "4142:16648",
+        "name": "母版旁 4*2 实例 308×148",
+        "role": "loose-instance"
+      }
     ]
   },
   "properties": {
-    "grid": ["4*1", "5*1", "4*2", "5*2"],
+    "grid": [
+      "4*1",
+      "5*1",
+      "4*2",
+      "5*2"
+    ],
     "items": "GridNavItem[]",
     "item.icon": "required icon asset",
     "item.text": "required string",
-    "item.badge": ["none", "dot", "number"],
+    "item.badge": [
+      "none",
+      "dot",
+      "number"
+    ],
     "item.badgeValue": "number",
     "item.disabled": "boolean"
   },
@@ -71,17 +377,33 @@
   },
   "normalizedProperties": {
     "item": {
-      "badge": [false, true],
-      "number_badge": [false, true],
+      "badge": [
+        false,
+        true
+      ],
+      "number_badge": [
+        false,
+        true
+      ],
       "publishedCombinations": [
         "badge=false, number_badge=false",
         "badge=true, number_badge=false",
         "badge=true, number_badge=true"
       ]
     },
-    "grid": ["4*1", "5*1", "4*2", "5*2"]
+    "grid": [
+      "4*1",
+      "5*1",
+      "4*2",
+      "5*2"
+    ]
   },
-  "structure": ["item-click-target", "icon-slot", "optional-composed-badge", "title"],
+  "structure": [
+    "item-click-target",
+    "icon-slot",
+    "optional-composed-badge",
+    "title"
+  ],
   "dimensions": {
     "itemContentWidth": 68,
     "itemHeight": 70,
@@ -91,8 +413,14 @@
     "iconTitleGap": 8,
     "columnGap": 12,
     "rowGap": 8,
-    "gridWidth": {"4": 308, "5": 388},
-    "gridHeight": {"1": 70, "2": 148},
+    "gridWidth": {
+      "4": 308,
+      "5": 388
+    },
+    "gridHeight": {
+      "1": 70,
+      "2": 148
+    },
     "maxItems": 10
   },
   "typography": {
@@ -110,7 +438,9 @@
     "title": "Text/Secondary",
     "itemHover": "Background/Hover"
   },
-  "states": ["default"],
+  "states": [
+    "default"
+  ],
   "confirmedDecisions": [
     "Figma 带 badge 的 GridNav-item 仅设计师使用；代码组合 Badge 组件及图标右上角位置规则。",
     "旧 背景色/* 已改绑 Background/Secondary。",
@@ -129,11 +459,32 @@
     "Do not copy column gap 8 from documentation instance 2976:765.",
     "Do not publish extra Figma state variants; use Background/Hover in code."
   ],
-  "dependencies": ["Icon", "Badge", "Tooltip"],
+  "dependencies": [
+    "Icon",
+    "Badge",
+    "Tooltip"
+  ],
   "knownFigmaIssues": [],
   "pendingExtraction": [],
   "partialMeasurements": [
     "Placeholder 子树仍可见 Background/Container；可见槽填充按用户确认的 Background/Secondary",
     "Figma 不发布状态轴；Hover 为代码补充并已写入 Token"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-gridnav",
+      "gj-gridnav-item"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-gridnav",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-gridnav-item",
+        "reason": "母版占位图包含固定 Logo，实际入口资源保留原图；由 GridNav-item 的图标/徽标和资源映射处理。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

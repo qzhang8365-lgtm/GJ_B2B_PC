@@ -58,7 +58,7 @@ main() {
   version_gt "$REMOTE" "$LOCAL" || return 0   # 已是最新（或本地更新）
 
   if [ "$CHECK_ONLY" -eq 1 ]; then
-    echo "发现新版本 V$REMOTE（当前 V$LOCAL）"
+    echo "发现新版本 V${REMOTE}（当前 V${LOCAL}）"
     return 0
   fi
 
@@ -104,7 +104,7 @@ version_gt() {
 
 upgrade() {
   local ver="$1" old="$2" work zip newdir parent backup
-  command -v unzip >/dev/null 2>&1 || { echo "发现新版本 V$ver，但缺少 unzip，未自动升级"; return 0; }
+  command -v unzip >/dev/null 2>&1 || { echo "发现新版本 V${ver}，但缺少 unzip，未自动升级"; return 0; }
 
   work="$(mktemp -d 2>/dev/null || mktemp -d -t gjskill)" || return 0
   zip="$work/skill.zip"
@@ -132,7 +132,7 @@ upgrade() {
   parent="$(dirname "$SKILL_DIR")"
   backup="${HOME:-$work}/.cache/gj-b2b-pc-design-skill/backup-v$old-$(date +%Y%m%d%H%M%S)"
   mkdir -p "$(dirname "$backup")" 2>/dev/null || backup="$work/backup"
-  [ -w "$parent" ] || { echo "发现新版本 V$ver，但 Skill 目录不可写，未自动升级"; rm -rf "$work"; return 0; }
+  [ -w "$parent" ] || { echo "发现新版本 V${ver}，但 Skill 目录不可写，未自动升级"; rm -rf "$work"; return 0; }
 
   if ! mv "$SKILL_DIR" "$backup" 2>/dev/null; then
     rm -rf "$work"; return 0
@@ -142,7 +142,7 @@ upgrade() {
     rm -rf "$work"; return 0
   fi
   rm -rf "$work"
-  echo "已更新到 V$ver（原 V$old 已备份到 $backup）"
+  echo "已更新到 V${ver}（原 V$old 已备份到 ${backup}）"
 }
 
 main 2>/dev/null

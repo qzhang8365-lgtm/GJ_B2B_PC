@@ -7,7 +7,112 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "3630:3133",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "componentSetKey": "404f2020b5e94ab0569de23248fcbeb4b4955041",
+    "defaultVariantId": "3630:3132",
+    "keyRegistrationExcluded": {
+      "3630:3375": "Popover / Documentation：说明或示例画板，仅含实例（7 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "popover_basic": {
+      "nodeId": "3630:3133",
+      "componentSetKey": "404f2020b5e94ab0569de23248fcbeb4b4955041",
+      "defaultVariantId": "3630:3132",
+      "componentProperties": {
+        "Instance#4518:103": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "97494f40f9de03f7764af54b6486dbfb3e8fec76",
+          "defaultName": "icf_system_check-circle-fill"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "Instance#4518:103",
+          "name": "icf_system_check-circle-fill",
+          "componentKey": "97494f40f9de03f7764af54b6486dbfb3e8fec76",
+          "nodeId": "3107:2163",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 2,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey（2026-11-11 用户补绑定后登记）"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "3630:3132",
+          "componentKey": "98b235c54fe886ef7cb32f11e4d03ca673863d00",
+          "properties": {
+            "button": "1"
+          }
+        },
+        {
+          "nodeId": "3630:3131",
+          "componentKey": "44e116271507dba12aa114bb78b8ebd6923764fe",
+          "properties": {
+            "button": "2"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-popover",
+        "classMap": {},
+        "countMap": {
+          "button": {
+            "components": [
+              "Button",
+              "TextButton"
+            ]
+          }
+        },
+        "textMap": {
+          "text:任务创建成功": ".gj-popover-title",
+          "text:description-text": ".gj-popover-desc"
+        },
+        "instanceChildren": {
+          "components": [
+            "Button",
+            "TextButton"
+          ],
+          "layerNames": [
+            "Button"
+          ]
+        },
+        "fallbackComposition": "动作数量不在 1/2 范围，保留实际按钮组合。",
+        "assetMap": {
+          "Instance#4518:103": ".gj-popover-icon"
+        },
+        "visibleMap": {
+          "icf_system_check-circle-fill": "has:.gj-popover-icon"
+        }
+      },
+      "instanceSlots": {
+        "3630:3132": [
+          {
+            "nodeId": "4518:23900",
+            "name": "icf_system_check-circle-fill"
+          },
+          {
+            "nodeId": "3630:2235",
+            "name": "Button"
+          }
+        ],
+        "3630:3131": [
+          {
+            "nodeId": "4518:23906",
+            "name": "icf_system_check-circle-fill"
+          },
+          {
+            "nodeId": "3630:3121",
+            "name": "Button"
+          },
+          {
+            "nodeId": "3630:3125",
+            "name": "Button"
+          }
+        ]
+      }
+    }
   },
   "purpose": "显示无指向箭头的居中短结果或简单确认。",
   "implementation": {
@@ -49,7 +154,10 @@
     "componentDescription": "无箭头、内容居中的基础弹出框。用于短文本结果反馈和简单确认；button=1 为单主按钮，button=2 为取消＋主操作。内容结构固定，不承载复杂表单。"
   },
   "properties": {
-    "button": ["1", "2"],
+    "button": [
+      "1",
+      "2"
+    ],
     "title": "string",
     "description": "string",
     "icon": "graphic-slot"
@@ -75,7 +183,12 @@
     "title": "中文/S2-CN-S",
     "description": "中文/S8-CN-R"
   },
-  "structure": ["status-graphic", "title", "description", "action-area"],
+  "structure": [
+    "status-graphic",
+    "title",
+    "description",
+    "action-area"
+  ],
   "behavior": {
     "pointer": "No arrow. This is not an anchored bubble.",
     "content": "Short result or simple confirm only. Do not place forms, lists, cascades or multi-step tasks inside."
@@ -89,7 +202,10 @@
     "Confirm actions use shared Button Large. Do not restyle height or padding.",
     "Graphic is a 48px fill-icon slot, not a Status variant axis."
   ],
-  "dependencies": ["Button", "Icon"],
+  "dependencies": [
+    "Button",
+    "Icon"
+  ],
   "knownFigmaIssues": [],
   "pendingExtraction": [],
   "confirmedDecisions": [
@@ -110,5 +226,17 @@
     "列 gap 20、文案 gap 16、文案水平 20、内边距 40·24·24 生成代码未绑 Interval；按等价 space6 / space5 / space6 / space9·space7 记录。",
     "圆角生成 16，未返回 Radius 绑定；按 Radius-XL。dimensions.json 里 Radius-LG 的 usage 仍写 Popover，以画板实例 16 为准。",
     "本画板未给出视口锚点或遮罩；规范页在演示框内展示，不把 Popover 写成 position:fixed。"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-popover"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-popover",
+        "reason": "按钮通过真实源节点 ID 区分同名槽位；动作数量超出母版范围时保留实际组合。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

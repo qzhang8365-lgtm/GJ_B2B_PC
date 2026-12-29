@@ -13,7 +13,201 @@
       "3112:2995"
     ],
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09; re-verified-2026-09-10-TST-002-and-TST-004-closed"
+    "figmaAudit": "done-2026-09-09; re-verified-2026-09-10-TST-002-and-TST-004-closed",
+    "keyRegistrationExcluded": {
+      "3586:40": "Toast / Documentation：说明或示例画板，仅含实例（25 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Toast_float": {
+      "nodeId": "3107:2600",
+      "componentSetKey": "5558be37bf959f405a1aadd1a52488ac98e44e3f",
+      "defaultVariantId": "3107:2599",
+      "componentProperties": {
+        "close button#3107:0": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Text#4513:44": {
+          "type": "TEXT",
+          "default": "这是一条toast提示"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3107:2599",
+          "componentKey": "e12586c6548b825869185dcdf3f1a5885461affb",
+          "properties": {
+            "type": "info"
+          }
+        },
+        {
+          "nodeId": "3107:2597",
+          "componentKey": "4e29ce5c82a6ffa2ba85682e1fb5ee320d97ef86",
+          "properties": {
+            "type": "success"
+          }
+        },
+        {
+          "nodeId": "3107:2596",
+          "componentKey": "4363111b5fee09af90a54fa74c207ec554f87ba4",
+          "properties": {
+            "type": "error"
+          }
+        },
+        {
+          "nodeId": "3107:2598",
+          "componentKey": "6b82c46f409f4a522c9df177446be00bf0980231",
+          "properties": {
+            "type": "warning"
+          }
+        },
+        {
+          "nodeId": "3107:2595",
+          "componentKey": "e398306cc787d73286d7289cca84f8081f297538",
+          "properties": {
+            "type": "loading"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-toast",
+        "when": "!gj-toast-transparent&&!gj-toast-black",
+        "classMap": {
+          "type": {
+            "gj-toast-success": "success",
+            "gj-toast-error": "error",
+            "gj-toast-warning": "warning",
+            "gj-toast-loading": "loading",
+            "_default": "info"
+          }
+        },
+        "boolMap": {
+          "close button#3107:0": "has:.gj-toast-close"
+        },
+        "textMap": {
+          "Text#4513:44": ".gj-toast-text"
+        },
+        "unsupportedClasses": {}
+      }
+    },
+    "Toast_transparent": {
+      "nodeId": "3107:2688",
+      "componentSetKey": "e33b4e1348027a68b516bf08dd709708383a1130",
+      "defaultVariantId": "3107:2689",
+      "componentProperties": {
+        "close button#3107:0": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Text#4513:50": {
+          "type": "TEXT",
+          "default": "这是一条toast提示"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3107:2689",
+          "componentKey": "b8c03e4f315d21b490b3e31f86a713091ab2c528",
+          "properties": {
+            "type": "info"
+          }
+        },
+        {
+          "nodeId": "3107:2693",
+          "componentKey": "cd141b8ed84ba8aef395a4225f781791e4be4ec4",
+          "properties": {
+            "type": "success"
+          }
+        },
+        {
+          "nodeId": "3107:2697",
+          "componentKey": "0ea03b79b1f314d397cb333382e237b93cd21f1e",
+          "properties": {
+            "type": "error"
+          }
+        },
+        {
+          "nodeId": "3107:2701",
+          "componentKey": "fe571fd75798d3e8d9c19850e665fbee17ea3700",
+          "properties": {
+            "type": "warning"
+          }
+        },
+        {
+          "nodeId": "3107:2705",
+          "componentKey": "e72bba79d8901756f355a9cd25feb46993842eb3",
+          "properties": {
+            "type": "loading"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-toast",
+        "when": "gj-toast-transparent",
+        "classMap": {
+          "type": {
+            "gj-toast-success": "success",
+            "gj-toast-error": "error",
+            "gj-toast-warning": "warning",
+            "gj-toast-loading": "loading",
+            "_default": "info"
+          }
+        },
+        "boolMap": {
+          "close button#3107:0": "has:.gj-toast-close"
+        },
+        "textMap": {
+          "Text#4513:50": ".gj-toast-text"
+        },
+        "unsupportedClasses": {}
+      }
+    },
+    "Toast_black": {
+      "nodeId": "3112:2995",
+      "componentSetKey": "b477bec3e919aff4eefac7faf65e31fb3ae5c909",
+      "defaultVariantId": "3112:2994",
+      "componentProperties": {
+        "Text#4513:56": {
+          "type": "TEXT",
+          "default": "已提交"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3112:2994",
+          "componentKey": "b3b04788fc8c6a69078cff5c27f1c1178ff862fa",
+          "properties": {
+            "icon": "true"
+          }
+        },
+        {
+          "nodeId": "3112:3008",
+          "componentKey": "51278543d2d4a8e8045ec18128479d5ecff27cf3",
+          "properties": {
+            "icon": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-toast",
+        "when": "gj-toast-black",
+        "classMap": {
+          "icon": {
+            "has:.gj-toast-icon": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "Text#4513:56": ".gj-toast-text"
+        },
+        "unsupportedClasses": {}
+      }
+    }
   },
   "purpose": "提供非阻断的操作结果、系统状态和轻量提醒。",
   "implementation": {
@@ -197,5 +391,12 @@
     "Float/Transparent 的 8px 圆角、12×16 内边距、12px gap 来自 get_design_context 实测，variable_defs 未返回 Radius/Interval 绑定",
     "Black 垂直 12px 在生成代码里绑到 Radius/Radius-LG，水平 20px 绑 Interval/space6",
     "Black 底部 24px 与文档区顶部 24px 同值；Figma 未单独量底部边距"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-toast"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
+  }
 }

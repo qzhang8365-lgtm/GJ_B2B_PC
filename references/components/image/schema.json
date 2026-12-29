@@ -7,7 +7,382 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "2638:2636",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "components": {
+      "Img_mask": {
+        "nodeId": "3530:1855",
+        "componentKey": "39c6e9cc329e6d3dbe4f03b67e263742cd6fdc29",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3530:1855": {
+            "id": "3530:1855",
+            "nodes": [
+              {
+                "id": "3530:1855",
+                "n": "Img_mask",
+                "t": "COMPONENT",
+                "p": "2638:2636",
+                "visible": true,
+                "refs": {}
+              },
+              {
+                "id": "3530:1543",
+                "n": "Mask",
+                "t": "INSTANCE",
+                "p": "3530:1855",
+                "visible": true,
+                "refs": {},
+                "main": "3126:3845",
+                "set": "Mask"
+              },
+              {
+                "id": "3530:1815",
+                "n": "Image_Preview",
+                "t": "INSTANCE",
+                "p": "3530:1855",
+                "visible": true,
+                "refs": {},
+                "main": "3530:1790",
+                "set": "Image_Preview",
+                "image": true
+              },
+              {
+                "id": "3530:1817",
+                "n": "buttons",
+                "t": "FRAME",
+                "p": "3530:1855",
+                "visible": true,
+                "refs": {}
+              },
+              {
+                "id": "3530:1849",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3530:1817",
+                "visible": true,
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3530:1827",
+                "n": "1/5",
+                "t": "TEXT",
+                "p": "3530:1817",
+                "visible": true,
+                "refs": {}
+              },
+              {
+                "id": "3530:1851",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3530:1817",
+                "visible": true,
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-image-viewer",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "1/5",
+                "from": [
+                  ".gj-image-modal-nav > span",
+                  ".gj-image-counter"
+                ],
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Image_Preview"
+                },
+                "from": ".gj-image-preview",
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-image-modal-nav button:1",
+                "asset": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-image-modal-nav button:2",
+                "asset": true
+              }
+            ],
+            "images": [],
+            "keepTexts": [],
+            "boxes": [
+              {
+                "target": {
+                  "set": "Mask"
+                },
+                "from": "@self",
+                "properties": [
+                  "bounds"
+                ]
+              }
+            ],
+            "keepInstances": [
+              "Mask"
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "rootClasses": [
+            "gj-image-viewer",
+            "gj-image-modal"
+          ]
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3532:5": "Image：说明或示例画板，仅含实例（18 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Image_Thumbnail": {
+      "nodeId": "3533:11349",
+      "componentSetKey": "fa98d8241581e268f332df37b2dc642193e28c10",
+      "defaultVariantId": "3533:2",
+      "componentProperties": {
+        "Upload label#3533:0": {
+          "type": "TEXT",
+          "default": "上传图片"
+        },
+        "Progress#3533:5": {
+          "type": "TEXT",
+          "default": "68%"
+        },
+        "Show actions#3533:10": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "View icon#3533:15": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "5200c235280a12b5c436cdb24ad8b70c84fa702a",
+          "defaultName": "icf_system_eye"
+        },
+        "Delete icon#3533:20": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "aa47d434840cea91ea79e5daeec4e4ad244c52b9",
+          "defaultName": "icf_system_delete"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "View icon#3533:15",
+          "name": "icf_system_eye",
+          "componentKey": "5200c235280a12b5c436cdb24ad8b70c84fa702a",
+          "nodeId": "2399:48",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 1,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey（2026-11-11 用户补绑定后登记）"
+        },
+        {
+          "property": "Delete icon#3533:20",
+          "name": "icf_system_delete",
+          "componentKey": "aa47d434840cea91ea79e5daeec4e4ad244c52b9",
+          "nodeId": "2399:19",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 1,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey（2026-11-11 用户补绑定后登记）"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "3533:2",
+          "componentKey": "40d985614e2bebd37fab80d21a64367925633e13",
+          "properties": {
+            "State": "Empty"
+          }
+        },
+        {
+          "nodeId": "3533:6",
+          "componentKey": "57cfc5977cf023d2476e6edb6c4761dbd19f0226",
+          "properties": {
+            "State": "Uploading"
+          }
+        },
+        {
+          "nodeId": "3533:11335",
+          "componentKey": "e90acdb742bfdce0c4a977350861e755a2d71fb2",
+          "properties": {
+            "State": "Uploaded"
+          }
+        },
+        {
+          "nodeId": "3530:1469",
+          "componentKey": "33de6c8f693f4e1768f4d18894f09abe8150aebb",
+          "properties": {
+            "State": "Uploaded-Hover"
+          }
+        },
+        {
+          "nodeId": "3533:11342",
+          "componentKey": "4cb987a81d83479f2e24f3cc8a40dd2775523caf",
+          "properties": {
+            "State": "Error"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-image-thumb",
+        "classMap": {
+          "State": {
+            "is-error": "Error",
+            "is-uploading": "Uploading",
+            "is-uploaded&&is-hover": "Uploaded-Hover",
+            "is-uploaded": "Uploaded",
+            "_default": "Empty"
+          }
+        },
+        "unless": "has:img",
+        "textMap": {
+          "Upload label#3533:0": [
+            ".gj-image-thumb-label",
+            "@own"
+          ],
+          "Progress#3533:5": ".gj-image-thumb-progress-text"
+        },
+        "boolMap": {
+          "Show actions#3533:10": "has:.gj-image-thumb-actions"
+        }
+      }
+    },
+    "Image_Preview": {
+      "nodeId": "3530:1791",
+      "componentSetKey": "fcbe0c61bbc5870cdb0e7c109383c79943d2539a",
+      "defaultVariantId": "3530:1790",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3530:1790",
+          "componentKey": "2b0caed7397f8f3f180b07e047903d3846b1da6c",
+          "properties": {
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "3530:1789",
+          "componentKey": "eacf53c8fabb6ad49d30ae97dadfd3a30ca682ea",
+          "properties": {
+            "state": "Controls"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3530:1790": {
+          "id": "3530:1790",
+          "nodes": [
+            {
+              "id": "3530:1790",
+              "n": "state=Default",
+              "t": "COMPONENT",
+              "p": "3530:1791",
+              "refs": {},
+              "image": true
+            }
+          ]
+        },
+        "3530:1789": {
+          "id": "3530:1789",
+          "nodes": [
+            {
+              "id": "3530:1789",
+              "n": "state=Controls",
+              "t": "COMPONENT",
+              "p": "3530:1791",
+              "refs": {},
+              "image": true
+            },
+            {
+              "id": "3530:1783",
+              "n": "Image actions",
+              "t": "FRAME",
+              "p": "3530:1789",
+              "refs": {}
+            },
+            {
+              "id": "3530:1784",
+              "n": "View icon",
+              "t": "INSTANCE",
+              "p": "3530:1783",
+              "refs": {},
+              "main": "2399:48",
+              "set": "icf_system_eye"
+            },
+            {
+              "id": "3530:1785",
+              "n": "Delete icon",
+              "t": "INSTANCE",
+              "p": "3530:1783",
+              "refs": {},
+              "main": "2399:19",
+              "set": "icf_system_delete"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-image-preview",
+        "classMap": {
+          "state": {
+            "is-controls": "Controls",
+            "has:.gj-image-preview-actions": "Controls",
+            "_default": "Default"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "icf_system_eye"
+              },
+              "from": ".gj-image-view",
+              "asset": true
+            },
+            {
+              "target": {
+                "set": "icf_system_delete"
+              },
+              "from": ".gj-image-delete",
+              "asset": true
+            }
+          ],
+          "images": [
+            {
+              "target": {
+                "root": true
+              },
+              "from": "img",
+              "required": true
+            }
+          ],
+          "keepTexts": [],
+          "visibility": [
+            {
+              "target": "Image actions",
+              "from": ".gj-image-preview-actions"
+            }
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    }
   },
   "purpose": "图片上传、缩略图展示与预览、大图查看与全屏画廊浏览。",
   "figma": {
@@ -219,5 +594,32 @@
   "confirmedDecisions": [
     "2026-09-10 Figma 确认：Thumbnail Uploading 不画图标，只保留进度条+百分比；已从预览与 `.gj-image-thumb.is-uploading` 删除多余 icf_file_image。"
   ],
-  "knownFigmaIssues": []
+  "knownFigmaIssues": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-image-thumb",
+      "gj-image-preview",
+      "gj-image-modal",
+      "gj-image-viewer"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-image-thumb",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-image-preview",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-image-modal",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-image-viewer",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

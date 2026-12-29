@@ -5,7 +5,13 @@
     "figmaNode": "3042:6843",
     "componentSchema": "references/components/button/schema.json",
     "componentMapping": "references/components/button/mapping.json",
-    "confirmedRules": "skill/gj-b2b-design-system/SKILL.md#button-与-text-button"
+    "confirmedRules": "references/components/button/rules.md",
+    "dangerComponentSets": [
+      "Button_Danger/Medium",
+      "Button_Danger/Large",
+      "Button_Danger/Small"
+    ],
+    "dangerAudit": "用户授权制作并于 2026-12-10 回读；Key 仅在组件 schema 登记。"
   },
   "properties": {
     "level": {
@@ -242,8 +248,9 @@
       },
       "disabled": {
         "background": "Background/Container",
-        "text": "Button/Secondary/Disable",
-        "border": "Button/Secondary/Disable"
+        "text": "Text/blue",
+        "border": "Border/focused",
+        "opacity": 0.4
       }
     },
     "Tertiary": {

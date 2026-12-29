@@ -7,7 +7,939 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "4744:3963",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09-INP-007; re-verified-2026-09-10-INP-005; re-verified-2026-09-10-INP-004; figma-sync-INP-005-2026-09-10; re-verified-2026-09-10-INP-002-partial; figma-sync-INP-002-icon-2026-09-10; figma-sync-INP-STATE-typing-to-focused-2026-09-10"
+    "figmaAudit": "done-2026-09-09-INP-007; re-verified-2026-09-10-INP-005; re-verified-2026-09-10-INP-004; figma-sync-INP-005-2026-09-10; re-verified-2026-09-10-INP-002-partial; figma-sync-INP-002-icon-2026-09-10; figma-sync-INP-STATE-typing-to-focused-2026-09-10",
+    "components": {
+      "input_item/cursor": {
+        "nodeId": "2911:4644",
+        "componentKey": "21c918b55c7a820d455872e1b2e04b40a0a4f0b8",
+        "note": "位于 Input",
+        "htmlMapping": {
+          "mode": "part",
+          "roots": [
+            "gj-input-wrap"
+          ],
+          "reason": "浏览器输入光标属于 Input 内部状态；母版实例内已有光标，不重复创建独立实例。",
+          "evidence": {
+            "nodeId": "2911:4644",
+            "verification": "figma-read",
+            "checkedAt": "2026-12-10"
+          }
+        }
+      },
+      "input_item/label": {
+        "nodeId": "3271:5228",
+        "componentKey": "86cd17503823e45389cf172869c80d0fa037054f",
+        "note": "位于 Input",
+        "htmlBinding": {
+          "rootClass": "gj-input-label",
+          "textMap": {
+            "text:标题": [
+              "@own",
+              "span!class"
+            ]
+          }
+        }
+      },
+      "input_item/hint": {
+        "nodeId": "3271:5231",
+        "componentKey": "c82c1ac331eda1af69355702f700daa3164a83d9",
+        "note": "位于 Input",
+        "htmlBinding": {
+          "rootClass": "gj-input-hint",
+          "textMap": {
+            "text:输入提示": [
+              "@own",
+              "span!class"
+            ]
+          }
+        }
+      },
+      "input_item/error": {
+        "nodeId": "3271:5236",
+        "componentKey": "bbd6cceb5c2542ac2ef63c6f13cc92eb5678d328",
+        "note": "位于 Input",
+        "htmlBinding": {
+          "rootClass": "gj-input-error",
+          "textMap": {
+            "text:Error": [
+              "@own",
+              "span!class"
+            ]
+          }
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "2170:828": "Input：说明或示例画板，仅含实例（92 个），不是母版",
+      "2912:5951": "Usage：说明或示例画板，仅含实例（2 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Input_outlined": {
+      "nodeId": "2926:1451",
+      "componentSetKey": "2ac9927b695a3bc143a97d33c23072bc2ea18925",
+      "defaultVariantId": "2926:1043",
+      "componentProperties": {
+        "Show Icon#2926:0": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "Show Length Limit#2926:50": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "Placeholder#4515:64": {
+          "type": "TEXT",
+          "default": "输入内容"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2926:1043",
+          "componentKey": "0782d7eacacf02891a732120647fe269dafdaf4e",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "default",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1077",
+          "componentKey": "04c6d9f2105fd68e48f3747dc49b58d96d80c93d",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "focused",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3724",
+          "componentKey": "0e14fd2578c6e4c62838500d9d1dd3bd85ebd299",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "focused",
+            "text area": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2926:1111",
+          "componentKey": "d8931918d132bb58c1b7d5df23fbb5574141c296",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "filled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1145",
+          "componentKey": "fe98345d20882027ccf9ac1038ac52fa21ce5e0b",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "disabled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1179",
+          "componentKey": "7df9912669903ec598ce991b9b0ae20d98985948",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "default",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1213",
+          "componentKey": "26830484754285fc3daf117359ca9199ab0e1a54",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "focused",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3737",
+          "componentKey": "f1063277e49299237c5edaedaf751f4e0ca1a366",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "focused",
+            "text area": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2926:1230",
+          "componentKey": "274d25fd2c95079035a34c43ce330c8fa5995cae",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "focused",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3750",
+          "componentKey": "9ff5d7a36dffc092a90bd06cc5fa45546d81e9a9",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "focused",
+            "text area": "true",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2926:1247",
+          "componentKey": "ff9851c1e8aebadae8e33b4d5fc830c3389a070a",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "filled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1264",
+          "componentKey": "ec65d908a448ced4ac10810f416dda57b78395b5",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "filled",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1281",
+          "componentKey": "6213dfd31b5c2b897aba23ee18cca95de6c48089",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "disabled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1298",
+          "componentKey": "92f48a8dea7c23f9a78abfc17bdda41440ec099e",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "disabled",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1315",
+          "componentKey": "acdb2da2a83753cc1f91271c32c10ffb58496f85",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "default",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1332",
+          "componentKey": "2ef47512916ccabdc9b70dbd1b17cea3b077239e",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "default",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1349",
+          "componentKey": "d38823abea00b3c0ed9f66f9b531eda0d3909416",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "focused",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3764",
+          "componentKey": "b7a2410b4a5c12ac5d7f1aea54c7ef2d7037b864",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "focused",
+            "text area": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2926:1383",
+          "componentKey": "c585f931cf3b743431421e75d5fa0b9b53b72e15",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "filled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2926:1417",
+          "componentKey": "622fa731747e49bd1c2bab00aac2cd2ede363406",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "disabled",
+            "text area": "false",
+            "Error": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-input-wrap",
+        "when": "!filled&&!password",
+        "classMap": {
+          "Size": {
+            "textarea-wrap": "XLarge_flex",
+            "small": "Small-h24",
+            "large": "Large-h40",
+            "_default": "Middle-h32"
+          },
+          "State": {
+            "disabled": "disabled",
+            "has:input[disabled]": "disabled",
+            "has:textarea[disabled]": "disabled",
+            "error": "focused",
+            "focused": "focused",
+            "is-focused": "focused",
+            "has:input[value]": "filled",
+            "has:textarea&&text~\\S": "filled",
+            "_default": "default"
+          },
+          "text area": {
+            "textarea-wrap": "true",
+            "_default": "false"
+          },
+          "Error": {
+            "error": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "Placeholder#4515:64": [
+            "input@value",
+            "input@placeholder",
+            "textarea",
+            "textarea@placeholder"
+          ],
+          "text:count text": ".gj-input-count"
+        },
+        "boolMap": {
+          "Show Length Limit#2926:50": "has:.gj-input-count",
+          "Show Icon#2926:0": "has:.gj-input-icon"
+        },
+        "unsupportedClasses": {},
+        "note": "输入值优先取 value，其次 placeholder；字数统计写入第一个名为 count text 的文字图层。 多行输入固定对应 XLarge_flex；Figma 的 Error 变体只存在于 focused 状态，HTML 带 error 时按 focused + Error 还原。"
+      }
+    },
+    "Input_filled": {
+      "nodeId": "2989:648",
+      "componentSetKey": "78490b61dfaa181666dd774e93762f3587d91a43",
+      "defaultVariantId": "2989:649",
+      "componentProperties": {
+        "Show Icon#2926:0": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "Show Length Limit#2926:50": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "Placeholder#4829:24": {
+          "type": "TEXT",
+          "default": "输入内容"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2989:649",
+          "componentKey": "966d7107ba534b0f4cefd3f417877303f7bdd68c",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "default",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:662",
+          "componentKey": "faaa485d17cf3e2d3c76de436dbaed97702b7d75",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "focused",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3819",
+          "componentKey": "53f24c28b129228e7563dc5eaf449d9c29a637be",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "focused",
+            "text area": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2989:675",
+          "componentKey": "49f0733f0a99cccb65d7343e8a3f7c20eeffec02",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "filled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:685",
+          "componentKey": "b17e97cfda13e24de849e9d9f2f5f1124c67a8af",
+          "properties": {
+            "Size": "Small-h24",
+            "State": "disabled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:697",
+          "componentKey": "0acc61ff700e7a033e8b4d012546fabe569255db",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "default",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:710",
+          "componentKey": "420158136c5688c3f3e554be67103bb250d6ae5e",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "focused",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3832",
+          "componentKey": "ef086a7ff49d7a389b5a09fd2b18fd2fe49b76bf",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "focused",
+            "text area": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2989:723",
+          "componentKey": "8baba376d1183d075314a971d30346c37193b7d5",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "focused",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3845",
+          "componentKey": "0a78f8edf967f496b12a67c5ae2f6bcd3fa9a060",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "focused",
+            "text area": "true",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2989:736",
+          "componentKey": "552427c348bfc488a21661cb9e111f35c9cf6386",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "filled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:746",
+          "componentKey": "9d4048cb7bf421c5a7b0ddc954375cb5da613dae",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "filled",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:760",
+          "componentKey": "6ab37b3210408a82c89d9fb289dd2604f08fa2e7",
+          "properties": {
+            "Size": "Middle-h32",
+            "State": "disabled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:772",
+          "componentKey": "bd60777df5593e79051ce970d4ce63cd0a36fa26",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "disabled",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:784",
+          "componentKey": "ead5835b50d321137652dcf3c256e18b9b68bd66",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "default",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:797",
+          "componentKey": "7680836708f1684e825726035c3ecdf35bc04ef0",
+          "properties": {
+            "Size": "XLarge_flex",
+            "State": "default",
+            "text area": "true",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:811",
+          "componentKey": "75deab29e7beb6f5332a8da52accf0481cd3c87f",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "focused",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2991:3859",
+          "componentKey": "f842273585968a81010d7b8941396553d57de141",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "focused",
+            "text area": "false",
+            "Error": "true"
+          }
+        },
+        {
+          "nodeId": "2989:824",
+          "componentKey": "cc7882bf2b053d10b69f2e9d3ed6af080a1dfb2c",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "filled",
+            "text area": "false",
+            "Error": "false"
+          }
+        },
+        {
+          "nodeId": "2989:834",
+          "componentKey": "89484191ea8bf29330403da7ff3333cba208f3bc",
+          "properties": {
+            "Size": "Large-h40",
+            "State": "disabled",
+            "text area": "false",
+            "Error": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-input-wrap",
+        "when": "filled&&!password",
+        "classMap": {
+          "Size": {
+            "textarea-wrap": "XLarge_flex",
+            "small": "Small-h24",
+            "large": "Large-h40",
+            "_default": "Middle-h32"
+          },
+          "State": {
+            "disabled": "disabled",
+            "has:input[disabled]": "disabled",
+            "has:textarea[disabled]": "disabled",
+            "error": "focused",
+            "focused": "focused",
+            "is-focused": "focused",
+            "has:input[value]": "filled",
+            "has:textarea&&text~\\S": "filled",
+            "_default": "default"
+          },
+          "text area": {
+            "textarea-wrap": "true",
+            "_default": "false"
+          },
+          "Error": {
+            "error": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "Placeholder#4829:24": [
+            "input@value",
+            "input@placeholder",
+            "textarea",
+            "textarea@placeholder"
+          ],
+          "text:count text": ".gj-input-count"
+        },
+        "boolMap": {
+          "Show Length Limit#2926:50": "has:.gj-input-count",
+          "Show Icon#2926:0": "has:.gj-input-icon"
+        },
+        "unsupportedClasses": {},
+        "note": "输入值优先取 value，其次 placeholder；字数统计写入第一个名为 count text 的文字图层。 多行输入固定对应 XLarge_flex；Figma 的 Error 变体只存在于 focused 状态，HTML 带 error 时按 focused + Error 还原。"
+      }
+    },
+    "Input_Password": {
+      "nodeId": "2991:4218",
+      "componentSetKey": "86afa74ceb79d39d560ac27416252ed7caa96f96",
+      "defaultVariantId": "2991:4251",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2991:4219",
+          "componentKey": "3e647936e0b6a62c156ad44bddb9d4cbf5481433",
+          "properties": {
+            "Size": "large",
+            "Filled": "true",
+            "Visible": "true"
+          }
+        },
+        {
+          "nodeId": "2991:4223",
+          "componentKey": "1886a7cc15fc095c95c880ca678a121b9c13b6f9",
+          "properties": {
+            "Size": "large",
+            "Filled": "true",
+            "Visible": "false"
+          }
+        },
+        {
+          "nodeId": "2991:4227",
+          "componentKey": "db585bb9885a9afeffd86b898e738501f880ed93",
+          "properties": {
+            "Size": "large",
+            "Filled": "false",
+            "Visible": "false"
+          }
+        },
+        {
+          "nodeId": "2991:4231",
+          "componentKey": "0c718de2687969671f338971de259fb0672ae009",
+          "properties": {
+            "Size": "small",
+            "Filled": "true",
+            "Visible": "true"
+          }
+        },
+        {
+          "nodeId": "2991:4235",
+          "componentKey": "b99cca5a69e168d0e740d624f83a9c0391dc282d",
+          "properties": {
+            "Size": "small",
+            "Filled": "true",
+            "Visible": "false"
+          }
+        },
+        {
+          "nodeId": "2991:4239",
+          "componentKey": "080b2c1813c6161f5b6e172e7e2489a45b5063ab",
+          "properties": {
+            "Size": "small",
+            "Filled": "false",
+            "Visible": "false"
+          }
+        },
+        {
+          "nodeId": "2991:4243",
+          "componentKey": "bdf846c7255dfb35c9f9ed8036a3937b99023912",
+          "properties": {
+            "Size": "medium",
+            "Filled": "true",
+            "Visible": "true"
+          }
+        },
+        {
+          "nodeId": "2991:4247",
+          "componentKey": "368f45a374724a1ce1011907a1fb031484492df5",
+          "properties": {
+            "Size": "medium",
+            "Filled": "true",
+            "Visible": "false"
+          }
+        },
+        {
+          "nodeId": "2991:4251",
+          "componentKey": "f4fc6255911d58bdfc0967b3c0b114dc098a7457",
+          "properties": {
+            "Size": "medium",
+            "Filled": "false",
+            "Visible": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-input-wrap",
+        "when": "password",
+        "classMap": {
+          "Size": {
+            "small": "small",
+            "large": "large",
+            "_default": "medium"
+          },
+          "Filled": {
+            "has:input[value]": "true",
+            "_default": "false"
+          },
+          "Visible": {
+            "has:input[type=text]": "true",
+            "_default": "false"
+          }
+        },
+        "note": "只匹配基座明确的password容器；Key从Input_Password真实变体查找。无匹配组合报错，不回退普通输入框。 先补已有母版自动映射，再排查组件缺口；本次不新增母版。"
+      }
+    },
+    "1.Input_Basic": {
+      "nodeId": "2996:2903",
+      "componentSetKey": "f0cda94c7b90fb3795175d0f075f302daf199baa",
+      "defaultVariantId": "2996:2880",
+      "componentProperties": {
+        "Helper&hint#2996:0": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Informationicon#2996:2": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "Input swap#2996:4": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "7df9912669903ec598ce991b9b0ae20d98985948",
+          "defaultName": "Size=Middle-h32, State=default, text area=false, Error=false"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2996:2880",
+          "componentKey": "806270c5f33f2cff06f6c5ac954a695b4c9b4174",
+          "properties": {
+            "align": "vertical"
+          }
+        },
+        {
+          "nodeId": "2996:3027",
+          "componentKey": "fe17b7a22b872d79b37d2629c912953d52d78c14",
+          "properties": {
+            "align": "horizontal"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "2996:2880": {
+          "id": "2996:2880",
+          "nodes": [
+            {
+              "id": "2996:2880",
+              "n": "align=vertical",
+              "t": "COMPONENT",
+              "p": "2996:2903",
+              "refs": {}
+            },
+            {
+              "id": "2996:2904",
+              "n": "Title",
+              "t": "FRAME",
+              "p": "2996:2880",
+              "refs": {}
+            },
+            {
+              "id": "2996:877",
+              "n": "输入标题",
+              "t": "TEXT",
+              "p": "2996:2904",
+              "refs": {}
+            },
+            {
+              "id": "2996:2905",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "2996:2904",
+              "visible": false,
+              "refs": {
+                "visible": "Informationicon#2996:2"
+              },
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "2996:2902",
+              "n": "Frame 1312315047",
+              "t": "FRAME",
+              "p": "2996:2880",
+              "refs": {}
+            },
+            {
+              "id": "2996:866",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "2996:2902",
+              "refs": {
+                "mainComponent": "Input swap#2996:4"
+              },
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "2996:2883",
+              "n": "输入提示",
+              "t": "TEXT",
+              "p": "2996:2902",
+              "refs": {
+                "visible": "Helper&hint#2996:0"
+              }
+            }
+          ]
+        },
+        "2996:3027": {
+          "id": "2996:3027",
+          "nodes": [
+            {
+              "id": "2996:3027",
+              "n": "align=horizontal",
+              "t": "COMPONENT",
+              "p": "2996:2903",
+              "refs": {}
+            },
+            {
+              "id": "2996:3028",
+              "n": "Title",
+              "t": "FRAME",
+              "p": "2996:3027",
+              "refs": {}
+            },
+            {
+              "id": "2996:3029",
+              "n": "输入标题",
+              "t": "TEXT",
+              "p": "2996:3028",
+              "refs": {}
+            },
+            {
+              "id": "2996:3030",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "2996:3028",
+              "visible": false,
+              "refs": {
+                "visible": "Informationicon#2996:2"
+              },
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "2996:3031",
+              "n": "Frame 1312315047",
+              "t": "FRAME",
+              "p": "2996:3027",
+              "refs": {}
+            },
+            {
+              "id": "2996:3032",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "2996:3031",
+              "refs": {
+                "mainComponent": "Input swap#2996:4"
+              },
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "2996:3033",
+              "n": "输入提示",
+              "t": "TEXT",
+              "p": "2996:3031",
+              "refs": {
+                "visible": "Helper&hint#2996:0"
+              }
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-input-field",
+        "classMap": {
+          "align": {
+            "is-horizontal": "horizontal",
+            "_default": "vertical"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "输入标题",
+              "from": [
+                ".gj-input-label",
+                ".gj-form-label"
+              ],
+              "required": true,
+              "exclude": [
+                ".gj-icon"
+              ]
+            },
+            {
+              "target": "输入提示",
+              "from": [
+                ".gj-input-hint",
+                ".gj-form-help"
+              ]
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "Input_outlined"
+              },
+              "from": ".gj-input-wrap",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "icf_system_info"
+              },
+              "from": ".gj-input-label .gj-icon",
+              "asset": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    }
   },
   "purpose": "接收和编辑单行或多行文本与密码，可组合标签、提示、错误反馈、字数限制和图标。",
   "implementation": {
@@ -284,5 +1216,25 @@
   ],
   "partialMeasurements": [
     "Inventory 该页仍记 5 套 / 66 variants；本画板点到 4 套 + 4 独立件、55 个 symbol（INP-008）"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-input-wrap",
+      "gj-input-label",
+      "gj-input-hint",
+      "gj-input-error",
+      "gj-input-field"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-input-field",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-input-wrap",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

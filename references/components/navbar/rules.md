@@ -56,3 +56,26 @@
 - 实际可见菜单数由扣除 Logo、搜索、通知和用户区后的剩余宽度决定；优先压缩或收起公告、将搜索降级为图标入口，再处理菜单溢出。
 - 只有少量低优先级菜单溢出时，可收入“更多”Dropdown；若多项长期溢出、信息层级复杂或菜单总数超过 6 项，应改用 Sidebar。
 - 主导航菜单不使用横向滚动，也不通过过度压缩间距或截断到无法识别来强行容纳。
+
+#### Figma Menu_group 菜单项 Slot
+
+- 只在已有 `Menu_group` 四个数量变体内使用同一真实 `Items` Slot。原 3（Default）/4/5/6 项示例、Key、变体轴及菜单项原 ID 保留；Logo、搜索、右侧操作和整条导航结构不改。属性与逐变体 Slot 地址以 `schema.json` 为权威入口。
+- Slot 横向 HUG、纵向 HUG、gap=0、padding=0；Menu_item 继续按文案/图标自适应宽度，不等宽拉伸。新增项不自动 FILL。保留 default/active、图标覆盖、collapseicon 与原组件 Token。
+- 实例可在完整 Navbar 内进入嵌套 Menu_group 的 Items Slot 增删条目，不要求拆开顶栏或解除实例。自定义 Slot 内容在四种 count 变体切换后保留；`resetSlot()` 清除该 Slot 的自定义内容，恢复当前变体默认项。
+- 生成映射中 3/4/5/6 项仍选对应原变体，其它数量使用原 Default 变体加真实 Slot；count 表示历史默认预设，不再是容量上限。`countMap.default` 仅供已明确配置默认回退的本组件使用，不能将未知轴值静默合法化。
+- `kind=slot / source.selector=@self` 指当前 `gj-navbar-menu` 根内部 HTML。导入器清空默认项，再按 DOM 顺序放入各自带 Key 的 Menu_item；菜单组外壳不能被重复放入 Slot。
+- 完整 Navbar 内的 Menu_group 映射显式启用 `forwardSlotContent`，将嵌套 Slot 的扫描区域传到父级，防止完整顶栏吞掉内部条目的独立 Key、文案和状态。未启用的其它组件不改变原处理方式。
+- 空 Slot 只是编辑结构，不能替代业务导航空态；Figma 空插槽的占位宽度不得作为网页布局真值。条目数可变不代表无限横向空间，仍须遵守既有 Navbar 可用宽度和页面规则，不缩小控件、挤走搜索/操作或另建布局。两侧弹性留白按原自动布局自然调整。
+- 真实网页的点击、浮层开合、响应式及跨文件/HTML 导入还原仍需各自验收；本次源文件 Slot 改造不改变现有基座、运行时和规范页，也不代表已发布组件库。
+
+#### 父层属性与 Slot 的兼容限制（右侧操作组、Menu_dropdown）
+
+- 原右侧操作组依赖 Navbar 父层 searchbox/icongroup/Avatar/logbutton 布尔属性，当前保留原 Frame 8 与现有映射，不登记 Actions Slot。2026-12-11 实测：直接转换使默认隐藏的退出按钮丢失 visible 引用；Figma 拒绝给 Slot 子层重绑组件属性，已完整撤回。不得保留同名失效开关冒充兼容。
+- 独立 Menu_dropdown 保留标题外壳和原 Frame 25 的四行、Title、Menu1–Menu4 与 Icon 属性。当前不登记 Rows Slot；超出原安全容量仍保留真实组合，不截断。
+- Menu_dropdown 刚转 Slot、尚未编辑时，默认图像和原属性均可正常，不能据此通过验收。实测首次新增行后，原四行也变成 Slot 自由内容副本，失去父层 Menu1–Menu4/ Icon 引用：面板数值改变但文字和图标不更新。resetSlot 只会暂时恢复默认行及其引用，下一次自由编辑仍会失效。
+- 若业务必须保留这些父层属性，不得直接用 Slot 替换对应容器。是否迁移属性 API 属于后续设计决策，本次没有迁移、删除或伪装旧属性，也没有新增子组件来规避限制。
+- 此限制针对引用父层属性的内容。已验收的 Menu_group、Audio List 等主要组合自带属性的子组件实例，不据此回退或重构。Slot 验收必须覆盖默认、首次增删后的旧属性更新、重置及真实既有实例，不能只检查默认截图或属性面板值。
+
+## 独立扩展 Slot（2026-12-24）
+
+Menu_dropdown 开启「显示下拉扩展」后在「下拉菜单扩展区」追加自定义行。Title、Menu1–4 和 Icon 仍控制原内容。Navbar 开启「显示右侧扩展」后在「右侧扩展区」追加操作，四种 style × Menu 共用内容。原有布尔开关只控制原图层，Menu_group 的 Items 保持独立。 开关默认关闭。移除最后一项后关闭相应开关，避免空槽占位。仅登记 Figma 源地址，HTML 仍执行原绑定与组合回退。

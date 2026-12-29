@@ -63,7 +63,7 @@
 - Danger 使用红色按钮 Token，适用于删除、终止、拒绝等需要强确认的危险操作。
 - Success 使用绿色按钮 Token，适用于通过、确认成功等需要强确认的正向操作。
 - Danger 与 Success 当前限定为高强调填充按钮，不扩展红色或绿色的 Secondary、Tertiary、Ghost 组合，除非后续 Figma 正式增加。
-- Figma Button 组件目前只有 Primary / Secondary / Tertiary / Ghost 四级；Danger / Success 不是 Level。静态基座仍保留 `gj-btn-danger` / `gj-btn-success`，供模式页的破坏性或强确认操作复用，避免页面自绘红/绿按钮。Button 规范页在 Figma 补齐对应变体前，不把它们当作级别展示。
+- 普通 Figma Button 的 Level 保持 Primary / Secondary / Tertiary / Ghost。2026-12-10 已在 Button 分类页新增 `Button_Danger/Medium`、`Button_Danger/Large`、`Button_Danger/Small`，各 16 个变体（四状态 × 四图标布局）；Danger 继续表示填充意图，不改普通 Button 的 Level 轴。`gj-btn-danger` 与兼容别名 `gj-btn-delete` 按尺寸直接映射这三个组件集。Success 仍是基座扩展，不声称存在 Figma 母版。
 - Disabled 状态不得响应点击或按压动效。
 - Loading 状态使用图标库中已上传的动态 Loading Icon，并配合具体场景文案，例如“保存中”“正在提交”。Loading Icon 的填充颜色必须跟随按钮文字颜色。
 - Loading 期间保持按钮原有尺寸和操作意图，不响应重复点击。
@@ -91,7 +91,14 @@
 - Hover 与 Pressed 必须写成 `:hover:not(:disabled)` / `:active:not(:disabled)`，不得依赖声明顺序压过 Disabled。表格内的 `gj-text-btn` 只覆盖尺寸与间距，不得覆盖颜色，以免 Disabled 失去 `Text/disable`。
 - Loading 使用 `gj-btn-loading` 或 `aria-busy="true"`，旋转 `gj-btn-icon`（资源使用 `icf_system_loading1`，颜色跟随文字）。期间 `pointer-events: none`，保持原有高度，文案改为进行中语义如“保存中”。Completed 使用 `gj-btn-completed` 与完成图标，同样不响应点击。
 - 轻量无填充图标入口（弹窗关闭、卡片工具）使用 `gj-icon-button`，热区 32px、图标 16px；具备 Hover / Pressed / Focus / Disabled，但 2026-09-10 起 Hover 仅改变图标颜色（`Text/primary`），热区不叠加背景色（设计确认背景色视觉效果不佳）——Pressed 仍保留 `Background/Hover_2` 背景与缩放，Focus 环与 Disabled 灰化均不变。工具栏、表单和带级别的操作用 `gj-btn gj-btn-icon-only`，不要把这两套混用。
-- 意图色独立于级别：`gj-btn-danger`（`gj-btn-delete` 为其别名）与 `gj-btn-success` 只提供高强调填充，引用 `--ds-component-button-intent-*` Token。它们不进入 Button 规范页的级别矩阵，直到 Figma 增加对应变体。
+- 意图色独立于级别：`gj-btn-danger`（`gj-btn-delete` 为其别名）与 `gj-btn-success` 只提供高强调填充，引用 `--ds-component-button-intent-*` Token。Danger 已有独立组件集，仍不混入普通 Level 矩阵；Success 尚无对应 Figma 变体。
 - 文档页可用 `is-hover / is-pressed / is-disabled` 并列展示交互态；业务页面只使用 `:hover`、`:active` 和 `[disabled]`。页面不得再自绘 `.gj-button` 或手写按钮色值。
 - 对话框底部按钮顺序遵循本 Skill 的 Modal 规则：次操作在左、唯一主操作在右；该顺序不自动扩展到普通页面工具栏。
 
+
+#### 危险按钮的 Figma 导入
+
+- 文案和图标属性名逐集读取 `schema.json`，不能沿用普通 Button 的 `Label#2410:0` / `icon#4275:0`。
+- 默认使用可交换的删除图标；文字与图标同为 `Text/reversal`，保留四态颜色。
+- 1px 透明边框计入布局，确保与基座的 border-box 一致；纯文字“删除”宽 66/54/42，左/右图标版宽 90/74/58（Large/Medium/Small）。Icon Only 为 40/32/24 正方形。
+- 本轮制作未发布组件库；跨文件按 Key 导入前需发布。

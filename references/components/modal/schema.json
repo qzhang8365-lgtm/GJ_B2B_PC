@@ -7,7 +7,168 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "4759:19935",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "keyRegistrationExcluded": {
+      "3550:2": "Modal / Documentation：说明或示例画板，仅含实例（38 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Modal": {
+      "nodeId": "3553:11705",
+      "componentSetKey": "0c2357abf142168a532c952b243ee3110b417e8c",
+      "defaultVariantId": "3553:11541",
+      "componentProperties": {
+        "Content slot#3530:36": {
+          "type": "SLOT",
+          "default": null
+        },
+        "Content slot2#3530:49": {
+          "type": "SLOT",
+          "default": null
+        },
+        "Content slot3#3530:62": {
+          "type": "SLOT",
+          "default": null
+        },
+        "Show Close#3553:0": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "title#4515:60": {
+          "type": "TEXT",
+          "default": "弹窗标题"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3552:2",
+          "componentKey": "6de3ed8b935a89a1e67e3d5a9b5867fc1faa460a",
+          "properties": {
+            "Type": "Standard",
+            "Size": "Medium-600"
+          }
+        },
+        {
+          "nodeId": "3553:11541",
+          "componentKey": "2c0f0e24570b049bb54bf7853cce781dffbc37be",
+          "properties": {
+            "Type": "Standard",
+            "Size": "Small-400"
+          }
+        },
+        {
+          "nodeId": "3553:11623",
+          "componentKey": "2ce7857ec854b0822d95c1dec3a2eeb0de30981d",
+          "properties": {
+            "Type": "Standard",
+            "Size": "Large-800"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-modal",
+        "classMap": {
+          "Type": {
+            "_default": "Standard"
+          },
+          "Size": {
+            "gj-modal-sm": "Small-400",
+            "gj-modal-lg": "Large-800",
+            "_default": "Medium-600"
+          }
+        },
+        "textMap": {
+          "title#4515:60": ".gj-modal-title"
+        },
+        "boolMap": {
+          "Show Close#3553:0": "has:.gj-modal-close"
+        },
+        "visibleMap": {
+          "Footer": "has:.gj-modal-footer"
+        },
+        "slotContent": {
+          "selector": [
+            ".gj-modal-content",
+            ".gj-modal-body"
+          ],
+          "property": {
+            "Size=Medium-600": "Content slot2#3530:49",
+            "Size=Small-400": "Content slot3#3530:62",
+            "Size=Large-800": "Content slot#3530:36"
+          }
+        },
+        "slots": [
+          {
+            "components": [
+              "Button"
+            ],
+            "names": [
+              "Cancel button",
+              "Confirm button"
+            ],
+            "within": ".gj-modal-footer"
+          }
+        ],
+        "note": "外壳为实例：标题、关闭按钮、底部按钮（按顺序换入 Cancel button / Confirm button）。.gj-modal-content 内部由插件转换后放入当前尺寸的内容插槽，其中的已登记组件单独带 Key。"
+      }
+    },
+    "modal_item/feedback-content": {
+      "nodeId": "4515:22054",
+      "componentSetKey": "9c3ce0f3f75c1bc2918e6ffab26cf620b3b4a907",
+      "defaultVariantId": "4515:22051",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4515:22051",
+          "componentKey": "6d6c3028bf0f3b1ee2b53bda4dae29d44920e505",
+          "properties": {
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "4515:22052",
+          "componentKey": "342404dea5676d69115b2cad202d0ea5f7ed0b69",
+          "properties": {
+            "state": "alert"
+          }
+        },
+        {
+          "nodeId": "4515:22053",
+          "componentKey": "3dddc81e0537c38fc402c50ade95fe24375b8bb0",
+          "properties": {
+            "state": "success"
+          }
+        },
+        {
+          "nodeId": "4515:22055",
+          "componentKey": "82def946913d911a6a90d84f685a4d611fa51698",
+          "properties": {
+            "state": "error"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-modal-feedback",
+        "classMap": {
+          "state": {
+            "gj-modal-feedback-alert": "alert",
+            "gj-modal-feedback-success": "success",
+            "gj-modal-feedback-error": "error",
+            "_default": "Default"
+          }
+        },
+        "textMap": {
+          "text:Description": ".gj-modal-feedback-title",
+          "text:Supporting text": ".gj-modal-feedback-desc"
+        },
+        "visibleMap": {
+          "Supporting text": "has:.gj-modal-feedback-desc"
+        },
+        "note": "反馈型弹窗的正文块（图标 + 标题 + 说明），位于 Modal 内容插槽中。"
+      }
+    }
   },
   "purpose": "让用户集中完成或确认一个阻断任务。",
   "implementation": {
@@ -207,5 +368,13 @@
     "Error 反馈图标在独立 get_design_context 未返回 iconfont 节点名，按 close-circle-fill 与 Toast error 同形记录",
     "本画板没有 Mask 图层；遮罩色按现有实现 Background/MK_45，不是 Mask 默认 MK_60",
     "Footer 高度与内边距已按用户 2026-09-09 的显式计算修正为 76px / 20·20·24，不再是 Figma 生成代码的字面值，见 confirmedDecisions MDL-004。"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-modal",
+      "gj-modal-feedback"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
+  }
 }

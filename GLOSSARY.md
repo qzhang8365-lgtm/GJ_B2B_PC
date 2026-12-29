@@ -9,7 +9,7 @@
 - **`Interval/space{1-10}`**：间距阶梯，`space1`(0) 起，按 4px 步进到 `space10`(48)。页面与组件间距必须落在这一阶梯上，不得使用阶梯外的任意数值。
 - **`Components/control-{XXS..XL}`**：控件高度阶梯（`control-XXS`=20 起到 `control-XL`=48），用于 Input、Button、Selector 等可交互控件的统一高度档位。
 - **字号体系 `中文/S1-S10-CN-*`、`数字/S*-NUM-*`**：中文字号从 `S1`（24/32，页面级大标题）到 `S10`（10/14，末级辅助信息）共 10 档，数字字号另成一套。完整字号-行高-字重对照见 `references/design-system-rules.md` 对应章节，本文件不重复贴数值，避免和真源脱节。
-- **`GJType`**：国金版权数字字体，仅限 Metric、Gauge、Progress、Progress Ring 四类组件的核心指标数字使用；其余位置（表格数据、图表标签、日期时间、分页、Badge、正文数字）一律用当前 UI 字体配对，不因为内容是数字就调用 GJType。
+- **`GJTypeDisplay`**：国金版权数字字体，仅限 Metric、Gauge、Progress、Progress Ring 四类组件的核心指标数字使用；其余位置（表格数据、图表标签、日期时间、分页、Badge、正文数字）一律用当前 UI 字体配对，不因为内容是数字就调用 GJTypeDisplay。
 
 ## 二、组件契约文件速查
 

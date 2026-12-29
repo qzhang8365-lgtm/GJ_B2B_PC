@@ -1,49 +1,2788 @@
 {
-  "$schema":"gj-design-skill/component-schema/v1",
-  "source":{"figma_file_key":"8b01I1e3TzH1IhYlr3tJzd","page_node_id":"2638:2418","read_only":true},
-  "component":"Form",
-  "contractName":"FormItem",
-  "status":"local-contract",
-  "description":"由输入项名称、Input 输入控件与必要反馈组成，用于指示用户进行数据录入。",
-  "composition":{"label":"input_item/label","control":"Input","feedback":["help text","error text"],"addons":["prefix","suffix"]},
-  "component_sets":[
-    {"name":"Form_item/Input_horizontal","node_id":"3041:3366","properties":{"status":["normal","error"],"help_text":[false,true],"tooltip":[false,true],"required":[false,true]}},
-    {"name":"Form_item/Input_vertical","node_id":"3097:1674","properties":{"status":["normal","error"],"help_text":[false,true],"tooltip":[false,true],"required":[false,true]}},
-    {"name":"Input-Addon/prefix","node_id":"3036:981","properties":{"type":["prefix-label","prefix-select"],"size":["small","medium","large"]}},
-    {"name":"Input-Addon","node_id":"3037:982","properties":{"type":["label","setting"],"size":["small","medium","large"]},"note":"type 互斥：label 为 .com 等文本后缀，setting 为设置图标。"}
+  "$schema": "gj-design-skill/component-schema/v1",
+  "source": {
+    "figma_file_key": "8b01I1e3TzH1IhYlr3tJzd",
+    "page_node_id": "2638:2418",
+    "read_only": true,
+    "keyRegistrationExcluded": {
+      "4202:18325": "Frame 8：说明或示例画板，仅含实例（22 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Form_item/Input_vertical": {
+      "nodeId": "3097:1674",
+      "componentSetKey": "f37acb843f299db551b8dfede2767c3403e5e75c",
+      "defaultVariantId": "3097:1656",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3097:1656",
+          "componentKey": "de5dd5ff34259821daf261ad2f4efc3074cc36f5",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1672",
+          "componentKey": "87185b4aa7485015184b50eaae153f870cacc53d",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1659",
+          "componentKey": "ded6c9503a7c41cfd723dab7903ae87d9f724775",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1670",
+          "componentKey": "8bcaef7ae75818a162867dc57a289c6e17d3dfba",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3097:1666",
+          "componentKey": "5b6d85de9dd1467845f239c444f3386e4c1eae57",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3097:1662",
+          "componentKey": "bfd97165a36ab4b1c794b1bec9318aa20af9aa84",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3097:1661",
+          "componentKey": "a7c48a01d3507a442c2d1e77a7baa97faee05725",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1665",
+          "componentKey": "f6e7b40ef7c9f5577672ac62bae4d35fe5d7975e",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1669",
+          "componentKey": "0fb3dbbf2a45adf6fa6876536102ce595efac62e",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1651",
+          "componentKey": "d8d84dc47b8e98b5e3874f7e925a628fdc6b6a0d",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3097:1671",
+          "componentKey": "a67e5bcb38116f389bb9dbe8219c6cc44157edb6",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3097:1650",
+          "componentKey": "abc33561f089c562424f1ab926e4ba3094e470bb",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "true",
+            "required": "false"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3097:1656": {
+          "id": "3097:1656",
+          "nodes": [
+            {
+              "id": "3097:1656",
+              "n": "status=normal, help text=false, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3093:6142",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1656",
+              "refs": {}
+            },
+            {
+              "id": "3093:6143",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3093:6142",
+              "refs": {}
+            },
+            {
+              "id": "3093:6144",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3093:6143",
+              "refs": {}
+            },
+            {
+              "id": "3093:6145",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3093:6144",
+              "refs": {}
+            },
+            {
+              "id": "3093:6146",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3093:6144",
+              "refs": {}
+            },
+            {
+              "id": "3093:6147",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3093:6142",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3093:6148",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1656",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1672": {
+          "id": "3097:1672",
+          "nodes": [
+            {
+              "id": "3097:1672",
+              "n": "status=error, help text=true, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:536",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1672",
+              "refs": {}
+            },
+            {
+              "id": "3097:537",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:536",
+              "refs": {}
+            },
+            {
+              "id": "3097:538",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:537",
+              "refs": {}
+            },
+            {
+              "id": "3097:539",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:538",
+              "refs": {}
+            },
+            {
+              "id": "3097:540",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:538",
+              "refs": {}
+            },
+            {
+              "id": "3097:541",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:536",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:542",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1672",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1659": {
+          "id": "3097:1659",
+          "nodes": [
+            {
+              "id": "3097:1659",
+              "n": "status=error, help text=false, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:725",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1659",
+              "refs": {}
+            },
+            {
+              "id": "3097:726",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:725",
+              "refs": {}
+            },
+            {
+              "id": "3097:727",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:726",
+              "refs": {}
+            },
+            {
+              "id": "3097:728",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:727",
+              "refs": {}
+            },
+            {
+              "id": "3097:729",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:727",
+              "refs": {}
+            },
+            {
+              "id": "3097:1526",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:725",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:731",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1659",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1670": {
+          "id": "3097:1670",
+          "nodes": [
+            {
+              "id": "3097:1670",
+              "n": "status=normal, help text=false, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:317",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1670",
+              "refs": {}
+            },
+            {
+              "id": "3097:318",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:317",
+              "refs": {}
+            },
+            {
+              "id": "3097:319",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:318",
+              "refs": {}
+            },
+            {
+              "id": "3097:320",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3097:319",
+              "refs": {}
+            },
+            {
+              "id": "3097:321",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:319",
+              "refs": {}
+            },
+            {
+              "id": "3097:324",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:319",
+              "refs": {}
+            },
+            {
+              "id": "3097:325",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:317",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:326",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1670",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1666": {
+          "id": "3097:1666",
+          "nodes": [
+            {
+              "id": "3097:1666",
+              "n": "status=error, help text=true, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:544",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1666",
+              "refs": {}
+            },
+            {
+              "id": "3097:545",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:544",
+              "refs": {}
+            },
+            {
+              "id": "3097:546",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:545",
+              "refs": {}
+            },
+            {
+              "id": "3097:547",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3097:546",
+              "refs": {}
+            },
+            {
+              "id": "3097:548",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:546",
+              "refs": {}
+            },
+            {
+              "id": "3097:549",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:546",
+              "refs": {}
+            },
+            {
+              "id": "3097:550",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:544",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:551",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1666",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1662": {
+          "id": "3097:1662",
+          "nodes": [
+            {
+              "id": "3097:1662",
+              "n": "status=error, help text=false, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:733",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1662",
+              "refs": {}
+            },
+            {
+              "id": "3097:734",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:733",
+              "refs": {}
+            },
+            {
+              "id": "3097:735",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:734",
+              "refs": {}
+            },
+            {
+              "id": "3097:736",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3097:735",
+              "refs": {}
+            },
+            {
+              "id": "3097:737",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:735",
+              "refs": {}
+            },
+            {
+              "id": "3097:738",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:735",
+              "refs": {}
+            },
+            {
+              "id": "3097:1585",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:733",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:740",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1662",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1661": {
+          "id": "3097:1661",
+          "nodes": [
+            {
+              "id": "3097:1661",
+              "n": "status=normal, help text=false, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:338",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1661",
+              "refs": {}
+            },
+            {
+              "id": "3097:339",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:338",
+              "refs": {}
+            },
+            {
+              "id": "3097:340",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:339",
+              "refs": {}
+            },
+            {
+              "id": "3097:342",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:340",
+              "refs": {}
+            },
+            {
+              "id": "3097:343",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3097:340",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3097:345",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:340",
+              "refs": {}
+            },
+            {
+              "id": "3097:346",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:338",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:347",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1661",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1665": {
+          "id": "3097:1665",
+          "nodes": [
+            {
+              "id": "3097:1665",
+              "n": "status=error, help text=true, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:553",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1665",
+              "refs": {}
+            },
+            {
+              "id": "3097:554",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:553",
+              "refs": {}
+            },
+            {
+              "id": "3097:555",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:554",
+              "refs": {}
+            },
+            {
+              "id": "3097:556",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:555",
+              "refs": {}
+            },
+            {
+              "id": "3097:557",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3097:555",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3097:558",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:555",
+              "refs": {}
+            },
+            {
+              "id": "3097:559",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:553",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:560",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1665",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1669": {
+          "id": "3097:1669",
+          "nodes": [
+            {
+              "id": "3097:1669",
+              "n": "status=error, help text=false, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:742",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1669",
+              "refs": {}
+            },
+            {
+              "id": "3097:743",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:742",
+              "refs": {}
+            },
+            {
+              "id": "3097:744",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:743",
+              "refs": {}
+            },
+            {
+              "id": "3097:745",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:744",
+              "refs": {}
+            },
+            {
+              "id": "3097:746",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3097:744",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3097:747",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:744",
+              "refs": {}
+            },
+            {
+              "id": "3097:1598",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:742",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:749",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1669",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1651": {
+          "id": "3097:1651",
+          "nodes": [
+            {
+              "id": "3097:1651",
+              "n": "status=normal, help text=true, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:423",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1651",
+              "refs": {}
+            },
+            {
+              "id": "3097:424",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:423",
+              "refs": {}
+            },
+            {
+              "id": "3097:425",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:424",
+              "refs": {}
+            },
+            {
+              "id": "3097:426",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:425",
+              "refs": {}
+            },
+            {
+              "id": "3097:427",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:425",
+              "refs": {}
+            },
+            {
+              "id": "3097:428",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:423",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:429",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1651",
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1671": {
+          "id": "3097:1671",
+          "nodes": [
+            {
+              "id": "3097:1671",
+              "n": "status=normal, help text=true, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:431",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1671",
+              "refs": {}
+            },
+            {
+              "id": "3097:432",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:431",
+              "refs": {}
+            },
+            {
+              "id": "3097:433",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:432",
+              "refs": {}
+            },
+            {
+              "id": "3097:434",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3097:433",
+              "refs": {}
+            },
+            {
+              "id": "3097:435",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:433",
+              "refs": {}
+            },
+            {
+              "id": "3097:436",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:433",
+              "refs": {}
+            },
+            {
+              "id": "3097:437",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:431",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:438",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1671",
+              "refs": {}
+            }
+          ]
+        },
+        "3097:1650": {
+          "id": "3097:1650",
+          "nodes": [
+            {
+              "id": "3097:1650",
+              "n": "status=normal, help text=true, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3097:1674",
+              "refs": {}
+            },
+            {
+              "id": "3097:440",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3097:1650",
+              "refs": {}
+            },
+            {
+              "id": "3097:441",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3097:440",
+              "refs": {}
+            },
+            {
+              "id": "3097:442",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3097:441",
+              "refs": {}
+            },
+            {
+              "id": "3097:443",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3097:442",
+              "refs": {}
+            },
+            {
+              "id": "3097:444",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3097:442",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3097:445",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3097:442",
+              "refs": {}
+            },
+            {
+              "id": "3097:446",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3097:440",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3097:447",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3097:1650",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-form-item",
+        "classMap": {
+          "status": {
+            "has:.error": "error",
+            "has:.gj-form-error": "error",
+            "_default": "normal"
+          },
+          "help text": {
+            "has:.gj-form-help": "true",
+            "has:.gj-form-error": "true",
+            "_default": "false"
+          },
+          "tooltip": {
+            "has:.gj-form-tooltip": "true",
+            "_default": "false"
+          },
+          "required": {
+            "has:.gj-form-label-required": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "title",
+              "from": ".gj-form-label",
+              "required": true,
+              "trimColon": true,
+              "exclude": [
+                ".gj-form-tooltip",
+                ".gj-icon"
+              ]
+            },
+            {
+              "target": "message",
+              "from": [
+                ".gj-form-error",
+                ".gj-form-help"
+              ]
+            }
+          ],
+          "instances": [
+            {
+              "target": [
+                "Input_outlined",
+                "Input_filled"
+              ],
+              "from": ".gj-input-wrap",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "icf_system_info"
+              },
+              "from": ".gj-form-tooltip",
+              "asset": true
+            }
+          ],
+          "images": [],
+          "keepTexts": [
+            "*",
+            ":"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "gj-form-item-vertical"
+      }
+    },
+    "Form_item/Input_horizontal": {
+      "nodeId": "3041:3366",
+      "componentSetKey": "6393307cc33c736e6ad66f202f36c3f491280511",
+      "defaultVariantId": "3041:3349",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3041:3349",
+          "componentKey": "36d1df0f0a74231b8cc4e153e1597fc1793a791d",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3365",
+          "componentKey": "8af0a13752f74395d859011fd5b92dba647a9827",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3362",
+          "componentKey": "32a35b62eb1135d1ca22f949d377d99175ab112a",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3363",
+          "componentKey": "c7bca81b0cb46843ccefd58e65d1fc236c7d9486",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "true",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3364",
+          "componentKey": "3792af5a8f721efb6131e7abc49e8299024b2b5e",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "true",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3356",
+          "componentKey": "8c6a0de8d60ccabee0f7d54ae8e530f052513c03",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "true",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3361",
+          "componentKey": "46ffe5e388bfa9e6a908546e3449f074e7586319",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "true",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3357",
+          "componentKey": "cc268077322809897666c92b1fb628a0b01ff256",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "true",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3355",
+          "componentKey": "858487a96092674b27971e869668674c054309fb",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3353",
+          "componentKey": "71c48acfdff81aaf2c45edc9e889be76d9260650",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3354",
+          "componentKey": "fc28c418829b5c3de5801ef37a7bd98b9e346545",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3352",
+          "componentKey": "7657aa332a6eeed9c01bd448d763ef20865c1a78",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "false"
+          }
+        },
+        {
+          "nodeId": "3041:3351",
+          "componentKey": "07093b44a40ad3c6e837facf3e5d75ccbe0a48ec",
+          "properties": {
+            "status": "normal",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3360",
+          "componentKey": "22b63906acd6b20febddb47342a37c9646ee15a0",
+          "properties": {
+            "status": "error",
+            "help text": "false",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3359",
+          "componentKey": "4af0d490a3cf460ea8a9f9f6b3101a80843f4aae",
+          "properties": {
+            "status": "error",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "true"
+          }
+        },
+        {
+          "nodeId": "3041:3358",
+          "componentKey": "41d6b52754e461054eb21338ae2b9084c2869943",
+          "properties": {
+            "status": "normal",
+            "help text": "true",
+            "tooltip": "false",
+            "required": "true"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3041:3349": {
+          "id": "3041:3349",
+          "nodes": [
+            {
+              "id": "3041:3349",
+              "n": "status=normal, help text=false, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:2217",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3041:3349",
+              "refs": {}
+            },
+            {
+              "id": "3039:2218",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:2217",
+              "refs": {}
+            },
+            {
+              "id": "3032:7064",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:2218",
+              "refs": {}
+            },
+            {
+              "id": "3032:7065",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3032:7064",
+              "refs": {}
+            },
+            {
+              "id": "3032:7068",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3032:7064",
+              "refs": {}
+            },
+            {
+              "id": "3032:7001",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:2217",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3240",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3349",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3365": {
+          "id": "3041:3365",
+          "nodes": [
+            {
+              "id": "3041:3365",
+              "n": "status=error, help text=false, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3495",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3041:3365",
+              "refs": {}
+            },
+            {
+              "id": "3039:3496",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3495",
+              "refs": {}
+            },
+            {
+              "id": "3039:3497",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3496",
+              "refs": {}
+            },
+            {
+              "id": "3039:3498",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3497",
+              "refs": {}
+            },
+            {
+              "id": "3039:3499",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3497",
+              "refs": {}
+            },
+            {
+              "id": "3039:3500",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3495",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3501",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3365",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3362": {
+          "id": "3041:3362",
+          "nodes": [
+            {
+              "id": "3041:3362",
+              "n": "status=error, help text=true, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3041:3219",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3041:3362",
+              "refs": {}
+            },
+            {
+              "id": "3041:3220",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3219",
+              "refs": {}
+            },
+            {
+              "id": "3041:3221",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3041:3220",
+              "refs": {}
+            },
+            {
+              "id": "3041:3222",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3041:3221",
+              "refs": {}
+            },
+            {
+              "id": "3041:3223",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3041:3221",
+              "refs": {}
+            },
+            {
+              "id": "3041:3224",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3041:3219",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3041:3225",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3362",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3363": {
+          "id": "3041:3363",
+          "nodes": [
+            {
+              "id": "3041:3363",
+              "n": "status=normal, help text=true, tooltip=true, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3271",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "3041:3363",
+              "refs": {}
+            },
+            {
+              "id": "3039:3272",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3271",
+              "refs": {}
+            },
+            {
+              "id": "3039:3273",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3272",
+              "refs": {}
+            },
+            {
+              "id": "3039:3274",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3273",
+              "refs": {}
+            },
+            {
+              "id": "3039:3275",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3273",
+              "refs": {}
+            },
+            {
+              "id": "3039:3276",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3271",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3277",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3363",
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3364": {
+          "id": "3041:3364",
+          "nodes": [
+            {
+              "id": "3041:3364",
+              "n": "status=normal, help text=false, tooltip=true, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:2220",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3364",
+              "refs": {}
+            },
+            {
+              "id": "3039:2221",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:2220",
+              "refs": {}
+            },
+            {
+              "id": "3039:2222",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:2221",
+              "refs": {}
+            },
+            {
+              "id": "3039:2223",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3039:2222",
+              "refs": {}
+            },
+            {
+              "id": "3039:2224",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:2222",
+              "refs": {}
+            },
+            {
+              "id": "3039:2225",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:2222",
+              "refs": {}
+            },
+            {
+              "id": "3039:2226",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:2220",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3254",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3364",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3356": {
+          "id": "3041:3356",
+          "nodes": [
+            {
+              "id": "3041:3356",
+              "n": "status=error, help text=false, tooltip=true, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3503",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3356",
+              "refs": {}
+            },
+            {
+              "id": "3039:3504",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3503",
+              "refs": {}
+            },
+            {
+              "id": "3039:3505",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3504",
+              "refs": {}
+            },
+            {
+              "id": "3039:3506",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3039:3505",
+              "refs": {}
+            },
+            {
+              "id": "3039:3507",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3505",
+              "refs": {}
+            },
+            {
+              "id": "3039:3508",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3505",
+              "refs": {}
+            },
+            {
+              "id": "3039:3509",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3503",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3510",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3356",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3361": {
+          "id": "3041:3361",
+          "nodes": [
+            {
+              "id": "3041:3361",
+              "n": "status=error, help text=true, tooltip=true, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3041:3227",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3361",
+              "refs": {}
+            },
+            {
+              "id": "3041:3228",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3227",
+              "refs": {}
+            },
+            {
+              "id": "3041:3229",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3041:3228",
+              "refs": {}
+            },
+            {
+              "id": "3041:3230",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3041:3229",
+              "refs": {}
+            },
+            {
+              "id": "3041:3231",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3041:3229",
+              "refs": {}
+            },
+            {
+              "id": "3041:3232",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3041:3229",
+              "refs": {}
+            },
+            {
+              "id": "3041:3233",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3041:3227",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3041:3234",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3361",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3357": {
+          "id": "3041:3357",
+          "nodes": [
+            {
+              "id": "3041:3357",
+              "n": "status=normal, help text=true, tooltip=true, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3279",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3357",
+              "refs": {}
+            },
+            {
+              "id": "3039:3280",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3279",
+              "refs": {}
+            },
+            {
+              "id": "3039:3281",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3280",
+              "refs": {}
+            },
+            {
+              "id": "3039:3282",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3039:3281",
+              "refs": {}
+            },
+            {
+              "id": "3039:3283",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3281",
+              "refs": {}
+            },
+            {
+              "id": "3039:3284",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3281",
+              "refs": {}
+            },
+            {
+              "id": "3039:3285",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3279",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3286",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3357",
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3355": {
+          "id": "3041:3355",
+          "nodes": [
+            {
+              "id": "3041:3355",
+              "n": "status=normal, help text=false, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:2249",
+              "n": "Frame 4",
+              "t": "FRAME",
+              "p": "3041:3355",
+              "refs": {}
+            },
+            {
+              "id": "3039:2250",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:2249",
+              "refs": {}
+            },
+            {
+              "id": "3039:2251",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:2250",
+              "refs": {}
+            },
+            {
+              "id": "3039:2253",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:2251",
+              "refs": {}
+            },
+            {
+              "id": "3039:2265",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3039:2251",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3039:2254",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:2251",
+              "refs": {}
+            },
+            {
+              "id": "3039:2255",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:2249",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3257",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3355",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3353": {
+          "id": "3041:3353",
+          "nodes": [
+            {
+              "id": "3041:3353",
+              "n": "status=error, help text=false, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3512",
+              "n": "Frame 4",
+              "t": "FRAME",
+              "p": "3041:3353",
+              "refs": {}
+            },
+            {
+              "id": "3039:3513",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3512",
+              "refs": {}
+            },
+            {
+              "id": "3039:3514",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3513",
+              "refs": {}
+            },
+            {
+              "id": "3039:3515",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3514",
+              "refs": {}
+            },
+            {
+              "id": "3039:3516",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3039:3514",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3039:3517",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3514",
+              "refs": {}
+            },
+            {
+              "id": "3039:3518",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3512",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3519",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3353",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3354": {
+          "id": "3041:3354",
+          "nodes": [
+            {
+              "id": "3041:3354",
+              "n": "status=error, help text=true, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3041:3236",
+              "n": "Frame 4",
+              "t": "FRAME",
+              "p": "3041:3354",
+              "refs": {}
+            },
+            {
+              "id": "3041:3237",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3236",
+              "refs": {}
+            },
+            {
+              "id": "3041:3238",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3041:3237",
+              "refs": {}
+            },
+            {
+              "id": "3041:3239",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3041:3238",
+              "refs": {}
+            },
+            {
+              "id": "3041:3240",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3041:3238",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3041:3241",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3041:3238",
+              "refs": {}
+            },
+            {
+              "id": "3041:3242",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3041:3236",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3041:3243",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3354",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3352": {
+          "id": "3041:3352",
+          "nodes": [
+            {
+              "id": "3041:3352",
+              "n": "status=normal, help text=true, tooltip=false, required=false",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3288",
+              "n": "Frame 4",
+              "t": "FRAME",
+              "p": "3041:3352",
+              "refs": {}
+            },
+            {
+              "id": "3039:3289",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3288",
+              "refs": {}
+            },
+            {
+              "id": "3039:3290",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3289",
+              "refs": {}
+            },
+            {
+              "id": "3039:3291",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3290",
+              "refs": {}
+            },
+            {
+              "id": "3039:3292",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3039:3290",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3039:3293",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3290",
+              "refs": {}
+            },
+            {
+              "id": "3039:3294",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3288",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3295",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3352",
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3351": {
+          "id": "3041:3351",
+          "nodes": [
+            {
+              "id": "3041:3351",
+              "n": "status=normal, help text=false, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:2425",
+              "n": "Frame 7",
+              "t": "FRAME",
+              "p": "3041:3351",
+              "refs": {}
+            },
+            {
+              "id": "3039:2426",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:2425",
+              "refs": {}
+            },
+            {
+              "id": "3039:2427",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:2426",
+              "refs": {}
+            },
+            {
+              "id": "3039:2442",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3039:2427",
+              "refs": {}
+            },
+            {
+              "id": "3039:2428",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:2427",
+              "refs": {}
+            },
+            {
+              "id": "3039:2429",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3039:2427",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3039:2430",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:2427",
+              "refs": {}
+            },
+            {
+              "id": "3039:2431",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:2425",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3260",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3351",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3360": {
+          "id": "3041:3360",
+          "nodes": [
+            {
+              "id": "3041:3360",
+              "n": "status=error, help text=false, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3521",
+              "n": "Frame 7",
+              "t": "FRAME",
+              "p": "3041:3360",
+              "refs": {}
+            },
+            {
+              "id": "3039:3522",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3521",
+              "refs": {}
+            },
+            {
+              "id": "3039:3523",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3522",
+              "refs": {}
+            },
+            {
+              "id": "3039:3524",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3039:3523",
+              "refs": {}
+            },
+            {
+              "id": "3039:3525",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3523",
+              "refs": {}
+            },
+            {
+              "id": "3039:3526",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3039:3523",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3039:3527",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3523",
+              "refs": {}
+            },
+            {
+              "id": "3039:3528",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3521",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3529",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3360",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3359": {
+          "id": "3041:3359",
+          "nodes": [
+            {
+              "id": "3041:3359",
+              "n": "status=error, help text=true, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3041:3245",
+              "n": "Frame 7",
+              "t": "FRAME",
+              "p": "3041:3359",
+              "refs": {}
+            },
+            {
+              "id": "3041:3246",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3041:3245",
+              "refs": {}
+            },
+            {
+              "id": "3041:3247",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3041:3246",
+              "refs": {}
+            },
+            {
+              "id": "3041:3248",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3041:3247",
+              "refs": {}
+            },
+            {
+              "id": "3041:3249",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3041:3247",
+              "refs": {}
+            },
+            {
+              "id": "3041:3250",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3041:3247",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3041:3251",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3041:3247",
+              "refs": {}
+            },
+            {
+              "id": "3041:3252",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3041:3245",
+              "refs": {},
+              "main": "2991:3737",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3041:3253",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3359",
+              "visible": false,
+              "refs": {}
+            }
+          ]
+        },
+        "3041:3358": {
+          "id": "3041:3358",
+          "nodes": [
+            {
+              "id": "3041:3358",
+              "n": "status=normal, help text=true, tooltip=false, required=true",
+              "t": "COMPONENT",
+              "p": "3041:3366",
+              "refs": {}
+            },
+            {
+              "id": "3039:3297",
+              "n": "Frame 7",
+              "t": "FRAME",
+              "p": "3041:3358",
+              "refs": {}
+            },
+            {
+              "id": "3039:3298",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "3039:3297",
+              "refs": {}
+            },
+            {
+              "id": "3039:3299",
+              "n": "label",
+              "t": "FRAME",
+              "p": "3039:3298",
+              "refs": {}
+            },
+            {
+              "id": "3039:3300",
+              "n": "*",
+              "t": "TEXT",
+              "p": "3039:3299",
+              "refs": {}
+            },
+            {
+              "id": "3039:3301",
+              "n": "title",
+              "t": "TEXT",
+              "p": "3039:3299",
+              "refs": {}
+            },
+            {
+              "id": "3039:3302",
+              "n": "icf_system_info",
+              "t": "INSTANCE",
+              "p": "3039:3299",
+              "refs": {},
+              "main": "2399:22",
+              "set": "icf_system_info"
+            },
+            {
+              "id": "3039:3303",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3039:3299",
+              "refs": {}
+            },
+            {
+              "id": "3039:3304",
+              "n": "Input_outlined",
+              "t": "INSTANCE",
+              "p": "3039:3297",
+              "refs": {},
+              "main": "2926:1179",
+              "set": "Input_outlined"
+            },
+            {
+              "id": "3039:3305",
+              "n": "message",
+              "t": "TEXT",
+              "p": "3041:3358",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-form-item",
+        "classMap": {
+          "status": {
+            "has:.error": "error",
+            "has:.gj-form-error": "error",
+            "_default": "normal"
+          },
+          "help text": {
+            "has:.gj-form-help": "true",
+            "has:.gj-form-error": "true",
+            "_default": "false"
+          },
+          "tooltip": {
+            "has:.gj-form-tooltip": "true",
+            "_default": "false"
+          },
+          "required": {
+            "has:.gj-form-label-required": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "title",
+              "from": ".gj-form-label",
+              "required": true,
+              "trimColon": true,
+              "exclude": [
+                ".gj-form-tooltip",
+                ".gj-icon"
+              ]
+            },
+            {
+              "target": "message",
+              "from": [
+                ".gj-form-error",
+                ".gj-form-help"
+              ]
+            }
+          ],
+          "instances": [
+            {
+              "target": [
+                "Input_outlined",
+                "Input_filled"
+              ],
+              "from": ".gj-input-wrap",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "icf_system_info"
+              },
+              "from": ".gj-form-tooltip",
+              "asset": true
+            }
+          ],
+          "images": [],
+          "keepTexts": [
+            "*",
+            ":"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "!gj-form-item-vertical"
+      }
+    },
+    "Input-Addon/prefix": {
+      "nodeId": "3036:981",
+      "componentSetKey": "453ce9f007246f754d4e9b91b14ce60a34fea373",
+      "defaultVariantId": "3033:1587",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3036:980",
+          "componentKey": "829ce47507de0f2e23d09fc523a154779873af75",
+          "properties": {
+            "type": "preffix-select",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "4208:18861",
+          "componentKey": "93cb7f92269061f5af73c7688f4e3650e932e919",
+          "properties": {
+            "type": "preffix-select",
+            "Size": "small"
+          }
+        },
+        {
+          "nodeId": "4208:18873",
+          "componentKey": "82c7470fc60b7b6e830b1308144908e08fcd4918",
+          "properties": {
+            "type": "preffix-select",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3033:1587",
+          "componentKey": "1a0533a2b2ee8f2f67931177c50035413a1860c7",
+          "properties": {
+            "type": "preffix-label",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "4208:18864",
+          "componentKey": "04e98da3db1dce4f7df0bd6d9b33469d842f70cf",
+          "properties": {
+            "type": "preffix-label",
+            "Size": "small"
+          }
+        },
+        {
+          "nodeId": "4208:18876",
+          "componentKey": "def1082f88b4b1351c581590c43d75a4819a24f0",
+          "properties": {
+            "type": "preffix-label",
+            "Size": "Large"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-input-addon",
+        "when": "precedes:.gj-input-wrap@.gj-form-addon-row",
+        "classMap": {
+          "type": {
+            "has:.gj-input-icon": "preffix-select",
+            "_default": "preffix-label"
+          },
+          "Size": {
+            "gj-input-addon-small": "small",
+            "gj-input-addon-large": "Large",
+            "_default": "medium"
+          }
+        },
+        "textMap": {
+          "text:http://": [
+            "span!class",
+            "@own"
+          ]
+        },
+        "note": "输入框前置附加项（.gj-form-addon-row 中位于输入框之前的 .gj-input-addon）；带下拉箭头为 preffix-select。"
+      }
+    },
+    "Input-Addon": {
+      "nodeId": "3037:982",
+      "componentSetKey": "af69ab4ea9fd13d58f69af19d8f8a154af4040a2",
+      "defaultVariantId": "3036:978",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3036:978",
+          "componentKey": "18f485df1530d75fde44a572a43b10bbd02e21b5",
+          "properties": {
+            "type": "label",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "4208:18884",
+          "componentKey": "0675fea37cb89497ac56524b2ff8aef1c5ee49bb",
+          "properties": {
+            "type": "label",
+            "Size": "large"
+          }
+        },
+        {
+          "nodeId": "4208:18894",
+          "componentKey": "5b3481e1ebabbbbae489035b50b4a746c15d5101",
+          "properties": {
+            "type": "label",
+            "Size": "small"
+          }
+        },
+        {
+          "nodeId": "3037:983",
+          "componentKey": "35c4c164408afa8d56cd05bb97a19840b3579b6d",
+          "properties": {
+            "type": "setting",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "4208:18886",
+          "componentKey": "74a9e7a661b9fc9946181a5783e1f2841ac4205a",
+          "properties": {
+            "type": "setting",
+            "Size": "large"
+          }
+        },
+        {
+          "nodeId": "4208:18896",
+          "componentKey": "c99a119011d715725ba12421378330118edb9c79",
+          "properties": {
+            "type": "setting",
+            "Size": "small"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-input-addon",
+        "when": "in:.gj-form-addon-row&&!precedes:.gj-input-wrap@.gj-form-addon-row",
+        "classMap": {
+          "type": {
+            "gj-input-addon-icon-only": "setting",
+            "_default": "label"
+          },
+          "Size": {
+            "gj-input-addon-small": "small",
+            "gj-input-addon-large": "large",
+            "_default": "medium"
+          }
+        },
+        "textMap": {
+          "text:.com": [
+            "span!class",
+            "@own"
+          ]
+        },
+        "note": "输入框后置附加项（.gj-form-addon-row 中位于输入框之后的 .gj-input-addon）；纯图标为 setting。"
+      }
+    },
+    "Form_item/label": {
+      "nodeId": "4774:19488",
+      "componentSetKey": "5d8340f587d0400d4e5ecbe92c4ac476089e7484",
+      "defaultVariantId": "4515:22605",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4515:22605",
+          "componentKey": "39444b8c2d2c7783c579f301658a29e2bc3ed26f",
+          "properties": {
+            "style": "plain"
+          }
+        },
+        {
+          "nodeId": "4774:19516",
+          "componentKey": "74c4e720bfdd7f7f724af24ebca33349f87c935d",
+          "properties": {
+            "style": "tooltip"
+          }
+        },
+        {
+          "nodeId": "4774:19489",
+          "componentKey": "4418b3d9025f18f427386fe3d44c7f9d9a42b48f",
+          "properties": {
+            "style": "required_tooltip"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-form-label",
+        "classMap": {
+          "style": {
+            "gj-form-label-required": "required_tooltip",
+            "has:.gj-form-tooltip": "tooltip",
+            "_default": "plain"
+          }
+        },
+        "textMap": {
+          "text:title": [
+            ".gj-form-label-text",
+            "@own"
+          ]
+        },
+        "visibleMap": {
+          ":": "has:.gj-form-colon",
+          "icf_system_info": {
+            "when": "style=required_tooltip",
+            "cond": "has:.gj-form-tooltip"
+          }
+        },
+        "note": "表单标签。必填（gj-form-label-required）对应 required_tooltip，无问号说明时隐藏 icf_system_info；冒号按 .gj-form-colon 显隐。控件按各自组件单独标记（方案 A）。"
+      }
+    }
+  },
+  "component": "Form",
+  "contractName": "FormItem",
+  "status": "local-contract",
+  "description": "由输入项名称、Input 输入控件与必要反馈组成，用于指示用户进行数据录入。",
+  "composition": {
+    "label": "input_item/label",
+    "control": "Input",
+    "feedback": [
+      "help text",
+      "error text"
+    ],
+    "addons": [
+      "prefix",
+      "suffix"
+    ]
+  },
+  "component_sets": [
+    {
+      "name": "Form_item/Input_horizontal",
+      "node_id": "3041:3366",
+      "properties": {
+        "status": [
+          "normal",
+          "error"
+        ],
+        "help_text": [
+          false,
+          true
+        ],
+        "tooltip": [
+          false,
+          true
+        ],
+        "required": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "name": "Form_item/Input_vertical",
+      "node_id": "3097:1674",
+      "properties": {
+        "status": [
+          "normal",
+          "error"
+        ],
+        "help_text": [
+          false,
+          true
+        ],
+        "tooltip": [
+          false,
+          true
+        ],
+        "required": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "name": "Input-Addon/prefix",
+      "node_id": "3036:981",
+      "properties": {
+        "type": [
+          "prefix-label",
+          "prefix-select"
+        ],
+        "size": [
+          "small",
+          "medium",
+          "large"
+        ]
+      }
+    },
+    {
+      "name": "Input-Addon",
+      "node_id": "3037:982",
+      "properties": {
+        "type": [
+          "label",
+          "setting"
+        ],
+        "size": [
+          "small",
+          "medium",
+          "large"
+        ]
+      },
+      "note": "type 互斥：label 为 .com 等文本后缀，setting 为设置图标。"
+    }
   ],
-  "normalized_api":{"layout":["vertical","horizontal"],"status":["normal","error"],"label":"string","required":"boolean","tooltip":"string|boolean","helpText":"string","control":"Input slot","prefix":"addon slot","suffix":"addon slot"},
-  "implementation":{
-    "dependency":"Input",
-    "itemClass":"gj-form-item",
-    "layoutClasses":{"vertical":"gj-form-item-vertical","horizontal":"gj-form-item-horizontal"},
-    "labelClass":"gj-form-label",
-    "requiredClass":"gj-form-label-required",
-    "contentClass":"gj-form-content",
-    "helpClass":"gj-form-help",
-    "errorClass":"gj-form-error",
-    "stackClass":"gj-form-stack",
-    "gridClass":"gj-form-grid",
-    "actionsClass":"gj-form-actions",
-    "colonClass":"gj-form-colon",
-    "addonRowClass":"gj-form-addon-row",
-    "addonClass":"gj-input-addon",
-    "controlComposition":"gj-input-wrap outlined|filled small|medium|large"
+  "normalized_api": {
+    "layout": [
+      "vertical",
+      "horizontal"
+    ],
+    "status": [
+      "normal",
+      "error"
+    ],
+    "label": "string",
+    "required": "boolean",
+    "tooltip": "string|boolean",
+    "helpText": "string",
+    "control": "Input slot",
+    "prefix": "addon slot",
+    "suffix": "addon slot"
   },
-  "constraints":{
-    "required_false":"non-required field",
-    "label_inner_gap":4,
-    "label_to_control_vertical":4,
-    "label_to_control_horizontal":8,
-    "vertical_gap_min":12,
-    "horizontal_gap_min":40,
-    "horizontal_alignment":"align by left edge of input controls",
-    "horizontal_label_nowrap":"Horizontal labels hug content with 8px gap to the control (Figma 3041:3355 right:8px). The control column fills remaining width; do not collapse it with width:0.",
-    "size_pairing":"Form control and addons must use the same size",
-    "suffix_exclusive":"Input-Addon type=label and type=setting are mutually exclusive; do not render .com and the settings icon on the same field."
+  "implementation": {
+    "dependency": "Input",
+    "itemClass": "gj-form-item",
+    "layoutClasses": {
+      "vertical": "gj-form-item-vertical",
+      "horizontal": "gj-form-item-horizontal"
+    },
+    "labelClass": "gj-form-label",
+    "requiredClass": "gj-form-label-required",
+    "contentClass": "gj-form-content",
+    "helpClass": "gj-form-help",
+    "errorClass": "gj-form-error",
+    "stackClass": "gj-form-stack",
+    "gridClass": "gj-form-grid",
+    "actionsClass": "gj-form-actions",
+    "colonClass": "gj-form-colon",
+    "addonRowClass": "gj-form-addon-row",
+    "addonClass": "gj-input-addon",
+    "controlComposition": "gj-input-wrap outlined|filled small|medium|large"
   },
-  "tokens":{"label":"Text/Primary","help":"Text/Tertiary","required":"Feedback/error&rise","error":"Feedback/error&rise","input":"reuse Input component tokens"},
-  "rules":[
+  "constraints": {
+    "required_false": "non-required field",
+    "label_inner_gap": 4,
+    "label_to_control_vertical": 4,
+    "label_to_control_horizontal": 8,
+    "vertical_gap_min": 12,
+    "horizontal_gap_min": 40,
+    "horizontal_alignment": "align by left edge of input controls",
+    "horizontal_label_nowrap": "Horizontal labels hug content with 8px gap to the control (Figma 3041:3355 right:8px). The control column fills remaining width; do not collapse it with width:0.",
+    "size_pairing": "Form control and addons must use the same size",
+    "suffix_exclusive": "Input-Addon type=label and type=setting are mutually exclusive; do not render .com and the settings icon on the same field."
+  },
+  "tokens": {
+    "label": "Text/Primary",
+    "help": "Text/Tertiary",
+    "required": "Feedback/error&rise",
+    "error": "Feedback/error&rise",
+    "input": "reuse Input component tokens"
+  },
+  "rules": [
     "Form 必须组合共享 Input 基座，不得在 Form 页面或业务页面重画输入框边框、尺寸与状态。",
     "同一表单区域保持统一标签布局；默认控件尺寸为 Medium，同一视觉层级使用同一尺寸。",
     "纵向表单项间距不小于 12px，两列表单横向间距不小于 40px。",
@@ -53,5 +2792,33 @@
     "横向 Label nowrap 并 hug，与输入框相距 8px；输入列占满剩余宽度，不要用 width:0 把容器收窄。",
     "后缀 type=label 与 type=setting 互斥，同一输入框不得同时出现 .com 与设置图标。"
   ],
-  "icons":["icf_system_info.svg","icf_Arrow_down.svg","icf_system_settings.svg"]
+  "icons": [
+    "icf_system_info.svg",
+    "icf_Arrow_down.svg",
+    "icf_system_settings.svg"
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-form-label",
+      "gj-input-addon",
+      "gj-form-item"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-form-item",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2638:2418",
+    "sets": 5,
+    "variants": 43,
+    "standalone": 0,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "横纵 Form_item 组合 Input_outlined，label 和 Addon 有独立变体。整表网格、控件组合与校验时机按本地规则。"
+  }
 }

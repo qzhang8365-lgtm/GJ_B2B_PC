@@ -100,7 +100,7 @@ async function loadPlaywright() {
 }
 
 // 在页面里执行的检查逻辑（会被 page.evaluate 注入，只能用浏览器内置 API）。
-function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
+function collectFindingsInPage({ spacingLadder, overlayClassSource, enhanced, gallery }) {
   const overlayClassRe = new RegExp(overlayClassSource);
   const findings = [];
   const tolerance = 3; // px 取整/边框/字体渲染误差
@@ -133,6 +133,112 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
     // 同一 viewBox 下的多个 <g> 包围盒天然互相覆盖（网格线层、数值标签层等），
     // 这类重叠是图表的正常结构，不是 DOM 布局意义上的"兄弟节点互相盖住"。
     return el.namespaceURI === SVG_NS;
+  }
+
+  // Only the enhanced entry uses DOM evidence. Keep the classic diagnostics stable.
+  function address(el) {
+    const parts = [];
+    for (let e=el;e && e!==document.documentElement;e=e.parentElement) {
+      if(e.id && document.querySelectorAll('#'+CSS.escape(e.id)).length===1){
+        parts.unshift('#'+CSS.escape(e.id));break;
+      }
+      parts.unshift(e.localName+':nth-child('+([...e.parentElement.children].indexOf(e)+1)+')');
+    }
+    return parts.join('>');
+  }
+
+  function designedOverlap(parent, a, b) {
+    const pair=(x,y)=>(a.matches(x)&&b.matches(y))||(a.matches(y)&&b.matches(x));
+    const absolute=el=>getComputedStyle(el).position==='absolute';
+    if (parent.matches('table') && pair('colgroup','thead,tbody,tfoot')) return '表格列定义与行组共享网格';
+    if (parent.matches('tr') && parent.closest('.gj-table-wrap.has-overflow')) {
+      const sticky=[a,b].find(el=>el.matches('.gj-table-action') && getComputedStyle(el).position==='sticky');
+      const wrap=parent.closest('.gj-table-wrap');
+      if(sticky && wrap.scrollWidth>wrap.clientWidth && ![a,b].every(el=>el.matches('.gj-table-action')))
+        return '表格横向溢出且操作列固定，滚动线索另查';
+    }
+    if(parent.matches('.cloud')&&pair('.bubble','.bubble')){
+      const [x,y]=[a,b].map(e=>e.getBoundingClientRect());
+      const round=e=>/^(50%|999px|9999px)$/.test(getComputedStyle(e).borderRadius);
+      if(x.width===x.height&&y.width===y.height&&[a,b].every(round)&&
+        Math.hypot(x.left+x.width/2-y.left-y.width/2,x.top+x.height/2-y.top-y.height/2)>=(x.width+y.width)/2)
+        return '气泡矩形相交，按圆心距核对无圆形相交';
+    }
+    if(parent.matches('.avatar-group,.gj-avatar-group')&&pair('.gj-avatar','.gj-avatar')&&
+      a.offsetWidth===b.offsetWidth&&(getComputedStyle(b).marginLeft==='-8px'||getComputedStyle(a).marginRight==='-8px')&&
+      Math.abs(a.getBoundingClientRect().right-b.getBoundingClientRect().left-8)<.01)
+      return '等尺寸头像组按负边距叠放 8px';
+    if(!absolute(a)&&!absolute(b))return;
+    if(parent.matches('.gj-news-thumb')&&pair('img','.gj-tag-corner')){
+      const tag=[a,b].find(e=>e.matches('.gj-tag-corner'));
+      if(absolute(tag)&&tag.offsetTop===0&&tag.offsetLeft===0&&tag.offsetWidth<=parent.clientWidth&&tag.offsetHeight<=parent.clientHeight)
+        return '新闻缩略图内左上角标';
+    }
+    if(parent.matches('.gj-input-wrap.textarea-wrap')&&pair('textarea','.gj-input-count')){
+      const text=parent.querySelector('textarea'),counter=parent.querySelector('.gj-input-count');
+      if(text.getBoundingClientRect().right-parseFloat(getComputedStyle(text).paddingRight)<=counter.getBoundingClientRect().left)
+        return '计数器位于文本框预留的右侧空间';
+    }
+    if(parent.matches('.gj-metric-color-card')&&[a,b].some(e=>e.matches('.gj-metric-color-card-illustration'))){
+      const img=[a,b].find(e=>e.matches('.gj-metric-color-card-illustration'));
+      const cs=getComputedStyle(img),rect=img.getBoundingClientRect();
+      const range=document.createRange();range.selectNodeContents(a===img?b:a);
+      const walker=document.createTreeWalker(a===img?b:a,NodeFilter.SHOW_TEXT);
+      let clear=true;
+      while(walker.nextNode()){
+        if(!walker.currentNode.textContent.trim())continue;
+        range.selectNodeContents(walker.currentNode);
+        if([...range.getClientRects()].some(t=>t.right>rect.left&&t.bottom>rect.top))clear=false;
+      }
+      if(clear&&img.offsetWidth===80&&img.offsetHeight===60&&cs.right==='0px'&&cs.bottom==='0px')return '指标卡右下插图 80×60，未压到文字';
+    }
+    if(parent.matches('.gj-carousel')&&pair('.gj-carousel-track','.gj-carousel-arrow,.gj-carousel-indicator'))return '轮播控制层';
+    if(parent.matches('.gj-avatar-badge')&&pair('.gj-avatar','.gj-badge-count,.gj-badge-dot'))return '头像角标';
+    if(parent.matches('.gj-gridnav-icon-wrap')&&pair('.gj-gridnav-icon','.badge-number,.badge-dot'))return '宫格图标角标';
+    if(parent.matches('.gj-slider')&&pair('input[type=range]','.gj-slider-track,input[type=range]'))return '滑块轨道与范围控件';
+    if(parent.matches('.gj-image-thumb,.gj-image-preview,.gj-news-card')&&pair('img','.gj-image-thumb-overlay,.gj-image-preview-actions,.gj-news-card-overlay'))return '图片内操作或标题覆盖层';
+    if(gallery==='preview/modal/index.html' && parent.matches('.modal-stage')&&pair('.stage-placeholder','#scrim.demo-scrim.show'))return 'Modal 覆盖演示底层';
+  }
+
+  function scrollEvidence(el,dx,dy){
+    if(dx===dy||!el.matches('.state-scroll,.docs-spec-table-wrap,.gj-time-column,#scrollDemo,#fixedActionDemo,.interaction-stage'))return;
+    const cs=getComputedStyle(el),axis=dx?'Left':'Top',key='scroll'+axis;
+    const max=dx?el.scrollWidth-el.clientWidth:el.scrollHeight-el.clientHeight;
+    const native=cs.scrollbarWidth!=='none'&&getComputedStyle(el,'::-webkit-scrollbar').display!=='none';
+    const thumb=el.id==='scrollDemo'&&el.parentElement.querySelector('#scrollThumb');
+    if(!native&&!(thumb&&isVisible(thumb)))return;
+    const old=el[key],set=value=>el.scrollTo({[axis.toLowerCase()]:value,behavior:'instant'});
+    try{set(max);if(Math.abs(el[key]-max)>1)return}finally{set(old)}
+    if(Math.abs(el[key]-old)<1)return '预览滚动区有'+(native?'浏览器滚动条样式':'可见滚动滑块')+'，可到末端 '+max+'px 并还原';
+  }
+
+  function clippingReason(el) {
+    if(gallery==='preview/drawer/index.html'&&el.id==='stage'){
+      const drawer=el.querySelector(':scope > #demoDrawer.is-closed[inert][aria-hidden=true]');
+      const rect=el.getBoundingClientRect();
+      if(drawer&&drawer.getBoundingClientRect().left>=rect.right&&
+        [...el.children].filter(c=>c!==drawer&&isVisible(c)).every(c=>c.getBoundingClientRect().right<=rect.right+1&&c.scrollWidth<=c.clientWidth+1))
+        return '关闭态 inert 抽屉移出画框，底层内容未越界';
+    }
+    if(el.matches('.gj-timeline-h-viewport')&&el.parentElement.matches('.gj-timeline-h-shell')&&
+       el.querySelector(':scope > .gj-timeline-h')&&el.scrollHeight<=el.clientHeight+tolerance&&
+       [...el.parentElement.querySelectorAll(':scope > button.gj-timeline-arrow')].filter(isVisible).length===2)
+      return '横向时间轴由双箭头控制，另验可达性';
+    if(!el.matches('.gj-image-thumb,.gj-image-preview,.gj-avatar'))return;
+    const image=el.querySelector(':scope > img');
+    if(!image||!image.naturalWidth||getComputedStyle(image).objectFit!=='cover')return;
+    if([...el.childNodes].some(n=>n.nodeType===3&&n.nodeValue.trim()))return;
+    const bounds=el.getBoundingClientRect();
+    for(const child of el.children){
+      if(child===image)continue;
+      if(!child.matches('.gj-image-thumb-overlay,.gj-image-preview-actions'))return;
+      const r=child.getBoundingClientRect();
+      if(r.left<bounds.left||r.right>bounds.right||r.top<bounds.top||r.bottom>bounds.bottom||
+         child.scrollWidth>child.clientWidth+tolerance||child.scrollHeight>child.clientHeight+tolerance)return;
+    }
+    const img=image.getBoundingClientRect();
+    if(img.width+tolerance<el.clientWidth||img.height+tolerance<el.clientHeight)return;
+    return '仅裁切 cover 图片或行框余量，操作层仍在可见区域';
   }
 
   function isIntentionalAudioOverlap(parent, a, b) {
@@ -190,6 +296,7 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
     if ((overflowsX && clipsX) || (overflowsY && clipsY)) {
       findings.push({
         type: 'overflow',
+        ...(enhanced ? {reason:clippingReason(el)} : {}),
         selector: describe(el),
         detail: `内容被裁切: scrollWidth=${el.scrollWidth} clientWidth=${el.clientWidth}, scrollHeight=${el.scrollHeight} clientHeight=${el.clientHeight}`,
       });
@@ -197,6 +304,7 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
       // 刻意可滚动但需要人工确认是否有可感知的滚动线索（滚动条/渐隐遮罩/提示）。
       findings.push({
         type: 'scrollable-needs-affordance-check',
+        ...(enhanced&&gallery?{target:address(el),reason:scrollEvidence(el,overflowsX,overflowsY)}:{}),
         selector: describe(el),
         detail: '内容确实超出，容器已声明 overflow:auto/scroll，需人工确认是否有可见滚动线索',
       });
@@ -223,6 +331,7 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
         if (overlapX > tolerance && overlapY > tolerance) {
           findings.push({
             type: 'sibling-overlap',
+            ...(enhanced ? {reason:designedOverlap(parent,a,b)} : {}),
             selector: `${describe(a)} × ${describe(b)}`,
             detail: `重叠区域约 ${Math.round(overlapX)}×${Math.round(overlapY)}px，父容器 ${describe(parent)}`,
           });
@@ -244,6 +353,13 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
       ['rowGap', cs.rowGap],
       ['columnGap', cs.columnGap],
     ];
+    if(enhanced){
+      gapProps.shift(); // gap shorthand repeats the same computed longhands.
+      if(cs.rowGap===cs.columnGap){
+        const vertical=cs.display==='grid'?cs.gridTemplateColumns.split(' ').length===1:cs.flexDirection.startsWith('column');
+        gapProps.splice(vertical?1:0,1);
+      }
+    }
     for (const [name, raw] of gapProps) {
       if (!raw || raw === 'normal') continue;
       const values = raw
@@ -251,12 +367,17 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
         .map((v) => parseFloat(v))
         .filter((v) => Number.isFinite(v) && v !== 0);
       for (const v of values) {
-        const rounded = Math.round(v);
-        if (!spacingLadder.includes(rounded) && !matchesComponentGapToken(el, v)) {
+        const rounded = enhanced?v:Math.round(v);
+        const checkLabel=enhanced&&el.matches('.cell-check-pair > label')&&!!el.querySelector(':scope > input.gj-checkbox')&&name==='columnGap';
+        if (checkLabel?v!==8:!spacingLadder.includes(rounded) && !matchesComponentGapToken(el, v)) {
           findings.push({
             type: 'spacing-off-ladder',
+            ...(enhanced ? {target:address(el),field:name,actual:raw,
+              checkLabel,
+              verticalForm:el.matches('.gj-form-item:not(.gj-form-item-horizontal)') && cs.display==='grid' && cs.gridTemplateColumns.split(' ').length===1,
+              shell:!!gallery && !el.closest('[class^=gj-],[class*=" gj-"]') && !!el.closest('.controls,.control-panel,.control-fields,.control-grid,.interactive-controls,.docs-spec-table,.icon-grid,.icon-scale,.icon-tags,.docs-control-panel,.control-card')} : {}),
             selector: describe(el),
-            detail: `${name}=${raw}（计算值 ${rounded}px 不在阶梯 [${spacingLadder.join('/')}] 上）`,
+            detail: checkLabel?`复选框与标签间距 ${raw}，应为 8px`:`${name}=${raw}（计算值 ${rounded}px 不在阶梯 [${spacingLadder.join('/')}] 上）`,
           });
         }
       }
@@ -279,16 +400,21 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
   // 是否走查过 Figma；所以这里按容器类型分两档上报，而不是一律判定为缺陷。
   const STRICT_CURRENTCOLOR_RE = /\b(gj-btn|gj-text-btn)\b/;
   for (const icon of iconEls) {
-    const container = icon.closest('button, a, .gj-btn, .gj-text-btn, .gj-tag, .gj-tabs-button, li, label') || icon.parentElement;
+    const meta=enhanced&&icon.closest('.gj-news-meta-item');
+    if(meta&&icon.matches('svg')&&icon.parentElement.matches('.gj-news-meta-icon')&&
+       getComputedStyle(icon).color===getComputedStyle(icon.parentElement).color)continue;
+    const container = meta || icon.closest('button, a, .gj-btn, .gj-text-btn, .gj-tag, .gj-tabs-button, li, label') || icon.parentElement;
     if (!container) continue;
     const textNodeParent = Array.from(container.querySelectorAll('*')).find((el) => {
       if (el === icon || icon.contains(el) || el.contains(icon)) return false;
       const text = (el.textContent || '').trim();
       return text.length > 0 && el.children.length === 0;
     });
-    if (!textNodeParent) continue;
+    const direct=enhanced && container.matches('.gj-btn,.gj-text-btn,.gj-news-meta-item') &&
+      [...container.childNodes].some(n=>n.nodeType===3&&n.nodeValue.trim());
+    if (!textNodeParent && !direct) continue;
     const iconCs = getComputedStyle(icon);
-    const textCs = getComputedStyle(textNodeParent);
+    const textCs = getComputedStyle(direct?container:textNodeParent);
     const iconColor =
       iconCs.backgroundColor !== 'rgba(0, 0, 0, 0)' && iconCs.maskImage !== 'none'
         ? iconCs.backgroundColor
@@ -298,7 +424,15 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
       const isStrict = STRICT_CURRENTCOLOR_RE.test(container.className || '');
       findings.push({
         type: isStrict ? 'icon-text-color-mismatch' : 'icon-text-color-diff-needs-check',
-        selector: `${describe(icon)} vs ${describe(textNodeParent)}`,
+        selector: `${describe(icon)} vs ${describe(direct?container:textNodeParent)}`,
+        ...(enhanced ? {target:address(icon),field:'color',actual:iconColor,
+          semantic:icon.matches('.gj-upload-dropzone > .gj-upload-dropzone-icon')?'upload':
+            icon.matches('.gj-alert-info > .gj-alert-icon')?'info':
+            icon.closest('.gj-video-playlist-item.is-current .gj-video-playlist-current-icon')?'current':
+            icon.closest('.gj-metric-label .metric-tooltip-trigger')?'hint':null,
+          shell:gallery==='preview/icons/index.html' && !!icon.closest('.icon-card,.icon-scale'),
+          avatar:icon.matches('.gj-avatar > .gj-avatar-icon'),
+          graphic:icon.matches('img, .gj-gridnav-icon-wrap:has(img)')} : {}),
         detail: isStrict
           ? `Button/Text Button 的 Icon 必须 currentColor 跟随文字：icon=${iconColor} text=${textColor}`
           : `icon=${iconColor} text=${textColor}（非 Button/Text Button，可能是有意的语义色，需核对该组件 rules.md/schema.json 是否记录了此例外）`,
@@ -343,6 +477,9 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
     if (distinct.length > 1) {
       findings.push({
         type: 'row-control-height-mismatch',
+        ...(enhanced&&gallery?{reason:
+          gallery==='preview/input/index.html'&&row.closest('.combo-card.wrong')?.querySelector('.combo-title')?.textContent.includes('禁止')?'明确标注禁止的反例':
+          gallery==='preview/upload/index.html'&&row.matches('.button-showcase')&&kids.every(e=>e.matches('.gj-btn'))?'独立尺寸陈列，逐按钮另查规格':undefined}:{}),
         selector: describe(row),
         detail: `同一行内控件高度不一致: ${kids.map((el, i) => `${describe(el)}=${heights[i]}px`).join(', ')}`,
       });
@@ -353,7 +490,7 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
   // 出现几十次时把报告刷屏（例如同一个共享类在页面里重复了很多次）。
   const seen = new Map();
   for (const f of findings) {
-    const key = `${f.type}|${f.selector}|${f.detail}`;
+    const key = `${f.type}|${f.selector}|${f.detail}`+(enhanced ? JSON.stringify([f.target,f.reason,f.shell]) : "");
     if (seen.has(key)) {
       seen.get(key).count += 1;
     } else {
@@ -363,6 +500,12 @@ function collectFindingsInPage({ spacingLadder, overlayClassSource }) {
   return Array.from(seen.values());
 }
 
+export function scanPC(page, {enhanced=false,gallery}={}) {
+  return page.evaluate(collectFindingsInPage, {
+    spacingLadder: SPACING_LADDER, overlayClassSource: OVERLAY_CLASS_RE.source, enhanced, gallery,
+  });
+}
+
 async function checkAtWidth(chromium, fileUrl, width) {
   const browser = await chromium.launch();
   try {
@@ -370,10 +513,7 @@ async function checkAtWidth(chromium, fileUrl, width) {
     const pageErrors = [];
     page.on('pageerror', (e) => pageErrors.push(String(e && e.message ? e.message : e)));
     await page.goto(fileUrl, { waitUntil: 'networkidle' });
-    const findings = await page.evaluate(collectFindingsInPage, {
-      spacingLadder: SPACING_LADDER,
-      overlayClassSource: OVERLAY_CLASS_RE.source,
-    });
+    const findings = await scanPC(page);
     return { width, pageErrors, findings };
   } finally {
     await browser.close();
@@ -407,7 +547,14 @@ async function main() {
   process.exit(totalFindings > 0 ? 1 : 0);
 }
 
-main().catch((err) => {
-  console.error('[verify-page] 运行失败:', err);
-  process.exit(4);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const args = process.argv.slice(2);
+  const enhanced = args.some(a => /^--(task|plan|reference|catalog|library)(=|$)/.test(a));
+  const run = enhanced
+    ? import('./accept-ui.cjs').then(m => m.default(args))
+    : main();
+  run.catch((err) => {
+    console.error('[verify-page] 运行失败:', err);
+    process.exit(4);
+  });
+}

@@ -2,7 +2,7 @@
   "$schema": "gj-design-skill/component-coverage/v1",
   "title": "GJ B2B PC Component Coverage",
   "generatedBy": "../scripts/build-coverage.mjs",
-  "sourcePolicy": "Generated from the component inventory, actual rules/contract/token/preview files, and explicit schema implementationCoverage gaps. Do not hand-edit component rows.",
+  "sourcePolicy": "Generated from the component inventory, actual rules/contract/token/preview files, schema implementationCoverage gaps and figma-keys.cjs --coverage. Mapping completeness includes explicit composition/part/asset strategies and is not a native-instance fidelity claim. Do not hand-edit component rows.",
   "sources": {
     "figmaInventory": "components/inventory.json",
     "narrativeRulesIndex": "design-system-rules.md",
@@ -17,7 +17,7 @@
     "not-required": "A recorded component decision explicitly excludes this artifact.",
     "pageMarkedComplete": "Mirrors the ✅ character in the Figma page name only; it is not an engineering completion claim."
   },
-  "completionRule": "A component is complete only when narrativeRules, structuredContract, componentToken, and previewPage are complete or explicitly not-required, and any explicit schema implementationCoverage is also complete or not-required.",
+  "completionRule": "A component is complete only when narrativeRules, structuredContract, componentToken, previewPage and figmaMapping are complete or explicitly not-required, and any explicit schema implementationCoverage is also complete or not-required. figmaMapping.complete means every catalog entry has a validated handling strategy; inspect nativeInstanceOnly and strategy counts separately.",
   "summary": {
     "components": 45,
     "registeredComponents": 45,
@@ -38,6 +38,9 @@
     "previewPage": {
       "complete": 44,
       "not-required": 1
+    },
+    "figmaMapping": {
+      "complete": 45
     }
   },
   "components": [
@@ -50,8 +53,8 @@
         "status": "listed",
         "page": "Button✅",
         "pageMarkedComplete": true,
-        "componentSets": 2,
-        "variants": 228,
+        "componentSets": 5,
+        "variants": 312,
         "standaloneComponents": 0,
         "relation": "direct-page",
         "registryStatus": "figma-audited"
@@ -84,6 +87,27 @@
         "status": "complete",
         "path": "../preview/button/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 4,
+          "nativeInstance": 4,
+          "classified": 4
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -96,8 +120,8 @@
         "status": "listed",
         "page": "Button✅",
         "pageMarkedComplete": true,
-        "componentSets": 2,
-        "variants": 228,
+        "componentSets": 5,
+        "variants": 312,
         "standaloneComponents": 0,
         "relation": "plan-parent-page",
         "registryStatus": "figma-audited"
@@ -129,6 +153,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/text-button/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -176,6 +221,27 @@
         "status": "complete",
         "path": "../preview/divider/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -221,6 +287,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/icons/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "standalone": {
+          "total": 4,
+          "nativeInstance": 4,
+          "classified": 4
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -268,6 +355,27 @@
         "status": "complete",
         "path": "../preview/tag/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 5,
+          "nativeInstance": 5,
+          "classified": 5
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 6,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -313,6 +421,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/gridnav/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 2,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 2,
+          "composition": 0,
+          "part": 1,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
       },
       "overallStatus": "complete",
       "needs": []
@@ -360,6 +489,27 @@
         "status": "complete",
         "path": "../preview/sidebar/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 4,
+          "nativeInstance": 4,
+          "classified": 4
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -405,6 +555,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/navbar/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "strategies": {
+          "instance": 5,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -452,6 +623,27 @@
         "status": "complete",
         "path": "../preview/tabs/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 11,
+          "nativeInstance": 11,
+          "classified": 11
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 11,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -497,6 +689,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/breadcrumb/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -544,6 +757,27 @@
         "status": "complete",
         "path": "../preview/carousel/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -589,6 +823,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/pagination/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -636,6 +891,27 @@
         "status": "complete",
         "path": "../preview/input/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 4,
+          "nativeInstance": 4,
+          "classified": 4
+        },
+        "standalone": {
+          "total": 4,
+          "nativeInstance": 3,
+          "classified": 4
+        },
+        "strategies": {
+          "instance": 7,
+          "composition": 0,
+          "part": 1,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -652,7 +928,17 @@
         "variants": 54,
         "standaloneComponents": 0,
         "relation": "direct-page",
-        "registryStatus": "local-contract"
+        "registryStatus": "local-contract",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "pageId": "2638:2418",
+          "sets": 5,
+          "variants": 43,
+          "standalone": 0,
+          "scope": "keys-variant-properties-direct-dependencies",
+          "evidence": "mapping.json#sourceReview",
+          "boundary": "横纵 Form_item 组合 Input_outlined，label 和 Addon 有独立变体。整表网格、控件组合与校验时机按本地规则。"
+        }
       },
       "narrativeRules": {
         "status": "complete",
@@ -682,6 +968,27 @@
         "status": "complete",
         "path": "../preview/form/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 5,
+          "nativeInstance": 5,
+          "classified": 5
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 5,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -695,7 +1002,7 @@
         "page": "select",
         "pageMarkedComplete": false,
         "componentSets": 3,
-        "variants": 36,
+        "variants": 45,
         "standaloneComponents": 0,
         "relation": "direct-page",
         "registryStatus": "figma-audited"
@@ -727,6 +1034,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/selector/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -774,6 +1102,27 @@
         "status": "complete",
         "path": "../preview/switch/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -820,6 +1169,27 @@
         "status": "complete",
         "path": "../preview/checkbox/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -833,7 +1203,7 @@
         "page": "radiobutton✅",
         "pageMarkedComplete": true,
         "componentSets": 3,
-        "variants": 24,
+        "variants": 25,
         "standaloneComponents": 0,
         "relation": "direct-page",
         "registryStatus": "figma-audited"
@@ -865,6 +1235,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/radio/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -912,6 +1303,27 @@
         "status": "complete",
         "path": "../preview/date-picker/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 6,
+          "nativeInstance": 6,
+          "classified": 6
+        },
+        "standalone": {
+          "total": 11,
+          "nativeInstance": 8,
+          "classified": 11
+        },
+        "strategies": {
+          "instance": 14,
+          "composition": 0,
+          "part": 3,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -957,6 +1369,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/search/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1004,6 +1437,27 @@
         "status": "complete",
         "path": "../preview/time-picker/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 6,
+          "nativeInstance": 6,
+          "classified": 6
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 6,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1020,7 +1474,17 @@
         "variants": 9,
         "standaloneComponents": 2,
         "relation": "direct-page",
-        "registryStatus": "local-contract"
+        "registryStatus": "local-contract",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "pageId": "2401:12",
+          "sets": 2,
+          "variants": 9,
+          "standalone": 2,
+          "scope": "keys-variant-properties-direct-dependencies",
+          "evidence": "mapping.json#sourceReview",
+          "boundary": "单选与多选外壳引用 dropdown menu，内部复用 Cascader-Menu/Item 和滚动条。动态选项数、键盘与视口避让按本地规则。"
+        }
       },
       "narrativeRules": {
         "status": "complete",
@@ -1049,6 +1513,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/dropdown/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 1,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 1,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
       },
       "overallStatus": "complete",
       "needs": []
@@ -1096,6 +1581,27 @@
         "status": "complete",
         "path": "../preview/cascader/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "strategies": {
+          "instance": 5,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1141,6 +1647,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/input-number/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 2,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1188,6 +1715,27 @@
         "status": "complete",
         "path": "../preview/image/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1233,6 +1781,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/upload/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 4,
+          "nativeInstance": 4,
+          "classified": 4
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1280,6 +1849,27 @@
         "status": "complete",
         "path": "../preview/table/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 6,
+          "nativeInstance": 5,
+          "classified": 6
+        },
+        "strategies": {
+          "instance": 8,
+          "composition": 1,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1325,6 +1915,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/avatar/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 2,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1372,6 +1983,27 @@
         "status": "complete",
         "path": "../preview/badge/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1388,7 +2020,17 @@
         "variants": 39,
         "standaloneComponents": 16,
         "relation": "direct-page",
-        "registryStatus": "local-contract"
+        "registryStatus": "local-contract",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "pageId": "3143:5676",
+          "sets": 21,
+          "variants": 110,
+          "standalone": 18,
+          "scope": "keys-variant-properties-direct-dependencies",
+          "evidence": "mapping.json#sourceReview",
+          "boundary": "11 类均有图形来源。折线、曲线、柱、百分比、水平进度有固定组合母版，其余六类追溯到图形部件。任意数据路径、比例、碰撞布局、交互和响应式尺寸仍由本地决定。"
+        }
       },
       "narrativeRules": {
         "status": "complete",
@@ -1417,6 +2059,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/chart/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 21,
+          "nativeInstance": 15,
+          "classified": 21
+        },
+        "standalone": {
+          "total": 18,
+          "nativeInstance": 10,
+          "classified": 18
+        },
+        "strategies": {
+          "instance": 25,
+          "composition": 14,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
       },
       "overallStatus": "complete",
       "needs": []
@@ -1464,6 +2127,27 @@
         "status": "complete",
         "path": "../preview/metric/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 15,
+          "nativeInstance": 15,
+          "classified": 15
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 15,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1509,6 +2193,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/empty/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1556,6 +2261,27 @@
         "status": "complete",
         "path": "../preview/timeline/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 6,
+          "nativeInstance": 6,
+          "classified": 6
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 7,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1601,6 +2327,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/steps/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 8,
+          "nativeInstance": 4,
+          "classified": 8
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 4,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
       },
       "overallStatus": "complete",
       "needs": []
@@ -1648,6 +2395,27 @@
         "status": "complete",
         "path": "../preview/toast/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 3,
+          "nativeInstance": 3,
+          "classified": 3
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 3,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1693,6 +2461,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/modal/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 2,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1740,6 +2529,27 @@
         "status": "complete",
         "path": "../preview/notification/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1785,6 +2595,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/tooltip/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 2,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -1832,6 +2663,27 @@
         "status": "complete",
         "path": "../preview/popover/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1848,7 +2700,26 @@
         "variants": 0,
         "standaloneComponents": 1,
         "relation": "direct-page",
-        "registryStatus": "local-contract"
+        "registryStatus": "local-contract",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "pageId": "2638:3214",
+          "sets": 0,
+          "variants": 0,
+          "standalone": 1,
+          "scope": "keys-variant-properties-direct-dependencies",
+          "evidence": "schema.json#source",
+          "boundary": "独立 Mask 绑定 Background/MK_45，本地默认 MK_60，另有 MK_80。不能将单一母版视为三档变体。沿用免独立预览、mapping 和 audit 的决定。",
+          "dependencies": {
+            "Mask": {
+              "nodeId": "3126:3845",
+              "instances": [],
+              "variables": [
+                "Background/MK_45"
+              ]
+            }
+          }
+        }
       },
       "narrativeRules": {
         "status": "complete",
@@ -1878,6 +2749,27 @@
         "status": "not-required",
         "path": null
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1894,7 +2786,17 @@
         "variants": 0,
         "standaloneComponents": 4,
         "relation": "direct-page",
-        "registryStatus": "local-contract"
+        "registryStatus": "local-contract",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "pageId": "2638:3215",
+          "sets": 0,
+          "variants": 0,
+          "standalone": 4,
+          "scope": "keys-variant-properties-direct-dependencies",
+          "evidence": "mapping.json#sourceReview",
+          "boundary": "Skeleton 直接引用 Title。Img-Large、Multiline-Text-Blok 另有独立母版。头像、表格占位、行宽与流光行为按本地规则。"
+        }
       },
       "narrativeRules": {
         "status": "complete",
@@ -1924,6 +2826,27 @@
         "status": "complete",
         "path": "../preview/skeleton/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 0,
+          "nativeInstance": 0,
+          "classified": 0
+        },
+        "standalone": {
+          "total": 4,
+          "nativeInstance": 4,
+          "classified": 4
+        },
+        "strategies": {
+          "instance": 4,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -1940,7 +2863,17 @@
         "variants": 3,
         "standaloneComponents": 1,
         "relation": "direct-page",
-        "registryStatus": "local-contract"
+        "registryStatus": "local-contract",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "pageId": "3126:3846",
+          "sets": 1,
+          "variants": 3,
+          "standalone": 1,
+          "scope": "keys-variant-properties-direct-dependencies",
+          "evidence": "mapping.json#sourceReview",
+          "boundary": "drawer_mask 引用 drawer 和 Mask。三种 drawer 均含 Slot、Button 和关闭图标。业务内容、焦点管理及蒙层行为未逐项验证。"
+        }
       },
       "narrativeRules": {
         "status": "complete",
@@ -1969,6 +2902,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/drawer/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 0,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 1,
+          "composition": 0,
+          "part": 1,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
       },
       "overallStatus": "complete",
       "needs": []
@@ -2016,6 +2970,27 @@
         "status": "complete",
         "path": "../preview/audio/index.html"
       },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 5,
+          "nativeInstance": 5,
+          "classified": 5
+        },
+        "standalone": {
+          "total": 1,
+          "nativeInstance": 1,
+          "classified": 1
+        },
+        "strategies": {
+          "instance": 6,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
+      },
       "overallStatus": "complete",
       "needs": []
     },
@@ -2061,6 +3036,27 @@
       "previewPage": {
         "status": "complete",
         "path": "../preview/news/index.html"
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 2,
+          "nativeInstance": 2,
+          "classified": 2
+        },
+        "standalone": {
+          "total": 6,
+          "nativeInstance": 6,
+          "classified": 6
+        },
+        "strategies": {
+          "instance": 8,
+          "composition": 0,
+          "part": 0,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": true
       },
       "overallStatus": "complete",
       "needs": []
@@ -2112,6 +3108,27 @@
         "status": "complete",
         "scope": "列表卡、播放器、控制按钮、播放列表项、组合列表及独立controller_slider均已实现；设计来源剩余VID-006时间颜色绑定单独跟踪。",
         "gaps": []
+      },
+      "figmaMapping": {
+        "status": "complete",
+        "sets": {
+          "total": 6,
+          "nativeInstance": 5,
+          "classified": 6
+        },
+        "standalone": {
+          "total": 6,
+          "nativeInstance": 6,
+          "classified": 6
+        },
+        "strategies": {
+          "instance": 11,
+          "composition": 0,
+          "part": 1,
+          "asset": 0
+        },
+        "unresolved": [],
+        "nativeInstanceOnly": false
       },
       "overallStatus": "complete",
       "needs": []

@@ -9,7 +9,940 @@
     "status": "figma-audited",
     "figmaAudit": "done-2026-10-26",
     "playlistAudit": "done-2026-10-29：5422:5202组件集与5377:1520项目排列样板。",
-    "controllerSliderAudit": "done-2026-11-03：5387:3344独立入口；播放器背景绑定已复核，VID-006仅剩时间颜色绑定。"
+    "controllerSliderAudit": "done-2026-11-03：5387:3344独立入口；播放器背景绑定已复核，VID-006仅剩时间颜色绑定。",
+    "components": {
+      "Video_List_unit/Video_item/thumbnail": {
+        "nodeId": "5153:440",
+        "componentKey": "b2241ef4846c5faedcb6b091d252b54d62c909f7",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "5153:440": {
+            "id": "5153:440",
+            "nodes": [
+              {
+                "id": "5153:440",
+                "n": "Video_List_unit/Video_item/thumbnail",
+                "t": "COMPONENT",
+                "p": "3936:2570",
+                "refs": {}
+              },
+              {
+                "id": "5153:470",
+                "n": "Video_item/playcount_tag",
+                "t": "INSTANCE",
+                "p": "5153:440",
+                "refs": {},
+                "main": "5153:469",
+                "set": "Video_item/playcount_tag"
+              },
+              {
+                "id": "5153:463",
+                "n": "Video_item_button/Video_item/time_tag",
+                "t": "INSTANCE",
+                "p": "5153:440",
+                "refs": {},
+                "main": "5153:462",
+                "set": "Video_item_button/Video_item/time_tag"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-video-thumb",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Video_item/playcount_tag"
+                },
+                "from": ".gj-video-playcount"
+              },
+              {
+                "target": {
+                  "set": "Video_item_button/Video_item/time_tag"
+                },
+                "from": ".gj-video-time-tag"
+              }
+            ],
+            "images": [
+              {
+                "target": {
+                  "root": true
+                },
+                "from": [
+                  "img",
+                  "@self"
+                ],
+                "sourceOptional": true
+              }
+            ],
+            "keepTexts": [],
+            "ignoreHTML": [
+              ".gj-video-unit-play"
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Video_item_button/Video_item/time_tag": {
+        "nodeId": "5153:462",
+        "componentKey": "a3ed52ad60c98662894b5ff3a6d803ba74286def",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-video-time-tag",
+          "textLayer": "Label"
+        }
+      },
+      "Video_item/playcount_tag": {
+        "nodeId": "5153:469",
+        "componentKey": "9ac24d54578ff49187ff2bb3a90eaee3c74ce3b2",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "5153:469": {
+            "id": "5153:469",
+            "nodes": [
+              {
+                "id": "5153:469",
+                "n": "Video_item/playcount_tag",
+                "t": "COMPONENT",
+                "p": "3936:2570",
+                "refs": {}
+              },
+              {
+                "id": "5153:466",
+                "n": "icf_media_play",
+                "t": "INSTANCE",
+                "p": "5153:469",
+                "refs": {},
+                "main": "2399:84",
+                "set": "icf_media_play"
+              },
+              {
+                "id": "5153:465",
+                "n": "1143",
+                "t": "TEXT",
+                "p": "5153:469",
+                "refs": {}
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-video-playcount",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "1143",
+                "from": "@own",
+                "required": true
+              }
+            ],
+            "instances": [],
+            "images": [],
+            "keepTexts": [],
+            "keepInstances": [
+              "icf_media_play"
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Video_player/Default": {
+        "nodeId": "5157:2015",
+        "componentKey": "f547c1016f2ae59a952f800a0adfd5678ddac8d8",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "5157:2015": {
+            "id": "5157:2015",
+            "nodes": [
+              {
+                "id": "5157:2015",
+                "n": "Video_player/Default",
+                "t": "COMPONENT",
+                "p": "3936:2570",
+                "refs": {}
+              },
+              {
+                "id": "5157:1999",
+                "n": "Player_controller",
+                "t": "INSTANCE",
+                "p": "5157:2015",
+                "refs": {},
+                "main": "5157:1885",
+                "set": "Player_controller"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-video-player",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Player_controller"
+                },
+                "from": ".gj-video-controls",
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": [],
+            "ignoreHTML": [
+              "video:not([src])"
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "compositionWhen": {
+            "has:video[src]": "真实视频画面需要媒体帧捕获，默认静态播放器母版不能替代。",
+            "has:source[src]": "真实视频画面需要媒体帧捕获。"
+          }
+        }
+      },
+      "Volumeslider": {
+        "nodeId": "5377:300",
+        "componentKey": "9292327b4506da23a6cb140826ea2223df9d3d67",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-video-volume-slider"
+        }
+      },
+      "controller_slider": {
+        "nodeId": "5387:3344",
+        "componentKey": "2f8847ff95ca203fd81a6773d2e2b4508362994e",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-video-progress"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "5377:1520": "资讯详情：说明或示例画板，仅含实例（56 个），不是母版",
+      "5377:2255": "资讯详情：说明或示例画板，仅含实例（119 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Video_item_button": {
+      "nodeId": "5153:434",
+      "componentSetKey": "5082633d21deabb9258effd4d679a3e87da56aa2",
+      "defaultVariantId": "5157:1879",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5157:1879",
+          "componentKey": "17a807c488da2a04ec46f8ef0bef95f70711746e",
+          "properties": {
+            "type": "play"
+          }
+        },
+        {
+          "nodeId": "5389:3451",
+          "componentKey": "49910ec4a9b3281cb447090bab02a28fe927591d",
+          "properties": {
+            "type": "Video_item_listplaybutton"
+          }
+        },
+        {
+          "nodeId": "5157:1950",
+          "componentKey": "5b60857216280fe92970fdf54d3d4e35fde7f51b",
+          "properties": {
+            "type": "pause"
+          }
+        },
+        {
+          "nodeId": "5157:1966",
+          "componentKey": "90d2648ee1d82dfe4a2f021acc38adc104abb7d4",
+          "properties": {
+            "type": "full_screen"
+          }
+        },
+        {
+          "nodeId": "5157:1980",
+          "componentKey": "fcd3e9dd7c5c97196604c91e1a7797cf389e9d12",
+          "properties": {
+            "type": "fullscreen_exit"
+          }
+        },
+        {
+          "nodeId": "5377:324",
+          "componentKey": "65384fc30477e4ba2d0a3946969117d03e7acdf1",
+          "properties": {
+            "type": "volume"
+          }
+        }
+      ],
+      "htmlBinding": [
+        {
+          "rootClass": "gj-video-btn",
+          "classMap": {
+            "type": {
+              "_default": "play"
+            }
+          },
+          "attrMap": {
+            "type": {
+              "attribute": "data-icon",
+              "default": "play",
+              "values": {
+                "play": "play",
+                "pause": "pause",
+                "fullscreen": "full_screen",
+                "fullscreen-exit": "fullscreen_exit",
+                "volume": "volume"
+              }
+            }
+          }
+        },
+        {
+          "rootClass": "gj-video-listplay",
+          "classMap": {
+            "type": {
+              "_default": "Video_item_listplaybutton"
+            }
+          }
+        }
+      ]
+    },
+    "Video_List_unit": {
+      "nodeId": "5153:487",
+      "componentSetKey": "a4517ae9ea4d2f2db4610f5488f269103a550ca5",
+      "defaultVariantId": "5153:485",
+      "componentProperties": {
+        "viewcount#5377:10": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5153:485",
+          "componentKey": "57a56471282ce7d2657d88e4087371741c328417",
+          "properties": {
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "5153:488",
+          "componentKey": "565999fae1b383fbc1f27924a1ffcbd853200f38",
+          "properties": {
+            "state": "hover"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "5153:485": {
+          "id": "5153:485",
+          "nodes": [
+            {
+              "id": "5153:485",
+              "n": "state=Default",
+              "t": "COMPONENT",
+              "p": "5153:487",
+              "refs": {}
+            },
+            {
+              "id": "5153:474",
+              "n": "Video_List_unit/Video_item/thumbnail",
+              "t": "INSTANCE",
+              "p": "5153:485",
+              "refs": {},
+              "main": "5153:440",
+              "set": "Video_List_unit/Video_item/thumbnail"
+            },
+            {
+              "id": "5153:422",
+              "n": "内容",
+              "t": "FRAME",
+              "p": "5153:485",
+              "refs": {}
+            },
+            {
+              "id": "5153:423",
+              "n": "标题",
+              "t": "TEXT",
+              "p": "5153:422",
+              "refs": {}
+            },
+            {
+              "id": "5153:484",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "5153:422",
+              "refs": {}
+            },
+            {
+              "id": "5153:424",
+              "n": "发布日期",
+              "t": "TEXT",
+              "p": "5153:484",
+              "refs": {}
+            },
+            {
+              "id": "5153:482",
+              "n": "发布日期",
+              "t": "TEXT",
+              "p": "5153:484",
+              "refs": {}
+            }
+          ]
+        },
+        "5153:488": {
+          "id": "5153:488",
+          "nodes": [
+            {
+              "id": "5153:488",
+              "n": "state=hover",
+              "t": "COMPONENT",
+              "p": "5153:487",
+              "refs": {}
+            },
+            {
+              "id": "5153:505",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "5153:488",
+              "refs": {}
+            },
+            {
+              "id": "5387:3098",
+              "n": "Video_List_unit/Video_item/thumbnail",
+              "t": "INSTANCE",
+              "p": "5153:505",
+              "refs": {},
+              "main": "5153:440",
+              "set": "Video_List_unit/Video_item/thumbnail"
+            },
+            {
+              "id": "5153:501",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5153:505",
+              "refs": {},
+              "main": "5157:1879",
+              "set": "Video_item_button"
+            },
+            {
+              "id": "5153:490",
+              "n": "内容",
+              "t": "FRAME",
+              "p": "5153:488",
+              "refs": {}
+            },
+            {
+              "id": "5153:491",
+              "n": "标题",
+              "t": "TEXT",
+              "p": "5153:490",
+              "refs": {}
+            },
+            {
+              "id": "5153:492",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "5153:490",
+              "refs": {}
+            },
+            {
+              "id": "5153:493",
+              "n": "发布日期",
+              "t": "TEXT",
+              "p": "5153:492",
+              "refs": {}
+            },
+            {
+              "id": "5153:494",
+              "n": "发布日期",
+              "t": "TEXT",
+              "p": "5153:492",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-video-unit",
+        "classMap": {
+          "state": {
+            "is-hover": "hover",
+            "_default": "Default"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "标题",
+              "from": ".gj-video-unit-title",
+              "required": true
+            },
+            {
+              "target": {
+                "name": "发布日期",
+                "index": 0
+              },
+              "from": ".gj-video-unit-meta > span:1"
+            },
+            {
+              "target": {
+                "name": "发布日期",
+                "index": 1
+              },
+              "from": ".gj-video-unit-meta > span:2"
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "Video_List_unit/Video_item/thumbnail"
+              },
+              "from": ".gj-video-thumb",
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "boolMap": {
+          "viewcount#5377:10": "has:.gj-video-playcount"
+        }
+      }
+    },
+    "Player_controller": {
+      "nodeId": "5157:2016",
+      "componentSetKey": "4fbcb2ab8729d3a9101db7dd321f54b0cde98421",
+      "defaultVariantId": "5157:1885",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5157:1885",
+          "componentKey": "7847d41b9d4e5fba92d8d4427cd4bc49b1db8674",
+          "properties": {
+            "State": "Pause",
+            "List": "False"
+          }
+        },
+        {
+          "nodeId": "5387:3358",
+          "componentKey": "aeeb1a85e568e8c6494ac9deca22c03e59c017bb",
+          "properties": {
+            "State": "Playing",
+            "List": "False"
+          }
+        },
+        {
+          "nodeId": "5389:3391",
+          "componentKey": "1133894218daca193620d9470e337936ae6549e0",
+          "properties": {
+            "State": "Pause",
+            "List": "True"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "5157:1885": {
+          "id": "5157:1885",
+          "nodes": [
+            {
+              "id": "5157:1885",
+              "n": "State=Pause, List=False",
+              "t": "COMPONENT",
+              "p": "5157:2016",
+              "refs": {}
+            },
+            {
+              "id": "5157:1986",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5157:1885",
+              "refs": {},
+              "main": "5157:1879",
+              "set": "Video_item_button",
+              "role": "controller-toggle"
+            },
+            {
+              "id": "5377:304",
+              "n": "Video_item_volume",
+              "t": "INSTANCE",
+              "p": "5157:1885",
+              "refs": {},
+              "main": "5377:302",
+              "set": "Video_item_volume"
+            },
+            {
+              "id": "5387:3345",
+              "n": "controller_slider",
+              "t": "INSTANCE",
+              "p": "5157:1885",
+              "refs": {},
+              "main": "5387:3344",
+              "set": "controller_slider"
+            },
+            {
+              "id": "5157:1890",
+              "n": "播放时间",
+              "t": "TEXT",
+              "p": "5157:1885",
+              "refs": {}
+            },
+            {
+              "id": "5157:1995",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5157:1885",
+              "refs": {},
+              "main": "5157:1966",
+              "set": "Video_item_button",
+              "role": "controller-fullscreen"
+            }
+          ]
+        },
+        "5387:3358": {
+          "id": "5387:3358",
+          "nodes": [
+            {
+              "id": "5387:3358",
+              "n": "State=Playing, List=False",
+              "t": "COMPONENT",
+              "p": "5157:2016",
+              "refs": {}
+            },
+            {
+              "id": "5387:3359",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5387:3358",
+              "refs": {},
+              "main": "5157:1950",
+              "set": "Video_item_button",
+              "role": "controller-toggle"
+            },
+            {
+              "id": "5387:3360",
+              "n": "Video_item_volume",
+              "t": "INSTANCE",
+              "p": "5387:3358",
+              "refs": {},
+              "main": "5377:302",
+              "set": "Video_item_volume"
+            },
+            {
+              "id": "5387:3361",
+              "n": "controller_slider",
+              "t": "INSTANCE",
+              "p": "5387:3358",
+              "refs": {},
+              "main": "5387:3344",
+              "set": "controller_slider"
+            },
+            {
+              "id": "5387:3362",
+              "n": "播放时间",
+              "t": "TEXT",
+              "p": "5387:3358",
+              "refs": {}
+            },
+            {
+              "id": "5387:3364",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5387:3358",
+              "refs": {},
+              "main": "5157:1966",
+              "set": "Video_item_button",
+              "role": "controller-fullscreen"
+            }
+          ]
+        },
+        "5389:3391": {
+          "id": "5389:3391",
+          "nodes": [
+            {
+              "id": "5389:3391",
+              "n": "State=Pause, List=True",
+              "t": "COMPONENT",
+              "p": "5157:2016",
+              "refs": {}
+            },
+            {
+              "id": "5389:3392",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5389:3391",
+              "refs": {},
+              "main": "5157:1879",
+              "set": "Video_item_button",
+              "role": "controller-toggle"
+            },
+            {
+              "id": "5389:3452",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5389:3391",
+              "refs": {},
+              "main": "5389:3451",
+              "set": "Video_item_button",
+              "role": "controller-list"
+            },
+            {
+              "id": "5389:3393",
+              "n": "Video_item_volume",
+              "t": "INSTANCE",
+              "p": "5389:3391",
+              "refs": {},
+              "main": "5377:302",
+              "set": "Video_item_volume"
+            },
+            {
+              "id": "5389:3394",
+              "n": "controller_slider",
+              "t": "INSTANCE",
+              "p": "5389:3391",
+              "refs": {},
+              "main": "5387:3344",
+              "set": "controller_slider"
+            },
+            {
+              "id": "5389:3395",
+              "n": "播放时间",
+              "t": "TEXT",
+              "p": "5389:3391",
+              "refs": {}
+            },
+            {
+              "id": "5389:3397",
+              "n": "Video_item_button",
+              "t": "INSTANCE",
+              "p": "5389:3391",
+              "refs": {},
+              "main": "5157:1966",
+              "set": "Video_item_button",
+              "role": "controller-fullscreen"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-video-controls",
+        "classMap": {
+          "State": {
+            "has:.gj-video-btn[data-icon=pause]": "Playing",
+            "_default": "Pause"
+          },
+          "List": {
+            "has:.gj-video-listplay": "True",
+            "_default": "False"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "播放时间",
+              "from": ".gj-video-time",
+              "required": true
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "role": "controller-toggle"
+              },
+              "from": [
+                ".gj-video-btn[data-icon=play]",
+                ".gj-video-btn[data-icon=pause]"
+              ],
+              "required": true
+            },
+            {
+              "target": {
+                "role": "controller-fullscreen"
+              },
+              "from": [
+                ".gj-video-btn[data-icon=fullscreen]",
+                ".gj-video-btn[data-icon=fullscreen-exit]"
+              ],
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Video_item_volume"
+              },
+              "from": ".gj-video-volume",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "controller_slider"
+              },
+              "from": ".gj-video-progress",
+              "required": true
+            },
+            {
+              "target": {
+                "role": "controller-list"
+              },
+              "from": ".gj-video-listplay"
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Video_item_volume": {
+      "nodeId": "5377:303",
+      "componentSetKey": "2d08b38d807499dee95fd4b1a259414511b9c2ac",
+      "defaultVariantId": "5377:302",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5377:302",
+          "componentKey": "0c05f92384487fe6fa713ea95d75dd7028c5517a",
+          "properties": {
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "5377:311",
+          "componentKey": "7cc0c9d53a4c1112d96e99f50dce27e2cdc154ee",
+          "properties": {
+            "state": "mute"
+          }
+        },
+        {
+          "nodeId": "5377:301",
+          "componentKey": "de42b357f02d21a5a1c349defb2a9e4e4452ee72",
+          "properties": {
+            "state": "slider"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-video-volume",
+        "classMap": {
+          "state": {
+            "is-muted": "mute",
+            "is-open": "slider",
+            "_default": "default"
+          }
+        }
+      }
+    },
+    "Playlist_item": {
+      "nodeId": "5377:1972",
+      "componentSetKey": "2139ca61262d67cd2d0c33b3bea94eefd55c4a4c",
+      "defaultVariantId": "5377:1973",
+      "componentProperties": {
+        "序号#3720:0": {
+          "type": "TEXT",
+          "default": "1"
+        },
+        "视频标题#3720:3": {
+          "type": "TEXT",
+          "default": "视频标题"
+        },
+        "播放状态#3720:6": {
+          "type": "TEXT",
+          "default": "未播放"
+        },
+        "视频时长#3720:9": {
+          "type": "TEXT",
+          "default": "00:00"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5377:1973",
+          "componentKey": "2b7ccf8e65080443515e637f9c221af7c1ee3ea7",
+          "properties": {
+            "State": "Playing"
+          }
+        },
+        {
+          "nodeId": "5377:1980",
+          "componentKey": "2fb471243ac1b77083904fac5246cc7459a03aca",
+          "properties": {
+            "State": "Default"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-video-playlist-item"
+        ],
+        "reason": "旧播放项母版保持可查；实际共享基座使用新版 音视频/播放列表项，以其完整文字属性覆盖，避免旧母版丢序号。",
+        "evidence": {
+          "nodeId": "5377:1973",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    },
+    "音视频/播放列表项": {
+      "nodeId": "5422:5202",
+      "componentSetKey": "2f1f1c3436a20bf4db54b6ad602d06004a21953f",
+      "defaultVariantId": "5422:5203",
+      "componentProperties": {
+        "序号#3720:0": {
+          "type": "TEXT",
+          "default": "1"
+        },
+        "视频标题#3720:3": {
+          "type": "TEXT",
+          "default": "视频标题"
+        },
+        "播放状态#3720:6": {
+          "type": "TEXT",
+          "default": "未播放"
+        },
+        "视频时长#3720:9": {
+          "type": "TEXT",
+          "default": "00:00"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5422:5203",
+          "componentKey": "207dae8c65a9cf81fcd72d7769e825b95061ee6c",
+          "properties": {
+            "State": "Playing"
+          }
+        },
+        {
+          "nodeId": "5422:5210",
+          "componentKey": "060a1fe29a853e1bec5f4751bbf3118a617bec2a",
+          "properties": {
+            "State": "Default"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-video-playlist-item",
+        "classMap": {
+          "State": {
+            "is-current": "Playing",
+            "[aria-current=true]": "Playing",
+            "_default": "Default"
+          }
+        },
+        "textMap": {
+          "序号#3720:0": ".gj-video-playlist-index",
+          "视频标题#3720:3": ".gj-video-playlist-title",
+          "播放状态#3720:6": ".gj-video-playlist-status",
+          "视频时长#3720:9": ".gj-video-playlist-duration"
+        }
+      }
+    }
   },
   "category": {
     "level1": "业务组件 Business",
@@ -285,7 +1218,7 @@
     "playcount": "中文/S9-CN-R + Text/reversal",
     "unitTitle": "中文/S4-CN-S + Text/Primary（hover Text/blue）",
     "unitMeta": "中文/S9-CN-R + Text/Secondary",
-    "playlist": "标题14/22/600 UI；状态与时长12/18 UI；列表标题16/24/600 UI；计数12/18 UI；仅序号使用Figma数字/S6-NUM-S（GJType Bold 14/22）。"
+    "playlist": "标题14/22/600 UI；状态与时长12/18 UI；列表标题16/24/600 UI；计数12/18 UI；仅序号按数字/S6-NUM-S（GJTypeDisplay Bold 14/22）生成；原 Figma 样式为 GJType，Key 保留、阻止显式绑定直至源字体复核。"
   },
   "colorBindings": {
     "button.background": "Background/MK_30",
@@ -388,5 +1321,62 @@
   },
   "mapping": "references/components/video/mapping.json",
   "tokens": "references/tokens/components/video.tokens.json",
-  "preview": "preview/video/index.html"
+  "preview": "preview/video/index.html",
+  "htmlCoverage": {
+    "roots": [
+      "gj-video-player",
+      "gj-video-controls",
+      "gj-video-unit",
+      "gj-video-thumb",
+      "gj-video-btn",
+      "gj-video-listplay",
+      "gj-video-volume",
+      "gj-video-progress",
+      "gj-video-playlist",
+      "gj-video-playlist-item",
+      "gj-video-grid",
+      "gj-video-time-tag",
+      "gj-video-volume-slider",
+      "gj-video-playcount"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-video-player",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-controls",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-unit",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-thumb",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-listplay",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-playlist",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-grid",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-video-playlist-item",
+        "reason": "旧播放项母版保持可查；实际共享基座使用新版 音视频/播放列表项，以其完整文字属性覆盖，避免旧母版丢序号。"
+      },
+      {
+        "rootClass": "gj-video-playcount",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

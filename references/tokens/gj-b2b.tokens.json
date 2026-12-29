@@ -64,7 +64,7 @@
     ],
     "counts": {
       "primitiveColors": 112,
-      "semanticColors": 131,
+      "semanticColors": 130,
       "dimensions": 23,
       "typographyStyles": 17,
       "effects": 6,
@@ -73,7 +73,7 @@
       "breakpoints": 5,
       "components": 44,
       "componentTokens": 1299,
-      "componentStateTokens": 628,
+      "componentStateTokens": 629,
       "docsSiteTokens": 18
     }
   },
@@ -612,12 +612,6 @@
         "resolved": "#9CC0FF",
         "usage": "主按钮-不可用",
         "cssVariable": "--ds-button-primary-bg-disable"
-      },
-      "Button/Secondary/Disable": {
-        "value": "{Primitive/Blue/B04}",
-        "resolved": "#9CC0FF",
-        "usage": "次按钮禁用文字与描边；像素同 Primary disable，本地专属语义（BTN-002），不再借用 Primary token",
-        "cssVariable": "--ds-button-secondary-disable"
       },
       "Button/Red/Bg-default": {
         "value": "{Primitive/Red/R06}",
@@ -1530,9 +1524,9 @@
           ]
         },
         "numeric": {
-          "preferredFamily": "GJType",
+          "preferredFamily": "GJTypeDisplay",
           "fontStack": [
-            "GJType",
+            "GJTypeDisplay",
             "DIN Alternate",
             "DIN Condensed",
             "Arial Narrow",
@@ -1564,7 +1558,7 @@
               "component": "Video/PlaylistItem/index",
               "figmaNode": "5422:5211",
               "textStyle": "数字/S6-NUM-S",
-              "font": "GJType",
+              "font": "GJTypeDisplay",
               "weight": 700,
               "fontSize": 14,
               "lineHeight": 22,
@@ -1575,14 +1569,15 @@
         }
       },
       "assetContract": {
-        "family": "GJType",
+        "family": "GJTypeDisplay",
         "bundled": true,
         "weights": {
           "regular": 400,
           "medium": 500,
           "bold": 700
         },
-        "status": "bundled in assets/fonts; DIN series is fallback only"
+        "status": "bundled in assets/fonts; DIN series is fallback only",
+        "authority": "2026-12-29：设计方确认 PC 与移动端统一 GJTypeDisplay；保留 PC 既有数字用途范围、字重和字号行高。"
       }
     },
     "letterSpacing": {
@@ -1604,7 +1599,7 @@
       "font.numeric.tabular": {
         "value": "tabular-nums",
         "cssProperty": "font-variant-numeric",
-        "usage": "仅供 Metric、Gauge、Progress、Progress Ring 的 GJType 核心指标"
+        "usage": "仅供 Metric、Gauge、Progress、Progress Ring 的 GJTypeDisplay 核心指标"
       },
       "font.feature.tnum": {
         "value": "tnum",
@@ -1621,7 +1616,21 @@
         "lineHeight": 32,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "头部banner级标题",
-        "cssClass": "gj-type-cn-s1"
+        "cssClass": "gj-type-cn-s1",
+        "figmaKey": "c27309894f9ef5b5139e3c66ed5b63f084b39543",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S1-CN-S",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 24,
+          "lineHeight": 32,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S2-CN-S": {
         "fontFamily": "PingFang SC",
@@ -1631,7 +1640,21 @@
         "lineHeight": 30,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "页面大标题",
-        "cssClass": "gj-type-cn-s2"
+        "cssClass": "gj-type-cn-s2",
+        "figmaKey": "e05dbe4f4d3c1209fecd9700f1641c69b4f3bf52",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S2-CN-S",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 20,
+          "lineHeight": 30,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S3-CN-S": {
         "fontFamily": "PingFang SC",
@@ -1641,7 +1664,21 @@
         "lineHeight": 26,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "重要模块标题、分组标题、区块标题",
-        "cssClass": "gj-type-cn-s3"
+        "cssClass": "gj-type-cn-s3",
+        "figmaKey": "c1bfd7e3fae3b4c22fe742c695ecb799f620556a",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S3-CN-S",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 18,
+          "lineHeight": 26,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S4-CN-S": {
         "fontFamily": "PingFang SC",
@@ -1651,7 +1688,21 @@
         "lineHeight": 24,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "模块标题、弹窗正文、卡片说明文字",
-        "cssClass": "gj-type-cn-s4"
+        "cssClass": "gj-type-cn-s4",
+        "figmaKey": "b10da6b96648be0d2d8ec46ebebc92b505ef66f4",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S4-CN-S",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 16,
+          "lineHeight": 24,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S5-CN-S": {
         "fontFamily": "PingFang SC",
@@ -1661,7 +1712,21 @@
         "lineHeight": 22,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "表格关键字段、列表重点信息、局部强调",
-        "cssClass": "gj-type-cn-s5"
+        "cssClass": "gj-type-cn-s5",
+        "figmaKey": "e391d852f8d19048a8af5ef54ad9956e98efb796",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S5-CN-S",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 14,
+          "lineHeight": 22,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S6-CN-S": {
         "fontFamily": "PingFang SC",
@@ -1671,7 +1736,21 @@
         "lineHeight": 18,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "提示文字强调，加粗状态标签",
-        "cssClass": "gj-type-cn-s6"
+        "cssClass": "gj-type-cn-s6",
+        "figmaKey": "874ac7f8ac165be2428c433e02a9c0e275a03ae3",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S6-CN-S",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 12,
+          "lineHeight": 18,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S7-CN-R": {
         "fontFamily": "PingFang SC",
@@ -1681,7 +1760,21 @@
         "lineHeight": 24,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "段落标题、弹窗正文",
-        "cssClass": "gj-type-cn-s7"
+        "cssClass": "gj-type-cn-s7",
+        "figmaKey": "d209a7a23410811e1e18ab59f05cbcdb81862035",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S7-CN-R",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": 24,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S8-CN-R": {
         "fontFamily": "PingFang SC",
@@ -1691,7 +1784,21 @@
         "lineHeight": 22,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "默认正文、表格内容、表单内容、普通说明",
-        "cssClass": "gj-type-cn-s8"
+        "cssClass": "gj-type-cn-s8",
+        "figmaKey": "ce4dfd03ab02aca846708b3c5307b2f5123fa53a",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S8-CN-R",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 14,
+          "lineHeight": 22,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S9-CN-R": {
         "fontFamily": "PingFang SC",
@@ -1701,7 +1808,21 @@
         "lineHeight": 18,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "辅助说明、次要信息、提示文案、表格备注、标签",
-        "cssClass": "gj-type-cn-s9"
+        "cssClass": "gj-type-cn-s9",
+        "figmaKey": "56a9e458597ebc067449b888598d67db34e23ea7",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S9-CN-R",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "lineHeight": 18,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "中文/S10-CN-R": {
         "fontFamily": "PingFang SC",
@@ -1711,77 +1832,203 @@
         "lineHeight": 14,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "最末级辅助信息、提示文案、备注",
-        "cssClass": "gj-type-cn-s10"
+        "cssClass": "gj-type-cn-s10",
+        "figmaKey": "2c8bc6dde5fef17698596be908c575a55efb8cac",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "中文/S10-CN-R",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 10,
+          "lineHeight": 14,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "数字/S1-NUM-S": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Bold",
         "fontWeight": 700,
         "fontSize": 36,
         "lineHeight": 44,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s1"
+        "cssClass": "gj-type-num-s1",
+        "figmaKey": "32ee23c1b610f97d258069353279fd5cf9055cfa",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S1-NUM-S",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Bold",
+          "fontSize": 36,
+          "lineHeight": 44,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "数字/S2-NUM-S": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Bold",
         "fontWeight": 700,
         "fontSize": 30,
         "lineHeight": 38,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s2"
+        "cssClass": "gj-type-num-s2",
+        "figmaKey": "5fa511d4e547acdc1e5f9ef10f4fdf93562780bf",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S2-NUM-S",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Bold",
+          "fontSize": 30,
+          "lineHeight": 38,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "数字/S3-NUM-S": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Bold",
         "fontWeight": 700,
         "fontSize": 24,
         "lineHeight": 32,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s3"
+        "cssClass": "gj-type-num-s3",
+        "figmaKey": "9644993f342a374c010a7153dfb52cf448bb3842",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S3-NUM-S",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Bold",
+          "fontSize": 24,
+          "lineHeight": 32,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "数字/S4-NUM-S": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Bold",
         "fontWeight": 700,
         "fontSize": 20,
         "lineHeight": 32,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s4"
+        "cssClass": "gj-type-num-s4",
+        "figmaKey": "ab40c3e6c076aa10db6e3a2f0dd120ccf02410d6",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S4-NUM-S",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Bold",
+          "fontSize": 20,
+          "lineHeight": 32,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "数字/S5-NUM-S": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Bold",
         "fontWeight": 700,
         "fontSize": 16,
         "lineHeight": 24,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s5"
+        "cssClass": "gj-type-num-s5",
+        "figmaKey": "33ed857069af705410e7e5228e44af39d8f605bd",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S5-NUM-S",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Bold",
+          "fontSize": 16,
+          "lineHeight": 24,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       },
       "数字/S6-NUM-S": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Bold",
         "fontWeight": 700,
         "fontSize": 14,
         "lineHeight": 22,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s6-bold"
+        "cssClass": "gj-type-num-s6-bold",
+        "figmaKey": "f77286786fe551aaf6dd33f3044035230866f9ed",
+        "legacyExternalFigmaKey": "9209a0dd3a02da6877e3150f467e6a04ec5662d2",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S6-NUM-S",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Bold",
+          "fontSize": 14,
+          "lineHeight": 22,
+          "letterSpacing": 0,
+          "source": "getLocalTextStylesAsync",
+          "observedAt": "2026-12-29",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match",
+        "legacyExternalFigmaSource": {
+          "observedInFileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "sourceLibrary": "external-unverified",
+          "styleName": "数字/S6-NUM-S",
+          "fontFamily": "GJType",
+          "fontStyle": "Bold",
+          "fontSize": 14,
+          "lineHeight": 22,
+          "source": "textStyleId on Video/PlaylistItem index",
+          "componentNode": "5422:5210",
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        }
       },
       "数字/S6-NUM-R": {
-        "fontFamily": "GJType",
+        "fontFamily": "GJTypeDisplay",
         "fontStyle": "Regular",
         "fontWeight": 400,
         "fontSize": 12,
         "lineHeight": 22,
         "letterSpacing": "{font.letterSpacing.0}",
         "usage": "仅供 Metric、Gauge、Progress、Progress Ring 中的核心指标按尺寸选用；其它组件与普通图表标签禁止调用",
-        "cssClass": "gj-type-num-s6-regular"
+        "cssClass": "gj-type-num-s6-regular",
+        "figmaKey": "efd40727321275c12733940fd37162cb49679e67",
+        "figmaSource": {
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "styleName": "数字/S6-NUM-R",
+          "fontFamily": "GJTypeDisplay",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "lineHeight": 22,
+          "letterSpacing": 0,
+          "boundVariables": [],
+          "observedAt": "2026-12-28",
+          "publication": "not verified"
+        },
+        "figmaBindingStatus": "source-match"
       }
     }
   },
@@ -2205,7 +2452,13 @@
         "figmaNode": "3042:6843",
         "componentSchema": "references/components/button/schema.json",
         "componentMapping": "references/components/button/mapping.json",
-        "confirmedRules": "skill/gj-b2b-design-system/SKILL.md#button-与-text-button"
+        "confirmedRules": "references/components/button/rules.md",
+        "dangerComponentSets": [
+          "Button_Danger/Medium",
+          "Button_Danger/Large",
+          "Button_Danger/Small"
+        ],
+        "dangerAudit": "用户授权制作并于 2026-12-10 回读；Key 仅在组件 schema 登记。"
       },
       "properties": {
         "level": {
@@ -2509,12 +2762,16 @@
               "cssVariable": "--ds-component-button-secondary-disabled-background"
             },
             "text": {
-              "value": "Button/Secondary/Disable",
+              "value": "Text/blue",
               "cssVariable": "--ds-component-button-secondary-disabled-text"
             },
             "border": {
-              "value": "Button/Secondary/Disable",
+              "value": "Border/focused",
               "cssVariable": "--ds-component-button-secondary-disabled-border"
+            },
+            "opacity": {
+              "value": 0.4,
+              "cssVariable": "--ds-component-button-secondary-disabled-opacity"
             }
           }
         },
@@ -3884,7 +4141,9 @@
         "componentSchema": "references/components/selector/schema.json",
         "componentMapping": "references/components/selector/mapping.json",
         "confirmedRules": "references/components/selector/rules.md",
-        "implementation": "assets/styles/gj-b2b-components.css#.gj-selector"
+        "implementation": "assets/styles/gj-b2b-components.css#.gj-selector",
+        "errorVariantAudit": "2026-12-10 select_basic 原位补齐 Error=true 九个变体；错误描边的 Figma 实际绑定为 Feedback/error&rise，与现有 Border/error Token 同源色。",
+        "disabledFocusAudit": "2026-12-10 select_multiselect 三档 state=disabled 的 focused 已改 false，保留 Key。"
       },
       "properties": {
         "mode": {
@@ -4640,7 +4899,8 @@
       "source": {
         "componentSchema": "references/components/radio/schema.json",
         "confirmedRules": "references/design-system-rules.md#radio-单选框",
-        "implementation": "assets/styles/gj-b2b-components.css#.gj-radio"
+        "implementation": "assets/styles/gj-b2b-components.css#.gj-radio",
+        "uncheckedMousedownAudit": "2026-12-10 在原 Radio button 集补齐 unchecked + mousedown，16×16 占位、0.96 视觉缩放；颜色 Token 未改。"
       },
       "properties": {
         "checked": {
@@ -10086,7 +10346,7 @@
         "colorCard.value.lineHeight": {
           "value": "normal",
           "cssVariable": "--ds-component-metric-color-card-value-line-height",
-          "note": "Figma 节点为 GJType Bold 20 / normal，未绑定数字/S4-NUM-S；不要套旧 Metric 的 20/32。"
+          "note": "原 Figma 记录为 GJType Bold 20 / normal；生成统一用 GJTypeDisplay，实际 Figma 字体待复核，未绑定数字/S4-NUM-S；不要套旧 Metric 的 20/32。"
         },
         "colorCard.text": {
           "value": "{Text/reversal}",
@@ -10491,7 +10751,7 @@
       "behavior": {
         "series": "按出现顺序使用全局 Chart/CH01–CH10 与 --ds-chart-ch01–10；不在组件层再复制一套色。",
         "legend": "默认横向 16px；饼/环右侧或空间不足时纵向 8px。",
-        "numericFont": "仅 Gauge / Progress / Progress Ring 核心值使用 GJType；轴、标签、普通图表数字使用 UI 字体。",
+        "numericFont": "仅 Gauge / Progress / Progress Ring 核心值使用 GJTypeDisplay；轴、标签、普通图表数字使用 UI 字体。",
         "indicator": "默认不铺满数据圆点；Hover 临时出现，Selected 持续。",
         "layout": "轴线预留宽高按内容实测，不固定像素；柱宽/类目间距按公式计算，详见 rules.md「整体比例与轴线搭配」。响应式收缩顺序：图例收纳到下方 → 类目间距压缩到 8px 下限 → 减少可见刻度密度 → 柱状图横向滚动或切横向布局。"
       }

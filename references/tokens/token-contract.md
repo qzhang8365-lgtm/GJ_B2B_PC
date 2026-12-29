@@ -37,6 +37,12 @@ node scripts/validate-tokens.mjs
 - `site.docs` 收录规范站专用布局 Token，与业务设计 Token 隔离。
 - 统一包已接入全部已审计组件的组件级 Token（含 2026-09-10 补齐的 InputNumber、Image、Badge、Timeline）。生成时读取对应 `component.<name>.tokens`；禁止从页面硬编码反推或虚构 Token。TOK-004 已关闭。
 - 未单独建 Token 文件的组件仍须读取对应 schema 与 rules，不得根据组件名称自行虚构。
-- Secondary Disabled 已于 2026-09-09 关闭（BTN-002）：视觉值不变（仍是 `Primitive/Blue/B04` / `#9CC0FF`），但不再借用 `Button/Primary/Bg-disable`，已改为 Secondary 专属语义 Token `Button/Secondary/Disable`（CSS `--ds-button-secondary-disable`）。
+- Secondary Disabled（BTN-002，2026-11-11 改定）：取 Secondary default 的背景、文字、边框（`Background/Container` / `Text/blue` / `Border/focused`），整体透明度 40%（`--ds-component-button-secondary-disabled-opacity: 0.4`）；不再设专属语义色 `Button/Secondary/Disable`（已删除，Figma 也不新增该变量）。
 - Button 图标与文字的内部间距尚未在既有提取数据中保留逐尺寸数值，因此本轮不虚构对应 Token；重新读取 Figma 后再补齐。
 - 真实组件 API、事件、无障碍、表单行为和发布版本仍由开发组件库维护；本包不把规范站中的展示代码伪装成生产源码。
+
+## Figma 文字样式交付元数据（2026-12-28）
+
+PC 本库 20 项中，通用排版 17 项已核实，另有 3 项热力图专用样式不登记。2026-12-29 重新读取时，数字/S6-NUM-S 对应 GJTypeDisplay Bold 14/22，Key 为 `f77286786fe551aaf6dd33f3044035230866f9ed`。原播放列表跨库 Key 不得用于交付。
+
+生成时使用原样式 CSS + 显式 data-gj-text-style，embed-icons 补入可靠的 data-figma-text-style-key；字体或源 Key 冲突不强绑。插件必须独立处理样式与变量，实际 Figma 绑定另验。

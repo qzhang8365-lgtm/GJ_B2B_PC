@@ -6,7 +6,205 @@
     "inventoryPage": "Tooltip✅",
     "status": "figma-audited",
     "figmaAudit": "done-2026-09-08",
-    "preview": "../../../preview/tooltip/index.html"
+    "preview": "../../../preview/tooltip/index.html",
+    "keyRegistrationExcluded": {
+      "3623:2": "Tooltip / Documentation：说明或示例画板，仅含实例（3 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "tooltip": {
+      "nodeId": "3582:1816",
+      "componentSetKey": "b36b7121d24ee0a79df11979702defafea75e36d",
+      "defaultVariantId": "3582:1814",
+      "componentProperties": {
+        "polygon#4518:85": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3582:1815",
+          "componentKey": "a9ac248185dc2527ce8068cc990c822863354061",
+          "properties": {
+            "position": "top_left"
+          }
+        },
+        {
+          "nodeId": "3582:1814",
+          "componentKey": "a270a687e85c93e557df457f06e1f285ecc74c21",
+          "properties": {
+            "position": "left"
+          }
+        },
+        {
+          "nodeId": "3582:1810",
+          "componentKey": "edf8eb176beffa658fae0184de3971de99e32f96",
+          "properties": {
+            "position": "right"
+          }
+        },
+        {
+          "nodeId": "3582:1809",
+          "componentKey": "e12cf3f4fd7f822479550286cf9b280abde86029",
+          "properties": {
+            "position": "bottom_left"
+          }
+        },
+        {
+          "nodeId": "3582:1812",
+          "componentKey": "b7a8cc653376d523760d7d654c0b50a3e7d81d2e",
+          "properties": {
+            "position": "bottom_center"
+          }
+        },
+        {
+          "nodeId": "3582:1811",
+          "componentKey": "3703d559df587a2279e25986511f003cb0128eb8",
+          "properties": {
+            "position": "bottom_right"
+          }
+        },
+        {
+          "nodeId": "3582:1813",
+          "componentKey": "d33363bc6129e0c79c38440d73c57f9f7a70591a",
+          "properties": {
+            "position": "top_center"
+          }
+        },
+        {
+          "nodeId": "3582:1808",
+          "componentKey": "49f1c58f13bbbb1ec1cde1214114120fdae81166",
+          "properties": {
+            "position": "top_right"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-tooltip",
+        "classMap": {
+          "position": {
+            "_default": "left"
+          }
+        },
+        "when": "!gj-tooltip-light",
+        "attrMap": {
+          "position": {
+            "attribute": "data-position",
+            "default": "top_center",
+            "values": {
+              "bottom_center": "bottom_center",
+              "bottom_left": "bottom_left",
+              "bottom_right": "bottom_right",
+              "left": "left",
+              "right": "right",
+              "top_center": "top_center",
+              "top_left": "top_left",
+              "top_right": "top_right"
+            }
+          }
+        },
+        "textLayer": "满意度评估原因:客户对费用问题仍有不满,但对客户经理的态度和提供的产品信息表示了一定程度的接受。"
+      }
+    },
+    "tooltip_fill": {
+      "nodeId": "3630:3385",
+      "componentSetKey": "4a4c2cb91243cedcad349d2283dfd173ecf6f090",
+      "defaultVariantId": "3630:3386",
+      "componentProperties": {
+        "polygon#4518:94": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3630:3386",
+          "componentKey": "9092330acd5326617dddd7eb9feb6b3098de13ae",
+          "properties": {
+            "position": "top_left"
+          }
+        },
+        {
+          "nodeId": "3630:3391",
+          "componentKey": "98b0d1b211f4978a2a006892acabc1f61266049c",
+          "properties": {
+            "position": "left"
+          }
+        },
+        {
+          "nodeId": "3630:3396",
+          "componentKey": "d1ee4df1c5468a432748f823b0179f4cb94a8591",
+          "properties": {
+            "position": "right"
+          }
+        },
+        {
+          "nodeId": "3630:3401",
+          "componentKey": "417710c6eebc40aa05fcbec3570ab41ea66a3811",
+          "properties": {
+            "position": "bottom_left"
+          }
+        },
+        {
+          "nodeId": "3630:3406",
+          "componentKey": "a8f9fba5805d7d3ec21dd098a96d685d26e3ae29",
+          "properties": {
+            "position": "bottom_center"
+          }
+        },
+        {
+          "nodeId": "3630:3411",
+          "componentKey": "7313746faf025b8f87f0c216211cfffe367a1b0a",
+          "properties": {
+            "position": "bottom_right"
+          }
+        },
+        {
+          "nodeId": "3630:3416",
+          "componentKey": "8361fd0cf68de5683cbd67cd330c5cd6963aaf0e",
+          "properties": {
+            "position": "top_center"
+          }
+        },
+        {
+          "nodeId": "3630:3421",
+          "componentKey": "2a94db3e15c70e5ccf30402a3e8a6be70f8af191",
+          "properties": {
+            "position": "top_right"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-tooltip",
+        "classMap": {
+          "position": {
+            "_default": "top_left"
+          }
+        },
+        "when": "gj-tooltip-light",
+        "attrMap": {
+          "position": {
+            "attribute": "data-position",
+            "default": "top_center",
+            "values": {
+              "bottom_center": "bottom_center",
+              "bottom_left": "bottom_left",
+              "bottom_right": "bottom_right",
+              "left": "left",
+              "right": "right",
+              "top_center": "top_center",
+              "top_left": "top_left",
+              "top_right": "top_right"
+            }
+          }
+        },
+        "textLayer": "补充解释当前字段的含义、口径或使用限制，信息应简洁明确。"
+      }
+    }
   },
   "purpose": "解释图标、字段、缩写或被截断内容的轻量、只读提示；不承载操作，不用于必须被看到的信息或需要多段说明的帮助内容。",
   "implementation": {
@@ -112,5 +310,12 @@
       "dark 为通用默认场景使用；light 一般不使用。",
       "position 属性从 8 个方向精简为仅 top_center；Figma 源文件（抽取时含 8 个变体）由设计侧后续手动同步调整，本次仅更新 Skill 契约层（schema.json/rules.md/mapping.json）与预览页。"
     ]
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-tooltip"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
   }
 }

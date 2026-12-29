@@ -59,5 +59,36 @@
     "role": "dialog，aria-modal=true，aria-labelledby 指向标题（预览页 demo 已这样实现）。",
     "focus": "打开后焦点移入并限制在 Drawer 内部（focus trap），关闭后焦点返回触发元素。",
     "escape": "支持 Esc 关闭；未保存变更时需二次确认，不能直接关闭。"
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "3126:3846",
+    "sets": 1,
+    "variants": 3,
+    "standalone": 1,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "drawer_mask 引用 drawer 和 Mask。三种 drawer 均含 Slot、Button 和关闭图标。业务内容、焦点管理及蒙层行为未逐项验证。",
+    "dependencies": {
+      "drawer": {
+        "nodeId": "3126:3965",
+        "instances": [
+          "Button",
+          "icf_system_close-md"
+        ],
+        "variables": [
+          "Interval/space6",
+          "Border/default"
+        ]
+      },
+      "drawer_mask": {
+        "nodeId": "3126:4163",
+        "instances": [
+          "drawer",
+          "Mask"
+        ],
+        "variables": []
+      }
+    }
   }
 }

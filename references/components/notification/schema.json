@@ -7,7 +7,96 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "3619:11945",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "componentSetKey": "51ad24bed1bc1ed081f53dfddfb6297fd91d3604",
+    "defaultVariantId": "3610:9",
+    "keyRegistrationExcluded": {
+      "3614:14": "Notification / Documentation：说明或示例画板，仅含实例（26 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Notification": {
+      "nodeId": "3619:11945",
+      "componentSetKey": "51ad24bed1bc1ed081f53dfddfb6297fd91d3604",
+      "defaultVariantId": "3610:9",
+      "componentProperties": {
+        "Title#3619:0": {
+          "type": "TEXT",
+          "default": "Notification Title"
+        },
+        "Show description#3619:1": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Description#3619:2": {
+          "type": "TEXT",
+          "default": "Proactively incubate innovative processes for high-payoff architectures. Globally benchmark flexible."
+        },
+        "Show icon#3619:3": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Show button#3619:4": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3610:9",
+          "componentKey": "56e76d8dfab0a93a1fc35162c380b0dc41d4d921",
+          "properties": {
+            "Status": "Info"
+          }
+        },
+        {
+          "nodeId": "3619:150",
+          "componentKey": "830f492ddef3e1774673ff7dfa4c68fa6eb0e53c",
+          "properties": {
+            "Status": "Warning"
+          }
+        },
+        {
+          "nodeId": "3619:160",
+          "componentKey": "b9edfa77adaf4fec8c7e6b6439bd494456df512d",
+          "properties": {
+            "Status": "Error"
+          }
+        },
+        {
+          "nodeId": "3619:170",
+          "componentKey": "2bedd50f00c8c78fdaf91f27a55025145b15cefe",
+          "properties": {
+            "Status": "Success"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-notification",
+        "classMap": {
+          "Status": {
+            "gj-notification-warning": "Warning",
+            "gj-notification-error": "Error",
+            "gj-notification-success": "Success",
+            "_default": "Info"
+          }
+        },
+        "textMap": {
+          "Title#3619:0": ".gj-notification-title",
+          "Description#3619:2": ".gj-notification-desc",
+          "Confirm button/Label#2410:0": ".gj-btn"
+        },
+        "boolMap": {
+          "Show description#3619:1": "has:.gj-notification-desc",
+          "Show icon#3619:3": "has:.gj-notification-icon",
+          "Show button#3619:4": "has:.gj-notification-action"
+        },
+        "unsupportedClasses": {},
+        "note": "操作区按钮是可外部修改的嵌套 Button 实例（Confirm button），按钮文字通过 \"Confirm button/Label#2410:0\" 覆盖。"
+      }
+    }
   },
   "purpose": "展示比 Toast 停留更久、信息更完整的单一非阻断主题。",
   "implementation": {
@@ -151,5 +240,12 @@
     "Info 图标色 variable_defs 返回 Text/blue，不是 Toast 的 Feedback/brand；两者都解析为 Primitive/Blue/B06",
     "画板样本投影曾是 drop-shadow/0.12+0.8+0.5；实现按 NTF-002 使用全局 shadow-down。",
     "本画板未给出视口锚点；规范页在演示框内展示，不把 Notification 写成 position:fixed"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-notification"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
+  }
 }

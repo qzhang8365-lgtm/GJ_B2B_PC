@@ -5,8 +5,23 @@
     "rulesSection": null,
     "inventoryPage": "Mask✅",
     "status": "local-contract",
-    "figmaAudit": "not-planned"
+    "figmaAudit": "not-planned",
+    "components": {
+      "Mask": {
+        "nodeId": "3126:3845",
+        "componentKey": "9f682f1bba0e818013ede0007a137a166d203120",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-mask"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3466:2168": "蒙层 Mask：说明或示例画板，仅含实例（13 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
   },
+  "variantSets": {},
   "purpose": "作为 Modal、Drawer、图片预览等浮层组件背后的遮罩层，压暗并阻断下层内容的操作。",
   "decision": "2026-09-08 确认：Mask 不再走 Figma 组件提取流程，不生成 mapping.json/audit.md 或可交互预览页；采用通用原生遮罩实现，直接复用设计系统已有的蒙层 Token。",
   "implementation": {
@@ -27,5 +42,31 @@
     "不新增或硬编码颜色值；颜色一律引用 Background/MK_45、MK_60 或 MK_80。",
     "如后续设计稿明确要求 Mask 具备独立于宿主组件之外的交互（例如全局 loading 遮罩、可点击穿透的蒙层），需重新走 Figma 提取流程，当前不做假设。"
   ],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-mask"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2638:3214",
+    "sets": 0,
+    "variants": 0,
+    "standalone": 1,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "schema.json#source",
+    "boundary": "独立 Mask 绑定 Background/MK_45，本地默认 MK_60，另有 MK_80。不能将单一母版视为三档变体。沿用免独立预览、mapping 和 audit 的决定。",
+    "dependencies": {
+      "Mask": {
+        "nodeId": "3126:3845",
+        "instances": [],
+        "variables": [
+          "Background/MK_45"
+        ]
+      }
+    }
+  }
 }

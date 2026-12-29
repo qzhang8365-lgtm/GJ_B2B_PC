@@ -3,24 +3,24 @@
    Edit the source JSON files and rebuild; do not hand-edit this file. */
 
 @font-face {
-  font-family: "GJType";
-  src: url("../fonts/GJType-Regular.ttf") format("truetype");
+  font-family: "GJTypeDisplay";
+  src: url("../fonts/GJTypeDisplay-Regular.ttf") format("truetype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "GJType";
-  src: url("../fonts/GJType-Medium.ttf") format("truetype");
+  font-family: "GJTypeDisplay";
+  src: url("../fonts/GJTypeDisplay-Medium.ttf") format("truetype");
   font-style: normal;
   font-weight: 500;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "GJType";
-  src: url("../fonts/GJType-Bold.ttf") format("truetype");
+  font-family: "GJTypeDisplay";
+  src: url("../fonts/GJTypeDisplay-Bold.ttf") format("truetype");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -32,7 +32,7 @@
   --ds-font-family-ui-yahei-arial: Arial, "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
   --ds-font-family-ui-source-sans: "Source Sans 3", "Source Sans Pro", "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
   --ds-font-family-ui: var(--ds-font-family-ui-pingfang-sf);
-  --ds-font-family-numeric: GJType, "DIN Alternate", "DIN Condensed", "Arial Narrow", system-ui, sans-serif;
+  --ds-font-family-numeric: GJTypeDisplay, "DIN Alternate", "DIN Condensed", "Arial Narrow", system-ui, sans-serif;
   --gj-font-family-ui: var(--ds-font-family-ui);
   --gj-font-family-numeric: var(--ds-font-family-numeric);
   --ds-font-numeric-tabular: tabular-nums;
@@ -167,7 +167,6 @@
   --ds-button-primary-bg-hover: var(--ds-primitive-blue-b05);
   --ds-button-primary-bg-pressed: var(--ds-primitive-blue-b07);
   --ds-button-primary-bg-disable: var(--ds-primitive-blue-b04);
-  --ds-button-secondary-disable: var(--ds-primitive-blue-b04);
   --ds-button-red-bg-default: var(--ds-primitive-red-r06);
   --ds-button-red-bg-hover: var(--ds-primitive-red-r05);
   --ds-button-red-bg-pressed: var(--ds-primitive-red-r07);
@@ -1520,8 +1519,9 @@
   --ds-component-button-secondary-pressed-text: var(--ds-text-reversal);
   --ds-component-button-secondary-pressed-border: var(--ds-border-focused);
   --ds-component-button-secondary-disabled-background: var(--ds-background-container);
-  --ds-component-button-secondary-disabled-text: var(--ds-button-secondary-disable);
-  --ds-component-button-secondary-disabled-border: var(--ds-button-secondary-disable);
+  --ds-component-button-secondary-disabled-text: var(--ds-text-blue);
+  --ds-component-button-secondary-disabled-border: var(--ds-border-focused);
+  --ds-component-button-secondary-disabled-opacity: 0.4;
   --ds-component-button-tertiary-default-background: var(--ds-background-container);
   --ds-component-button-tertiary-default-text: var(--ds-text-primary);
   --ds-component-button-tertiary-default-border: var(--ds-border-secondary);

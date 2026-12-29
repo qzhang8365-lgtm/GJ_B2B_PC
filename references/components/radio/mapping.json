@@ -49,5 +49,15 @@
     "group": "all mutually exclusive options share one name; use fieldset/legend for a titled group",
     "selection": "exactly one checked value per group",
     "keyboard": "Arrow keys move selection within the group; Space selects the focused option"
+  },
+  "uncheckedMousedown": {
+    "nodeId": "5863:497",
+    "schema": "schema.json#variantSets.Radio button",
+    "properties": {
+      "disabled": "false",
+      "checked": "false",
+      "animation": "mousedown"
+    },
+    "layout": "16×16 占位 + 内部视觉缩放 0.96；pointer-up 才提交 checked。"
   }
 }

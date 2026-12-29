@@ -27,7 +27,11 @@
         "account",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5089",
+        "componentKey": "645de4081008acaaa5ec18afa7955c6849209bed"
+      }
     },
     {
       "name": "ai",
@@ -39,7 +43,11 @@
         "ai",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3772:467",
+        "componentKey": "fa8dc1907a5c408e608b812b477c2cf5a522392f"
+      }
     },
     {
       "name": "assetCustody",
@@ -52,7 +60,11 @@
         "custody",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4948",
+        "componentKey": "d2dd303871f25b0a082ac14eb4b066cf3aa24e48"
+      }
     },
     {
       "name": "building",
@@ -64,7 +76,11 @@
         "building",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3772:468",
+        "componentKey": "15981d26ee01945f779c6197523ba41de38993ff"
+      }
     },
     {
       "name": "businessInteraction",
@@ -77,7 +93,11 @@
         "interaction",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4918",
+        "componentKey": "787da125d0eca0a459b1b1f65b4a2596939ea63a"
+      }
     },
     {
       "name": "businessProcessing",
@@ -90,7 +110,11 @@
         "processing",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5010",
+        "componentKey": "87b04061d5379690603802bd928a0b801aa64550"
+      }
     },
     {
       "name": "character",
@@ -102,7 +126,11 @@
         "character",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3772:466",
+        "componentKey": "b4ac49af5088c49406addd0392aa5f834a28d531"
+      }
     },
     {
       "name": "clear",
@@ -114,7 +142,11 @@
         "clear",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4976",
+        "componentKey": "84c25d47f5f543bf5e309f3446176ac820bdbde8"
+      }
     },
     {
       "name": "cloakControl",
@@ -127,7 +159,11 @@
         "control",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4991",
+        "componentKey": "3ab60205763a4a92cb3a2e66c571ecbe07a51d5b"
+      }
     },
     {
       "name": "collection",
@@ -139,7 +175,11 @@
         "collection",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3892:50",
+        "componentKey": "ed9c52103a1000f0c51b3ed065957ac17ba5d861"
+      }
     },
     {
       "name": "comprehensiveIntegration",
@@ -152,7 +192,11 @@
         "integration",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4942",
+        "componentKey": "efe6dd56e7c7706747b62602c2c5e24e527f00fc"
+      }
     },
     {
       "name": "config",
@@ -164,7 +208,11 @@
         "config",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5166",
+        "componentKey": "14d6bdf0837dec0aea19448a981f4df232cbd241"
+      }
     },
     {
       "name": "custodyOutsourcing",
@@ -177,7 +225,11 @@
         "outsourcing",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5054",
+        "componentKey": "f2a1f322aa6d0664d8dd314d39d28d9a8ee64ef9"
+      }
     },
     {
       "name": "data",
@@ -189,7 +241,11 @@
         "data",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5148",
+        "componentKey": "71da4d2992de6392c391d6f1361dd9b7b437f32a"
+      }
     },
     {
       "name": "day",
@@ -201,7 +257,11 @@
         "day",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5117",
+        "componentKey": "d7570e0e0a871f31dc90c14af1696da4411b3704"
+      }
     },
     {
       "name": "delete",
@@ -213,7 +273,11 @@
         "delete",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3774:566",
+        "componentKey": "fbfdec7bc6d50a977228ae674c4ff1cbc9e749aa"
+      }
     },
     {
       "name": "demand",
@@ -225,7 +289,11 @@
         "demand",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4902",
+        "componentKey": "76d1c17c018dcc369174af086306eed1c20e50af"
+      }
     },
     {
       "name": "demandFeedback",
@@ -238,7 +306,11 @@
         "feedback",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4961",
+        "componentKey": "10583428ea0ffd0eb65142f758a0d68bbd25a8a4"
+      }
     },
     {
       "name": "digitalIntelligence",
@@ -251,7 +323,11 @@
         "intelligence",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4892",
+        "componentKey": "b20b66731415e60afbcb06de33aaaaa3d13c2fad"
+      }
     },
     {
       "name": "digitalPlatform",
@@ -264,7 +340,11 @@
         "platform",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4908",
+        "componentKey": "5987b4c602315d142752f59a43d0bea27a7b1cad"
+      }
     },
     {
       "name": "enterpriseIR",
@@ -277,7 +357,11 @@
         "ir",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4935",
+        "componentKey": "2a0e4605b52463347b84fcfc2f35f3e67c0921fe"
+      }
     },
     {
       "name": "fail",
@@ -289,7 +373,11 @@
         "fail",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1792",
+        "componentKey": "1b6f27fc41da525c6e8a5f766c3359856318de68"
+      }
     },
     {
       "name": "fileaccess",
@@ -301,7 +389,11 @@
         "fileaccess",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1802",
+        "componentKey": "94d5e364bd9188b83ddc83b3df2f2f8940182504"
+      }
     },
     {
       "name": "functionInnovation",
@@ -314,7 +406,11 @@
         "innovation",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5142",
+        "componentKey": "e7ad984aa00fdf345db85aa72969f9650c0404f0"
+      }
     },
     {
       "name": "functionSettings",
@@ -327,7 +423,11 @@
         "settings",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5095",
+        "componentKey": "94a79884293701f5c701e7610362f3b57a6f3419"
+      }
     },
     {
       "name": "fundResearch",
@@ -340,7 +440,11 @@
         "research",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4969",
+        "componentKey": "c78efaf1171b33ef2a220ea78dd59b22cd20af36"
+      }
     },
     {
       "name": "fundSettlement",
@@ -353,7 +457,11 @@
         "settlement",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5018",
+        "componentKey": "e835b354136baeeaba624831cab88f9cb788a5df"
+      }
     },
     {
       "name": "home",
@@ -365,7 +473,11 @@
         "home",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3893:2348",
+        "componentKey": "c983f00bb6b448e267127f92e7f32742c6bde891"
+      }
     },
     {
       "name": "industry",
@@ -377,7 +489,11 @@
         "industry",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4866",
+        "componentKey": "5f3a6a118d0bbb9f321ec70e736224e9e3ab307d"
+      }
     },
     {
       "name": "invest",
@@ -389,7 +505,11 @@
         "invest",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5155",
+        "componentKey": "b556284731796bc7082faf53bc3393e0cc0485d7"
+      }
     },
     {
       "name": "investmentManage",
@@ -402,7 +522,11 @@
         "manage",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4871",
+        "componentKey": "7c544387dc70e8d548e71d86c60905c568681545"
+      }
     },
     {
       "name": "investmentSupervision",
@@ -415,7 +539,11 @@
         "supervision",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5125",
+        "componentKey": "0abd7323d88eb5752f302c1556dea0d47d7f9198"
+      }
     },
     {
       "name": "location",
@@ -427,7 +555,11 @@
         "location",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3893:2361",
+        "componentKey": "d085d955febdf764ce28e95b42b9ed22409b9c26"
+      }
     },
     {
       "name": "lockIn",
@@ -440,7 +572,11 @@
         "in",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1851",
+        "componentKey": "5aee81fe1e6d12de78f90cb64adebd92613eb49c"
+      }
     },
     {
       "name": "menu",
@@ -452,7 +588,11 @@
         "menu",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3772:470",
+        "componentKey": "f8a10590d6db6066a520846b78157f1706d7c2d2"
+      }
     },
     {
       "name": "message-1",
@@ -465,7 +605,11 @@
         "1",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3892:49",
+        "componentKey": "fac3b0f27dd2a51418ef0047c4876dc798cdb44d"
+      }
     },
     {
       "name": "message",
@@ -477,7 +621,11 @@
         "message",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3776:763",
+        "componentKey": "f2636ff1eef061c1475e7654390e330210706633"
+      }
     },
     {
       "name": "multiTerminal",
@@ -490,7 +638,11 @@
         "terminal",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5035",
+        "componentKey": "54748c4017d0601e22e3400e225d58d21a0c8c1c"
+      }
     },
     {
       "name": "noData",
@@ -503,7 +655,11 @@
         "data",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1791",
+        "componentKey": "62cce53dcb951ade1679f50067931d6ade562cd2"
+      }
     },
     {
       "name": "northData",
@@ -516,7 +672,11 @@
         "data",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5076",
+        "componentKey": "3822f680c070207f767df143ed344b65f7b80c00"
+      }
     },
     {
       "name": "operate",
@@ -528,7 +688,11 @@
         "operate",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5063",
+        "componentKey": "fc74959c9c337b1f878db445029ad79e1144fb54"
+      }
     },
     {
       "name": "permissionActivation",
@@ -541,7 +705,11 @@
         "activation",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5045",
+        "componentKey": "70fc9d4e126016980b3066926599720b719732f0"
+      }
     },
     {
       "name": "platformApplication",
@@ -554,7 +722,11 @@
         "application",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5111",
+        "componentKey": "0d65f0b6538618df9933d81b35a474e6d2f1585c"
+      }
     },
     {
       "name": "processNodes",
@@ -567,7 +739,11 @@
         "nodes",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5134",
+        "componentKey": "a98b20ff5807cb2a41778a0bf11383792b951178"
+      }
     },
     {
       "name": "profile",
@@ -579,7 +755,11 @@
         "profile",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1811",
+        "componentKey": "ff6aace48f3d0ccab9e68a200540b9deec1d1b6a"
+      }
     },
     {
       "name": "publish",
@@ -591,7 +771,11 @@
         "publish",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5068",
+        "componentKey": "2858a08bb6a9acbcdf3b08419e1d93a67bdb5b8d"
+      }
     },
     {
       "name": "questionare",
@@ -603,7 +787,11 @@
         "questionare",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1794",
+        "componentKey": "78839558e4be9f56c159ef942007df8cccbf250a"
+      }
     },
     {
       "name": "risk",
@@ -615,7 +803,11 @@
         "risk",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5161",
+        "componentKey": "300faa6d4f5614b6e11f30e888c79d2b680bd0ea"
+      }
     },
     {
       "name": "securityLending",
@@ -628,7 +820,11 @@
         "lending",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4883",
+        "componentKey": "55c43af2b0b861719025ed9a15cdb9db634e5aea"
+      }
     },
     {
       "name": "stockManagement",
@@ -641,7 +837,11 @@
         "management",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4876",
+        "componentKey": "19c2531e8855caada6011705c0b9852c9ff8e3d8"
+      }
     },
     {
       "name": "study-blue",
@@ -654,7 +854,11 @@
         "blue",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5171",
+        "componentKey": "6bf6cf32965aef6299570fe1ac0e5b8ae9af3cba"
+      }
     },
     {
       "name": "study",
@@ -666,7 +870,11 @@
         "study",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4913",
+        "componentKey": "b83de556103d545ed098fdcf7a62ad57f19527e4"
+      }
     },
     {
       "name": "success",
@@ -678,7 +886,11 @@
         "success",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3959:1877",
+        "componentKey": "aa824be2d7f447f5d09abc2ce3cb7cd946a3f752"
+      }
     },
     {
       "name": "trade",
@@ -690,7 +902,11 @@
         "trade",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5084",
+        "componentKey": "78cf4f7dd81e9c9e7047b7adcb1ab17f64c35c9c"
+      }
     },
     {
       "name": "transactionProgress",
@@ -703,7 +919,11 @@
         "progress",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5000",
+        "componentKey": "0a3bf9d89df4802994f0053d2f8c339eea993337"
+      }
     },
     {
       "name": "transactions",
@@ -715,7 +935,11 @@
         "transactions",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4929",
+        "componentKey": "d15d54dcf674cdac3a69cf2524849571f471ce32"
+      }
     },
     {
       "name": "valuationAccounting",
@@ -728,7 +952,11 @@
         "accounting",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:5102",
+        "componentKey": "e7c0fb7d1cac5449308b613b120feeb144ec8391"
+      }
     },
     {
       "name": "valueEnhancement",
@@ -741,7 +969,11 @@
         "enhancement",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3200:4953",
+        "componentKey": "09b039f19ad275a5e849fa5a795b3816d8913a26"
+      }
     },
     {
       "name": "video",
@@ -753,7 +985,11 @@
         "video",
         "glass",
         "effect"
-      ]
+      ],
+      "figma": {
+        "nodeId": "5567:17986",
+        "componentKey": "c52beb3992ce685cccd43463e77d573d443593d2"
+      }
     }
   ]
 }

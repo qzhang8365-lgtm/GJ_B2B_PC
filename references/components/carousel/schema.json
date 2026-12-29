@@ -7,7 +7,196 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2638:1007",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09; supplemented-2026-09-10-CAR-007(arrows+usage-doc); implemented-2026-09-15-CAR-008(共享CSS落地+同步dashboard.html)"
+    "figmaAudit": "done-2026-09-09; supplemented-2026-09-10-CAR-007(arrows+usage-doc); implemented-2026-09-15-CAR-008(共享CSS落地+同步dashboard.html)",
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "pageIndicator": {
+      "nodeId": "3016:4641",
+      "componentSetKey": "ea7110c42cd0dc46bd2b45c60f9027cdf72df06c",
+      "defaultVariantId": "3016:4642",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3016:4642",
+          "componentKey": "418c8363c7a9a628996c61b720996dc7c49d6173",
+          "properties": {
+            "style": "light"
+          }
+        },
+        {
+          "nodeId": "4775:19620",
+          "componentKey": "bd056ee6b42cfa41b3589e02ffeb8b1dd67c8cad",
+          "properties": {
+            "style": "dark"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "3016:4642": [
+          {
+            "nodeId": "3016:4643",
+            "name": ".dot"
+          },
+          {
+            "nodeId": "3016:4644",
+            "name": ".dot"
+          },
+          {
+            "nodeId": "3016:4645",
+            "name": ".dot"
+          },
+          {
+            "nodeId": "3016:4646",
+            "name": ".dot"
+          }
+        ],
+        "4775:19620": [
+          {
+            "nodeId": "4775:19621",
+            "name": ".dot"
+          },
+          {
+            "nodeId": "4775:19622",
+            "name": ".dot"
+          },
+          {
+            "nodeId": "4775:19623",
+            "name": ".dot"
+          },
+          {
+            "nodeId": "4775:19624",
+            "name": ".dot"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-carousel-indicator",
+        "classMap": {
+          "style": {
+            "in:.gj-carousel-dark": "dark",
+            "_default": "light"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "Carousel"
+          ],
+          "layerNames": [
+            ".dot"
+          ]
+        },
+        "fallbackComposition": "实际子项数量或布局与固定母版不同，保留真实容器和子项映射。"
+      }
+    },
+    ".dot": {
+      "nodeId": "3016:4652",
+      "componentSetKey": "564e3b490c8809a86fa4077bc6f112fde007c6ac",
+      "defaultVariantId": "3016:4653",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3016:4653",
+          "componentKey": "78a442fb9a53e21da71aa89f2ab3e880017580fa",
+          "properties": {
+            "active": "true",
+            "style": "light"
+          }
+        },
+        {
+          "nodeId": "3016:4656",
+          "componentKey": "dece8bbb53f162e6be15b844a9747ac614723019",
+          "properties": {
+            "active": "false",
+            "style": "light"
+          }
+        },
+        {
+          "nodeId": "4775:19588",
+          "componentKey": "5aa5cd3773fabdcac9444eec8cbed3391bb96ea8",
+          "properties": {
+            "active": "true",
+            "style": "dark"
+          }
+        },
+        {
+          "nodeId": "4775:19591",
+          "componentKey": "e5ef65c6d389346b37fbf9f2ecd0031d70772973",
+          "properties": {
+            "active": "false",
+            "style": "dark"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-carousel-dot",
+        "classMap": {
+          "active": {
+            "[aria-current=true]": "true",
+            "_default": "false"
+          },
+          "style": {
+            "in:.is-dark": "dark",
+            "_default": "light"
+          }
+        }
+      }
+    },
+    "Carousel_item_arrows": {
+      "nodeId": "4806:20805",
+      "componentSetKey": "9398dd46ad43c90bebce4b5810b128409e9af031",
+      "defaultVariantId": "4806:20804",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4806:20804",
+          "componentKey": "83b0f5d6c326b13ff260c7613bc106c0030df968",
+          "properties": {
+            "direction": "left",
+            "state": "active"
+          }
+        },
+        {
+          "nodeId": "4806:20817",
+          "componentKey": "e5d2d75706108ff75bcf5ac43ec02278d272b291",
+          "properties": {
+            "direction": "left",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "4806:20803",
+          "componentKey": "f97fb1ead5722e4d83f6dfd48d44ecc4055553ee",
+          "properties": {
+            "direction": "right",
+            "state": "active"
+          }
+        },
+        {
+          "nodeId": "4806:20819",
+          "componentKey": "d5fea22d670faa75eb09a6867b6c4d827606f2d9",
+          "properties": {
+            "direction": "right",
+            "state": "default"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-carousel-arrow",
+        "classMap": {
+          "direction": {
+            "is-left": "left",
+            "_default": "right"
+          },
+          "state": {
+            "[disabled]": "default",
+            "is-active": "active",
+            "_default": "default"
+          }
+        }
+      }
+    }
   },
   "purpose": "在同一区域按顺序展示一组同层级内容，并通过页码指示器反馈当前位置。",
   "figma": {
@@ -204,5 +393,24 @@
     "CAR-007",
     "CAR-008"
   ],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-carousel",
+      "gj-carousel-dot",
+      "gj-carousel-arrow",
+      "gj-carousel-indicator"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-carousel",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-carousel-indicator",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

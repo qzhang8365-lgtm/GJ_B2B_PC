@@ -7,7 +7,541 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "2963:11876",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-10"
+    "figmaAudit": "done-2026-09-10",
+    "keyRegistrationExcluded": {
+      "2963:11877": "徽标 Badge：说明或示例画板，仅含实例（28 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Badge_dot": {
+      "nodeId": "2963:11895",
+      "componentSetKey": "610855be32f1dd6f5be40369acc4b87705400406",
+      "defaultVariantId": "2963:11894",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2963:11894",
+          "componentKey": "b189848cdce56e4fa425a8887f29a8d4730dc917",
+          "properties": {
+            "color": "red"
+          }
+        },
+        {
+          "nodeId": "2963:11896",
+          "componentKey": "490ebf174a85d8ece0ca233400ea0673b81e5db3",
+          "properties": {
+            "color": "blue"
+          }
+        },
+        {
+          "nodeId": "2963:11901",
+          "componentKey": "8a9e4e4b58ec099ce558ee44d0f0830ecc6afa97",
+          "properties": {
+            "color": "orange"
+          }
+        },
+        {
+          "nodeId": "2963:11903",
+          "componentKey": "2a126788b944eae773e8ed4c3985e44b38b32e13",
+          "properties": {
+            "color": "green"
+          }
+        },
+        {
+          "nodeId": "2963:11905",
+          "componentKey": "c9fadd96162fe45990f357c4eb1f6a31d9b30059",
+          "properties": {
+            "color": "gray"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-badge-dot",
+        "classMap": {
+          "color": {
+            "gj-badge-blue": "blue",
+            "gj-badge-gray": "gray",
+            "gj-badge-red": "red",
+            "_default": "red"
+          }
+        },
+        "unsupportedClasses": {},
+        "note": "Figma 另有 orange / green 圆点，CSS 暂无对应类。"
+      }
+    },
+    "Badge_count": {
+      "nodeId": "2963:11912",
+      "componentSetKey": "641bcea1f56efb256f34e9eeeb84c055988f143f",
+      "defaultVariantId": "2963:11911",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2963:11911",
+          "componentKey": "54ba0b2f1a42b25acab6ec1a40467663cb143ece",
+          "properties": {
+            "Size": "M",
+            "Color": "red",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11929",
+          "componentKey": "efc3b5501122a0cd6af8c531f803d4d69f89fb88",
+          "properties": {
+            "Size": "M",
+            "Color": "blue",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11945",
+          "componentKey": "2750bc321bf4bb360e837111d447273e88b1e9b4",
+          "properties": {
+            "Size": "M",
+            "Color": "gray",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11961",
+          "componentKey": "a0ecfcb51df061ff6aa566bfea7847da12f9c6d0",
+          "properties": {
+            "Size": "M",
+            "Color": "lightblue",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11915",
+          "componentKey": "257c5db17eb9575c9444ac22f4c261b3b3d0f1c1",
+          "properties": {
+            "Size": "S",
+            "Color": "red",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "3372:4381",
+          "componentKey": "40e970e506fd3a182166cd1074d3c450dad360e1",
+          "properties": {
+            "Size": "XS",
+            "Color": "red",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11931",
+          "componentKey": "1b6f0d1d3bfed869744157d1ef1f79b8b33af2a4",
+          "properties": {
+            "Size": "S",
+            "Color": "blue",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "3372:4383",
+          "componentKey": "bcda5f598d5a7a7c76bb2346aae6a01cc3eae158",
+          "properties": {
+            "Size": "XS",
+            "Color": "blue",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11947",
+          "componentKey": "e69408cf45fff27a0b37b5a52cf38eda96ebde56",
+          "properties": {
+            "Size": "S",
+            "Color": "gray",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "3372:4385",
+          "componentKey": "748c9ad99585d9a280917ec19d6b2c457143a845",
+          "properties": {
+            "Size": "XS",
+            "Color": "gray",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11963",
+          "componentKey": "24ed769be19400d647258feaff3e9147727f32ef",
+          "properties": {
+            "Size": "S",
+            "Color": "lightblue",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "3372:4387",
+          "componentKey": "5c54e9372bb3fd8845f3ea2b2f4c69f398e6b6fe",
+          "properties": {
+            "Size": "XS",
+            "Color": "lightblue",
+            "Singledigit": "false"
+          }
+        },
+        {
+          "nodeId": "2963:11917",
+          "componentKey": "f6f9470412a3c3f1be9ab16f4243039ea02eba2a",
+          "properties": {
+            "Size": "M",
+            "Color": "red",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11933",
+          "componentKey": "0ebe1bfe4222717081fe51aa74fd1d3f13c72b8b",
+          "properties": {
+            "Size": "M",
+            "Color": "blue",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11949",
+          "componentKey": "303c13cd016bab2744049c708a78943a80e023b9",
+          "properties": {
+            "Size": "M",
+            "Color": "gray",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11965",
+          "componentKey": "dfcf22e83b56a9f46bab44b6b20cf93288061ddd",
+          "properties": {
+            "Size": "M",
+            "Color": "lightblue",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11919",
+          "componentKey": "a08d036ed94875eaa0de630787163fe3ce9be2f6",
+          "properties": {
+            "Size": "S",
+            "Color": "red",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "3372:4398",
+          "componentKey": "0cb6468393dd9a93e541e1f18baabc9571ea69b3",
+          "properties": {
+            "Size": "XS",
+            "Color": "red",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11935",
+          "componentKey": "8bc2df372f4bc553e63c5dceabf097efaae2692e",
+          "properties": {
+            "Size": "S",
+            "Color": "blue",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "3372:4400",
+          "componentKey": "2a20ab006a96396c11b3d3e8b7c47284d32d4564",
+          "properties": {
+            "Size": "XS",
+            "Color": "blue",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11951",
+          "componentKey": "d7e3ddb27d53b593ced8c49c7f1c0b11ca0b558f",
+          "properties": {
+            "Size": "S",
+            "Color": "gray",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "3372:4402",
+          "componentKey": "333c9599a0bd849100449979e77fa4994c64fd76",
+          "properties": {
+            "Size": "XS",
+            "Color": "gray",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "2963:11967",
+          "componentKey": "d40b9f806cbc9cc81b05967ab335dccb2bf73164",
+          "properties": {
+            "Size": "S",
+            "Color": "lightblue",
+            "Singledigit": "true"
+          }
+        },
+        {
+          "nodeId": "3372:4404",
+          "componentKey": "eb78eab02974950083aca20bd1da8a9102ff68f3",
+          "properties": {
+            "Size": "XS",
+            "Color": "lightblue",
+            "Singledigit": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-badge-count",
+        "classMap": {
+          "Size": {
+            "gj-badge-xs": "XS",
+            "gj-badge-s": "S",
+            "gj-badge-m": "M",
+            "_default": "M"
+          },
+          "Color": {
+            "gj-badge-blue": "blue",
+            "gj-badge-gray": "gray",
+            "gj-badge-lightblue": "lightblue",
+            "gj-badge-red": "red",
+            "_default": "red"
+          },
+          "Singledigit": {
+            "text~^\\d$": "true",
+            "_default": "false"
+          }
+        },
+        "textLayer": {
+          "Singledigit=true": "9",
+          "_default": "99"
+        },
+        "unsupportedClasses": {}
+      }
+    },
+    "Badge_status": {
+      "nodeId": "2963:11978",
+      "componentSetKey": "c39b1c803817e6770e331e4bc32359b56fb1d7bc",
+      "defaultVariantId": "2963:11977",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2963:11977",
+          "componentKey": "eac1e1ee60ba1a1378c2bef3e729218a3330a066",
+          "properties": {
+            "state": "Error"
+          }
+        },
+        {
+          "nodeId": "2963:11979",
+          "componentKey": "248e24f01605c5c5c6863b32e059398c6fd20555",
+          "properties": {
+            "state": "Success"
+          }
+        },
+        {
+          "nodeId": "2963:11984",
+          "componentKey": "b76036048340fe443b0b8156b6a27bb9305ee0b5",
+          "properties": {
+            "state": "processing"
+          }
+        },
+        {
+          "nodeId": "2963:11990",
+          "componentKey": "7f79dbf2d2db5fc17a4f5513aaef930332cecf2c",
+          "properties": {
+            "state": "Warning"
+          }
+        },
+        {
+          "nodeId": "2963:11996",
+          "componentKey": "3a35bd0d1ba8d037d9e0e7246688d3366f41eedd",
+          "properties": {
+            "state": "Default"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "2963:11977": {
+          "id": "2963:11977",
+          "nodes": [
+            {
+              "id": "2963:11977",
+              "n": "state=Error",
+              "t": "COMPONENT",
+              "p": "2963:11978",
+              "refs": {}
+            },
+            {
+              "id": "2963:11970",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "2963:11977",
+              "refs": {},
+              "main": "2963:11894",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "2963:11969",
+              "n": "Error",
+              "t": "TEXT",
+              "p": "2963:11977",
+              "refs": {}
+            }
+          ]
+        },
+        "2963:11979": {
+          "id": "2963:11979",
+          "nodes": [
+            {
+              "id": "2963:11979",
+              "n": "state=Success",
+              "t": "COMPONENT",
+              "p": "2963:11978",
+              "refs": {}
+            },
+            {
+              "id": "2963:11980",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "2963:11979",
+              "refs": {},
+              "main": "2963:11903",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "2963:11981",
+              "n": "Success",
+              "t": "TEXT",
+              "p": "2963:11979",
+              "refs": {}
+            }
+          ]
+        },
+        "2963:11984": {
+          "id": "2963:11984",
+          "nodes": [
+            {
+              "id": "2963:11984",
+              "n": "state=processing",
+              "t": "COMPONENT",
+              "p": "2963:11978",
+              "refs": {}
+            },
+            {
+              "id": "2963:11985",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "2963:11984",
+              "refs": {},
+              "main": "2963:11896",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "2963:11986",
+              "n": "Processing",
+              "t": "TEXT",
+              "p": "2963:11984",
+              "refs": {}
+            }
+          ]
+        },
+        "2963:11990": {
+          "id": "2963:11990",
+          "nodes": [
+            {
+              "id": "2963:11990",
+              "n": "state=Warning",
+              "t": "COMPONENT",
+              "p": "2963:11978",
+              "refs": {}
+            },
+            {
+              "id": "2963:11991",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "2963:11990",
+              "refs": {},
+              "main": "2963:11901",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "2963:11992",
+              "n": "Warning",
+              "t": "TEXT",
+              "p": "2963:11990",
+              "refs": {}
+            }
+          ]
+        },
+        "2963:11996": {
+          "id": "2963:11996",
+          "nodes": [
+            {
+              "id": "2963:11996",
+              "n": "state=Default",
+              "t": "COMPONENT",
+              "p": "2963:11978",
+              "refs": {}
+            },
+            {
+              "id": "2963:11997",
+              "n": "Badge_dot",
+              "t": "INSTANCE",
+              "p": "2963:11996",
+              "refs": {},
+              "main": "2963:11905",
+              "set": "Badge_dot"
+            },
+            {
+              "id": "2963:11998",
+              "n": "Default",
+              "t": "TEXT",
+              "p": "2963:11996",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-badge-status",
+        "classMap": {
+          "state": {
+            "has:.gj-badge-status-dot[style*=success]": "Success",
+            "has:.gj-badge-status-dot[style*=warning]": "Warning",
+            "has:.gj-badge-status-dot[style*=brand]": "processing",
+            "has:.gj-badge-status-dot[style*=plain]": "Default",
+            "_default": "Error"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": {},
+              "from": "@own",
+              "required": true
+            }
+          ],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "keepInstances": [
+            "Badge_dot"
+          ],
+          "ignoreHTML": [
+            ".gj-badge-status-dot"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "rootClasses": [
+          "gj-badge-status",
+          "status"
+        ],
+        "when": "has:.gj-badge-status-dot"
+      }
+    }
   },
   "purpose": "依附对象提示新状态或数量。",
   "figma": {
@@ -19,7 +553,15 @@
         "name": "Badge_dot",
         "variants": 5,
         "defaultVariant": "2963:11894",
-        "axes": {"color": ["red", "blue", "orange", "green", "gray"]}
+        "axes": {
+          "color": [
+            "red",
+            "blue",
+            "orange",
+            "green",
+            "gray"
+          ]
+        }
       },
       {
         "nodeId": "2963:11912",
@@ -27,9 +569,21 @@
         "variants": 24,
         "defaultVariant": "2963:11911",
         "axes": {
-          "Size": ["M", "S", "XS"],
-          "Color": ["red", "blue", "gray", "lightblue"],
-          "Singledigit": ["false", "true"]
+          "Size": [
+            "M",
+            "S",
+            "XS"
+          ],
+          "Color": [
+            "red",
+            "blue",
+            "gray",
+            "lightblue"
+          ],
+          "Singledigit": [
+            "false",
+            "true"
+          ]
         }
       },
       {
@@ -37,22 +591,62 @@
         "name": "Badge_status",
         "variants": 5,
         "defaultVariant": "2963:11977",
-        "axes": {"state": ["Default", "processing", "Error", "Success", "Warning"]}
+        "axes": {
+          "state": [
+            "Default",
+            "processing",
+            "Error",
+            "Success",
+            "Warning"
+          ]
+        }
       }
     ]
   },
   "properties": {
-    "type": ["Dot", "Number", "Status"],
+    "type": [
+      "Dot",
+      "Number",
+      "Status"
+    ],
     "value": "number|string",
     "max": "number",
     "status": "semantic-color"
   },
-  "defaults": {"type": "Dot", "value": 0, "size": "M"},
-  "sizes": {
-    "Dot": {"diameter": 8},
-    "Number": {"M": {"height": 24, "paddingInline": 8, "font": "中文/S8-CN-R", "radius": 12}, "S": {"height": 20, "paddingInline": 4, "font": "中文/S9-CN-R", "radius": 10}, "XS": {"height": 16, "paddingInline": 4, "font": "中文/S10-CN-R", "radius": 12}}
+  "defaults": {
+    "type": "Dot",
+    "value": 0,
+    "size": "M"
   },
-  "behavior": {"zero": "Hide when value is zero.", "overflow": "Render max+ when value exceeds max."},
+  "sizes": {
+    "Dot": {
+      "diameter": 8
+    },
+    "Number": {
+      "M": {
+        "height": 24,
+        "paddingInline": 8,
+        "font": "中文/S8-CN-R",
+        "radius": 12
+      },
+      "S": {
+        "height": 20,
+        "paddingInline": 4,
+        "font": "中文/S9-CN-R",
+        "radius": 10
+      },
+      "XS": {
+        "height": 16,
+        "paddingInline": 4,
+        "font": "中文/S10-CN-R",
+        "radius": 12
+      }
+    }
+  },
+  "behavior": {
+    "zero": "Hide when value is zero.",
+    "overflow": "Render max+ when value exceeds max."
+  },
   "constraints": [
     "Dot expresses presence only; use Number when count matters.",
     "One target cannot show Dot and Number simultaneously.",
@@ -64,5 +658,29 @@
     "2026-09-10：页 2963:11876 实收 3 套 / 34 variants，与 inventory 一致。",
     "Dot 五色含 orange/green；Count 四色无 orange/green。",
     "lightblue 背景绑定 Background/BG_blue。"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-badge-count",
+      "gj-badge-dot",
+      "gj-badge-status-dot",
+      "gj-badge-status",
+      "status"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-badge-status-dot",
+        "reason": "状态文字与圆点由父容器组合；不把完整状态母版贴到只有圆点的元素，避免重复文字。"
+      },
+      {
+        "rootClass": "gj-badge-status",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "status",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

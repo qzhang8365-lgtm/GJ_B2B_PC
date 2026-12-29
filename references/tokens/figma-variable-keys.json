@@ -1,0 +1,1880 @@
+{
+  "$schema": "gj-design-skill/figma-variable-keys/v1",
+  "purpose": "Figma 变量 key 登记，供导入插件把 HTML 中的 CSS 变量（var(--ds-*)）绑定到组件库的 Figma 变量（figma.variables.importVariableByKeyAsync）。由脚本从 Figma 读取写入，勿手抄。",
+  "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+  "collection": {
+    "id": "VariableCollectionId:2720:1725",
+    "name": "GJ_B2B",
+    "key": "209b9048b003f29da20055af278ecc0a940737db",
+    "mode": {
+      "id": "2720:0",
+      "name": "PC"
+    }
+  },
+  "registeredAt": "2026-11-11",
+  "verification": {
+    "count": 265,
+    "fingerprint": "955fba0d",
+    "method": "FNV-1a 32，行格式 name|variableId|key，按 JS 默认排序后以换行连接；Figma 端与本地一致"
+  },
+  "notInFigma": {},
+  "cssVariableIndex": {
+    "--ds-background-bg-blue": "Background/BG_blue",
+    "--ds-background-bg-cyan": "Background/BG_cyan",
+    "--ds-background-bg-deepblue": "Background/BG_deepblue",
+    "--ds-background-bg-green": "Background/BG_green",
+    "--ds-background-bg-orange": "Background/BG_orange",
+    "--ds-background-bg-pink": "Background/BG_pink",
+    "--ds-background-bg-purple": "Background/BG_purple",
+    "--ds-background-bg-red": "Background/BG_red",
+    "--ds-background-bg-sky": "Background/BG_sky",
+    "--ds-background-bg-yellow": "Background/BG_yellow",
+    "--ds-background-bt-b10": "Background/BT_B10",
+    "--ds-background-bt-b15": "Background/BT_B15",
+    "--ds-background-bt-b20": "Background/BT_B20",
+    "--ds-background-bt-b5": "Background/BT_B5",
+    "--ds-background-bt-b8": "Background/BT_B8",
+    "--ds-background-bt-c10": "Background/BT_C10",
+    "--ds-background-bt-c15": "Background/BT_C15",
+    "--ds-background-bt-c20": "Background/BT_C20",
+    "--ds-background-bt-c5": "Background/BT_C5",
+    "--ds-background-bt-c8": "Background/BT_C8",
+    "--ds-background-bt-db10": "Background/BT_DB10",
+    "--ds-background-bt-db15": "Background/BT_DB15",
+    "--ds-background-bt-db20": "Background/BT_DB20",
+    "--ds-background-bt-db5": "Background/BT_DB5",
+    "--ds-background-bt-db8": "Background/BT_DB8",
+    "--ds-background-bt-g10": "Background/BT_G10",
+    "--ds-background-bt-g15": "Background/BT_G15",
+    "--ds-background-bt-g20": "Background/BT_G20",
+    "--ds-background-bt-g5": "Background/BT_G5",
+    "--ds-background-bt-g8": "Background/BT_G8",
+    "--ds-background-bt-o10": "Background/BT_O10",
+    "--ds-background-bt-o15": "Background/BT_O15",
+    "--ds-background-bt-o20": "Background/BT_O20",
+    "--ds-background-bt-o5": "Background/BT_O5",
+    "--ds-background-bt-o8": "Background/BT_O8",
+    "--ds-background-bt-p10": "Background/BT_P10",
+    "--ds-background-bt-p15": "Background/BT_P15",
+    "--ds-background-bt-p20": "Background/BT_P20",
+    "--ds-background-bt-p5": "Background/BT_P5",
+    "--ds-background-bt-p8": "Background/BT_P8",
+    "--ds-background-bt-pk10": "Background/BT_PK10",
+    "--ds-background-bt-pk15": "Background/BT_PK15",
+    "--ds-background-bt-pk20": "Background/BT_PK20",
+    "--ds-background-bt-pk5": "Background/BT_PK5",
+    "--ds-background-bt-pk8": "Background/BT_PK8",
+    "--ds-background-bt-r10": "Background/BT_R10",
+    "--ds-background-bt-r15": "Background/BT_R15",
+    "--ds-background-bt-r20": "Background/BT_R20",
+    "--ds-background-bt-r5": "Background/BT_R5",
+    "--ds-background-bt-r8": "Background/BT_R8",
+    "--ds-background-bt-s10": "Background/BT_S10",
+    "--ds-background-bt-s15": "Background/BT_S15",
+    "--ds-background-bt-s20": "Background/BT_S20",
+    "--ds-background-bt-s5": "Background/BT_S5",
+    "--ds-background-bt-s8": "Background/BT_S8",
+    "--ds-background-bt-y10": "Background/BT_Y10",
+    "--ds-background-bt-y15": "Background/BT_Y15",
+    "--ds-background-bt-y20": "Background/BT_Y20",
+    "--ds-background-bt-y5": "Background/BT_Y5",
+    "--ds-background-bt-y8": "Background/BT_Y8",
+    "--ds-background-background": "Background/Background",
+    "--ds-background-container": "Background/Container",
+    "--ds-background-hover-2": "Background/Hover_2",
+    "--ds-background-hover": "Background/Hover",
+    "--ds-background-mk-10": "Background/MK_10",
+    "--ds-background-mk-20": "Background/MK_20",
+    "--ds-background-mk-30": "Background/MK_30",
+    "--ds-background-mk-3": "Background/MK_3",
+    "--ds-background-mk-45": "Background/MK_45",
+    "--ds-background-mk-5": "Background/MK_5",
+    "--ds-background-mk-60": "Background/MK_60",
+    "--ds-background-mk-80": "Background/MK_80",
+    "--ds-background-secondary": "Background/Secondary",
+    "--ds-background-selected": "Background/Selected",
+    "--ds-background-tertiary": "Background/Tertiary",
+    "--ds-background-wt-10": "Background/WT_10",
+    "--ds-background-wt-20": "Background/WT_20",
+    "--ds-background-wt-30": "Background/WT_30",
+    "--ds-background-wt-40": "Background/WT_40",
+    "--ds-background-wt-45": "Background/WT_45",
+    "--ds-background-wt-60": "Background/WT_60",
+    "--ds-background-wt-80": "Background/WT_80",
+    "--ds-border-default": "Border/default",
+    "--ds-border-disabled": "Border/disabled",
+    "--ds-border-error": "Border/error",
+    "--ds-border-focused": "Border/focused",
+    "--ds-border-hover": "Border/hover",
+    "--ds-border-secondary": "Border/secondary",
+    "--ds-brand-gj-blue": "Brand/GJ_Blue",
+    "--ds-brand-gj-purple": "Brand/GJ_purple",
+    "--ds-brand-gj-red": "Brand/GJ_red",
+    "--ds-brand-gj-violet": "Brand/GJ_violet",
+    "--ds-button-green-bg-default": "Button/Green/Bg-default",
+    "--ds-button-green-bg-disable": "Button/Green/Bg-disable",
+    "--ds-button-green-bg-hover": "Button/Green/Bg-hover",
+    "--ds-button-green-bg-pressed": "Button/Green/Bg-pressed",
+    "--ds-button-primary-bg-default": "Button/Primary/Bg-default",
+    "--ds-button-primary-bg-disable": "Button/Primary/Bg-disable",
+    "--ds-button-primary-bg-hover": "Button/Primary/Bg-hover",
+    "--ds-button-primary-bg-pressed": "Button/Primary/Bg-pressed",
+    "--ds-button-red-bg-default": "Button/Red/Bg-default",
+    "--ds-button-red-bg-disable": "Button/Red/Bg-disable",
+    "--ds-button-red-bg-hover": "Button/Red/Bg-hover",
+    "--ds-button-red-bg-pressed": "Button/Red/Bg-pressed",
+    "--ds-chart-ch01": "Chart/CH01",
+    "--ds-chart-ch02": "Chart/CH02",
+    "--ds-chart-ch03": "Chart/CH03",
+    "--ds-chart-ch04": "Chart/CH04",
+    "--ds-chart-ch05": "Chart/CH05",
+    "--ds-chart-ch06": "Chart/CH06",
+    "--ds-chart-ch07": "Chart/CH07",
+    "--ds-chart-ch08": "Chart/CH08",
+    "--ds-chart-ch09": "Chart/CH09",
+    "--ds-chart-ch10": "Chart/CH10",
+    "--ds-control-l": "Components/control-L",
+    "--ds-control-m": "Components/control-M",
+    "--ds-control-s": "Components/control-S",
+    "--ds-control-xl": "Components/control-XL",
+    "--ds-control-xs": "Components/control-XS",
+    "--ds-control-xxs": "Components/control-XXS",
+    "--ds-feedback-brand": "Feedback/brand",
+    "--ds-feedback-error-rise": "Feedback/error&rise",
+    "--ds-feedback-plain": "Feedback/plain",
+    "--ds-feedback-success-decline": "Feedback/success&decline",
+    "--ds-feedback-warning": "Feedback/warning",
+    "--ds-space-10": "Interval/space10",
+    "--ds-space-1": "Interval/space1",
+    "--ds-space-2": "Interval/space2",
+    "--ds-space-3": "Interval/space3",
+    "--ds-space-4": "Interval/space4",
+    "--ds-space-5": "Interval/space5",
+    "--ds-space-6": "Interval/space6",
+    "--ds-space-7": "Interval/space7",
+    "--ds-space-8": "Interval/space8",
+    "--ds-space-9": "Interval/space9",
+    "--ds-primitive-blue-b01": "Primitive/Blue/B01",
+    "--ds-primitive-blue-b02": "Primitive/Blue/B02",
+    "--ds-primitive-blue-b03": "Primitive/Blue/B03",
+    "--ds-primitive-blue-b04": "Primitive/Blue/B04",
+    "--ds-primitive-blue-b05": "Primitive/Blue/B05",
+    "--ds-primitive-blue-b06": "Primitive/Blue/B06",
+    "--ds-primitive-blue-b07": "Primitive/Blue/B07",
+    "--ds-primitive-blue-b08": "Primitive/Blue/B08",
+    "--ds-primitive-blue-b09": "Primitive/Blue/B09",
+    "--ds-primitive-blue-b10": "Primitive/Blue/B10",
+    "--ds-primitive-cyan-c01": "Primitive/Cyan/C01",
+    "--ds-primitive-cyan-c02": "Primitive/Cyan/C02",
+    "--ds-primitive-cyan-c03": "Primitive/Cyan/C03",
+    "--ds-primitive-cyan-c04": "Primitive/Cyan/C04",
+    "--ds-primitive-cyan-c05": "Primitive/Cyan/C05",
+    "--ds-primitive-cyan-c06": "Primitive/Cyan/C06",
+    "--ds-primitive-cyan-c07": "Primitive/Cyan/C07",
+    "--ds-primitive-cyan-c08": "Primitive/Cyan/C08",
+    "--ds-primitive-cyan-c09": "Primitive/Cyan/C09",
+    "--ds-primitive-cyan-c10": "Primitive/Cyan/C10",
+    "--ds-primitive-deepblue-db01": "Primitive/DeepBlue/DB01",
+    "--ds-primitive-deepblue-db02": "Primitive/DeepBlue/DB02",
+    "--ds-primitive-deepblue-db03": "Primitive/DeepBlue/DB03",
+    "--ds-primitive-deepblue-db04": "Primitive/DeepBlue/DB04",
+    "--ds-primitive-deepblue-db05": "Primitive/DeepBlue/DB05",
+    "--ds-primitive-deepblue-db06": "Primitive/DeepBlue/DB06",
+    "--ds-primitive-deepblue-db07": "Primitive/DeepBlue/DB07",
+    "--ds-primitive-deepblue-db08": "Primitive/DeepBlue/DB08",
+    "--ds-primitive-deepblue-db09": "Primitive/DeepBlue/DB09",
+    "--ds-primitive-deepblue-db10": "Primitive/DeepBlue/DB10",
+    "--ds-primitive-green-g01": "Primitive/Green/G01",
+    "--ds-primitive-green-g02": "Primitive/Green/G02",
+    "--ds-primitive-green-g03": "Primitive/Green/G03",
+    "--ds-primitive-green-g04": "Primitive/Green/G04",
+    "--ds-primitive-green-g05": "Primitive/Green/G05",
+    "--ds-primitive-green-g06": "Primitive/Green/G06",
+    "--ds-primitive-green-g07": "Primitive/Green/G07",
+    "--ds-primitive-green-g08": "Primitive/Green/G08",
+    "--ds-primitive-green-g09": "Primitive/Green/G09",
+    "--ds-primitive-green-g10": "Primitive/Green/G10",
+    "--ds-primitive-neutral-n01": "Primitive/Neutral/N01",
+    "--ds-primitive-neutral-n02": "Primitive/Neutral/N02",
+    "--ds-primitive-neutral-n03": "Primitive/Neutral/N03",
+    "--ds-primitive-neutral-n04": "Primitive/Neutral/N04",
+    "--ds-primitive-neutral-n05": "Primitive/Neutral/N05",
+    "--ds-primitive-neutral-n06": "Primitive/Neutral/N06",
+    "--ds-primitive-neutral-n07": "Primitive/Neutral/N07",
+    "--ds-primitive-neutral-n08": "Primitive/Neutral/N08",
+    "--ds-primitive-neutral-n09": "Primitive/Neutral/N09",
+    "--ds-primitive-neutral-n10": "Primitive/Neutral/N10",
+    "--ds-primitive-neutral-n11": "Primitive/Neutral/N11",
+    "--ds-primitive-neutral-n12": "Primitive/Neutral/N12",
+    "--ds-primitive-orange-o01": "Primitive/Orange/O01",
+    "--ds-primitive-orange-o02": "Primitive/Orange/O02",
+    "--ds-primitive-orange-o03": "Primitive/Orange/O03",
+    "--ds-primitive-orange-o04": "Primitive/Orange/O04",
+    "--ds-primitive-orange-o05": "Primitive/Orange/O05",
+    "--ds-primitive-orange-o06": "Primitive/Orange/O06",
+    "--ds-primitive-orange-o07": "Primitive/Orange/O07",
+    "--ds-primitive-orange-o08": "Primitive/Orange/O08",
+    "--ds-primitive-orange-o09": "Primitive/Orange/O09",
+    "--ds-primitive-orange-o10": "Primitive/Orange/O10",
+    "--ds-primitive-pink-pk01": "Primitive/Pink/PK01",
+    "--ds-primitive-pink-pk02": "Primitive/Pink/PK02",
+    "--ds-primitive-pink-pk03": "Primitive/Pink/PK03",
+    "--ds-primitive-pink-pk04": "Primitive/Pink/PK04",
+    "--ds-primitive-pink-pk05": "Primitive/Pink/PK05",
+    "--ds-primitive-pink-pk06": "Primitive/Pink/PK06",
+    "--ds-primitive-pink-pk07": "Primitive/Pink/PK07",
+    "--ds-primitive-pink-pk08": "Primitive/Pink/PK08",
+    "--ds-primitive-pink-pk09": "Primitive/Pink/PK09",
+    "--ds-primitive-pink-pk10": "Primitive/Pink/PK10",
+    "--ds-primitive-purple-p01": "Primitive/Purple/P01",
+    "--ds-primitive-purple-p02": "Primitive/Purple/P02",
+    "--ds-primitive-purple-p03": "Primitive/Purple/P03",
+    "--ds-primitive-purple-p04": "Primitive/Purple/P04",
+    "--ds-primitive-purple-p05": "Primitive/Purple/P05",
+    "--ds-primitive-purple-p06": "Primitive/Purple/P06",
+    "--ds-primitive-purple-p07": "Primitive/Purple/P07",
+    "--ds-primitive-purple-p08": "Primitive/Purple/P08",
+    "--ds-primitive-purple-p09": "Primitive/Purple/P09",
+    "--ds-primitive-purple-p10": "Primitive/Purple/P10",
+    "--ds-primitive-red-r01": "Primitive/Red/R01",
+    "--ds-primitive-red-r02": "Primitive/Red/R02",
+    "--ds-primitive-red-r03": "Primitive/Red/R03",
+    "--ds-primitive-red-r04": "Primitive/Red/R04",
+    "--ds-primitive-red-r05": "Primitive/Red/R05",
+    "--ds-primitive-red-r06": "Primitive/Red/R06",
+    "--ds-primitive-red-r07": "Primitive/Red/R07",
+    "--ds-primitive-red-r08": "Primitive/Red/R08",
+    "--ds-primitive-red-r09": "Primitive/Red/R09",
+    "--ds-primitive-red-r10": "Primitive/Red/R10",
+    "--ds-primitive-sky-s01": "Primitive/Sky/S01",
+    "--ds-primitive-sky-s02": "Primitive/Sky/S02",
+    "--ds-primitive-sky-s03": "Primitive/Sky/S03",
+    "--ds-primitive-sky-s04": "Primitive/Sky/S04",
+    "--ds-primitive-sky-s05": "Primitive/Sky/S05",
+    "--ds-primitive-sky-s06": "Primitive/Sky/S06",
+    "--ds-primitive-sky-s07": "Primitive/Sky/S07",
+    "--ds-primitive-sky-s08": "Primitive/Sky/S08",
+    "--ds-primitive-sky-s09": "Primitive/Sky/S09",
+    "--ds-primitive-sky-s10": "Primitive/Sky/S10",
+    "--ds-primitive-yellow-y01": "Primitive/Yellow/Y01",
+    "--ds-primitive-yellow-y02": "Primitive/Yellow/Y02",
+    "--ds-primitive-yellow-y03": "Primitive/Yellow/Y03",
+    "--ds-primitive-yellow-y04": "Primitive/Yellow/Y04",
+    "--ds-primitive-yellow-y05": "Primitive/Yellow/Y05",
+    "--ds-primitive-yellow-y06": "Primitive/Yellow/Y06",
+    "--ds-primitive-yellow-y07": "Primitive/Yellow/Y07",
+    "--ds-primitive-yellow-y08": "Primitive/Yellow/Y08",
+    "--ds-primitive-yellow-y09": "Primitive/Yellow/Y09",
+    "--ds-primitive-yellow-y10": "Primitive/Yellow/Y10",
+    "--ds-radius-2xl": "Radius/Radius-2XL",
+    "--ds-radius-lg": "Radius/Radius-LG",
+    "--ds-radius-md": "Radius/Radius-MD",
+    "--ds-radius-sm": "Radius/Radius-SM",
+    "--ds-radius-xl": "Radius/Radius-XL",
+    "--ds-radius-xs": "Radius/Radius-XS",
+    "--ds-radius-full": "Radius/Radius-full",
+    "--ds-table-border": "Table/border",
+    "--ds-table-divider": "Table/divider",
+    "--ds-table-head-bg": "Table/head_bg",
+    "--ds-table-bg-1": "Table/table_bg1",
+    "--ds-table-bg-2": "Table/table_bg2",
+    "--ds-text-primary": "Text/Primary",
+    "--ds-text-secondary": "Text/Secondary",
+    "--ds-text-tertiary": "Text/Tertiary",
+    "--ds-text-blue": "Text/blue",
+    "--ds-text-disable": "Text/disable",
+    "--ds-text-reversal": "Text/reversal"
+  },
+  "variables": {
+    "Background/BG_blue": {
+      "cssVariable": "--ds-background-bg-blue",
+      "key": "21c72263758a683f3b0f53bfa5f01be4b35f5859",
+      "variableId": "VariableID:2720:1779",
+      "type": "COLOR"
+    },
+    "Background/BG_cyan": {
+      "cssVariable": "--ds-background-bg-cyan",
+      "key": "6d82abe31b902e9ee8c3dfd93191d482343878e9",
+      "variableId": "VariableID:2720:1784",
+      "type": "COLOR"
+    },
+    "Background/BG_deepblue": {
+      "cssVariable": "--ds-background-bg-deepblue",
+      "key": "4f4225d2fe8f971fd57b041fe0e771ba62a41288",
+      "variableId": "VariableID:2720:1786",
+      "type": "COLOR"
+    },
+    "Background/BG_green": {
+      "cssVariable": "--ds-background-bg-green",
+      "key": "2b713a5e88e28ec8c5c60741f400aff5cf3d06d2",
+      "variableId": "VariableID:2720:1781",
+      "type": "COLOR"
+    },
+    "Background/BG_orange": {
+      "cssVariable": "--ds-background-bg-orange",
+      "key": "f5eb0cc73ffb1456874789e69f7b76911c873554",
+      "variableId": "VariableID:2720:1782",
+      "type": "COLOR"
+    },
+    "Background/BG_pink": {
+      "cssVariable": "--ds-background-bg-pink",
+      "key": "49850981fa45441b7189bed556cf14278445c8a6",
+      "variableId": "VariableID:2720:1788",
+      "type": "COLOR"
+    },
+    "Background/BG_purple": {
+      "cssVariable": "--ds-background-bg-purple",
+      "key": "9b4b139cd3dc554615ab738b749613d617baa78c",
+      "variableId": "VariableID:2720:1787",
+      "type": "COLOR"
+    },
+    "Background/BG_red": {
+      "cssVariable": "--ds-background-bg-red",
+      "key": "01aa46e7fc8708c3d6237dfe5e5259e99bbaf96b",
+      "variableId": "VariableID:2720:1780",
+      "type": "COLOR"
+    },
+    "Background/BG_sky": {
+      "cssVariable": "--ds-background-bg-sky",
+      "key": "3df42bd96332905d4cfc75c0887fc9d390a9981f",
+      "variableId": "VariableID:2720:1785",
+      "type": "COLOR"
+    },
+    "Background/BG_yellow": {
+      "cssVariable": "--ds-background-bg-yellow",
+      "key": "e03347db61c948bf7ddbac39ba12f81e7c7a7d13",
+      "variableId": "VariableID:2720:1783",
+      "type": "COLOR"
+    },
+    "Background/BT_B10": {
+      "cssVariable": "--ds-background-bt-b10",
+      "key": "6c3630a60e13edc40146a13707876776d0e91ba8",
+      "variableId": "VariableID:2720:1791",
+      "type": "COLOR"
+    },
+    "Background/BT_B15": {
+      "cssVariable": "--ds-background-bt-b15",
+      "key": "2797e4f1a11e0f3db98d408c5f7fe19ad26a6295",
+      "variableId": "VariableID:2720:1792",
+      "type": "COLOR"
+    },
+    "Background/BT_B20": {
+      "cssVariable": "--ds-background-bt-b20",
+      "key": "c5e170020608bb50befca9cd900790245a478a6d",
+      "variableId": "VariableID:2720:1793",
+      "type": "COLOR"
+    },
+    "Background/BT_B5": {
+      "cssVariable": "--ds-background-bt-b5",
+      "key": "3493952aaa5991adb915525d12eb9ab0a6d73756",
+      "variableId": "VariableID:2720:1789",
+      "type": "COLOR"
+    },
+    "Background/BT_B8": {
+      "cssVariable": "--ds-background-bt-b8",
+      "key": "f937dbaaf9d407581daa3f591dead5ce89b2fbc1",
+      "variableId": "VariableID:2720:1790",
+      "type": "COLOR"
+    },
+    "Background/BT_C10": {
+      "cssVariable": "--ds-background-bt-c10",
+      "key": "183e77ca3d4ae9b003a5627a952dbf854dc4a927",
+      "variableId": "VariableID:2720:1816",
+      "type": "COLOR"
+    },
+    "Background/BT_C15": {
+      "cssVariable": "--ds-background-bt-c15",
+      "key": "67814f7f78f1e2f05bc9bbb367f512fd2242327f",
+      "variableId": "VariableID:2720:1817",
+      "type": "COLOR"
+    },
+    "Background/BT_C20": {
+      "cssVariable": "--ds-background-bt-c20",
+      "key": "55692f46de15719c8e8d592cfd386f09225a126c",
+      "variableId": "VariableID:2720:1818",
+      "type": "COLOR"
+    },
+    "Background/BT_C5": {
+      "cssVariable": "--ds-background-bt-c5",
+      "key": "e384c2a6a04952e2dd0db789b779384f642fe0e1",
+      "variableId": "VariableID:2720:1814",
+      "type": "COLOR"
+    },
+    "Background/BT_C8": {
+      "cssVariable": "--ds-background-bt-c8",
+      "key": "e49ebc2da51b4a10650c0cece910629028284b3a",
+      "variableId": "VariableID:2720:1815",
+      "type": "COLOR"
+    },
+    "Background/BT_DB10": {
+      "cssVariable": "--ds-background-bt-db10",
+      "key": "fc36262fe52a2587dfc0ecb1b242692c3dd5ac6c",
+      "variableId": "VariableID:2720:1826",
+      "type": "COLOR"
+    },
+    "Background/BT_DB15": {
+      "cssVariable": "--ds-background-bt-db15",
+      "key": "026e4eeaa337be18bcc2602680c5550bc3e45dc5",
+      "variableId": "VariableID:2720:1827",
+      "type": "COLOR"
+    },
+    "Background/BT_DB20": {
+      "cssVariable": "--ds-background-bt-db20",
+      "key": "21db255536da0cf508c76b9911f256b0013050dd",
+      "variableId": "VariableID:2720:1828",
+      "type": "COLOR"
+    },
+    "Background/BT_DB5": {
+      "cssVariable": "--ds-background-bt-db5",
+      "key": "17e285798d59562beadf21ec30d4bbff06ef83f0",
+      "variableId": "VariableID:2720:1824",
+      "type": "COLOR"
+    },
+    "Background/BT_DB8": {
+      "cssVariable": "--ds-background-bt-db8",
+      "key": "a09737ada607e1b15c9e41dcceb25943b9cb5c79",
+      "variableId": "VariableID:2720:1825",
+      "type": "COLOR"
+    },
+    "Background/BT_G10": {
+      "cssVariable": "--ds-background-bt-g10",
+      "key": "642354905b25a0b276dbfc5940e7795bf8c04499",
+      "variableId": "VariableID:2720:1801",
+      "type": "COLOR"
+    },
+    "Background/BT_G15": {
+      "cssVariable": "--ds-background-bt-g15",
+      "key": "3f03fd51428ca1d127e9db895a56b01659fc71f2",
+      "variableId": "VariableID:2720:1802",
+      "type": "COLOR"
+    },
+    "Background/BT_G20": {
+      "cssVariable": "--ds-background-bt-g20",
+      "key": "169d657e03ed813efe91cbca582c3437576ff137",
+      "variableId": "VariableID:2720:1803",
+      "type": "COLOR"
+    },
+    "Background/BT_G5": {
+      "cssVariable": "--ds-background-bt-g5",
+      "key": "03a091c48251922c7e4da715a112876c960dde29",
+      "variableId": "VariableID:2720:1799",
+      "type": "COLOR"
+    },
+    "Background/BT_G8": {
+      "cssVariable": "--ds-background-bt-g8",
+      "key": "9b02f9bd187fe862030d80509dfa750a2b99424e",
+      "variableId": "VariableID:2720:1800",
+      "type": "COLOR"
+    },
+    "Background/BT_O10": {
+      "cssVariable": "--ds-background-bt-o10",
+      "key": "984c83a2ffb61072f0b019dbf237e2c6a4acf980",
+      "variableId": "VariableID:2720:1806",
+      "type": "COLOR"
+    },
+    "Background/BT_O15": {
+      "cssVariable": "--ds-background-bt-o15",
+      "key": "9706ca48bcc5e33423da78f0dcc406ad88b18c6a",
+      "variableId": "VariableID:2720:1807",
+      "type": "COLOR"
+    },
+    "Background/BT_O20": {
+      "cssVariable": "--ds-background-bt-o20",
+      "key": "81e96f2187f225947333d5bc3052ef55d80b7a2b",
+      "variableId": "VariableID:2720:1808",
+      "type": "COLOR"
+    },
+    "Background/BT_O5": {
+      "cssVariable": "--ds-background-bt-o5",
+      "key": "d33b24c21ad8fa81b8739cd40816322e72bce37f",
+      "variableId": "VariableID:2720:1804",
+      "type": "COLOR"
+    },
+    "Background/BT_O8": {
+      "cssVariable": "--ds-background-bt-o8",
+      "key": "4a7a689d5940101be9860723fc550875ac6af1be",
+      "variableId": "VariableID:2720:1805",
+      "type": "COLOR"
+    },
+    "Background/BT_P10": {
+      "cssVariable": "--ds-background-bt-p10",
+      "key": "608b9201c39fd2b41578c3410841e1b5fcf17092",
+      "variableId": "VariableID:2720:1831",
+      "type": "COLOR"
+    },
+    "Background/BT_P15": {
+      "cssVariable": "--ds-background-bt-p15",
+      "key": "0ea6dd313e07b4ceef0c4e59ce96b99757e94d7b",
+      "variableId": "VariableID:2720:1832",
+      "type": "COLOR"
+    },
+    "Background/BT_P20": {
+      "cssVariable": "--ds-background-bt-p20",
+      "key": "97212468b533191b632155cab4be9516f9c29565",
+      "variableId": "VariableID:2720:1833",
+      "type": "COLOR"
+    },
+    "Background/BT_P5": {
+      "cssVariable": "--ds-background-bt-p5",
+      "key": "4a832b2c93e40e39c91109e890f465963e2733de",
+      "variableId": "VariableID:2720:1829",
+      "type": "COLOR"
+    },
+    "Background/BT_P8": {
+      "cssVariable": "--ds-background-bt-p8",
+      "key": "d3682fe6b8f566af7b0e5ffc359884f31517fd0c",
+      "variableId": "VariableID:2720:1830",
+      "type": "COLOR"
+    },
+    "Background/BT_PK10": {
+      "cssVariable": "--ds-background-bt-pk10",
+      "key": "7e9a87217b70875e18fc72afe26bf48db28e3b44",
+      "variableId": "VariableID:2720:1836",
+      "type": "COLOR"
+    },
+    "Background/BT_PK15": {
+      "cssVariable": "--ds-background-bt-pk15",
+      "key": "779873b7501864b7c7a6996507a8171d01e24ff2",
+      "variableId": "VariableID:2720:1837",
+      "type": "COLOR"
+    },
+    "Background/BT_PK20": {
+      "cssVariable": "--ds-background-bt-pk20",
+      "key": "933202eddfbcda980ce612afa8d0ea8ef4bd3388",
+      "variableId": "VariableID:2720:1838",
+      "type": "COLOR"
+    },
+    "Background/BT_PK5": {
+      "cssVariable": "--ds-background-bt-pk5",
+      "key": "161edad5093649651056cdbc5941d14407f4a7a8",
+      "variableId": "VariableID:2720:1834",
+      "type": "COLOR"
+    },
+    "Background/BT_PK8": {
+      "cssVariable": "--ds-background-bt-pk8",
+      "key": "ed6bb15337de0b031f74c99912efb4d9b152c3dc",
+      "variableId": "VariableID:2720:1835",
+      "type": "COLOR"
+    },
+    "Background/BT_R10": {
+      "cssVariable": "--ds-background-bt-r10",
+      "key": "dbc300c134c029b103ca14b4af407c8a6cc2d51c",
+      "variableId": "VariableID:2720:1796",
+      "type": "COLOR"
+    },
+    "Background/BT_R15": {
+      "cssVariable": "--ds-background-bt-r15",
+      "key": "9a6e380a6f91543a3bbb37a8d48258e75729f0a3",
+      "variableId": "VariableID:2720:1797",
+      "type": "COLOR"
+    },
+    "Background/BT_R20": {
+      "cssVariable": "--ds-background-bt-r20",
+      "key": "d622dd6cc48c5894e1774d7d33b385ba3fb4aa7b",
+      "variableId": "VariableID:2720:1798",
+      "type": "COLOR"
+    },
+    "Background/BT_R5": {
+      "cssVariable": "--ds-background-bt-r5",
+      "key": "dce9c9a0deafdbf46782c57826df373ffad6aa74",
+      "variableId": "VariableID:2720:1794",
+      "type": "COLOR"
+    },
+    "Background/BT_R8": {
+      "cssVariable": "--ds-background-bt-r8",
+      "key": "07f5980f53b254c107c517c57e4b3886819229e1",
+      "variableId": "VariableID:2720:1795",
+      "type": "COLOR"
+    },
+    "Background/BT_S10": {
+      "cssVariable": "--ds-background-bt-s10",
+      "key": "6ef69a37f67dedfc9c69c9f10108a9813aabf8d8",
+      "variableId": "VariableID:2720:1821",
+      "type": "COLOR"
+    },
+    "Background/BT_S15": {
+      "cssVariable": "--ds-background-bt-s15",
+      "key": "bcbab6f4d47719f23144b07189e476230adc296a",
+      "variableId": "VariableID:2720:1822",
+      "type": "COLOR"
+    },
+    "Background/BT_S20": {
+      "cssVariable": "--ds-background-bt-s20",
+      "key": "202a116a0188fe64aacec380e17b6e7181409a39",
+      "variableId": "VariableID:2720:1823",
+      "type": "COLOR"
+    },
+    "Background/BT_S5": {
+      "cssVariable": "--ds-background-bt-s5",
+      "key": "f6c86b8c955d984d1e7f33ba828fcace214dba79",
+      "variableId": "VariableID:2720:1819",
+      "type": "COLOR"
+    },
+    "Background/BT_S8": {
+      "cssVariable": "--ds-background-bt-s8",
+      "key": "25f8d4c9c7c7abf6bb8ae3aa15a2497a782f27d0",
+      "variableId": "VariableID:2720:1820",
+      "type": "COLOR"
+    },
+    "Background/BT_Y10": {
+      "cssVariable": "--ds-background-bt-y10",
+      "key": "565499c4e3ab0ef8aef3e3d04b88b80a0542cfb2",
+      "variableId": "VariableID:2720:1811",
+      "type": "COLOR"
+    },
+    "Background/BT_Y15": {
+      "cssVariable": "--ds-background-bt-y15",
+      "key": "58c01e249426809cfde722a44ef0a2f4c24e51fa",
+      "variableId": "VariableID:2720:1812",
+      "type": "COLOR"
+    },
+    "Background/BT_Y20": {
+      "cssVariable": "--ds-background-bt-y20",
+      "key": "f345c56b574926ef7140174d7a170958e005f38c",
+      "variableId": "VariableID:2720:1813",
+      "type": "COLOR"
+    },
+    "Background/BT_Y5": {
+      "cssVariable": "--ds-background-bt-y5",
+      "key": "05a264112d4ad3435d1c821ce4d2cd0c69c60dfa",
+      "variableId": "VariableID:2720:1809",
+      "type": "COLOR"
+    },
+    "Background/BT_Y8": {
+      "cssVariable": "--ds-background-bt-y8",
+      "key": "a507d1369a8891aabf6484c467847828d6700b96",
+      "variableId": "VariableID:2720:1810",
+      "type": "COLOR"
+    },
+    "Background/Background": {
+      "cssVariable": "--ds-background-background",
+      "key": "e96308900a2079fd8e118714b0dd65e0a5b6a779",
+      "variableId": "VariableID:2720:1774",
+      "type": "COLOR"
+    },
+    "Background/Container": {
+      "cssVariable": "--ds-background-container",
+      "key": "5ebdcca14728560ed47daf1b5f7a5c476563e251",
+      "variableId": "VariableID:2720:1775",
+      "type": "COLOR"
+    },
+    "Background/Hover_2": {
+      "cssVariable": "--ds-background-hover-2",
+      "key": "d6fe3aa994c403147bfaf3ff6b78d0c791f96fa2",
+      "variableId": "VariableID:4174:8511",
+      "type": "COLOR"
+    },
+    "Background/Hover": {
+      "cssVariable": "--ds-background-hover",
+      "key": "ebc11b3652558d18d72265418d6ae94e8343b1f5",
+      "variableId": "VariableID:2720:1777",
+      "type": "COLOR"
+    },
+    "Background/MK_10": {
+      "cssVariable": "--ds-background-mk-10",
+      "key": "b84ccab1e49f0c70ab892b53a5144cabce9125c5",
+      "variableId": "VariableID:2720:1840",
+      "type": "COLOR"
+    },
+    "Background/MK_20": {
+      "cssVariable": "--ds-background-mk-20",
+      "key": "aeab8322dd9c577858d563d4a83301c92d848860",
+      "variableId": "VariableID:3950:763",
+      "type": "COLOR"
+    },
+    "Background/MK_30": {
+      "cssVariable": "--ds-background-mk-30",
+      "key": "dd9f26cbe9bafb202fc5878088d7c66d0a304ace",
+      "variableId": "VariableID:3950:762",
+      "type": "COLOR"
+    },
+    "Background/MK_3": {
+      "cssVariable": "--ds-background-mk-3",
+      "key": "f257094032be020a6a807940726a322d5d2f4604",
+      "variableId": "VariableID:4174:6782",
+      "type": "COLOR"
+    },
+    "Background/MK_45": {
+      "cssVariable": "--ds-background-mk-45",
+      "key": "91aff4e2ede7384557d9b3d340265b002acaf03f",
+      "variableId": "VariableID:2720:1841",
+      "type": "COLOR"
+    },
+    "Background/MK_5": {
+      "cssVariable": "--ds-background-mk-5",
+      "key": "1d661617f4cff4f74f747aa04de3ee07e1a96173",
+      "variableId": "VariableID:2720:1839",
+      "type": "COLOR"
+    },
+    "Background/MK_60": {
+      "cssVariable": "--ds-background-mk-60",
+      "key": "7536dea3a0be0cff94c5ac4b19b01faf5e223d96",
+      "variableId": "VariableID:2720:1842",
+      "type": "COLOR"
+    },
+    "Background/MK_80": {
+      "cssVariable": "--ds-background-mk-80",
+      "key": "5f9a1ff9786a9ce16f9defff797eebc692dd226e",
+      "variableId": "VariableID:2720:1843",
+      "type": "COLOR"
+    },
+    "Background/Secondary": {
+      "cssVariable": "--ds-background-secondary",
+      "key": "1b60b30c2c1f388ce3d5f5d400f770898b04088b",
+      "variableId": "VariableID:3654:3965",
+      "type": "COLOR"
+    },
+    "Background/Selected": {
+      "cssVariable": "--ds-background-selected",
+      "key": "212b501a3d40dcc58eff58c3ef0d0e97dd314767",
+      "variableId": "VariableID:2720:1778",
+      "type": "COLOR"
+    },
+    "Background/Tertiary": {
+      "cssVariable": "--ds-background-tertiary",
+      "key": "0371f011fc75b5a6f47fef52b9905d5bbdd3edfb",
+      "variableId": "VariableID:2720:1776",
+      "type": "COLOR"
+    },
+    "Background/WT_10": {
+      "cssVariable": "--ds-background-wt-10",
+      "key": "3ca2a9579e8b08c3422e2c7424fe6e37c04f93e4",
+      "variableId": "VariableID:4176:18106",
+      "type": "COLOR"
+    },
+    "Background/WT_20": {
+      "cssVariable": "--ds-background-wt-20",
+      "key": "79df1eb249cfc28476629449b2088b97d91af065",
+      "variableId": "VariableID:4176:18114",
+      "type": "COLOR"
+    },
+    "Background/WT_30": {
+      "cssVariable": "--ds-background-wt-30",
+      "key": "0a2644caebe4019df99b72fd6c88b11e7be36994",
+      "variableId": "VariableID:4176:18118",
+      "type": "COLOR"
+    },
+    "Background/WT_40": {
+      "cssVariable": "--ds-background-wt-40",
+      "key": "c627ced332f27d371b25fbafbe2b0ec8bd24a28c",
+      "variableId": "VariableID:4176:18122",
+      "type": "COLOR"
+    },
+    "Background/WT_45": {
+      "cssVariable": "--ds-background-wt-45",
+      "key": "a09c43123c7cd959f5dc50cba3530c1d7a9fce43",
+      "variableId": "VariableID:4176:18132",
+      "type": "COLOR"
+    },
+    "Background/WT_60": {
+      "cssVariable": "--ds-background-wt-60",
+      "key": "d703e0e39e1e08b8af7257588eaa3b8ad55ff367",
+      "variableId": "VariableID:4176:18131",
+      "type": "COLOR"
+    },
+    "Background/WT_80": {
+      "cssVariable": "--ds-background-wt-80",
+      "key": "c3604dcab66c4b9494580a18f84b944877ef09e9",
+      "variableId": "VariableID:4176:18130",
+      "type": "COLOR"
+    },
+    "Border/default": {
+      "cssVariable": "--ds-border-default",
+      "key": "4d90eacc536571fa6ca5705b8544393bdf11d76c",
+      "variableId": "VariableID:2720:1768",
+      "type": "COLOR"
+    },
+    "Border/disabled": {
+      "cssVariable": "--ds-border-disabled",
+      "key": "54fd03e8194fd6747968bd7a500e579dc0fd51f6",
+      "variableId": "VariableID:2720:1773",
+      "type": "COLOR"
+    },
+    "Border/error": {
+      "cssVariable": "--ds-border-error",
+      "key": "d9f7641b815394f60a100eda79af542ca5b95a3d",
+      "variableId": "VariableID:2720:1772",
+      "type": "COLOR"
+    },
+    "Border/focused": {
+      "cssVariable": "--ds-border-focused",
+      "key": "22973ba7f16ae01f6a2080fc93d8d59ebf7652a0",
+      "variableId": "VariableID:2720:1771",
+      "type": "COLOR"
+    },
+    "Border/hover": {
+      "cssVariable": "--ds-border-hover",
+      "key": "fcfbb2306632a4004310f9e019d5d0b5bf92663b",
+      "variableId": "VariableID:2720:1770",
+      "type": "COLOR"
+    },
+    "Border/secondary": {
+      "cssVariable": "--ds-border-secondary",
+      "key": "80bd66157dc889322fc765c342c12a52732e421e",
+      "variableId": "VariableID:2720:1769",
+      "type": "COLOR"
+    },
+    "Brand/GJ_Blue": {
+      "cssVariable": "--ds-brand-gj-blue",
+      "key": "acedeefe1dfbb0541c154562bc5d0fc47e679a01",
+      "variableId": "VariableID:2720:1726",
+      "type": "COLOR"
+    },
+    "Brand/GJ_purple": {
+      "cssVariable": "--ds-brand-gj-purple",
+      "key": "a59d3508f26e7463dc32e97303d07375b2f32f13",
+      "variableId": "VariableID:2720:1728",
+      "type": "COLOR"
+    },
+    "Brand/GJ_red": {
+      "cssVariable": "--ds-brand-gj-red",
+      "key": "ea8c4b10251bf9de55949623a80b38ea94d6badc",
+      "variableId": "VariableID:2720:1727",
+      "type": "COLOR"
+    },
+    "Brand/GJ_violet": {
+      "cssVariable": "--ds-brand-gj-violet",
+      "key": "7ee0d4b5d076b2ddd3e6abdfb5a1db4424224fb0",
+      "variableId": "VariableID:2720:1729",
+      "type": "COLOR"
+    },
+    "Button/Green/Bg-default": {
+      "cssVariable": "--ds-button-green-bg-default",
+      "key": "371c7506cdf820b7e287ab766c7b0038e74cc28a",
+      "variableId": "VariableID:2720:1744",
+      "type": "COLOR"
+    },
+    "Button/Green/Bg-disable": {
+      "cssVariable": "--ds-button-green-bg-disable",
+      "key": "953a111fddded12d3b7ffe645b8dceeee2af98cb",
+      "variableId": "VariableID:2720:1747",
+      "type": "COLOR"
+    },
+    "Button/Green/Bg-hover": {
+      "cssVariable": "--ds-button-green-bg-hover",
+      "key": "88837ad812771ae01daa79f2830a71f0b0b5a669",
+      "variableId": "VariableID:2720:1745",
+      "type": "COLOR"
+    },
+    "Button/Green/Bg-pressed": {
+      "cssVariable": "--ds-button-green-bg-pressed",
+      "key": "652fee45aef809b2036cf477434c285c29323f7f",
+      "variableId": "VariableID:2720:1746",
+      "type": "COLOR"
+    },
+    "Button/Primary/Bg-default": {
+      "cssVariable": "--ds-button-primary-bg-default",
+      "key": "2bc22f7e1b412f8d6c7258b928bd7cb81a8f3a19",
+      "variableId": "VariableID:2720:1736",
+      "type": "COLOR"
+    },
+    "Button/Primary/Bg-disable": {
+      "cssVariable": "--ds-button-primary-bg-disable",
+      "key": "95669fda1f7d30203da813d1e15fad8e4bc468ad",
+      "variableId": "VariableID:2720:1739",
+      "type": "COLOR"
+    },
+    "Button/Primary/Bg-hover": {
+      "cssVariable": "--ds-button-primary-bg-hover",
+      "key": "7fa5018d40e6648f6c7d28316b6016a27ececd0d",
+      "variableId": "VariableID:2720:1737",
+      "type": "COLOR"
+    },
+    "Button/Primary/Bg-pressed": {
+      "cssVariable": "--ds-button-primary-bg-pressed",
+      "key": "0d9edaef2508fa63e21a8ea5cbd98072d06f8480",
+      "variableId": "VariableID:2720:1738",
+      "type": "COLOR"
+    },
+    "Button/Red/Bg-default": {
+      "cssVariable": "--ds-button-red-bg-default",
+      "key": "c64df841bac45b265e5fd49e05c44527943a03de",
+      "variableId": "VariableID:2720:1740",
+      "type": "COLOR"
+    },
+    "Button/Red/Bg-disable": {
+      "cssVariable": "--ds-button-red-bg-disable",
+      "key": "82809907f34e167326f9ec1c8c92093674f07b9d",
+      "variableId": "VariableID:2720:1743",
+      "type": "COLOR"
+    },
+    "Button/Red/Bg-hover": {
+      "cssVariable": "--ds-button-red-bg-hover",
+      "key": "3f55402a4b2504003751715875e5c22661b8492c",
+      "variableId": "VariableID:2720:1741",
+      "type": "COLOR"
+    },
+    "Button/Red/Bg-pressed": {
+      "cssVariable": "--ds-button-red-bg-pressed",
+      "key": "0b1056c81bbb820660afc37a6675f90e8e08c056",
+      "variableId": "VariableID:2720:1742",
+      "type": "COLOR"
+    },
+    "Chart/CH01": {
+      "cssVariable": "--ds-chart-ch01",
+      "key": "7e57399092965276164db3861d7a2589da2d7411",
+      "variableId": "VariableID:2720:1758",
+      "type": "COLOR"
+    },
+    "Chart/CH02": {
+      "cssVariable": "--ds-chart-ch02",
+      "key": "5086b20e55b3b2f37c4d88bfd1d12f4fdf143fb3",
+      "variableId": "VariableID:2720:1759",
+      "type": "COLOR"
+    },
+    "Chart/CH03": {
+      "cssVariable": "--ds-chart-ch03",
+      "key": "a1839d47942a7d588de63217e54bfca9d00bd6fb",
+      "variableId": "VariableID:2720:1760",
+      "type": "COLOR"
+    },
+    "Chart/CH04": {
+      "cssVariable": "--ds-chart-ch04",
+      "key": "369d20424ef48ff30c35b214fc12419f372712a9",
+      "variableId": "VariableID:2720:1761",
+      "type": "COLOR"
+    },
+    "Chart/CH05": {
+      "cssVariable": "--ds-chart-ch05",
+      "key": "2b36bace41cdbd2b43126b2536252fd4996721e4",
+      "variableId": "VariableID:2720:1762",
+      "type": "COLOR"
+    },
+    "Chart/CH06": {
+      "cssVariable": "--ds-chart-ch06",
+      "key": "8d770cad4b9db0ac083418601ffd7e7452bfbba3",
+      "variableId": "VariableID:2720:1763",
+      "type": "COLOR"
+    },
+    "Chart/CH07": {
+      "cssVariable": "--ds-chart-ch07",
+      "key": "3d7f1d73a1ccf8d17c76a21cd261243acbbe7f8f",
+      "variableId": "VariableID:2720:1764",
+      "type": "COLOR"
+    },
+    "Chart/CH08": {
+      "cssVariable": "--ds-chart-ch08",
+      "key": "e99c97fa641940af6c601d4aed567e4c38be44fa",
+      "variableId": "VariableID:2720:1765",
+      "type": "COLOR"
+    },
+    "Chart/CH09": {
+      "cssVariable": "--ds-chart-ch09",
+      "key": "43bdb587ee24a2d7000d5f460795807cd89ced9e",
+      "variableId": "VariableID:2720:1766",
+      "type": "COLOR"
+    },
+    "Chart/CH10": {
+      "cssVariable": "--ds-chart-ch10",
+      "key": "e5c145f78b97cdb9d7733a093f69e17774f8f795",
+      "variableId": "VariableID:2720:1767",
+      "type": "COLOR"
+    },
+    "Components/control-L": {
+      "cssVariable": "--ds-control-l",
+      "key": "7bd5ab262230c16344c92e68f2783f2d96391898",
+      "variableId": "VariableID:2720:1968",
+      "type": "FLOAT"
+    },
+    "Components/control-M": {
+      "cssVariable": "--ds-control-m",
+      "key": "14774c4b0a2fcac0d62a8a180445ecfd3ddfbb85",
+      "variableId": "VariableID:2720:1967",
+      "type": "FLOAT"
+    },
+    "Components/control-S": {
+      "cssVariable": "--ds-control-s",
+      "key": "46c3bf7b3a085d8f9aceac2efb4c56fc76a4efd6",
+      "variableId": "VariableID:2720:1966",
+      "type": "FLOAT"
+    },
+    "Components/control-XL": {
+      "cssVariable": "--ds-control-xl",
+      "key": "e3db840d593487bf617b94b04e0cd2de7a62c564",
+      "variableId": "VariableID:2720:1969",
+      "type": "FLOAT"
+    },
+    "Components/control-XS": {
+      "cssVariable": "--ds-control-xs",
+      "key": "07f39d6ccb2646135070ed181c87386c4eb53193",
+      "variableId": "VariableID:2720:1965",
+      "type": "FLOAT"
+    },
+    "Components/control-XXS": {
+      "cssVariable": "--ds-control-xxs",
+      "key": "a5cdb3b5c9ead8b116cf807487ebbe576fbf41c4",
+      "variableId": "VariableID:2720:1964",
+      "type": "FLOAT"
+    },
+    "Feedback/brand": {
+      "cssVariable": "--ds-feedback-brand",
+      "key": "d24b68034ae757bd356e46962a57f2dcbd63685e",
+      "variableId": "VariableID:2720:1757",
+      "type": "COLOR"
+    },
+    "Feedback/error&rise": {
+      "cssVariable": "--ds-feedback-error-rise",
+      "key": "927830a3648fccadb2e92a3773dc8231ec76835d",
+      "variableId": "VariableID:2720:1754",
+      "type": "COLOR"
+    },
+    "Feedback/plain": {
+      "cssVariable": "--ds-feedback-plain",
+      "key": "704ab32ad90fa0bf6efbd1beac3dc286bd0d3a92",
+      "variableId": "VariableID:2720:1756",
+      "type": "COLOR"
+    },
+    "Feedback/success&decline": {
+      "cssVariable": "--ds-feedback-success-decline",
+      "key": "714f2b1f219420a1c6f660aea979f55f71372e41",
+      "variableId": "VariableID:2720:1753",
+      "type": "COLOR"
+    },
+    "Feedback/warning": {
+      "cssVariable": "--ds-feedback-warning",
+      "key": "d8c2e161d0bacbfb79bca4df900cf8e94d70a156",
+      "variableId": "VariableID:2720:1755",
+      "type": "COLOR"
+    },
+    "Interval/space10": {
+      "cssVariable": "--ds-space-10",
+      "key": "aaa1386028982ba1f6904bbe6ce4000dc4968797",
+      "variableId": "VariableID:2720:1979",
+      "type": "FLOAT"
+    },
+    "Interval/space1": {
+      "cssVariable": "--ds-space-1",
+      "key": "05a5e4c7233b20bb23717e17c32c4650d337f410",
+      "variableId": "VariableID:2720:1970",
+      "type": "FLOAT"
+    },
+    "Interval/space2": {
+      "cssVariable": "--ds-space-2",
+      "key": "b1bc27eaace3e30c4dcef94aa3b5f5c27ba1658c",
+      "variableId": "VariableID:2720:1971",
+      "type": "FLOAT"
+    },
+    "Interval/space3": {
+      "cssVariable": "--ds-space-3",
+      "key": "5ca77aeb369128dba506ff7c079f2e0d24976ce5",
+      "variableId": "VariableID:2720:1972",
+      "type": "FLOAT"
+    },
+    "Interval/space4": {
+      "cssVariable": "--ds-space-4",
+      "key": "2044b05d0ae1fbcf5c22876fe3adf39c6b4356dc",
+      "variableId": "VariableID:2720:1973",
+      "type": "FLOAT"
+    },
+    "Interval/space5": {
+      "cssVariable": "--ds-space-5",
+      "key": "9fadc71203ed9e1eedaf24e38569bcf4063fc28a",
+      "variableId": "VariableID:2720:1974",
+      "type": "FLOAT"
+    },
+    "Interval/space6": {
+      "cssVariable": "--ds-space-6",
+      "key": "59e34ae687e7484e011d888ae52b4b04f985e887",
+      "variableId": "VariableID:2720:1975",
+      "type": "FLOAT"
+    },
+    "Interval/space7": {
+      "cssVariable": "--ds-space-7",
+      "key": "c9497e8d4247623c8971f5a53920e5fe86668009",
+      "variableId": "VariableID:2720:1976",
+      "type": "FLOAT"
+    },
+    "Interval/space8": {
+      "cssVariable": "--ds-space-8",
+      "key": "cb475002124025914657919aa8d5dee3e30dc571",
+      "variableId": "VariableID:2720:1977",
+      "type": "FLOAT"
+    },
+    "Interval/space9": {
+      "cssVariable": "--ds-space-9",
+      "key": "e0f1e106617dc95aad0a3628927e1907c93f82ca",
+      "variableId": "VariableID:2720:1978",
+      "type": "FLOAT"
+    },
+    "Primitive/Blue/B01": {
+      "cssVariable": "--ds-primitive-blue-b01",
+      "key": "d783443b11e692a73776070ebb7894675a24f9cb",
+      "variableId": "VariableID:2720:1844",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B02": {
+      "cssVariable": "--ds-primitive-blue-b02",
+      "key": "5a44cb30d742b9559a06eebdf95a431afe0b14d2",
+      "variableId": "VariableID:2720:1845",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B03": {
+      "cssVariable": "--ds-primitive-blue-b03",
+      "key": "fce2f302fbd583e40727707f35eb0b9541541165",
+      "variableId": "VariableID:2720:1846",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B04": {
+      "cssVariable": "--ds-primitive-blue-b04",
+      "key": "78c60a0ef6c25896ddeadeccec2ac84509a1c2b9",
+      "variableId": "VariableID:2720:1847",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B05": {
+      "cssVariable": "--ds-primitive-blue-b05",
+      "key": "9c8033db67f6403782c96114c9dc89fb6fe245a5",
+      "variableId": "VariableID:2720:1848",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B06": {
+      "cssVariable": "--ds-primitive-blue-b06",
+      "key": "d520cd706ac803fbeaa6f7761dc3760a9f30b08d",
+      "variableId": "VariableID:2720:1849",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B07": {
+      "cssVariable": "--ds-primitive-blue-b07",
+      "key": "a861792c11e2eec83f76f4c48454b73d94434416",
+      "variableId": "VariableID:2720:1850",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B08": {
+      "cssVariable": "--ds-primitive-blue-b08",
+      "key": "6abc3c53a0d8c3f09e1665d00ef1813c165feb0e",
+      "variableId": "VariableID:2720:1851",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B09": {
+      "cssVariable": "--ds-primitive-blue-b09",
+      "key": "e13826328001a5ae2ca48f2799646665948eb8be",
+      "variableId": "VariableID:2720:1852",
+      "type": "COLOR"
+    },
+    "Primitive/Blue/B10": {
+      "cssVariable": "--ds-primitive-blue-b10",
+      "key": "f4bd06dec9a3cf169cf4ae1dbf2415fe56b9b214",
+      "variableId": "VariableID:2720:1853",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C01": {
+      "cssVariable": "--ds-primitive-cyan-c01",
+      "key": "88eded51d4925a485f6cb7bb648f399ce6e3c68a",
+      "variableId": "VariableID:2720:1906",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C02": {
+      "cssVariable": "--ds-primitive-cyan-c02",
+      "key": "a00757e71a3b4c9eb4ec6a5e5783d411b288248c",
+      "variableId": "VariableID:2720:1907",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C03": {
+      "cssVariable": "--ds-primitive-cyan-c03",
+      "key": "a24830e01ba7ba5dc97772dd40457ec391490a32",
+      "variableId": "VariableID:2720:1908",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C04": {
+      "cssVariable": "--ds-primitive-cyan-c04",
+      "key": "b00b40e9612a2e68560a10ff1bf5026003f016b9",
+      "variableId": "VariableID:2720:1909",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C05": {
+      "cssVariable": "--ds-primitive-cyan-c05",
+      "key": "30ee3aea2222a733aca24cfd0c88c33d1dbde8f9",
+      "variableId": "VariableID:2720:1910",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C06": {
+      "cssVariable": "--ds-primitive-cyan-c06",
+      "key": "d6a3274ce8eca400bb62b1ad97a6b453b9e66f4b",
+      "variableId": "VariableID:2720:1911",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C07": {
+      "cssVariable": "--ds-primitive-cyan-c07",
+      "key": "8ac86c1411230b123a077240f0c575afa6391fe7",
+      "variableId": "VariableID:2720:1912",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C08": {
+      "cssVariable": "--ds-primitive-cyan-c08",
+      "key": "fccc41d6997e7c255ba2954bb3aec6bcacdeef48",
+      "variableId": "VariableID:2720:1913",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C09": {
+      "cssVariable": "--ds-primitive-cyan-c09",
+      "key": "3c14afb16b39d2dec7135aa39116ccb175336b98",
+      "variableId": "VariableID:2720:1914",
+      "type": "COLOR"
+    },
+    "Primitive/Cyan/C10": {
+      "cssVariable": "--ds-primitive-cyan-c10",
+      "key": "6b203a91dc917232b1278d1f04bd54f275c8464a",
+      "variableId": "VariableID:2720:1915",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB01": {
+      "cssVariable": "--ds-primitive-deepblue-db01",
+      "key": "74bc4cee9ca6ef54cc968ddbf4db57b8ba4edf11",
+      "variableId": "VariableID:2720:1926",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB02": {
+      "cssVariable": "--ds-primitive-deepblue-db02",
+      "key": "ed7dd349866a185542771104808cdc0d0541381c",
+      "variableId": "VariableID:2720:1927",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB03": {
+      "cssVariable": "--ds-primitive-deepblue-db03",
+      "key": "549c10de366891b26b5e2e1e321b64ce1866b6b8",
+      "variableId": "VariableID:2720:1928",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB04": {
+      "cssVariable": "--ds-primitive-deepblue-db04",
+      "key": "5e9ae318ec37d455599e0553758371cd534afce7",
+      "variableId": "VariableID:2720:1929",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB05": {
+      "cssVariable": "--ds-primitive-deepblue-db05",
+      "key": "50acea6ecb85835a285dcfbe1c3fa832f78fef31",
+      "variableId": "VariableID:2720:1930",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB06": {
+      "cssVariable": "--ds-primitive-deepblue-db06",
+      "key": "1f7d02c66fb5b720396b5e3d1eb5b8a104864cfd",
+      "variableId": "VariableID:2720:1931",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB07": {
+      "cssVariable": "--ds-primitive-deepblue-db07",
+      "key": "727e53f8ba0c3fa548cfd34c64da75d8420ca909",
+      "variableId": "VariableID:2720:1932",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB08": {
+      "cssVariable": "--ds-primitive-deepblue-db08",
+      "key": "54d360e9ec4958030b1f3893ea5d59dcdd19158c",
+      "variableId": "VariableID:2720:1933",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB09": {
+      "cssVariable": "--ds-primitive-deepblue-db09",
+      "key": "01da571b727b32abc030e820a114d42c68dc63f4",
+      "variableId": "VariableID:2720:1934",
+      "type": "COLOR"
+    },
+    "Primitive/DeepBlue/DB10": {
+      "cssVariable": "--ds-primitive-deepblue-db10",
+      "key": "a29990e1f15da8f19fa06a12d4277e9839ed749f",
+      "variableId": "VariableID:2720:1935",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G01": {
+      "cssVariable": "--ds-primitive-green-g01",
+      "key": "9e649ed7b4483ba128064406422a17e32d89bf60",
+      "variableId": "VariableID:2720:1876",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G02": {
+      "cssVariable": "--ds-primitive-green-g02",
+      "key": "72f003dc9680833f5fd882abda5bc0170b90d11e",
+      "variableId": "VariableID:2720:1877",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G03": {
+      "cssVariable": "--ds-primitive-green-g03",
+      "key": "a2e80d77c54c2fcc1b166fb0be57b758efe81919",
+      "variableId": "VariableID:2720:1878",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G04": {
+      "cssVariable": "--ds-primitive-green-g04",
+      "key": "0417d539749cfed5aa654c054e3283c36f66b748",
+      "variableId": "VariableID:2720:1879",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G05": {
+      "cssVariable": "--ds-primitive-green-g05",
+      "key": "90940c28b91fa8fcb1f2a40e9945cc63fc5b6740",
+      "variableId": "VariableID:2720:1880",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G06": {
+      "cssVariable": "--ds-primitive-green-g06",
+      "key": "5c4010ea876777878730b345f35fd44268cb777d",
+      "variableId": "VariableID:2720:1881",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G07": {
+      "cssVariable": "--ds-primitive-green-g07",
+      "key": "acf14fb82a25770993cf0886e0f6d69c48b6c64c",
+      "variableId": "VariableID:2720:1882",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G08": {
+      "cssVariable": "--ds-primitive-green-g08",
+      "key": "438c832b4fba3b3efb546708f85a415ffd685057",
+      "variableId": "VariableID:2720:1883",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G09": {
+      "cssVariable": "--ds-primitive-green-g09",
+      "key": "1f4c54795797e8cbb6bf0d787b038a6207ca0fcf",
+      "variableId": "VariableID:2720:1884",
+      "type": "COLOR"
+    },
+    "Primitive/Green/G10": {
+      "cssVariable": "--ds-primitive-green-g10",
+      "key": "aaceea46c0ad43d8e3fb850e1bc232c5b04fbb22",
+      "variableId": "VariableID:2720:1885",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N01": {
+      "cssVariable": "--ds-primitive-neutral-n01",
+      "key": "86dea546b5e7d5796271f754b8a3c930a84f8e9f",
+      "variableId": "VariableID:2720:1854",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N02": {
+      "cssVariable": "--ds-primitive-neutral-n02",
+      "key": "aecfa4af4943ba408733e34305002e996ee5c0c8",
+      "variableId": "VariableID:2720:1855",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N03": {
+      "cssVariable": "--ds-primitive-neutral-n03",
+      "key": "a1faa7739d53af8252a0dd68f990723fdc5185ed",
+      "variableId": "VariableID:2720:1856",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N04": {
+      "cssVariable": "--ds-primitive-neutral-n04",
+      "key": "cf3b91c1f6c06110d331fd0c0edb5d21f26e1322",
+      "variableId": "VariableID:2720:1857",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N05": {
+      "cssVariable": "--ds-primitive-neutral-n05",
+      "key": "8cdc8881f26092ee5dad935664e847bbcb454eab",
+      "variableId": "VariableID:2720:1858",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N06": {
+      "cssVariable": "--ds-primitive-neutral-n06",
+      "key": "0e45c16002c86b978c314a3397ae0ecde355964d",
+      "variableId": "VariableID:2720:1859",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N07": {
+      "cssVariable": "--ds-primitive-neutral-n07",
+      "key": "c9ca153aa3fd2102d800af3bfac0b76a38ea3103",
+      "variableId": "VariableID:2720:1860",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N08": {
+      "cssVariable": "--ds-primitive-neutral-n08",
+      "key": "99952d3ee00877c9072af96e8e3d6eef2b92e6b9",
+      "variableId": "VariableID:2720:1861",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N09": {
+      "cssVariable": "--ds-primitive-neutral-n09",
+      "key": "f0a05e8b79eb3f3bfe3d44980259a607dc0cce6f",
+      "variableId": "VariableID:2720:1862",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N10": {
+      "cssVariable": "--ds-primitive-neutral-n10",
+      "key": "77f20c1f74bb05b996cfffed61664a675930e78f",
+      "variableId": "VariableID:2720:1863",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N11": {
+      "cssVariable": "--ds-primitive-neutral-n11",
+      "key": "8d9f5809e04faaa12b1ddb9c159317e106aaecf8",
+      "variableId": "VariableID:2720:1864",
+      "type": "COLOR"
+    },
+    "Primitive/Neutral/N12": {
+      "cssVariable": "--ds-primitive-neutral-n12",
+      "key": "c393d78e1e3d2745349d2a30b73427e35a57ce32",
+      "variableId": "VariableID:2720:1865",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O01": {
+      "cssVariable": "--ds-primitive-orange-o01",
+      "key": "b86b779a4a2be9d177d6e3c343e3a2bbc85e773b",
+      "variableId": "VariableID:2720:1886",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O02": {
+      "cssVariable": "--ds-primitive-orange-o02",
+      "key": "e2125e603fcca90965d56a767f8be0de4670da7e",
+      "variableId": "VariableID:2720:1887",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O03": {
+      "cssVariable": "--ds-primitive-orange-o03",
+      "key": "0d03edb93f0c214edfff19c89733db52eb38f4f8",
+      "variableId": "VariableID:2720:1888",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O04": {
+      "cssVariable": "--ds-primitive-orange-o04",
+      "key": "871c03a74d293b2ec2303aa9bfa5842660ead7f3",
+      "variableId": "VariableID:2720:1889",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O05": {
+      "cssVariable": "--ds-primitive-orange-o05",
+      "key": "605be7f996f827334c58d1d570ea2e0bd677679f",
+      "variableId": "VariableID:2720:1890",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O06": {
+      "cssVariable": "--ds-primitive-orange-o06",
+      "key": "87d3aad3e7793b601095dd9c1260ec0c725ec2d1",
+      "variableId": "VariableID:2720:1891",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O07": {
+      "cssVariable": "--ds-primitive-orange-o07",
+      "key": "b6b06b0d5fa9218ba4978f42ef0959e605fa4640",
+      "variableId": "VariableID:2720:1892",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O08": {
+      "cssVariable": "--ds-primitive-orange-o08",
+      "key": "c68d5af56d29e2b927c7f5f2b3543367859f5b76",
+      "variableId": "VariableID:2720:1893",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O09": {
+      "cssVariable": "--ds-primitive-orange-o09",
+      "key": "8661af1c657ea92e4ea83651089b5df0b05b5359",
+      "variableId": "VariableID:2720:1894",
+      "type": "COLOR"
+    },
+    "Primitive/Orange/O10": {
+      "cssVariable": "--ds-primitive-orange-o10",
+      "key": "efa43f08f0df598e93cc0ddabf697a7450312049",
+      "variableId": "VariableID:2720:1895",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK01": {
+      "cssVariable": "--ds-primitive-pink-pk01",
+      "key": "0dc7cf329376d33290a6cdb9bcfe866c4c31234e",
+      "variableId": "VariableID:2720:1946",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK02": {
+      "cssVariable": "--ds-primitive-pink-pk02",
+      "key": "42e74e85d6740e9403675afe041d8efee4f685c8",
+      "variableId": "VariableID:2720:1947",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK03": {
+      "cssVariable": "--ds-primitive-pink-pk03",
+      "key": "715826a4d6f2f287944e62acbb37397de7570b94",
+      "variableId": "VariableID:2720:1948",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK04": {
+      "cssVariable": "--ds-primitive-pink-pk04",
+      "key": "93ad0e69d60cf6725dba555013e319083fd49bfe",
+      "variableId": "VariableID:2720:1949",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK05": {
+      "cssVariable": "--ds-primitive-pink-pk05",
+      "key": "f013b17209a3ed886fdf7ac465bb86cc1272faf7",
+      "variableId": "VariableID:2720:1950",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK06": {
+      "cssVariable": "--ds-primitive-pink-pk06",
+      "key": "d3f7c82d4be1fd51448b68b123bb9734390974e3",
+      "variableId": "VariableID:2720:1951",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK07": {
+      "cssVariable": "--ds-primitive-pink-pk07",
+      "key": "24b1fbff460ccb8eb8bf23182168dedbe32c98c1",
+      "variableId": "VariableID:2720:1952",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK08": {
+      "cssVariable": "--ds-primitive-pink-pk08",
+      "key": "33073a8bb85b579ce38d86f4cbdc8dda292a1d8a",
+      "variableId": "VariableID:2720:1953",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK09": {
+      "cssVariable": "--ds-primitive-pink-pk09",
+      "key": "6cd17fe6d2c5c735a5490ca18e95f22a63ebe42c",
+      "variableId": "VariableID:2720:1954",
+      "type": "COLOR"
+    },
+    "Primitive/Pink/PK10": {
+      "cssVariable": "--ds-primitive-pink-pk10",
+      "key": "240b44c6bbf68c0ea116db51acf6b050b57ce87d",
+      "variableId": "VariableID:2720:1955",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P01": {
+      "cssVariable": "--ds-primitive-purple-p01",
+      "key": "a7a2cca361eeca6175c458878e9f01eaee3c9b39",
+      "variableId": "VariableID:2720:1936",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P02": {
+      "cssVariable": "--ds-primitive-purple-p02",
+      "key": "ebe0a6b2397225f1e14110df0a6c4d4e1c49adb1",
+      "variableId": "VariableID:2720:1937",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P03": {
+      "cssVariable": "--ds-primitive-purple-p03",
+      "key": "0c569eddd08d0a958fc19f16b06700c9e91ad63f",
+      "variableId": "VariableID:2720:1938",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P04": {
+      "cssVariable": "--ds-primitive-purple-p04",
+      "key": "f459c11051f4b489e1d59ad3b87b3c16630e0e54",
+      "variableId": "VariableID:2720:1939",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P05": {
+      "cssVariable": "--ds-primitive-purple-p05",
+      "key": "89ab17c2fc8a4667ad28e7226d39e68253068bb0",
+      "variableId": "VariableID:2720:1940",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P06": {
+      "cssVariable": "--ds-primitive-purple-p06",
+      "key": "283d40519a3a4112338cdb890b72ae3591b1adff",
+      "variableId": "VariableID:2720:1941",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P07": {
+      "cssVariable": "--ds-primitive-purple-p07",
+      "key": "83be874fb07915096dd0931cb9b4dcbc279affbe",
+      "variableId": "VariableID:2720:1942",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P08": {
+      "cssVariable": "--ds-primitive-purple-p08",
+      "key": "cfd138eb2347c8c1fcf620fd1a4140bc5f3338c7",
+      "variableId": "VariableID:2720:1943",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P09": {
+      "cssVariable": "--ds-primitive-purple-p09",
+      "key": "35d7754e900c9532db8e72dd6c79e767c3561c54",
+      "variableId": "VariableID:2720:1944",
+      "type": "COLOR"
+    },
+    "Primitive/Purple/P10": {
+      "cssVariable": "--ds-primitive-purple-p10",
+      "key": "e193af75cffe4e0dca3eac0441bbf40ab196c0ac",
+      "variableId": "VariableID:2720:1945",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R01": {
+      "cssVariable": "--ds-primitive-red-r01",
+      "key": "09d7d9919d82aa1045303fcf2671269e5965f751",
+      "variableId": "VariableID:2720:1866",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R02": {
+      "cssVariable": "--ds-primitive-red-r02",
+      "key": "fdad695090d98ed25004efb70561c94568710b9a",
+      "variableId": "VariableID:2720:1867",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R03": {
+      "cssVariable": "--ds-primitive-red-r03",
+      "key": "ba426ccf666268f392c501bdbad5dc9e0d25e113",
+      "variableId": "VariableID:2720:1868",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R04": {
+      "cssVariable": "--ds-primitive-red-r04",
+      "key": "6e814ef4d518a3e5b94bb21785a1044e3f24fdaa",
+      "variableId": "VariableID:2720:1869",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R05": {
+      "cssVariable": "--ds-primitive-red-r05",
+      "key": "a7e4ee48e0831fc8ce04eddc7b299222f328c77c",
+      "variableId": "VariableID:2720:1870",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R06": {
+      "cssVariable": "--ds-primitive-red-r06",
+      "key": "8f22d362e86f1469244e4bbfb740133895c7dafd",
+      "variableId": "VariableID:2720:1871",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R07": {
+      "cssVariable": "--ds-primitive-red-r07",
+      "key": "4293df2d92035ccad2f4ef7ecf195a21743fb292",
+      "variableId": "VariableID:2720:1872",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R08": {
+      "cssVariable": "--ds-primitive-red-r08",
+      "key": "a0cde36f5d475e0cf7b395b31370739f43b913dc",
+      "variableId": "VariableID:2720:1873",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R09": {
+      "cssVariable": "--ds-primitive-red-r09",
+      "key": "d2f7af7b497db4e808fc0cea38b771ca15ce003b",
+      "variableId": "VariableID:2720:1874",
+      "type": "COLOR"
+    },
+    "Primitive/Red/R10": {
+      "cssVariable": "--ds-primitive-red-r10",
+      "key": "d3c57f3f2440c91dce68b1e280e2998ea27f07e9",
+      "variableId": "VariableID:2720:1875",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S01": {
+      "cssVariable": "--ds-primitive-sky-s01",
+      "key": "725e423c1de57e32f62506c23ae478c9bf401013",
+      "variableId": "VariableID:2720:1916",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S02": {
+      "cssVariable": "--ds-primitive-sky-s02",
+      "key": "63142d1dad76ac652397701e8299eeac3032a6f0",
+      "variableId": "VariableID:2720:1917",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S03": {
+      "cssVariable": "--ds-primitive-sky-s03",
+      "key": "4c34d74af30e4a60805cdf7d03999b96a87fa0ce",
+      "variableId": "VariableID:2720:1918",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S04": {
+      "cssVariable": "--ds-primitive-sky-s04",
+      "key": "1a204607c7a93071ffe0edfeff4a21f284922bc2",
+      "variableId": "VariableID:2720:1919",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S05": {
+      "cssVariable": "--ds-primitive-sky-s05",
+      "key": "5766d8120e013255cd987df07bdf119f6e1d2145",
+      "variableId": "VariableID:2720:1920",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S06": {
+      "cssVariable": "--ds-primitive-sky-s06",
+      "key": "4c0838025544d158d4a73c893185dc6ca9209f48",
+      "variableId": "VariableID:2720:1921",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S07": {
+      "cssVariable": "--ds-primitive-sky-s07",
+      "key": "f7336af365dd90869af6914f8d152b0202497733",
+      "variableId": "VariableID:2720:1922",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S08": {
+      "cssVariable": "--ds-primitive-sky-s08",
+      "key": "754e53ce8d31e77aca9d596f0de8911000905286",
+      "variableId": "VariableID:2720:1923",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S09": {
+      "cssVariable": "--ds-primitive-sky-s09",
+      "key": "bfe58bfe55df6e92ff092db25fb043fcfe4efe0a",
+      "variableId": "VariableID:2720:1924",
+      "type": "COLOR"
+    },
+    "Primitive/Sky/S10": {
+      "cssVariable": "--ds-primitive-sky-s10",
+      "key": "4eabc106b3d9aceedb8ef8be7d4023fb3f355b62",
+      "variableId": "VariableID:2720:1925",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y01": {
+      "cssVariable": "--ds-primitive-yellow-y01",
+      "key": "9d1be26f51d35b8f82d5fc96430bc2609554a476",
+      "variableId": "VariableID:2720:1896",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y02": {
+      "cssVariable": "--ds-primitive-yellow-y02",
+      "key": "f51902dfc74fb44ca750406ab4c4ab79931cd1a9",
+      "variableId": "VariableID:2720:1897",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y03": {
+      "cssVariable": "--ds-primitive-yellow-y03",
+      "key": "ea780cd24df957c78b0efd54eb18fbf9630e8883",
+      "variableId": "VariableID:2720:1898",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y04": {
+      "cssVariable": "--ds-primitive-yellow-y04",
+      "key": "daceddd30a610b8ccc3caf1e0656b199d8fe68f7",
+      "variableId": "VariableID:2720:1899",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y05": {
+      "cssVariable": "--ds-primitive-yellow-y05",
+      "key": "57d9a222096d51314a287ffe627167d27199749d",
+      "variableId": "VariableID:2720:1900",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y06": {
+      "cssVariable": "--ds-primitive-yellow-y06",
+      "key": "0d1f3cec5fad6ef4f9d14041e18cffd729d60445",
+      "variableId": "VariableID:2720:1901",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y07": {
+      "cssVariable": "--ds-primitive-yellow-y07",
+      "key": "80ef32a210e78975a23ee42d76d5b81976130a23",
+      "variableId": "VariableID:2720:1902",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y08": {
+      "cssVariable": "--ds-primitive-yellow-y08",
+      "key": "ca0314e6b1b738f078b149551bb9e056571ea7a3",
+      "variableId": "VariableID:2720:1903",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y09": {
+      "cssVariable": "--ds-primitive-yellow-y09",
+      "key": "f842662e22155182ba6d43c5b57512d21b3f814c",
+      "variableId": "VariableID:2720:1904",
+      "type": "COLOR"
+    },
+    "Primitive/Yellow/Y10": {
+      "cssVariable": "--ds-primitive-yellow-y10",
+      "key": "e5af32a8dbb66396294c776656a3476ce0032a37",
+      "variableId": "VariableID:2720:1905",
+      "type": "COLOR"
+    },
+    "Radius/Radius-2XL": {
+      "cssVariable": "--ds-radius-2xl",
+      "key": "aa8893492e01e29326ced0609eb3733aab1d8c46",
+      "variableId": "VariableID:2720:1962",
+      "type": "FLOAT"
+    },
+    "Radius/Radius-LG": {
+      "cssVariable": "--ds-radius-lg",
+      "key": "3aada68668c2b57dd10fd357f176b88430b340f5",
+      "variableId": "VariableID:2720:1960",
+      "type": "FLOAT"
+    },
+    "Radius/Radius-MD": {
+      "cssVariable": "--ds-radius-md",
+      "key": "1cf1d54ced9ff2ee8c4cb10708f78d4102109335",
+      "variableId": "VariableID:2720:1959",
+      "type": "FLOAT"
+    },
+    "Radius/Radius-SM": {
+      "cssVariable": "--ds-radius-sm",
+      "key": "cde5e2414780e7ad24a3e41a0caeb82c605171e5",
+      "variableId": "VariableID:2720:1958",
+      "type": "FLOAT"
+    },
+    "Radius/Radius-XL": {
+      "cssVariable": "--ds-radius-xl",
+      "key": "b5e5377de70539a2655ab3c283ea4e07348c7730",
+      "variableId": "VariableID:2720:1961",
+      "type": "FLOAT"
+    },
+    "Radius/Radius-XS": {
+      "cssVariable": "--ds-radius-xs",
+      "key": "4779e2caf33b9367433610affea1cd673280c4b4",
+      "variableId": "VariableID:2720:1957",
+      "type": "FLOAT"
+    },
+    "Radius/Radius-full": {
+      "cssVariable": "--ds-radius-full",
+      "key": "3e130c92969eb0842841b90e805ef3e8e3f57a5a",
+      "variableId": "VariableID:2720:1963",
+      "type": "FLOAT"
+    },
+    "Table/border": {
+      "cssVariable": "--ds-table-border",
+      "key": "531eb0caf13a32c353f40174d58082c5dded4468",
+      "variableId": "VariableID:2720:1748",
+      "type": "COLOR"
+    },
+    "Table/divider": {
+      "cssVariable": "--ds-table-divider",
+      "key": "9685ae6198adbe84516780aa337770928c086461",
+      "variableId": "VariableID:2720:1749",
+      "type": "COLOR"
+    },
+    "Table/head_bg": {
+      "cssVariable": "--ds-table-head-bg",
+      "key": "d22bbc9c0ccf75c38c70c0b7a1bee1746670ac09",
+      "variableId": "VariableID:2720:1750",
+      "type": "COLOR"
+    },
+    "Table/table_bg1": {
+      "cssVariable": "--ds-table-bg-1",
+      "key": "8dda9ee67263df1cef748401581bda460acf08c5",
+      "variableId": "VariableID:2720:1751",
+      "type": "COLOR"
+    },
+    "Table/table_bg2": {
+      "cssVariable": "--ds-table-bg-2",
+      "key": "7f1a16b7ed24d59453f58055de6523d2f92d23a3",
+      "variableId": "VariableID:2720:1752",
+      "type": "COLOR"
+    },
+    "Text/Primary": {
+      "cssVariable": "--ds-text-primary",
+      "key": "e63292fbee345257cbd93887ac0605684f40c37f",
+      "variableId": "VariableID:2720:1730",
+      "type": "COLOR"
+    },
+    "Text/Secondary": {
+      "cssVariable": "--ds-text-secondary",
+      "key": "2cfc9f9b6080870a8a8466b92af42b685305bbf7",
+      "variableId": "VariableID:2720:1731",
+      "type": "COLOR"
+    },
+    "Text/Tertiary": {
+      "cssVariable": "--ds-text-tertiary",
+      "key": "7ec9266f004b2279500dc45d0c47e32547ee8030",
+      "variableId": "VariableID:2720:1732",
+      "type": "COLOR"
+    },
+    "Text/blue": {
+      "cssVariable": "--ds-text-blue",
+      "key": "33b50892dd5279d53b9f3538f841e7276eb01f76",
+      "variableId": "VariableID:2720:1735",
+      "type": "COLOR"
+    },
+    "Text/disable": {
+      "cssVariable": "--ds-text-disable",
+      "key": "521fde364b3f1829ae12b0008d58d234d3a88603",
+      "variableId": "VariableID:2720:1733",
+      "type": "COLOR"
+    },
+    "Text/reversal": {
+      "cssVariable": "--ds-text-reversal",
+      "key": "49f5f73e5e0411b3b14be4a341b8df906db6439e",
+      "variableId": "VariableID:2720:1734",
+      "type": "COLOR"
+    }
+  }
+}

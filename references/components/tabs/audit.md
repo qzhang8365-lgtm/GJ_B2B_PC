@@ -133,3 +133,11 @@
 验证：Playwright 核实灰色容器计算背景 `rgb(245,247,250)`；Card·白色中性强调与 Card·品牌蓝强调的非选中态按钮计算背景均变为 `rgb(235,238,242)`（`--ds-background-secondary`），与容器色可明显区分；Pill·白色中性强调的 Pill 容器计算背景同样变为 `rgb(235,238,242)`；Pill·品牌蓝强调容器背景保持 `rgb(255,255,255)` 未变；四个用例的选中态背景/文字色核实不变（品牌蓝配白字或白底配深字，与修改前一致）；截图复核四个用例在灰色画布上均清晰可辨；零控制台报错、零 404；grep 确认 `--ds-background-wt-30`/`--ds-background-wt-40` 在全项目内仅这两处引用，改动无副作用。
 
 结论：TAB-008 已关闭。
+
+## 2026-12-24：P0 默认类型尺寸继承（TAB-009 已关闭）
+
+- 规则规定省略类型类时按Highlight渲染，但原Small/Large规则仅命中显式 `.gj-tabs-highlight`。裸 `gj-tabs gj-tabs-small/large` 实际仍为Medium的36px、14/22，导致字号、高度与已确认档位不一致。
+- 将原Highlight Small/Large的容器、普通项与Active字号/高度规则同时覆盖省略类型的写法；排除Card/Pill/Button/Left，保持各自样式与卡片顶部占位规则。Small为32px、12/18；Medium为36px、14/22；Large为40px、16/24；Default400、Active600。
+- 浏览器对照五种类型的既有尺寸与字体契约，并验证省略类型的三档尺寸。Left组合仍按既定Medium与本地96px宽度决策处理，不据此虚构Small/Large组合Figma变体。
+- 实测Hover：Highlight/Left不额外加底；Card保持其默认背景；Pill/Button按各自Hover背景与文字Token；其它类型字号与选中字重通过。实际Tabs预览页无JS异常或失败资源，Highlight Medium高36、14/22/600选中态与Card Medium高32一致。
+- 与Tag/Button合计160组合、1457项浏览器断言通过。新增脚本入口见library-index的coreComponentVisualCheck；不修改Figma、组件Token或预览页私有样式。

@@ -67,3 +67,9 @@ Drawer 仍为 `local-contract`（未做 Figma 节点级审计，不受本次改�
 同日展示层精简：预览页将 4 张承载边界卡片改为 1 张对照表，并把 6 条行为规则合并为 3 张双规则卡；底层规则、schema、mapping 与 Token 均未删减。
 
 同日结构标注复核：箭头不再按两块说明区域平均定位，改为对应 Drawer 的真实三段高度（Header 64px、Content 252px、Footer 80px）；Close 与 Footer 的右侧箭头继续伸入面板 32px，分别对准关闭图标中心线和操作区。
+
+## PC-P1-01 · 来源复核
+
+2026-12-24 · [Figma Drawer](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3126-3846)，组件集 / 变体 / 独立组件 1 / 3 / 1。节点 ID、Key、变体属性逐项一致。drawer_mask 引用 drawer 和 Mask。三种 drawer 均含 Slot、Button 和关闭图标。业务内容、焦点管理及蒙层行为未逐项验证。 保留 local-contract，未验证真实导入。
+
+见 mapping.json 的 sourceReview.dependencies，按母版汇总各变体直接实例来源及非实例层绑定变量并集。空数组不排除样式或嵌套绑定。具体 Key 与属性查 schema.json 的 variantSets 和 source.components。

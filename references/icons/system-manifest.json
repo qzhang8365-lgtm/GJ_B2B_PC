@@ -1,6 +1,6 @@
 {
   "$schema": "gj-design-skill/icon-manifest/v1",
-  "source": "/Users/gjzq_imac/Desktop/国金B端设计系统/iconfont/system",
+  "source": "国金B端设计系统/iconfont/system",
   "count": 117,
   "relationship": {
     "role": "derived-svg-audit-mirror",

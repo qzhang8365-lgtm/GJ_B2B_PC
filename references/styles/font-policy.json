@@ -70,9 +70,9 @@
       ]
     },
     "numeric": {
-      "preferredFamily": "GJType",
+      "preferredFamily": "GJTypeDisplay",
       "fontStack": [
-        "GJType",
+        "GJTypeDisplay",
         "DIN Alternate",
         "DIN Condensed",
         "Arial Narrow",
@@ -104,7 +104,7 @@
           "component": "Video/PlaylistItem/index",
           "figmaNode": "5422:5211",
           "textStyle": "数字/S6-NUM-S",
-          "font": "GJType",
+          "font": "GJTypeDisplay",
           "weight": 700,
           "fontSize": 14,
           "lineHeight": 22,
@@ -115,13 +115,14 @@
     }
   },
   "assetContract": {
-    "family": "GJType",
+    "family": "GJTypeDisplay",
     "bundled": true,
     "weights": {
       "regular": 400,
       "medium": 500,
       "bold": 700
     },
-    "status": "bundled in assets/fonts; DIN series is fallback only"
+    "status": "bundled in assets/fonts; DIN series is fallback only",
+    "authority": "2026-12-29：设计方确认 PC 与移动端统一 GJTypeDisplay；保留 PC 既有数字用途范围、字重和字号行高。"
   }
 }

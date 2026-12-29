@@ -10,3 +10,9 @@
 - 仅在存在安全、常用或明确推荐值时预选，不替用户完成高风险决定；Disabled 项必要时说明解除限制的条件。
 - 静态组件基座为 `gj-radio`（作用于原生 `input`），配合 `gj-radio-label` 和 `gj-radio-group`。
 
+
+#### Figma 按下瞬间
+
+- `Radio button` 原组件集已补 `disabled=false / checked=false / animation=mousedown`（2026-12-10）。
+- 鼠标按下可以先显示按下视觉，checked 仍保持 false；释放点击后才提交选中，不把 Pressed 错当成持久 Checked。
+- 组件保留 16×16 的布局占位，内部视觉缩放 0.96；标签位置与 8px 间距保持稳定。Key 由 schema 查询。

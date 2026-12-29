@@ -214,3 +214,26 @@ Text 在「Text Fill」之外保留 `SHAPE_FILL`，因为 Button 图标矢量绑
 用户在用 `scripts/verify-page.mjs` 对 5 个页面模式做生成后一致性验证时发现：`.gj-btn`（Medium/Large 继承）的图标—文字间距是硬编码 `gap:6px`（无 Token），`.gj-btn-small` 是硬编码 `gap:4px`，两者不统一且都未走 Token；6px 也不在 4px 间距阶梯（4/8/12/16/20/24/32/40/48）上。用户确认统一为 4px（与 Small 原有硬编码值一致，也与已有的 `--ds-component-text-button-icon-gap: var(--ds-space-2)` 保持一致）。
 
 修复：`button.tokens.json` 新增 `iconGap` token（`{Interval/space2}` → `--ds-component-button-icon-gap: var(--ds-space-2)`），跑 `node scripts/build-tokens.mjs` 重新生成 `gj-b2b-tokens.css`/`gj-b2b.tokens.json`；`assets/styles/gj-b2b-components.css` 里 `.gj-btn`、`.gj-btn-small` 的硬编码 gap 都改成引用该 Token（Large 继承 `.gj-btn` 的值，无需单独改）。`node scripts/validate-tokens.mjs` 通过；`scripts/verify-page.mjs` 重新跑 5 个页面模式确认所有 Button 实例的 `spacing-off-ladder` 发现清零。
+
+## 2026-11-11：Secondary Disabled 改为 default + 40% 透明度（BTN-002 改定）
+
+登记 Figma 变量 Key 时发现 `Button/Secondary/Disable` 只存在于 skill，Figma GJ_B2B 中没有对应变量。用户决定不在 Figma 新增变量，改为：
+
+- 删除语义色 `Button/Secondary/Disable`（`colors-semantic.json`、`--ds-button-secondary-disable`）。
+- Secondary disabled 取 default 的背景 / 文字 / 边框（`Background/Container` / `Text/blue` / `Border/focused`），整体透明度 40%：`button.tokens.json` 新增 `stateMatrix.Secondary.disabled.opacity: 0.4` → `--ds-component-button-secondary-disabled-opacity`，`.gj-btn-secondary[disabled]` 加 `opacity`。
+- 重新运行 `node scripts/build-tokens.mjs` 生成统一包与 CSS。
+
+## 2026-12-10：BTN-009 危险按钮 Figma 补齐（用户授权，已关闭）
+
+- 在原 Button 页 `861:828` 制作 `Button_Danger/Medium` `5856:408`、`Button_Danger/Large` `5858:424`、`Button_Danger/Small` `5858:505`，各 16 个变体，合计 48；普通 Button 的 192 个变体和 Key 保持不变。
+- 颜色复用 Button/Red/Bg-default、Bg-hover、Bg-pressed、Bg-disable；文字/图标使用 Text/reversal。默认图标为已有 icf_system_delete，保留实例交换。三档字体连接 S7/S8/S9，控件高/圆角/内边距连接原变量。
+- 透明 1px 描边参与 border-box 计算；验证“删除”纯文字 66/54/42、带图标 90/74/58、仅图标 40/32/24。
+- 已校验四态、左右图标顺序、属性引用无悬空，并检查截图。Key 仅写 schema，不在审计中维护副本。
+- 当前 Button 页真实盘点为 5 集 / 312 变体，含单独登记的 Text_Button 72；Button 家族自身为 4 集 / 240 变体。
+- 新组件尚未由本任务发布组件库，跨文件导入仍需发布；颜色按用户确认的既有基座保留，不在本轮改色。
+
+## 2026-12-24：P0 字体、尺寸与Hover核查
+
+按现有button.tokens.json及共享排版Token在Chromium实测Primary/Secondary/Tertiary/Ghost的Small/Medium/Large：24/32/40px、12-18/14-22/16-24、字重400、圆角4/6/8，与契约一致；四层级真实鼠标Hover的背景/文字匹配状态Token，指针仍在按钮上切换disabled后颜色、边框和透明度正确，未出现Hover压过Disabled。
+
+实际Button规范页HTTP加载也通过，默认Medium为32px、14/22/400，无JS异常或失败资源。本轮Button未发现需改动的值，没有修改其基座或Token；不把此次抽查写成所有扩展intent、运行态和浏览器内核的全量审计。与Tag/Tabs的可复用回归合计160组合、1457项断言通过。

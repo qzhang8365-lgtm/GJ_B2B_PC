@@ -28,6 +28,13 @@
       "default": {
         "figma": "5404:693",
         "selector": ".gj-audio-list"
+      },
+      "content": {
+        "contract": "references/components/audio/schema.json#/variantSets/Audio_List",
+        "mapping": "htmlBinding.native.slots：@self 表示当前列表根的内部 HTML",
+        "items": "每个 gj-audio-list-item 独立映射 Audio_Listitem，按 DOM 顺序放入真实 Slot",
+        "capacity": "默认五行仅为示例，不是容量上限",
+        "boundary": "不含 Mini/Full 播放器，不改变列表与播放器状态联动；布局仍采集网页实际渲染值"
       }
     },
     "Audio_controller_full": {

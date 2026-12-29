@@ -7,7 +7,999 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2638:2478",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-10-CAS-002"
+    "figmaAudit": "done-2026-09-10-CAS-002",
+    "components": {
+      "Cascader-Menu_checkbox": {
+        "nodeId": "3271:6485",
+        "componentKey": "09da91eff1974923b62da90f1874e70c8128bfd4",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3271:6485": {
+            "id": "3271:6485",
+            "nodes": [
+              {
+                "id": "3271:6485",
+                "n": "Cascader-Menu_checkbox",
+                "t": "COMPONENT",
+                "p": "2638:2478",
+                "refs": {}
+              },
+              {
+                "id": "3001:1167",
+                "n": "dropdown menu",
+                "t": "FRAME",
+                "p": "3271:6485",
+                "refs": {}
+              },
+              {
+                "id": "3001:1204",
+                "n": "Frame 11",
+                "t": "FRAME",
+                "p": "3001:1167",
+                "refs": {}
+              },
+              {
+                "id": "3001:1199",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1204",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1296",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3001:1204",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3001:1214",
+                "n": "Frame 12",
+                "t": "FRAME",
+                "p": "3001:1167",
+                "refs": {}
+              },
+              {
+                "id": "3001:1215",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1214",
+                "refs": {},
+                "main": "2472:199",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1317",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3001:1214",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              },
+              {
+                "id": "3001:1220",
+                "n": "dropdown menu",
+                "t": "FRAME",
+                "p": "3271:6485",
+                "refs": {}
+              },
+              {
+                "id": "3001:1310",
+                "n": "Frame 17",
+                "t": "FRAME",
+                "p": "3001:1220",
+                "refs": {}
+              },
+              {
+                "id": "3001:1226",
+                "n": "Frame 11",
+                "t": "FRAME",
+                "p": "3001:1310",
+                "refs": {}
+              },
+              {
+                "id": "3001:1227",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1226",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1228",
+                "n": "Frame 12",
+                "t": "FRAME",
+                "p": "3001:1310",
+                "refs": {}
+              },
+              {
+                "id": "3001:1229",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1228",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1239",
+                "n": "Frame 13",
+                "t": "FRAME",
+                "p": "3001:1310",
+                "refs": {}
+              },
+              {
+                "id": "3001:1240",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1239",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1245",
+                "n": "Frame 14",
+                "t": "FRAME",
+                "p": "3001:1310",
+                "refs": {}
+              },
+              {
+                "id": "3001:1246",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1245",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1251",
+                "n": "Frame 15",
+                "t": "FRAME",
+                "p": "3001:1310",
+                "refs": {}
+              },
+              {
+                "id": "3001:1252",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1251",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1257",
+                "n": "Frame 16",
+                "t": "FRAME",
+                "p": "3001:1310",
+                "refs": {}
+              },
+              {
+                "id": "3001:1258",
+                "n": "checkbox",
+                "t": "INSTANCE",
+                "p": "3001:1257",
+                "refs": {},
+                "main": "2472:217",
+                "set": "checkbox"
+              },
+              {
+                "id": "3001:1224",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1310",
+                "visible": false,
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item"
+              },
+              {
+                "id": "3001:1221",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1310",
+                "visible": false,
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item"
+              },
+              {
+                "id": "3001:1222",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1310",
+                "visible": false,
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item"
+              },
+              {
+                "id": "3001:1223",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1310",
+                "visible": false,
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-cascader-checkbox-panel",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "checkbox"
+                },
+                "from": ".gj-checkbox-label",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "Cascader-Menu/Item"
+                },
+                "from": ".gj-cascader-item",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-cascader-arrow",
+                "repeat": true,
+                "asset": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "Cascader-Menu": {
+        "nodeId": "3271:6484",
+        "componentKey": "298af4b07c5333073d812a099206d19e9a2a8cda",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3271:6484": {
+            "id": "3271:6484",
+            "nodes": [
+              {
+                "id": "3271:6484",
+                "n": "Cascader-Menu",
+                "t": "COMPONENT",
+                "p": "2638:2478",
+                "refs": {}
+              },
+              {
+                "id": "3001:1320",
+                "n": "dropdown menu",
+                "t": "FRAME",
+                "p": "3271:6484",
+                "refs": {}
+              },
+              {
+                "id": "3001:1321",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1322",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:308",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1323",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1324",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1325",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1326",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1327",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-0"
+              },
+              {
+                "id": "3001:1328",
+                "n": "dropdown_item/scroll",
+                "t": "INSTANCE",
+                "p": "3001:1320",
+                "refs": {},
+                "main": "2896:352",
+                "set": "dropdown_item/scroll"
+              },
+              {
+                "id": "3001:1352",
+                "n": "dropdown menu",
+                "t": "FRAME",
+                "p": "3271:6484",
+                "refs": {}
+              },
+              {
+                "id": "3001:1353",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1354",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1355",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:308",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1356",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1357",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1358",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1359",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "refs": {},
+                "main": "2896:312",
+                "set": "Cascader-Menu/Item",
+                "role": "column-1"
+              },
+              {
+                "id": "3001:1360",
+                "n": "dropdown_item/scroll",
+                "t": "INSTANCE",
+                "p": "3001:1352",
+                "visible": false,
+                "refs": {},
+                "main": "2896:352",
+                "set": "dropdown_item/scroll"
+              },
+              {
+                "id": "3001:1384",
+                "n": "dropdown menu",
+                "t": "FRAME",
+                "p": "3271:6484",
+                "refs": {}
+              },
+              {
+                "id": "3001:1385",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "refs": {},
+                "main": "2896:307",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1386",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "refs": {},
+                "main": "2896:305",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1387",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "refs": {},
+                "main": "2896:307",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1388",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "refs": {},
+                "main": "2896:307",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1389",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "visible": false,
+                "refs": {},
+                "main": "2896:307",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1390",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "visible": false,
+                "refs": {},
+                "main": "2896:307",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1391",
+                "n": "Cascader-Menu/Item",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "visible": false,
+                "refs": {},
+                "main": "2896:307",
+                "set": "Cascader-Menu/Item",
+                "role": "column-2"
+              },
+              {
+                "id": "3001:1392",
+                "n": "dropdown_item/scroll",
+                "t": "INSTANCE",
+                "p": "3001:1384",
+                "visible": false,
+                "refs": {},
+                "main": "2896:352",
+                "set": "dropdown_item/scroll"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-cascader",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Cascader-Menu/Item",
+                  "role": "column-0"
+                },
+                "from": ".gj-cascader-column:nth-child(1) .gj-cascader-item",
+                "repeat": true,
+                "required": false
+              },
+              {
+                "target": {
+                  "set": "Cascader-Menu/Item",
+                  "role": "column-1"
+                },
+                "from": ".gj-cascader-column:nth-child(2) .gj-cascader-item",
+                "repeat": true,
+                "required": false
+              },
+              {
+                "target": {
+                  "set": "Cascader-Menu/Item",
+                  "role": "column-2"
+                },
+                "from": ".gj-cascader-column:nth-child(3) .gj-cascader-item",
+                "repeat": true,
+                "required": false
+              }
+            ],
+            "images": [],
+            "keepTexts": [],
+            "constraints": [
+              {
+                "from": ".gj-cascader-column",
+                "max": 3
+              }
+            ]
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "unless": "gj-cascader-tree"
+        }
+      },
+      "Cascader-Menu-tree": {
+        "nodeId": "4208:20186",
+        "componentKey": "ee2ff550a928c45f27965d39852ffd24ff24f15e",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "4208:20186": {
+            "id": "4208:20186",
+            "nodes": [
+              {
+                "id": "4208:20186",
+                "n": "Cascader-Menu-tree",
+                "t": "COMPONENT",
+                "p": "2638:2478",
+                "refs": {}
+              },
+              {
+                "id": "4208:20053",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20043",
+                "set": "Cascader-Menu/Item-tree"
+              },
+              {
+                "id": "4208:20132",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20042",
+                "set": "Cascader-Menu/Item-tree"
+              },
+              {
+                "id": "4208:20057",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20077",
+                "set": "Cascader-Menu/Item-tree"
+              },
+              {
+                "id": "4208:20139",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20093",
+                "set": "Cascader-Menu/Item-tree"
+              },
+              {
+                "id": "4208:20150",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20090",
+                "set": "Cascader-Menu/Item-tree"
+              },
+              {
+                "id": "4208:20175",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20077",
+                "set": "Cascader-Menu/Item-tree"
+              },
+              {
+                "id": "4208:20170",
+                "n": "Cascader-Menu/Item-tree",
+                "t": "INSTANCE",
+                "p": "4208:20186",
+                "refs": {},
+                "main": "4208:20043",
+                "set": "Cascader-Menu/Item-tree"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-cascader-tree",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Cascader-Menu/Item-tree"
+                },
+                "from": ".gj-cascader-item",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3001:1077": "Frame 9：说明或示例画板，仅含实例（75 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Cascader-Menu/Item": {
+      "nodeId": "2896:313",
+      "componentSetKey": "b0e3ac3e0b52f06af9d691de251a2799a0d20ec4",
+      "defaultVariantId": "2896:312",
+      "componentProperties": {
+        "menu#4208:32": {
+          "type": "TEXT",
+          "default": "级联选项"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2896:312",
+          "componentKey": "d3e9a21545f1a55128af5d4b37b85d7b1179a09c",
+          "properties": {
+            "checkbox": "false",
+            "state": "Default",
+            "arrow": "true"
+          }
+        },
+        {
+          "nodeId": "2896:307",
+          "componentKey": "3fcd5d5bea00c88b50ebeebb038e3ac4dc8b2339",
+          "properties": {
+            "checkbox": "false",
+            "state": "Default",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:309",
+          "componentKey": "b7d88628ac20dcdf36a34e0078e1d51f0ebf516f",
+          "properties": {
+            "checkbox": "true",
+            "state": "Default",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:308",
+          "componentKey": "8d8e31b00bb21a74940298a742b7b65b31049cd6",
+          "properties": {
+            "checkbox": "false",
+            "state": "hover",
+            "arrow": "true"
+          }
+        },
+        {
+          "nodeId": "2896:310",
+          "componentKey": "d1e7910a0d825658becc3fd69b8e968910ec356e",
+          "properties": {
+            "checkbox": "false",
+            "state": "hover",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:311",
+          "componentKey": "ca8e741f1c61d33e839053366bb1ca8ab2591337",
+          "properties": {
+            "checkbox": "true",
+            "state": "hover",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:303",
+          "componentKey": "fb152c54cb90d3242730703c88634d9df641e8e4",
+          "properties": {
+            "checkbox": "false",
+            "state": "checked",
+            "arrow": "true"
+          }
+        },
+        {
+          "nodeId": "2896:305",
+          "componentKey": "010a508f7c4d305fad9537cc253e40482b8a41aa",
+          "properties": {
+            "checkbox": "false",
+            "state": "checked",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:306",
+          "componentKey": "b89d5a50d26eab4e87b5e876bfd97350fcf9ba44",
+          "properties": {
+            "checkbox": "true",
+            "state": "checked",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:304",
+          "componentKey": "d75c5b0a386c3bf3799de1c30a9f7780e90c56cf",
+          "properties": {
+            "checkbox": "false",
+            "state": "disabled",
+            "arrow": "true"
+          }
+        },
+        {
+          "nodeId": "2896:302",
+          "componentKey": "b17b21b8e4b9e26c009b8c88d14e7daee8406f3c",
+          "properties": {
+            "checkbox": "false",
+            "state": "disabled",
+            "arrow": "false"
+          }
+        },
+        {
+          "nodeId": "2896:301",
+          "componentKey": "415410034f7b10b6db8b649a4c4c01fee22525bc",
+          "properties": {
+            "checkbox": "true",
+            "state": "disabled",
+            "arrow": "false"
+          }
+        }
+      ],
+      "htmlBinding": [
+        {
+          "rootClass": "gj-cascader-item",
+          "classMap": {
+            "checkbox": {
+              "has:.gj-cascader-check": "true",
+              "has:.gj-checkbox": "true",
+              "_default": "false"
+            },
+            "state": {
+              "[aria-disabled=true]": "disabled",
+              "[disabled]": "disabled",
+              "is-checked": "checked",
+              "is-hover": "hover",
+              "_default": "Default"
+            },
+            "arrow": {
+              "has:.gj-cascader-arrow": "true",
+              "_default": "false"
+            }
+          },
+          "unless": "in:.gj-cascader-tree",
+          "textMap": {
+            "menu#4208:32": [
+              ".gj-cascader-label",
+              "@own"
+            ]
+          }
+        },
+        {
+          "rootClass": "gj-dropdown-item",
+          "classMap": {
+            "checkbox": {
+              "has:.gj-dropdown-checkbox": "true",
+              "_default": "false"
+            },
+            "state": {
+              "[aria-disabled=true]": "disabled",
+              "[disabled]": "disabled",
+              "[aria-selected=true]": "checked",
+              "is-hover": "hover",
+              "_default": "Default"
+            },
+            "arrow": {
+              "has:.gj-dropdown-arrow": "true",
+              "_default": "false"
+            }
+          },
+          "unless": "",
+          "textMap": {
+            "menu#4208:32": [
+              ".gj-dropdown-label",
+              "@own"
+            ]
+          }
+        }
+      ]
+    },
+    "Cascader-Menu/Item-tree": {
+      "nodeId": "4208:20044",
+      "componentSetKey": "94ab0e6ae9c257a1194d1f7ed16e98cf2a2aad28",
+      "defaultVariantId": "4208:20042",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4208:20043",
+          "componentKey": "b667d57bc1cd495312b2b49b16decc0506c0a09c",
+          "properties": {
+            "state": "default",
+            "level": "first",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "4208:20113",
+          "componentKey": "0cca1bcd5d3c93fc91212645cdec904bb706ad31",
+          "properties": {
+            "state": "active",
+            "level": "first",
+            "hover": "true"
+          }
+        },
+        {
+          "nodeId": "4208:20074",
+          "componentKey": "bbf9dd4e52c2eeb11b79fa6671918cb23d89ea98",
+          "properties": {
+            "state": "default",
+            "level": "second",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "4208:20116",
+          "componentKey": "0c128b5e4178ca69384eb9c6b50d0befae4aa509",
+          "properties": {
+            "state": "active",
+            "level": "second",
+            "hover": "true"
+          }
+        },
+        {
+          "nodeId": "4208:20090",
+          "componentKey": "cada834b5dbb7abebb17ff5d696981aa64ed05fc",
+          "properties": {
+            "state": "default",
+            "level": "third",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "4208:20119",
+          "componentKey": "3a39d097d811ff350ee5f652a093dd0c88a469a8",
+          "properties": {
+            "state": "active",
+            "level": "third",
+            "hover": "true"
+          }
+        },
+        {
+          "nodeId": "4208:20042",
+          "componentKey": "a359c31bf791c2cebd4a790435a20ef9e14ca5b5",
+          "properties": {
+            "state": "active",
+            "level": "first",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "4208:20077",
+          "componentKey": "08d1735d32ecb34e60b4578ebe0dfe0163bdf65c",
+          "properties": {
+            "state": "active",
+            "level": "second",
+            "hover": "false"
+          }
+        },
+        {
+          "nodeId": "4208:20093",
+          "componentKey": "c8055e193fc04be42c9dc84ca8f9857fc17c7bb1",
+          "properties": {
+            "state": "active",
+            "level": "third",
+            "hover": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-cascader-item",
+        "classMap": {
+          "state": {
+            "is-active": "active",
+            "_default": "default"
+          },
+          "level": {
+            "gj-cascader-item-l3": "third",
+            "gj-cascader-item-l2": "second",
+            "_default": "first"
+          },
+          "hover": {
+            "is-hover": "true",
+            "_default": "false"
+          }
+        },
+        "when": "in:.gj-cascader-tree",
+        "textLayer": {
+          "level=first": "树选择一级",
+          "level=second": "树选择二级",
+          "_default": "树选择三级"
+        }
+      }
+    }
   },
   "purpose": "从相互关联的多级数据中逐层定位一个或多个结果，例如省市区、组织层级和事物分类。",
   "implementation": {
@@ -29,7 +1021,11 @@
     "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "2638:2478",
     "pageName": "级联选择器cascader✅",
-    "inventoryListed": { "sets": 1, "variants": 12, "standalone": 2 },
+    "inventoryListed": {
+      "sets": 1,
+      "variants": 12,
+      "standalone": 2
+    },
     "auditedThisPass": {
       "sets": 2,
       "variants": 21,
@@ -41,24 +1037,54 @@
         "nodeId": "2896:313",
         "name": "Cascader-Menu/Item",
         "variants": 12,
-        "defaultVariant": { "nodeId": "2896:312", "name": "checkbox=false, state=Default, arrow=true" },
-        "axes": {
-          "checkbox": ["false", "true"],
-          "state": ["Default", "hover", "checked", "disabled"],
-          "arrow": ["true", "false"]
+        "defaultVariant": {
+          "nodeId": "2896:312",
+          "name": "checkbox=false, state=Default, arrow=true"
         },
-        "instanceText": { "property": "menu#4208:32", "default": "级联选项" },
+        "axes": {
+          "checkbox": [
+            "false",
+            "true"
+          ],
+          "state": [
+            "Default",
+            "hover",
+            "checked",
+            "disabled"
+          ],
+          "arrow": [
+            "true",
+            "false"
+          ]
+        },
+        "instanceText": {
+          "property": "menu#4208:32",
+          "default": "级联选项"
+        },
         "note": "完整笛卡尔 16，实收 12。checkbox=true 只与 arrow=false 组合。多选带箭头父行由 Cascader-Menu_checkbox 拼出，不另计套。"
       },
       {
         "nodeId": "4208:20044",
         "name": "Cascader-Menu/Item-tree",
         "variants": 9,
-        "defaultVariant": { "nodeId": "4208:20042", "name": "state=active, level=first, hover=false" },
+        "defaultVariant": {
+          "nodeId": "4208:20042",
+          "name": "state=active, level=first, hover=false"
+        },
         "axes": {
-          "state": ["active", "default"],
-          "level": ["first", "second", "third"],
-          "hover": ["false", "true"]
+          "state": [
+            "active",
+            "default"
+          ],
+          "level": [
+            "first",
+            "second",
+            "third"
+          ],
+          "hover": [
+            "false",
+            "true"
+          ]
         },
         "note": "完整笛卡尔 12，实收 9。缺 default × hover=true 三级。hover 轴只画在 active 上。"
       }
@@ -82,31 +1108,98 @@
     ]
   },
   "properties": {
-    "mode": ["single", "multiple", "tree"],
-    "checkbox": [false, true],
-    "state": ["Default", "hover", "checked", "disabled"],
-    "arrow": [false, true],
-    "treeState": ["default", "active"],
-    "treeLevel": ["first", "second", "third"],
-    "treeHover": [false, true]
+    "mode": [
+      "single",
+      "multiple",
+      "tree"
+    ],
+    "checkbox": [
+      false,
+      true
+    ],
+    "state": [
+      "Default",
+      "hover",
+      "checked",
+      "disabled"
+    ],
+    "arrow": [
+      false,
+      true
+    ],
+    "treeState": [
+      "default",
+      "active"
+    ],
+    "treeLevel": [
+      "first",
+      "second",
+      "third"
+    ],
+    "treeHover": [
+      false,
+      true
+    ]
   },
   "defaults": {
     "mode": "single",
-    "item": { "checkbox": false, "state": "Default", "arrow": true },
-    "treeItem": { "state": "active", "level": "first", "hover": false },
+    "item": {
+      "checkbox": false,
+      "state": "Default",
+      "arrow": true
+    },
+    "treeItem": {
+      "state": "active",
+      "level": "first",
+      "hover": false
+    },
     "expandTrigger": "click",
     "initialVisibleLevel": 1
   },
   "sizes": {
-    "column": { "width": 198, "height": 240, "padding": 8 },
-    "menu": { "radius": 12 },
-    "item": { "width": 185, "height": 32, "padding": 8, "gap": 10, "radius": 4, "icon": 16 },
-    "treeItem": { "gap": 4, "paddingLeft": { "first": 8, "second": 24, "third": 44 } },
-    "treePanel": { "width": 185, "height": 240, "padding": 8, "radius": 12 },
-    "scrollbar": { "width": 4, "height": 217 }
+    "column": {
+      "width": 198,
+      "height": 240,
+      "padding": 8
+    },
+    "menu": {
+      "radius": 12
+    },
+    "item": {
+      "width": 185,
+      "height": 32,
+      "padding": 8,
+      "gap": 10,
+      "radius": 4,
+      "icon": 16
+    },
+    "treeItem": {
+      "gap": 4,
+      "paddingLeft": {
+        "first": 8,
+        "second": 24,
+        "third": 44
+      }
+    },
+    "treePanel": {
+      "width": 185,
+      "height": 240,
+      "padding": 8,
+      "radius": 12
+    },
+    "scrollbar": {
+      "width": 4,
+      "height": 217
+    }
   },
   "typography": {
-    "item": { "textStyle": "中文/S8-CN-R", "size": 14, "lineHeight": 22, "weight": 400, "family": "PingFang SC" }
+    "item": {
+      "textStyle": "中文/S8-CN-R",
+      "size": 14,
+      "lineHeight": 22,
+      "weight": 400,
+      "family": "PingFang SC"
+    }
   },
   "colorBindings": {
     "column.background": "Background/Container",
@@ -184,7 +1277,12 @@
       "focus": "Figma 无 Focus variant。代码 :focus-visible 使用 3px Background/BT_B20，与 Button 同源，不写入 Cascader Token。"
     }
   },
-  "dependencies": ["Selector", "Icon", "Checkbox", "Tabs"],
+  "dependencies": [
+    "Selector",
+    "Icon",
+    "Checkbox",
+    "Tabs"
+  ],
   "icons": [
     "icf_Arrow_right.svg",
     "icf_Arrow_arrow-right-large.svg",
@@ -192,5 +1290,34 @@
     "icf_system_check.svg"
   ],
   "knownFigmaIssues": [],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-cascader",
+      "gj-cascader-tree",
+      "gj-cascader-item",
+      "gj-cascader-column",
+      "gj-dropdown-item",
+      "gj-cascader-checkbox-panel"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-cascader",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-cascader-tree",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-cascader-column",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-cascader-checkbox-panel",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

@@ -7,7 +7,173 @@
     "pageNodeId": "2378:1289",
     "status": "figma-audited",
     "figmaAudit": "done-2026-08-13",
-    "note": "2026-09-09 统一格式补充 source 字段；inventoryPage 顶层页面名称本轮未重新核实（get_metadata 仅返回 Cover 一个顶层页面，未能独立确认 Divider 的页面名），沿用既有真实 sourceNodes（2378:1289 / 2394:888）与既有 rules.md/audit.md 内容，不影响既有审计结论。"
+    "note": "2026-09-09 统一格式补充 source 字段；inventoryPage 顶层页面名称本轮未重新核实（get_metadata 仅返回 Cover 一个顶层页面，未能独立确认 Divider 的页面名），沿用既有真实 sourceNodes（2378:1289 / 2394:888）与既有 rules.md/audit.md 内容，不影响既有审计结论。",
+    "componentSetKey": "16c6d632f8cdb295c78eb960849e394518b1b3c4",
+    "defaultVariantId": "2394:830",
+    "keyRegistrationExcluded": {
+      "2378:1289": "Divider分割线 说明画板，内含 10 个 Divider 实例示例",
+      "2382:319": "基础用法 示例画板，内含 1 个 Divider 实例"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Divider": {
+      "nodeId": "2394:888",
+      "componentSetKey": "16c6d632f8cdb295c78eb960849e394518b1b3c4",
+      "defaultVariantId": "2394:830",
+      "propertyMap": {
+        "type": {
+          "figmaProperty": "Type"
+        },
+        "dashed": {
+          "figmaProperty": "Dashed",
+          "values": {
+            "false": "false",
+            "true": "true"
+          }
+        },
+        "title": {
+          "figmaProperty": "Title",
+          "values": {
+            "false": "false",
+            "true": "true"
+          }
+        },
+        "position": {
+          "figmaProperty": "Position"
+        }
+      },
+      "iconSlots": [],
+      "htmlBinding": {
+        "rootClass": "gj-divider",
+        "classMap": {
+          "Type": {
+            "gj-divider-vertical": "vertical",
+            "_default": "horizontal"
+          },
+          "Dashed": {
+            "gj-divider-dashed": "true",
+            "_default": "false"
+          },
+          "Position": {
+            "gj-divider-start": "left",
+            "gj-divider-end": "right",
+            "_default": "center"
+          }
+        },
+        "textPresence": {
+          "figmaProperty": "Title",
+          "withText": "true",
+          "withoutText": "false"
+        },
+        "unsupportedClasses": {},
+        "note": "gj-divider-plain 等价于无标题；inset-left / inset-content 只影响宽度与外边距，由导入插件按布局处理，不对应变体。标题文字没有 TEXT 组件属性，按文字图层名 Title 覆盖（overrides 键 text:Title），2026-11-11 已验证可跨文件导入后直接改字。",
+        "textLayer": "Title"
+      },
+      "note": "Figma 实读 10 个变体：横向 8 个（实线/虚线 × 无标题，以及实线/虚线 × 标题居左/中/右），竖向 2 个（实线/虚线，居中无标题）。2026-11-11 用户删除竖向多余 5 个变体，并将默认变体改为不带标题的横向实线。",
+      "variants": [
+        {
+          "nodeId": "2394:830",
+          "componentKey": "f9fca9cda069a7dec61e573a999e8fe07a73e759",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "false",
+            "Title": "false",
+            "Position": "center"
+          }
+        },
+        {
+          "nodeId": "2394:834",
+          "componentKey": "c4d539ca84077bf3c17796d12333395b698dca7e",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "false",
+            "Title": "true",
+            "Position": "left"
+          }
+        },
+        {
+          "nodeId": "2394:838",
+          "componentKey": "096dc111f2d840679f39921189ced142e74a2ef6",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "false",
+            "Title": "true",
+            "Position": "center"
+          }
+        },
+        {
+          "nodeId": "2394:842",
+          "componentKey": "1dc8c30b8e4668bbc2852624df7bb1b5271e92d4",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "false",
+            "Title": "true",
+            "Position": "right"
+          }
+        },
+        {
+          "nodeId": "2394:848",
+          "componentKey": "eeded6bad08426be8e7daeaabfaa5ad4ae61f99d",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "true",
+            "Title": "false",
+            "Position": "center"
+          }
+        },
+        {
+          "nodeId": "2394:852",
+          "componentKey": "e5341fb25a9fb210307d30fe60f168c0029824fb",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "true",
+            "Title": "true",
+            "Position": "left"
+          }
+        },
+        {
+          "nodeId": "2394:856",
+          "componentKey": "0ce9a9106354717f885e0c5d1d4bb6a977c81e55",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "true",
+            "Title": "true",
+            "Position": "center"
+          }
+        },
+        {
+          "nodeId": "2394:860",
+          "componentKey": "be2f7d65420ccb4748a05a8436a0134deb3e9970",
+          "properties": {
+            "Type": "horizontal",
+            "Dashed": "true",
+            "Title": "true",
+            "Position": "right"
+          }
+        },
+        {
+          "nodeId": "2394:866",
+          "componentKey": "97e835db6b492ba898221de7b7d6625c751551e5",
+          "properties": {
+            "Type": "vertical",
+            "Dashed": "false",
+            "Title": "false",
+            "Position": "center"
+          }
+        },
+        {
+          "nodeId": "2394:878",
+          "componentKey": "51a210aa838dab61f684182b9a71fabf64a65d96",
+          "properties": {
+            "Type": "vertical",
+            "Dashed": "true",
+            "Title": "false",
+            "Position": "center"
+          }
+        }
+      ]
+    }
   },
   "sourceNodes": [
     "2378:1289",
@@ -36,5 +202,12 @@
     "position only applies to horizontal dividers with title enabled",
     "vertical dividers do not support title",
     "horizontal and vertical line thickness is 1px"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-divider"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
+  }
 }

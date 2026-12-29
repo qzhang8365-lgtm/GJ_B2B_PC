@@ -5,7 +5,504 @@
     "rulesSection": "Radio 单选框",
     "inventoryPage": "radiobutton✅",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-08; re-verified-2026-09-10-RAD-002"
+    "figmaAudit": "done-2026-09-08; re-verified-2026-09-10-RAD-002; user-authorized-write-and-verified-2026-12-10",
+    "keyRegistrationExcluded": {
+      "2982:4464": "单选 RadioButton：说明或示例画板，仅含实例（28 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11",
+    "keyUpdatedAt": "2026-12-10",
+    "lastAuthorizedWrite": {
+      "date": "2026-12-10",
+      "pageNodeId": "2982:4462",
+      "reason": "用户确认补齐 5 处 HTML/Figma 变体缺口，按现有 PC Skill 基座制作",
+      "requiresLibraryPublish": true
+    },
+    "keyVerification": {
+      "verifiedAt": "2026-12-10",
+      "method": "Figma use_figma read-back; fnv1a-32",
+      "fingerprint": "5f48217f",
+      "variantCount": 25,
+      "rowFormat": "JSON.stringify([setName,nodeId,componentKey,sorted property entries]); rows sorted and joined by newline"
+    }
+  },
+  "variantSets": {
+    "Radiobutton Group": {
+      "nodeId": "2982:4176",
+      "componentSetKey": "a937bc124ee5b625f644f7f62bcb883dbf579d8b",
+      "defaultVariantId": "2982:4175",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2982:4175",
+          "componentKey": "24dda01de7c04c445799eb0aadd22c3d571002b3",
+          "properties": {
+            "count": "2",
+            "align": "horizontal"
+          }
+        },
+        {
+          "nodeId": "2982:4177",
+          "componentKey": "f698ff606d43a457ad71cb4c8d274a0a05675eea",
+          "properties": {
+            "count": "3",
+            "align": "horizontal"
+          }
+        },
+        {
+          "nodeId": "2982:4191",
+          "componentKey": "cfdb68839b33941b13cd9d506df5419b71ccee43",
+          "properties": {
+            "count": "4",
+            "align": "horizontal"
+          }
+        },
+        {
+          "nodeId": "2982:4210",
+          "componentKey": "3ffd97c96d0b3c7b29069f2d71e099969f0e70e8",
+          "properties": {
+            "count": "5",
+            "align": "horizontal"
+          }
+        },
+        {
+          "nodeId": "2982:4233",
+          "componentKey": "5d89cca619df021801bebb10ecbd16e635753536",
+          "properties": {
+            "count": "6",
+            "align": "horizontal"
+          }
+        },
+        {
+          "nodeId": "2982:4260",
+          "componentKey": "4f9e78f399294ed7a83c6f455bb5dbd1e927a8c5",
+          "properties": {
+            "count": "2",
+            "align": "vertical"
+          }
+        },
+        {
+          "nodeId": "2982:4263",
+          "componentKey": "c50a00869f7fcc1308df7ce59a7b10034594bc9c",
+          "properties": {
+            "count": "3",
+            "align": "vertical"
+          }
+        },
+        {
+          "nodeId": "2982:4267",
+          "componentKey": "0fcd64543e1670896f8875c345c6a29ab84745f8",
+          "properties": {
+            "count": "4",
+            "align": "vertical"
+          }
+        },
+        {
+          "nodeId": "2982:4272",
+          "componentKey": "2e3e753ef3c878673785d4827ed61ed127ca72c6",
+          "properties": {
+            "count": "5",
+            "align": "vertical"
+          }
+        },
+        {
+          "nodeId": "2982:4278",
+          "componentKey": "ca50260e14441da6688bae642061dfbd7dd545ba",
+          "properties": {
+            "count": "6",
+            "align": "vertical"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "2982:4175": [
+          {
+            "nodeId": "2982:4152",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4151",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4177": [
+          {
+            "nodeId": "2982:4178",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4179",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4186",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4191": [
+          {
+            "nodeId": "2982:4192",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4193",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4194",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4205",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4210": [
+          {
+            "nodeId": "2982:4211",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4212",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4213",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4214",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4228",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4233": [
+          {
+            "nodeId": "2982:4234",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4235",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4236",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4237",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4238",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4255",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4260": [
+          {
+            "nodeId": "2982:4261",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4262",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4263": [
+          {
+            "nodeId": "2982:4264",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4265",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4266",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4267": [
+          {
+            "nodeId": "2982:4268",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4269",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4270",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4271",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4272": [
+          {
+            "nodeId": "2982:4273",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4274",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4275",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4276",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4277",
+            "name": "Radio button"
+          }
+        ],
+        "2982:4278": [
+          {
+            "nodeId": "2982:4279",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4280",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4281",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4282",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4283",
+            "name": "Radio button"
+          },
+          {
+            "nodeId": "2982:4284",
+            "name": "Radio button"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-radio-group",
+        "classMap": {
+          "align": {
+            "gj-radio-group-vertical": "vertical",
+            "_default": "horizontal"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "Radio"
+          ],
+          "layerNames": [
+            "Radio button"
+          ]
+        },
+        "fallbackComposition": "实际子项数量/布局不在固定槽位母版范围内；保留真实容器和每个子项的独立映射。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-radio-label"
+          }
+        }
+      }
+    },
+    "Radio button item": {
+      "nodeId": "2982:3997",
+      "componentSetKey": "aab35b7ca36eedbd5b0b509047649c2b70aa441d",
+      "defaultVariantId": "2982:3994",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2982:3994",
+          "componentKey": "bff8f234b690ff33647fa71b0be60c715fb3a018",
+          "properties": {
+            "state": "default",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2982:3996",
+          "componentKey": "eb2724e961228cf1033f8c3ebd27d00f4302523d",
+          "properties": {
+            "state": "default",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "2982:3995",
+          "componentKey": "0c49b928879255d1437505329097018679ec6e5c",
+          "properties": {
+            "state": "checked",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "2982:3992",
+          "componentKey": "10e14d45f5ec2a7f12362d02d8b0bea4cca5a066",
+          "properties": {
+            "state": "hover",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2982:3993",
+          "componentKey": "249767760130da061dbaf34e9d9371eb0866543a",
+          "properties": {
+            "state": "mouseon",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2982:3991",
+          "componentKey": "2d55bbd56835a0869201ccf616268b86ba79bc61",
+          "properties": {
+            "state": "checked",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "2982:3990",
+          "componentKey": "35b3ef7deeeaf3c2f71a44ad88dc109b083ed102",
+          "properties": {
+            "state": "mousedown",
+            "disabled": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-radio",
+        "classMap": {
+          "state": {
+            "[checked]": "checked",
+            "is-hover": "hover",
+            "is-mousedown": "mousedown",
+            "_default": "default"
+          },
+          "disabled": {
+            "[disabled]": "true",
+            "_default": "false"
+          }
+        },
+        "unsupportedClasses": {},
+        "note": "不在 label 内的单独圆点对应 Radio button item（无文字）。"
+      }
+    },
+    "Radio button": {
+      "nodeId": "2982:4003",
+      "componentSetKey": "db78cfebd43965ea1885bdfee2a2365b979a4684",
+      "defaultVariantId": "2982:4002",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2982:4002",
+          "componentKey": "717d3f68603d6123c153d0c5675f75e1065b5405",
+          "properties": {
+            "disabled": "false",
+            "checked": "false",
+            "animation": "false"
+          }
+        },
+        {
+          "nodeId": "2982:4008",
+          "componentKey": "d5c6195fca2c54d38703854c547e831b6fcdd4f5",
+          "properties": {
+            "disabled": "false",
+            "checked": "false",
+            "animation": "hover"
+          }
+        },
+        {
+          "nodeId": "2982:4040",
+          "componentKey": "8ac5df73ea3c0407767349b793c6400d3049f41e",
+          "properties": {
+            "disabled": "false",
+            "checked": "false",
+            "animation": "mouseon"
+          }
+        },
+        {
+          "nodeId": "2982:4012",
+          "componentKey": "e3d4a9136aad054033b068008fd6ebb45143c6b4",
+          "properties": {
+            "disabled": "false",
+            "checked": "true",
+            "animation": "false"
+          }
+        },
+        {
+          "nodeId": "2982:4046",
+          "componentKey": "a7f354120cf7bdc85edf392cff88d2fb6279b892",
+          "properties": {
+            "disabled": "false",
+            "checked": "true",
+            "animation": "mousedown"
+          }
+        },
+        {
+          "nodeId": "2982:4016",
+          "componentKey": "af9d160140c8f8b7067bfd8cce318d81ac54ed36",
+          "properties": {
+            "disabled": "true",
+            "checked": "false",
+            "animation": "false"
+          }
+        },
+        {
+          "nodeId": "2982:4021",
+          "componentKey": "2b3562b0e4d8c3446938cbdb678a0b7f91f13c8e",
+          "properties": {
+            "disabled": "true",
+            "checked": "true",
+            "animation": "false"
+          }
+        },
+        {
+          "nodeId": "5863:497",
+          "componentKey": "9a7752dde49c99a235ba836c7e519908d2c91147",
+          "properties": {
+            "disabled": "false",
+            "checked": "false",
+            "animation": "mousedown"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-radio-label",
+        "classMap": {
+          "disabled": {
+            "has:.gj-radio[disabled]": "true",
+            "_default": "false"
+          },
+          "checked": {
+            "has:.gj-radio[checked]": "true",
+            "_default": "false"
+          },
+          "animation": {
+            "forced-hover": "hover",
+            "is-hover": "hover",
+            "forced-mousedown": "mousedown",
+            "is-mousedown": "mousedown",
+            "_default": "false"
+          }
+        },
+        "textLayer": "选择项",
+        "unsupportedClasses": {},
+        "note": "label.gj-radio-label 整体对应 Radio button 组件（圆点 + 文字图层“选择项”）。"
+      }
+    }
   },
   "purpose": "从同一维度的一组互斥选项中选择唯一结果。",
   "figma": {
@@ -29,7 +526,7 @@
       {
         "nodeId": "2982:4003",
         "name": "Radio button",
-        "variants": 7,
+        "variants": 8,
         "variantNodeIds": [
           "2982:4002",
           "2982:4008",
@@ -37,7 +534,8 @@
           "2982:4012",
           "2982:4046",
           "2982:4016",
-          "2982:4021"
+          "2982:4021",
+          "5863:497"
         ]
       },
       {
@@ -220,6 +718,21 @@
       "date": "2026-09-10",
       "decision": "Radio label 文字样式已由设计在 Figma 改绑为 中文/S8-CN-R（此前为旧样式 Body_14px_regular）。复查节点 2982:4003 下 checked=false/disabled=false（2982:4002）与 disabled=true（2982:4016）两个样本，均确认绑定 中文/S8-CN-R（PingFang SC, 14/22/400）。",
       "source": "Figma 只读复查（get_design_context，节点 2982:4002, 2982:4016）"
-    }
-  ]
+    },
+    "2026-12-10：原 Radio button 集新增 disabled=false / checked=false / animation=mousedown；16×16 布局占位内视觉缩放 0.96，保留按下与提交选中的语义边界。"
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-radio",
+      "gj-radio-label",
+      "gj-radio-group"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-radio-group",
+        "reason": "保留真实布局和业务内容；支持精确整件映射时优先使用 htmlBinding，否则按子组件组合处理。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

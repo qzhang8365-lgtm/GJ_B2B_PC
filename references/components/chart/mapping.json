@@ -2,7 +2,7 @@
   "$schema": "gj-design-skill/component-mapping/v1",
   "component": "Chart",
   "codeComponent": "GjChart",
-  "source": "rules.md + preview/chart/index.html；无本轮 Figma 节点 ID",
+  "source": "rules.md + preview/chart/index.html + sourceReview（实际源名以 dependencies 为准，figmaToContract 保留历史别名）",
   "figmaToContract": {
     "Chart_item/Y-axis.Style": "axisYStyle",
     "Chart_item/X-axis-label-group.ScaleType": "axisXScaleType",
@@ -82,5 +82,532 @@
     "plot": "svg[role=img] 或等效 aria-label，说明图种、单位与关键结论",
     "color": "系列不能只靠颜色区分；Tooltip、Legend 或标签必须保留名称",
     "tooltip": "指针悬停可用时，键盘或等效说明仍需可获得数值"
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "3143:5676",
+    "sets": 21,
+    "variants": 110,
+    "standalone": 18,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "11 类均有图形来源。折线、曲线、柱、百分比、水平进度有固定组合母版，其余六类追溯到图形部件。任意数据路径、比例、碰撞布局、交互和响应式尺寸仍由本地决定。",
+    "dependencies": {
+      "legend-group": {
+        "nodeId": "3342:855",
+        "instances": [
+          "Chart_item/chart_legend"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-legend"
+      },
+      "1_Chart-card": {
+        "nodeId": "3347:1099",
+        "instances": [
+          "Tabs_Button",
+          "Chart_item/Chart_title"
+        ],
+        "variables": [
+          "Background Color",
+          "Border/default",
+          "Text/Tertiary"
+        ],
+        "htmlRoot": "gj-chart-card"
+      },
+      "Chart_item/Chart_title": {
+        "nodeId": "3342:1332",
+        "instances": [
+          "icf_system_info"
+        ],
+        "variables": [
+          "Text/Primary",
+          "Text/Tertiary"
+        ],
+        "htmlRoot": "gj-chart-title"
+      },
+      "Chart_column_horizontal": {
+        "nodeId": "3342:2499",
+        "instances": [
+          "Chart_item/Bar-item",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-column-horizontal"
+      },
+      "Chart_column_group_horizontal": {
+        "nodeId": "4353:18199",
+        "instances": [
+          "Chart_item/Bar-item",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-column-group-horizontal"
+      },
+      "Chart_column_stacked": {
+        "nodeId": "4353:18076",
+        "instances": [
+          "Chart_item/Bar-item",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-column-stacked"
+      },
+      "Chart_line-single": {
+        "nodeId": "4353:18421",
+        "instances": [
+          "ChartData-indicator",
+          "Chart_item/line",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": null
+      },
+      "Chart_line-smooth-single": {
+        "nodeId": "4353:18991",
+        "instances": [
+          "ChartData-indicator",
+          "Chart_item/line",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": null
+      },
+      "Chart_line-multiple": {
+        "nodeId": "4353:18517",
+        "instances": [
+          "ChartData-indicator",
+          "Chart_item/line",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": null
+      },
+      "Chart_line-smooth-multiple": {
+        "nodeId": "4353:18995",
+        "instances": [
+          "ChartData-indicator",
+          "Chart_item/line",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": null
+      },
+      "Chart_item/wordcloud": {
+        "nodeId": "3347:628",
+        "instances": [],
+        "variables": [
+          "Background/BT_B5",
+          "Text/blue",
+          "Background/BT_B20",
+          "Brand/GJ_Blue",
+          "Text/reversal"
+        ],
+        "htmlRoot": null
+      },
+      "map": {
+        "nodeId": "3350:1903",
+        "instances": [],
+        "variables": [],
+        "htmlRoot": null
+      },
+      "Chart_curve_market": {
+        "nodeId": "3930:2052",
+        "instances": [
+          "Chart_item/cross-indicator",
+          "Chart_item/market",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": null
+      },
+      "Chart_item/market": {
+        "nodeId": "4333:16991",
+        "instances": [],
+        "variables": [
+          "功能色/CF3"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/X-axis-label-group": {
+        "nodeId": "4323:16233",
+        "instances": [],
+        "variables": [
+          "Text/Tiatery",
+          "Text/Tertiary"
+        ],
+        "htmlRoot": "gj-chart-axis-labels"
+      },
+      "Chart_item/Y-axis-group": {
+        "nodeId": "4323:15225",
+        "instances": [
+          "Chart_item/Y-axis"
+        ],
+        "variables": [
+          "Text/Tiatery"
+        ],
+        "htmlRoot": "gj-chart-y-axis-group"
+      },
+      "Chart_item/Y-axis": {
+        "nodeId": "3342:1029",
+        "instances": [],
+        "variables": [
+          "Background/MK_10",
+          "Text/Tiatery"
+        ],
+        "htmlRoot": "gj-chart-y-axis"
+      },
+      "Chart_item/X-axis": {
+        "nodeId": "3342:1066",
+        "instances": [],
+        "variables": [
+          "Background/MK_10",
+          "Text/Tiatery",
+          "Border/default"
+        ],
+        "htmlRoot": "gj-chart-x-axis"
+      },
+      "Chart_item/chart_legend": {
+        "nodeId": "4333:17502",
+        "instances": [],
+        "variables": [
+          "Text/Primary",
+          "Text/Secondary",
+          "Chart/CH01",
+          "Text/reversal"
+        ],
+        "htmlRoot": "gj-chart-legend-item"
+      },
+      "Tooltip": {
+        "nodeId": "4335:17764",
+        "instances": [],
+        "variables": [
+          "Background/Container",
+          "Border/default",
+          "Background/MK_10",
+          "Text/Primary",
+          "Text/Secondary",
+          "Chart/CH10",
+          "Chart/CH06",
+          "Chart/CH09",
+          "Chart/CH01"
+        ],
+        "htmlRoot": "gj-chart-tooltip"
+      },
+      "ChartData-indicator": {
+        "nodeId": "4335:17799",
+        "instances": [],
+        "variables": [
+          "Background/MK_20",
+          "Chart/CH01",
+          "Text/reversal",
+          "Chart/CH06",
+          "Chart/CH09"
+        ],
+        "htmlRoot": "gj-chart-indicator"
+      },
+      "Chart_item/line": {
+        "nodeId": "4335:17889",
+        "instances": [],
+        "variables": [
+          "Chart/CH01",
+          "Chart/CH02",
+          "Chart/CH03"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/Bar-item": {
+        "nodeId": "4335:18078",
+        "instances": [],
+        "variables": [
+          "Chart/CH01",
+          "Text/Primary",
+          "Chart/CH03",
+          "Chart/CH02",
+          "Chart/CH04",
+          "Chart/CH05"
+        ],
+        "htmlRoot": "gj-chart-bar-item"
+      },
+      "Chart_item/pie": {
+        "nodeId": "4344:14473",
+        "instances": [],
+        "variables": [
+          "Text/reversal",
+          "Chart/CH02",
+          "Chart/CH01",
+          "Chart/CH03",
+          "Chart/CH04"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/Ring": {
+        "nodeId": "4345:14502",
+        "instances": [],
+        "variables": [
+          "Chart/CH02",
+          "Chart/CH03",
+          "Chart/CH01",
+          "Text/Secondary",
+          "Text/Primary"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/Radar": {
+        "nodeId": "4347:14682",
+        "instances": [],
+        "variables": [
+          "Chart/CH01",
+          "Background/BT_B20",
+          "Text/Primary",
+          "Background/MK_10",
+          "Chart/CH02",
+          "Background/BT_P20"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/Gauge": {
+        "nodeId": "4347:15564",
+        "instances": [],
+        "variables": [
+          "Text/Primary",
+          "Text/Secondary",
+          "Chart/CH01",
+          "Background/MK_5",
+          "Brand/GJ_Blue"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/progress-bar": {
+        "nodeId": "4349:15783",
+        "instances": [],
+        "variables": [
+          "Background/Secondary",
+          "Chart/CH01",
+          "Primitive/Blue/B05",
+          "Primitive/Blue/B07",
+          "Chart/CH09"
+        ],
+        "htmlRoot": "gj-chart-progress-bar"
+      },
+      "Chart_item/Progress-ring": {
+        "nodeId": "4349:15862",
+        "instances": [],
+        "variables": [
+          "Text/Secondary",
+          "Text/Primary",
+          "Chart/CH01",
+          "Background/Secondary",
+          "Chart/CH03",
+          "Chart/CH02"
+        ],
+        "htmlRoot": null
+      },
+      "Chart_item/Chart_axis_line": {
+        "nodeId": "4353:17317",
+        "instances": [
+          "Chart_item/X-axis-label-group",
+          "Chart_item/Y-axis-group",
+          "Chart_item/X-axis"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-axes"
+      },
+      "Chart_column_vertical": {
+        "nodeId": "4353:17789",
+        "instances": [
+          "Chart_item/Bar-item",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-column-vertical"
+      },
+      "Chart_bar_percentage": {
+        "nodeId": "4366:24699",
+        "instances": [
+          "Chart_item/chart_legend",
+          "Chart_item/bar_percentage"
+        ],
+        "variables": [
+          "Text/Secondary",
+          "Text/Primary"
+        ],
+        "htmlRoot": "gj-chart-percentage"
+      },
+      "Chart_item/bar_percentage": {
+        "nodeId": "4355:20252",
+        "instances": [],
+        "variables": [
+          "Chart/CH02",
+          "Chart/CH01",
+          "Chart/CH03",
+          "Chart/CH04",
+          "Chart/CH05"
+        ],
+        "htmlRoot": "gj-chart-percentage-bar"
+      },
+      "Chart_item/cross-indicator": {
+        "nodeId": "4357:20978",
+        "instances": [],
+        "variables": [
+          "Brand/GJ_Blue"
+        ],
+        "htmlRoot": "gj-chart-cross-indicator"
+      },
+      "Chart_progress-list": {
+        "nodeId": "4361:24212",
+        "instances": [
+          "Chart_item/progress-bar"
+        ],
+        "variables": [
+          "Text/Primary"
+        ],
+        "htmlRoot": "gj-chart-progress-list"
+      },
+      "Chart_progress-single": {
+        "nodeId": "4366:25049",
+        "instances": [
+          "Chart_item/chart_legend",
+          "Chart_item/progress-bar",
+          "Tag"
+        ],
+        "variables": [
+          "Text/Secondary",
+          "Text/Primary"
+        ],
+        "htmlRoot": "gj-chart-progress-single"
+      },
+      "Chart_ Bi-directional Bar-horizontal": {
+        "nodeId": "4368:25951",
+        "instances": [
+          "Chart_item/Bar-item",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-bidirectional-horizontal"
+      },
+      "Chart_ Bi-directional Bar-vertical": {
+        "nodeId": "4368:25859",
+        "instances": [
+          "Chart_item/Bar-item",
+          "Chart_item/Chart_axis_line"
+        ],
+        "variables": [],
+        "htmlRoot": "gj-chart-bidirectional-vertical"
+      },
+      "Chart_item_Range Slider": {
+        "nodeId": "5349:2466",
+        "instances": [],
+        "variables": [
+          "Background/Container",
+          "Brand/GJ_Blue",
+          "Background/Secondary"
+        ],
+        "htmlRoot": "gj-chart-range-slider"
+      }
+    },
+    "types": {
+      "line": {
+        "preview": ".line1–3",
+        "sources": [
+          "Chart_line-single",
+          "Chart_line-multiple",
+          "Chart_item/line"
+        ],
+        "level": "fixed-master",
+        "dynamic": "local-contract"
+      },
+      "curve": {
+        "preview": ".line1–3（平滑路径）",
+        "sources": [
+          "Chart_line-smooth-single",
+          "Chart_line-smooth-multiple",
+          "Chart_item/line"
+        ],
+        "level": "fixed-master",
+        "dynamic": "local-contract"
+      },
+      "bar": {
+        "preview": ".bar1–3",
+        "sources": [
+          "Chart_column_horizontal",
+          "Chart_column_group_horizontal",
+          "Chart_column_stacked",
+          "Chart_column_vertical",
+          "Chart_ Bi-directional Bar-horizontal",
+          "Chart_ Bi-directional Bar-vertical",
+          "Chart_item/Bar-item"
+        ],
+        "level": "fixed-master",
+        "dynamic": "local-contract"
+      },
+      "pie": {
+        "preview": ".pie",
+        "sources": [
+          "Chart_item/pie"
+        ],
+        "level": "part",
+        "dynamic": "local-contract"
+      },
+      "donut": {
+        "preview": ".donut",
+        "sources": [
+          "Chart_item/Ring"
+        ],
+        "level": "part",
+        "dynamic": "local-contract"
+      },
+      "percentage": {
+        "preview": ".percentage-bar",
+        "sources": [
+          "Chart_bar_percentage",
+          "Chart_item/bar_percentage"
+        ],
+        "level": "fixed-master",
+        "dynamic": "local-contract"
+      },
+      "radar": {
+        "preview": ".radar-preview",
+        "sources": [
+          "Chart_item/Radar"
+        ],
+        "level": "part",
+        "dynamic": "local-contract"
+      },
+      "gauge": {
+        "preview": ".gauge-wrap",
+        "sources": [
+          "Chart_item/Gauge"
+        ],
+        "level": "part",
+        "dynamic": "local-contract"
+      },
+      "progress": {
+        "preview": ".progress",
+        "sources": [
+          "Chart_progress-list",
+          "Chart_progress-single",
+          "Chart_item/progress-bar"
+        ],
+        "level": "fixed-master",
+        "dynamic": "local-contract"
+      },
+      "progress-ring": {
+        "preview": ".progress-rings",
+        "sources": [
+          "Chart_item/Progress-ring"
+        ],
+        "level": "part",
+        "dynamic": "local-contract"
+      },
+      "word-cloud": {
+        "preview": ".bubble",
+        "sources": [
+          "Chart_item/wordcloud"
+        ],
+        "level": "part",
+        "dynamic": "local-contract"
+      }
+    },
+    "shared": "标题 Chart_item/Chart_title，图例 legend-group → Chart_item/chart_legend，坐标 Chart_item/Chart_axis_line → X-axis、X-axis-label-group、Y-axis-group → Y-axis，提示 Tooltip、指示 ChartData-indicator。cross-indicator 和 Range Slider 是独立部件。map、Chart_curve_market 与 market 不计入 11 类。"
   }
 }

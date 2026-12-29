@@ -21,15 +21,25 @@
     "2889:4066",
     "2889:4084",
     "2889:4004",
-    "2889:4008"
+    "2889:4008",
+    "5861:296",
+    "5861:300",
+    "5861:304",
+    "5861:308",
+    "5861:312",
+    "5861:316",
+    "5861:320",
+    "5861:324",
+    "5861:328"
   ],
   "propertyMap": {
     "Size|size": "size（Middle/middle → medium）",
     "State|state": "视觉态 Default|selected|focused|disable",
     "Disabled|disabled": "disabled",
-    "focused": "与 state=focused 重复，忽略布尔轴",
+    "focused": "冗余历史轴，当前固定 false；焦点由 state=focused 表达",
     "Tags": "母版仅 false，不映射",
-    "Closeicon": "chipRemovable"
+    "Closeicon": "chipRemovable",
+    "Error": "status=error；独立布尔变体轴，Disabled 优先 false"
   },
   "valueMap": {
     "Size.small": "height 24 radius 4 padding 8 S8",
@@ -43,14 +53,17 @@
     "state.disable": "同 Disabled.true",
     "Closeicon.true": "icf_system_close-md Tertiary",
     "Closeicon.false": "无关闭图标",
-    "chip.disabled": "opacity 50%，无关闭图标"
+    "chip.disabled": "opacity 50%，无关闭图标",
+    "Error.true": "Feedback/error&rise 描边，三档 × Default/selected/focused，Disabled=false",
+    "state.default": "同 Default",
+    "state.disabled": "同 Disabled.true"
   },
   "normalization": {
     "Middle|middle": "medium",
     "defaut": "default",
     "disable": "disabled",
     "Closeicon": "closeIcon",
-    "focused=true on disable": "忽略；Disabled 优先"
+    "focused=true on disable": "历史错配；2026-12-10 三档已原位纠正 focused=false，Key 不变"
   },
   "tokenMap": {
     "size.small.height": "--ds-component-selector-size-small-height",

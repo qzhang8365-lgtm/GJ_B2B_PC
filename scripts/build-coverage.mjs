@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 
+import refs from './lib/references.cjs';
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFileSync } from "node:child_process";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(scriptDir, "..");
@@ -10,8 +12,8 @@ const referencesRoot = path.join(root, "references");
 const inventoryPath = path.join(referencesRoot, "components/inventory.json");
 const coveragePath = path.join(referencesRoot, "coverage.json");
 
-const readJson = filePath => JSON.parse(fs.readFileSync(filePath, "utf8"));
-const exists = relativePath => fs.existsSync(path.join(referencesRoot, relativePath));
+const readJson = filePath => JSON.parse(refs.readFileSync(filePath, "utf8"));
+const exists = relativePath => refs.existsSync(path.join(referencesRoot, relativePath));
 const normalize = value => value
   .normalize("NFKC")
   .replace(/✅/g, "")
@@ -25,14 +27,17 @@ const toKebab = value => value
 const statusCount = items => Object.fromEntries([...new Set(items)].sort().map(status => [status, items.filter(item => item === status).length]));
 
 const inventory = readJson(inventoryPath);
+// Use the mapper's own validator and classification; do not maintain a second definition of mapping completeness.
+const figmaMappingReport = JSON.parse(execFileSync(process.execPath, [path.join(scriptDir, "figma-keys.cjs"), "--coverage", "--json"], { encoding: "utf8", maxBuffer: 4 * 1024 * 1024 }));
+const figmaMappingRows = new Map(figmaMappingReport.rows.map(row => [row.component, row]));
 const registry = inventory.schemaRegistry.executionOrder;
 const inventoryPages = inventory.groups
   .filter(group => !["foundation", "legacy"].includes(group.name))
   .flatMap(group => group.pages.map(page => ({ ...page, group: group.name })));
 const registeredPageKeys = new Set();
 
-const previewDirectories = fs.readdirSync(path.join(root, "preview"), { withFileTypes: true })
-  .filter(entry => entry.isDirectory() && fs.existsSync(path.join(root, "preview", entry.name, "index.html")))
+const previewDirectories = refs.readdirSync(path.join(root, "preview"), { withFileTypes: true })
+  .filter(entry => entry.isDirectory() && refs.existsSync(path.join(root, "preview", entry.name, "index.html")))
   .map(entry => entry.name);
 
 const findInventoryPage = entry => {
@@ -64,10 +69,11 @@ const makeCoverageRow = (entry, figmaPage, registered = true) => {
   const mappingPresent = exists(mappingPath);
   const auditPresent = exists(auditPath);
   const tokenPresent = exists(tokenPath);
-  const previewPresent = fs.existsSync(path.join(referencesRoot, previewPath));
+  const previewPresent = refs.existsSync(path.join(referencesRoot, previewPath));
   const isMaskException = entry.component === "Mask" && schemaPresent;
   const registryStatus = registered ? entry.status : "unregistered";
 
+  const sourceReview = schemaPresent ? readJson(path.join(referencesRoot, schemaPath)).sourceReview : null;
   let contractStatus = "missing";
   if (schemaPresent) {
     if (registryStatus === "rules-derived" || registryStatus === "inventory-only") contractStatus = "partial";
@@ -89,7 +95,8 @@ const makeCoverageRow = (entry, figmaPage, registered = true) => {
       variants: figmaPage?.variants ?? 0,
       standaloneComponents: figmaPage?.standalone ?? 0,
       relation: figmaPage && entry.planParent ? "plan-parent-page" : figmaPage ? "direct-page" : "none",
-      registryStatus
+      registryStatus,
+      ...(sourceReview ? { sourceReview } : {})
     },
     narrativeRules: {
       status: rulesPresent ? "complete" : "missing",
@@ -113,9 +120,19 @@ const makeCoverageRow = (entry, figmaPage, registered = true) => {
   };
 
   // File presence is not proof that every inventoried subcomponent is implemented.
-  const implementation = schemaPresent ? readJson(path.join(referencesRoot, schemaPath)).implementationCoverage : null;
+  const schema = schemaPresent ? readJson(path.join(referencesRoot, schemaPath)) : null;
+  const implementation = schema?.implementationCoverage;
   if (implementation) row.implementation = implementation;
-  const dimensions = [row.narrativeRules.status, row.structuredContract.status, row.componentToken.status, row.previewPage.status, ...(implementation ? [implementation.status] : [])];
+  const mapping = figmaMappingRows.get(schema?.component);
+  row.figmaMapping = mapping ? {
+    status: mapping.unresolved.length ? "partial" : "complete",
+    sets: { total: mapping.sets, nativeInstance: mapping.automaticSets, classified: mapping.classifiedSets },
+    standalone: { total: mapping.standalone, nativeInstance: mapping.automaticStandalone, classified: mapping.classifiedStandalone },
+    strategies: Object.fromEntries(Object.entries(mapping.strategies).map(([kind, names]) => [kind, names.length])),
+    unresolved: mapping.unresolved,
+    nativeInstanceOnly: mapping.automaticSets === mapping.sets && mapping.automaticStandalone === mapping.standalone
+  } : { status: "missing" };
+  const dimensions = [row.narrativeRules.status, row.structuredContract.status, row.componentToken.status, row.previewPage.status, row.figmaMapping.status, ...(implementation ? [implementation.status] : [])];
   row.overallStatus = dimensions.every(status => status === "complete" || status === "not-required")
     ? "complete"
     : dimensions.every(status => status === "missing")
@@ -126,6 +143,7 @@ const makeCoverageRow = (entry, figmaPage, registered = true) => {
     ["structuredContract", row.structuredContract.status],
     ["componentToken", row.componentToken.status],
     ["previewPage", row.previewPage.status],
+    ["figmaMapping", row.figmaMapping.status],
     ...(implementation ? [["implementation", implementation.status]] : [])
   ].filter(([, status]) => status === "missing" || status === "partial").map(([name]) => name);
   return row;
@@ -142,7 +160,7 @@ const coverage = {
   "$schema": "gj-design-skill/component-coverage/v1",
   title: "GJ B2B PC Component Coverage",
   generatedBy: "../scripts/build-coverage.mjs",
-  sourcePolicy: "Generated from the component inventory, actual rules/contract/token/preview files, and explicit schema implementationCoverage gaps. Do not hand-edit component rows.",
+  sourcePolicy: "Generated from the component inventory, actual rules/contract/token/preview files, schema implementationCoverage gaps and figma-keys.cjs --coverage. Mapping completeness includes explicit composition/part/asset strategies and is not a native-instance fidelity claim. Do not hand-edit component rows.",
   sources: {
     figmaInventory: "components/inventory.json",
     narrativeRulesIndex: "design-system-rules.md",
@@ -157,7 +175,7 @@ const coverage = {
     "not-required": "A recorded component decision explicitly excludes this artifact.",
     pageMarkedComplete: "Mirrors the ✅ character in the Figma page name only; it is not an engineering completion claim."
   },
-  completionRule: "A component is complete only when narrativeRules, structuredContract, componentToken, and previewPage are complete or explicitly not-required, and any explicit schema implementationCoverage is also complete or not-required.",
+  completionRule: "A component is complete only when narrativeRules, structuredContract, componentToken, previewPage and figmaMapping are complete or explicitly not-required, and any explicit schema implementationCoverage is also complete or not-required. figmaMapping.complete means every catalog entry has a validated handling strategy; inspect nativeInstanceOnly and strategy counts separately.",
   summary: {
     components: components.length,
     registeredComponents: registeredRows.length,
@@ -166,7 +184,8 @@ const coverage = {
     narrativeRules: statusCount(components.map(component => component.narrativeRules.status)),
     structuredContract: statusCount(components.map(component => component.structuredContract.status)),
     componentToken: statusCount(components.map(component => component.componentToken.status)),
-    previewPage: statusCount(components.map(component => component.previewPage.status))
+    previewPage: statusCount(components.map(component => component.previewPage.status)),
+    figmaMapping: statusCount(components.map(component => component.figmaMapping.status))
   },
   components
 };

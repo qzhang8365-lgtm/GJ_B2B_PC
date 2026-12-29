@@ -53,8 +53,8 @@
 
 - UI 字体只调用用户操作系统已安装字体；Figma 中的字体名称只作为视觉参考，不要求为还原设计而下载或打包 UI 字体。
 - 中西文字体必须按完整配对使用：macOS 使用“苹方 + SF Pro”，Windows 使用“微软雅黑 + Arial”，跨平台开源回退使用“思源黑体 + Source Sans Pro”。同一页面或产品表面不得任意交叉混搭。
-- GJType 默认仅用于Metric、Gauge、Progress、Progress Ring核心指标；精确组件例外见 `styles/font-policy.json#rules.numeric.confirmedExceptions`，当前仅新增视频播放列表项左侧序号（Figma 5422:5211，14/22 Bold）。表格数据、普通图表标签、日期时间、分页、Badge和正文数字仍使用UI字体。
-- GJType 必须通过字体资源导入；加载失败时提示或回退 DIN 系列，不单独建立 number fallback Token。
+- GJTypeDisplay 默认仅用于Metric、Gauge、Progress、Progress Ring核心指标；精确组件例外见 `styles/font-policy.json#rules.numeric.confirmedExceptions`，当前仅新增视频播放列表项左侧序号（Figma 5422:5211，14/22 Bold）。表格数据、普通图表标签、日期时间、分页、Badge和正文数字仍使用UI字体。
+- GJTypeDisplay 必须通过字体资源导入；加载失败时提示或回退 DIN 系列，不单独建立 number fallback Token。
 - 中文字重：正文、列表项、说明文字 400；标题、Tab、按钮、标签 500；大标题和强调 600。
 - GJType字重默认在上述指标白名单内选择：小型指标400、中小型指标500、大型核心指标700；登记的精确组件例外使用其Figma指定字重（播放列表序号700）。
 
@@ -195,7 +195,7 @@
 #### 字体家族与内容边界
 
 - UI 字体从用户本机读取，并在页面级选择一套完整配对：苹方 + SF Pro、微软雅黑 + Arial、思源黑体 + Source Sans Pro。不得只替换中文或西文字体中的一方。
-- GJType 是国金版权数字字体，但属于受限组件字体，不是所有金融数字的默认字体。
+- GJTypeDisplay 是国金版权数字字体，但属于受限组件字体，不是所有金融数字的默认字体。
 - 默认仅Metric、Gauge、Progress、Progress Ring核心指标可用GJType；精确例外只按font-policy的confirmedExceptions使用（当前为视频播放列表项序号），不得因其它位置是金额、百分比或时间而扩散。
 
 #### 中文 Text Style 枚举
@@ -229,7 +229,7 @@
 - 中文标题、Tab、按钮和标签可按组件规范使用 500 Medium。即使当前通用 Text Style 枚举只有 400 与 600，组件已定义的 500 仍是合法字重。
 - 同一信息层级保持统一 Text Style；颜色变化不等于文字层级变化。
 - 大号数字只用于真正需要优先感知的核心指标，不能把普通表格数字放大成数据大屏风格。
-- 白名单组件中的货币符号、正负号、小数点、百分号与核心指标作为整体使用相同 GJType 与字重；白名单之外整体使用 UI 字体。
+- 白名单组件中的货币符号、正负号、小数点、百分号与核心指标作为整体使用相同 GJTypeDisplay 与字重；白名单之外整体使用 UI 字体。
 
 - Text Style 是默认文字阶梯；具体设计稿明确出现例外时，以设计稿实例为准，但不得把单次例外扩展成新的全局等级。
 

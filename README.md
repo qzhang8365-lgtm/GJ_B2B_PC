@@ -1,10 +1,17 @@
 # 国金 PC 端 B 端设计系统 Skill
 
+**v1.3.0 · 2026-12-29**　统一 GJTypeDisplay 数字字体，核实 17 个通用文字样式与 265 个变量 Key。HTML 支持显式交付样式和变量。新增增量验收与离线预览，精简安装文件，修正标签和页签样式。
+
+
 给 AI Agent 使用的国金证券 PC 端 B 端设计系统资源包：设计 Token、组件规则、图标资源与页面模式，用于生成、检查或说明 B 端页面及高保真原型。入口文件是根目录的 `SKILL.md`。
 
 > **内部资料，请勿对外分享或转发。** 本仓库当前在 GitHub 上是公开仓库，但内容属于国金证券内部设计资产，仅供公司内部同事在自己的 Agent 里使用。
 
 当前覆盖 45 个组件，其中 39 个已完成 Figma 属性/变量审计（其余 6 个为本地约定，标注为 `local-contract`）。审计问题统一在 `references/audit-tracker.md` 留痕，不依赖人工翻找分散记录。
+
+## 独立安装后的增量验收
+
+在本端 Skill 根目录执行 `npm ci --include=dev` 和 `npx playwright install chromium` 准备验收依赖。运行 `node scripts/ui-acceptance/incremental.cjs --check` 核对随包基线，使用 `node scripts/ui-acceptance/incremental.cjs --list tag` 查看受影响页面，去掉 `--list` 开始复测。无需安装另一端。个人报告和缓存保存在安装目录之外，详见[共用验收说明](scripts/ui-acceptance/README.md)。
 
 ## 这是什么、不是什么
 

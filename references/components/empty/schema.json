@@ -7,7 +7,304 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "3143:5678",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "components": {
+      "Empty_Basic": {
+        "nodeId": "3143:5844",
+        "componentKey": "f555506cb1f2b6c7d6e7cb1ab5a3d8432b656297",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3143:5844": {
+            "id": "3143:5844",
+            "nodes": [
+              {
+                "id": "3143:5844",
+                "n": "Empty_Basic",
+                "t": "COMPONENT",
+                "p": "3143:5678",
+                "refs": {}
+              },
+              {
+                "id": "3143:5899",
+                "n": "Empty_item/img",
+                "t": "INSTANCE",
+                "p": "3143:5844",
+                "refs": {},
+                "main": "3143:5854",
+                "set": "Empty_item/img"
+              },
+              {
+                "id": "3143:5832",
+                "n": "No Data",
+                "t": "TEXT",
+                "p": "3143:5844",
+                "refs": {}
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-empty-basic",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "No Data",
+                "from": [
+                  ".gj-empty-state__title",
+                  "@own"
+                ],
+                "required": true
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "Empty_item/img"
+                },
+                "from": "img",
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3462:1999": "Empty：说明或示例画板，仅含实例（15 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Empty_item/img": {
+      "nodeId": "3143:5853",
+      "componentSetKey": "86a6986fd1877241f0e81a53b7099028af844bee",
+      "defaultVariantId": "3143:5854",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3143:5854",
+          "componentKey": "506eb507db6a3079ddcc525511f0de4288b402cc",
+          "properties": {
+            "type": "Empty"
+          }
+        },
+        {
+          "nodeId": "3143:5866",
+          "componentKey": "3ed42f1b46cb8552e91845d73c1a4718a95b9f26",
+          "properties": {
+            "type": "notfound"
+          }
+        },
+        {
+          "nodeId": "3143:5887",
+          "componentKey": "08088a57e0c40b6d3cb32ffddb61d92223031446",
+          "properties": {
+            "type": "disconnected"
+          }
+        },
+        {
+          "nodeId": "3487:15",
+          "componentKey": "823d790cf07c60ec0fc4211c27e17ffc6b08d1d2",
+          "properties": {
+            "type": "noPermission"
+          }
+        },
+        {
+          "nodeId": "3487:22",
+          "componentKey": "ba3c774a840b0c861d265080c46a04c0d8d07e6d",
+          "properties": {
+            "type": "error"
+          }
+        },
+        {
+          "nodeId": "3912:1180",
+          "componentKey": "e86e839080c21732b04320da247eb9803f89c88e",
+          "properties": {
+            "type": "no chart"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootTag": "img",
+        "when": "[src*=/images/empty/]",
+        "classMap": {
+          "type": {
+            "[src*=/empty.png]": "Empty",
+            "[src*=/disconnected.png]": "disconnected",
+            "[src*=/error.png]": "error",
+            "[src*=/no-chart.png]": "no chart",
+            "[src*=/no-permission.png]": "noPermission",
+            "[src*=/notfound.png]": "notfound"
+          }
+        }
+      }
+    },
+    "Empty": {
+      "nodeId": "3489:11019",
+      "componentSetKey": "b1d797f665db318cc02b2ad60c81ad24197f5308",
+      "defaultVariantId": "3489:33",
+      "componentProperties": {
+        "Title#3490:0": {
+          "type": "TEXT",
+          "default": "暂无数据"
+        },
+        "Description#3490:13": {
+          "type": "TEXT",
+          "default": "当前暂无可展示内容"
+        },
+        "Show description#3490:26": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3489:33",
+          "componentKey": "6b63ab16d5495f9f58e39c49888d7525323e0981",
+          "properties": {
+            "Type": "TextOnly",
+            "Action": "None"
+          }
+        },
+        {
+          "nodeId": "3489:10731",
+          "componentKey": "e88b8548b41b48f84934946d0d5d178a542b66ee",
+          "properties": {
+            "Type": "TextOnly",
+            "Action": "Button"
+          }
+        },
+        {
+          "nodeId": "3489:10749",
+          "componentKey": "681bbdc0699036a082712fe627a3c7eab32f7ee3",
+          "properties": {
+            "Type": "Empty",
+            "Action": "None"
+          }
+        },
+        {
+          "nodeId": "3489:10767",
+          "componentKey": "127a08bb4456bcf15e38449096f9c5f6ea67dea6",
+          "properties": {
+            "Type": "Empty",
+            "Action": "Button"
+          }
+        },
+        {
+          "nodeId": "3489:10785",
+          "componentKey": "365dce822fa6043cbf33f5c5db42c56833997e9e",
+          "properties": {
+            "Type": "NotFound",
+            "Action": "None"
+          }
+        },
+        {
+          "nodeId": "3489:10823",
+          "componentKey": "3ed010e10ae953ff99a80393b16a6f97f3d74e0e",
+          "properties": {
+            "Type": "NotFound",
+            "Action": "Button"
+          }
+        },
+        {
+          "nodeId": "3489:10861",
+          "componentKey": "d53150c51a3935bdb20a6459e4c4e437ef06fc41",
+          "properties": {
+            "Type": "Disconnected",
+            "Action": "None"
+          }
+        },
+        {
+          "nodeId": "3489:10889",
+          "componentKey": "fae0d8484d5fba63bc3db8880b5bd21ac9fa4d3f",
+          "properties": {
+            "Type": "Disconnected",
+            "Action": "Button"
+          }
+        },
+        {
+          "nodeId": "3489:10917",
+          "componentKey": "3ce37162cfbd66edc740b7a243cfdac4417f8d7b",
+          "properties": {
+            "Type": "NoPermission",
+            "Action": "None"
+          }
+        },
+        {
+          "nodeId": "3489:10941",
+          "componentKey": "a84be480629597bc9e9b637601b9e75c259fb60c",
+          "properties": {
+            "Type": "NoPermission",
+            "Action": "Button"
+          }
+        },
+        {
+          "nodeId": "3489:10965",
+          "componentKey": "8dd2f7af744b48ff1fc550de1e7cfd4e999447d7",
+          "properties": {
+            "Type": "Error",
+            "Action": "None"
+          }
+        },
+        {
+          "nodeId": "3489:10992",
+          "componentKey": "b7b99b12674d03dfa3504d43ea22b7cb4cfac9bf",
+          "properties": {
+            "Type": "Error",
+            "Action": "Button"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-empty-state",
+        "classMap": {
+          "Type": {
+            "gj-empty-state--text-only": "TextOnly",
+            "has:img[src*=/empty.png]": "Empty",
+            "has:img[src*=notfound]": "NotFound",
+            "has:img[src*=disconnected]": "Disconnected",
+            "has:img[src*=no-permission]": "NoPermission",
+            "has:img[src*=/error.png]": "Error"
+          },
+          "Action": {
+            "has:.gj-btn": "Button",
+            "has:.gj-text-btn": "Button",
+            "_default": "None"
+          }
+        },
+        "textMap": {
+          "Title#3490:0": ".gj-empty-state__title",
+          "Description#3490:13": ".gj-empty-state__description"
+        },
+        "boolMap": {
+          "Show description#3490:26": "has:.gj-empty-state__description"
+        },
+        "note": "插图按 img 文件名对应 Type；no-chart.png 在 Empty 组件集中没有对应 Type。操作按钮是可外部修改的嵌套实例 Action。",
+        "unless": "table-loading-state",
+        "compositionWhen": {
+          "has:img[src*=no-chart]": "整件 Empty 未发布 NoChart 变体，保留标题、说明和动作布局；NoChart 插图匹配 Empty_item/img，按钮独立映射。"
+        },
+        "slots": [
+          {
+            "components": [
+              "Button",
+              "TextButton"
+            ],
+            "names": [
+              "Action"
+            ]
+          }
+        ],
+        "slotsIgnore": [
+          "Empty"
+        ]
+      }
+    }
   },
   "purpose": "说明一个明确区域暂时没有可展示内容，并按真实原因提供说明与可执行的恢复路径。",
   "figma": {
@@ -19,56 +316,180 @@
         "nodeId": "3489:11019",
         "name": "Empty",
         "variants": 12,
-        "axes": {"Type": ["TextOnly", "Empty", "NotFound", "Disconnected", "NoPermission", "Error"], "Action": ["None", "Button"]}
+        "axes": {
+          "Type": [
+            "TextOnly",
+            "Empty",
+            "NotFound",
+            "Disconnected",
+            "NoPermission",
+            "Error"
+          ],
+          "Action": [
+            "None",
+            "Button"
+          ]
+        }
       },
       {
         "nodeId": "3143:5853",
         "name": "Empty_item/img",
         "variants": 6,
-        "axes": {"type": ["Empty", "notfound", "disconnected", "noPermission", "error", "no chart"]}
+        "axes": {
+          "type": [
+            "Empty",
+            "notfound",
+            "disconnected",
+            "noPermission",
+            "error",
+            "no chart"
+          ]
+        }
       }
     ],
     "standaloneNodes": [
-      {"nodeId": "3143:5844", "name": "Empty_Basic", "status": "deprecated", "reason": "Legacy English No Data component; superseded by the unified Empty set."}
+      {
+        "nodeId": "3143:5844",
+        "name": "Empty_Basic",
+        "status": "deprecated",
+        "reason": "Legacy English No Data component; superseded by the unified Empty set."
+      }
     ],
     "inventoryCorrection": "The earlier inventory listed 2 standalone components. Current page metadata exposes only Empty_Basic, so the audited count is 1."
   },
   "properties": {
     "type": {
       "default": "TextOnly",
-      "values": ["TextOnly", "Empty", "NotFound", "Disconnected", "NoPermission", "Error", "NoChart"],
+      "values": [
+        "TextOnly",
+        "Empty",
+        "NotFound",
+        "Disconnected",
+        "NoPermission",
+        "Error",
+        "NoChart"
+      ],
       "note": "NoChart is a Skill-level extension backed by Figma illustration node 3912:1180; the main Empty set has not exposed it as a Type variant."
     },
-    "action": {"default": "None", "values": ["None", "Button"]},
+    "action": {
+      "default": "None",
+      "values": [
+        "None",
+        "Button"
+      ]
+    },
     "title": "string",
     "description": "string",
-    "showDescription": {"default": true, "values": [true, false]},
-    "actionLabel": {"type": "string", "source": "industry-rule supplement", "reason": "Figma action text is fixed by Type, but real recovery actions vary by workflow."}
+    "showDescription": {
+      "default": true,
+      "values": [
+        true,
+        false
+      ]
+    },
+    "actionLabel": {
+      "type": "string",
+      "source": "industry-rule supplement",
+      "reason": "Figma action text is fixed by Type, but real recovery actions vary by workflow."
+    }
   },
   "semanticDefaults": {
-    "TextOnly": {"title": "暂无数据", "description": "当前暂无可展示内容", "action": "None"},
-    "Empty": {"title": "暂无数据", "description": "当前暂无可展示内容", "actionLabel": "创建内容"},
-    "NotFound": {"title": "未找到相关内容", "description": "请调整关键词或筛选条件", "actionLabel": "清空筛选"},
-    "Disconnected": {"title": "网络连接已断开", "description": "请检查网络后重新加载", "actionLabel": "重新加载"},
-    "NoPermission": {"title": "暂无访问权限", "description": "请联系管理员或申请权限", "actionLabel": "申请权限"},
-    "Error": {"title": "加载失败", "description": "内容加载异常，请稍后重试", "actionLabel": "重试"},
-    "NoChart": {"title": "暂无图表数据", "description": "当前条件下暂无可展示的数据", "actionLabel": "清空筛选"}
+    "TextOnly": {
+      "title": "暂无数据",
+      "description": "当前暂无可展示内容",
+      "action": "None"
+    },
+    "Empty": {
+      "title": "暂无数据",
+      "description": "当前暂无可展示内容",
+      "actionLabel": "创建内容"
+    },
+    "NotFound": {
+      "title": "未找到相关内容",
+      "description": "请调整关键词或筛选条件",
+      "actionLabel": "清空筛选"
+    },
+    "Disconnected": {
+      "title": "网络连接已断开",
+      "description": "请检查网络后重新加载",
+      "actionLabel": "重新加载"
+    },
+    "NoPermission": {
+      "title": "暂无访问权限",
+      "description": "请联系管理员或申请权限",
+      "actionLabel": "申请权限"
+    },
+    "Error": {
+      "title": "加载失败",
+      "description": "内容加载异常，请稍后重试",
+      "actionLabel": "重试"
+    },
+    "NoChart": {
+      "title": "暂无图表数据",
+      "description": "当前条件下暂无可展示的数据",
+      "actionLabel": "清空筛选"
+    }
   },
   "dimensions": {
     "contentWidth": 240,
     "textGap": 4,
     "illustrationTextGap": 12,
     "contentActionGap": 16,
-    "illustration": {"width": 100, "height": {"Empty": 89, "NotFound": 91, "Disconnected": 91, "NoPermission": 89, "Error": 89, "NoChart": 89}},
-    "contentHeight": {"TextOnly": 44, "Empty": 145, "NotFound": 147, "Disconnected": 147, "NoPermission": 145, "Error": 145, "NoChart": 145},
-    "withActionHeight": {"TextOnly": 92, "Empty": 193, "NotFound": 195, "Disconnected": 195, "NoPermission": 193, "Error": 193, "NoChart": 193}
+    "illustration": {
+      "width": 100,
+      "height": {
+        "Empty": 89,
+        "NotFound": 91,
+        "Disconnected": 91,
+        "NoPermission": 89,
+        "Error": 89,
+        "NoChart": 89
+      }
+    },
+    "contentHeight": {
+      "TextOnly": 44,
+      "Empty": 145,
+      "NotFound": 147,
+      "Disconnected": 147,
+      "NoPermission": 145,
+      "Error": 145,
+      "NoChart": 145
+    },
+    "withActionHeight": {
+      "TextOnly": 92,
+      "Empty": 193,
+      "NotFound": 195,
+      "Disconnected": 195,
+      "NoPermission": 193,
+      "Error": 193,
+      "NoChart": 193
+    }
   },
   "typography": {
-    "title": {"textStyle": "中文/S5-CN-S", "font": "PingFang SC", "size": 14, "lineHeight": 22, "weight": 600},
-    "description": {"textStyle": "中文/S9-CN-R", "font": "PingFang SC", "size": 12, "lineHeight": 18, "weight": 400}
+    "title": {
+      "textStyle": "中文/S5-CN-S",
+      "font": "PingFang SC",
+      "size": 14,
+      "lineHeight": 22,
+      "weight": 600
+    },
+    "description": {
+      "textStyle": "中文/S9-CN-R",
+      "font": "PingFang SC",
+      "size": 12,
+      "lineHeight": 18,
+      "weight": 400
+    }
   },
-  "colorBindings": {"title": "Text/Primary", "description": "Text/Secondary"},
-  "structure": ["optional-illustration", "text-content(title + optional description)", "optional-action-button"],
+  "colorBindings": {
+    "title": "Text/Primary",
+    "description": "Text/Secondary"
+  },
+  "structure": [
+    "optional-illustration",
+    "text-content(title + optional description)",
+    "optional-action-button"
+  ],
   "behavior": {
     "initialLoad": "Do not render Empty before the first request settles; use Loading or Skeleton to prevent false-empty flicker.",
     "partialFailure": "Replace only the failed region. Do not blank a whole page when unaffected content remains usable.",
@@ -94,7 +515,37 @@
     "Do not scale the 100px illustration above its authored size merely to fill a large container.",
     "Long copy wraps within 240px; the component height follows content and must never be fixed with clipping."
   ],
-  "dependencies": ["Button", "Empty_item/img"],
-  "industryRuleSupplements": ["semantic default copy", "custom actionLabel", "NoChart main-type mapping", "loading/error boundary", "focus and live-region behavior"],
-  "pendingExtraction": []
+  "dependencies": [
+    "Button",
+    "Empty_item/img"
+  ],
+  "industryRuleSupplements": [
+    "semantic default copy",
+    "custom actionLabel",
+    "NoChart main-type mapping",
+    "loading/error boundary",
+    "focus and live-region behavior"
+  ],
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-empty-state",
+      "gj-empty-basic"
+    ],
+    "compositions": [
+      {
+        "rootClass": "table-loading-state",
+        "reason": "加载中的表格骨架不是 Empty 空状态母版；保留原骨架与状态文案，不冒用空数据实例。"
+      },
+      {
+        "rootClass": "gj-empty-state",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-empty-basic",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

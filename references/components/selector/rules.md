@@ -11,19 +11,19 @@
 
 #### Figma 母版与默认组合
 
-- 页 `2638:2419` 按母版口径是 **3 套 / 36 variants / 0 standalone**。旧 inventory `2 / 42` 把 `select_basic`+`select_multiselect` 的笛卡尔积当成 variant 数，并漏记 `Selection-Item`。
-- `select_basic` `2889:3782`：15 个 variant。默认 **Size=Middle, State=Default, Disabled=false, Tags=false**（`2889:3781`）。缺 `focused + Disabled=true` 三档。`Tags` 只有 `false`。
-- `select_multiselect` `4208:19225`：12 个 variant。默认 **size=Middle, state=defaut, focused=false**（`4208:19413`）。`defaut` 是拼写错误，本地归一为 `default`。`focused` 布尔轴与 `state=focused` 重复，只出现在 disable 三个 variant 上；实现忽略该布尔轴（SEL-001）。
+- 页 `2638:2419` 按母版口径是 **3 套 / 45 variants / 0 standalone**。旧 inventory `2 / 42` 把 `select_basic`+`select_multiselect` 的笛卡尔积当成 variant 数，并漏记 `Selection-Item`。
+- `select_basic` `2889:3782`：24 个 variant（15 个正常 + 9 个错误）。默认 **Size=Middle, State=Default, Disabled=false, Tags=false, Error=false**（`2889:3781`）。缺 `focused + Disabled=true` 三档。`Tags` 只有 `false`。
+- `select_multiselect` `4208:19225`：12 个 variant。默认 **size=Middle, state=default, focused=false**（`4208:19413`）。三个禁用变体已原位纠正为 `state=disabled, focused=false`，保留原 Key；聚焦由 `state=focused` 表达，冗余 focused 轴固定 false。
 - `Selection-Item` `2889:3999`：9 个 variant。默认 **Size=middle, Closeicon=true, disabled=false**（`2889:3998`）。缺 `Closeicon=true × disabled=true`：禁用标签不画关闭图标。
-- 三套 description 均为空。无 Prototype reaction。无 Hover / Error 轴。
+- 单选与多选母版的 description 已补充。无新增 Prototype reaction；单选已有独立 Error 轴，Hover 仍按代码交互规则。
 
 本地 API 继续使用 `size=small|medium|large`、`status=default|error`、独立 `disabled`。Figma 的 `Middle/middle`、`defaut`、`disable` 只做映射，不进入代码。
 
 #### 尺寸与 Token
 
-- Small 24×198、圆角 4、左右 8；Medium 32×198、圆角 6、左右 8；Large 40×198、圆角 8、左右 12。行内间距 10。箭头 `icf_Arrow_down` 16。
+- Small 24×198、圆角 4、左右 8；Medium 32×198、圆角 6、左右 8；Large 40×198、圆角 8、左右 12。行内间距 8，绑定 `Interval/space3`。箭头 `icf_Arrow_down` 16。
 - 触发器 Small/Medium 用 `中文/S8-CN-R` 14/22；Large 用 `中文/S7-CN-R` 16/24。
-- 高、圆角、内边距为字面值，与 `Components/control-S|M|L`、`Radius-XS|SM|MD`、`Interval/space3|4` 同值，节点未读到 Dimension 绑定。
+- 正常旧母版的高、圆角、内边距沿用原定义；新增 Error 变体已绑定 `Components/control-S|M|L`、`Radius-XS|SM|MD` 及可对应的 Interval 变量。全部单选与多选触发器的 gap 已于 2026-12-10 同步为 `Interval/space3=8`，落实 SEL-004。
 - Selection Item：Small 高 16、Medium 24、Large 32。填充 `Background/Secondary`。Small/Medium 圆角 4（Small 绑 `Radius/Radius-XS`），Large 圆角 6。关闭图标 `icf_system_close-md`，Small/Medium 12、Large 16，色 `Text/Tertiary`。标签字 Small/Medium `中文/S9-CN-R` 12/18，Large `中文/S7-CN-R`。
 - 产品宽度默认 160–240px，Figma 展示稿 198。极窄可到 120px。完整表单单列、移动断点或明确设计实例才可拉满容器。Dropdown 不窄于触发器。
 
@@ -35,7 +35,7 @@
 - Disabled：填充 `Background/Background`，描边仍是 **`Border/secondary`**（不是 `Border/disabled`）。空值文字 `Text/disable`；**有值文字仍 `Text/Primary`**。箭头保持 `Text/Tertiary`。
 - 缺 focused+Disabled：Disabled 优先，不画 Focus 环。
 - 无 Hover variant：代码 Hover 边框 `Border/hover`，本地补充。
-- 无 Error variant：`status=error` 用错误描边，本地补充。
+- 单选 `status=error` 映射 `Error=true`，描边绑定 `Feedback/error&rise`，覆盖三档尺寸 × Default/selected/focused。禁用优先，映射 `Error=false`；多选 Error 不在本轮制作范围，不能冒用单选母版。
 - 芯片禁用：整颗 opacity 50%，无关闭图标，文字仍 Primary。
 
 #### 选择与交互

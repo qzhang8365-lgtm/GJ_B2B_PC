@@ -7,3 +7,11 @@
 System旧SVG目录仅为派生审计镜像，不能作为选图的另一个入口。保留delete-fill F080兼容资源，其 Figma 来源已确认为节点 `5396:3700`。ICO-006、ICO-007、ICO-008 均已关闭，证据见system-audit.md。
 
 维护移动端时运行 `python3 scripts/sync-icon-resources.py`、`python3 scripts/build-preview-data.py`，再用 `--check` 检查产物；需要同步PC副本时给前一个脚本传 `--root <PC目录>`。已有原型的内嵌块由各端embed-icons脚本重新生成。资源更新须同步字体二进制URL、CSS、catalog、源码缓存与Icon页引用版本，避免只更新文件而网页命中旧缓存。不得改写既有码位、class或别名。
+
+## PC 与移动端共用图标 Key
+
+PC 与移动端的基础 SVG 共用 General Icons 的 Figma 母版。以移动端源仓库 General manifest 中的 `source.figmaFileKey`、`source.nodeId` 和 `icons[].figma` 为 Key 登记源。PC 源仓库按规范图标名同步这些字段，先核对线型或填充类型及 SVG，再核对两端 Key 一致。发布或安装时各端随包提供本端清单。
+
+HTML 继续使用规范名和 SVG。回写独立图标、或将新原型明确指定的图标写入组件插槽时，通过共享 Key 获取图标实例。回写父组件的默认图标时沿用该母版的原有嵌套引用。保留已有 Figma 实例的覆盖时，以实例实际引用为准。
+
+单个母版的节点和 Key 分别记录在 `icons[].figma.nodeId` 与 `icons[].figma.componentKey`。`figma.name` 记录不同于 SVG 规范名的 Figma 原名。`matchedBy` 保留名称清理、SVG 核对或相邻线性母版配对的依据。

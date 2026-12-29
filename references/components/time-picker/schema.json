@@ -7,12 +7,1294 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "3042:5339",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09"
+    "figmaAudit": "done-2026-09-09",
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Time-Picker": {
+      "nodeId": "3042:5340",
+      "componentSetKey": "a185bf99c586cd1f1f531df5544c8f690a7d006f",
+      "defaultVariantId": "3042:5437",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:5437",
+          "componentKey": "7d1ced18ca84f78a077d3bf7dc125179c5cc6a2f",
+          "properties": {
+            "Size": "medium",
+            "status": "Default",
+            "Disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5442",
+          "componentKey": "70fe70cc3a325099a812457f055ea4d0f9b1592c",
+          "properties": {
+            "Size": "medium",
+            "status": "Default",
+            "Disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5447",
+          "componentKey": "dbabdd0d4d317ff42f47fa5c49c1530ba79558fd",
+          "properties": {
+            "Size": "medium",
+            "status": "filled",
+            "Disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5452",
+          "componentKey": "da2755ceafabf2b92fd85b7de79d9ae0cb7add8f",
+          "properties": {
+            "Size": "medium",
+            "status": "filled",
+            "Disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5457",
+          "componentKey": "d5a220be06d21cdf917be96447c85f706f4032e2",
+          "properties": {
+            "Size": "small",
+            "status": "Default",
+            "Disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5462",
+          "componentKey": "48ce5f203e88c5d6c6ad1d8a763c3711ea68ca13",
+          "properties": {
+            "Size": "small",
+            "status": "Default",
+            "Disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5467",
+          "componentKey": "bf95c9e33bb1a3770e010ad219bbecf89f0faecb",
+          "properties": {
+            "Size": "small",
+            "status": "filled",
+            "Disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5472",
+          "componentKey": "c00c3a051a4cd64e489b58211102f08fab26729f",
+          "properties": {
+            "Size": "small",
+            "status": "filled",
+            "Disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5477",
+          "componentKey": "2ca7fd22ab0830030238fc6673162bdf029d1110",
+          "properties": {
+            "Size": "Large",
+            "status": "Default",
+            "Disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5482",
+          "componentKey": "4d95ae6a8d4808fb2c184c30fe7cbafdce0d46c6",
+          "properties": {
+            "Size": "Large",
+            "status": "Default",
+            "Disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5487",
+          "componentKey": "2854b6204c20fc5562b9014c3ef13e53fce287fa",
+          "properties": {
+            "Size": "Large",
+            "status": "filled",
+            "Disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5492",
+          "componentKey": "d248115c1e9aa31a8a0bc8f0279f7b5a67a76979",
+          "properties": {
+            "Size": "Large",
+            "status": "filled",
+            "Disabled": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-time-trigger",
+        "classMap": {
+          "Size": {
+            "gj-time-trigger-large": "Large",
+            "gj-time-trigger-small": "small",
+            "_default": "medium"
+          },
+          "status": {
+            "gj-time-trigger-has-value": "filled",
+            "_default": "Default"
+          },
+          "Disabled": {
+            "[disabled]": "true",
+            "gj-time-trigger-disabled": "true",
+            "_default": "false"
+          }
+        },
+        "unless": "gj-time-trigger-range",
+        "textLayer": {
+          "status=filled": "10:03:56",
+          "_default": "Select Time"
+        }
+      }
+    },
+    "Time-Picker-group": {
+      "nodeId": "3042:5932",
+      "componentSetKey": "6d5a56287c183017af300f6e411aa4f86f131ad5",
+      "defaultVariantId": "3042:5931",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:5931",
+          "componentKey": "eb0a426355cb0be108d497f9c8f4ac54762a69e3",
+          "properties": {
+            "status": "Default",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:6156",
+          "componentKey": "3dc4f45d4565a83bf9713521abac29b69efaddb8",
+          "properties": {
+            "status": "Default",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:6032",
+          "componentKey": "fdefc01c7414cd057e31dc82528cea9e224fbc3d",
+          "properties": {
+            "status": "Default",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5933",
+          "componentKey": "1b679bac0a5cb6dc4069c8d3070d19f404e65dc1",
+          "properties": {
+            "status": "filled",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:6162",
+          "componentKey": "ddfbab77fda17ddfa8b23d356869fd6c32858234",
+          "properties": {
+            "status": "filled",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:6038",
+          "componentKey": "7cb34f21bc715d3212e0d2e303968779b980f7f1",
+          "properties": {
+            "status": "filled",
+            "Size": "Small"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3042:5931": {
+          "id": "3042:5931",
+          "nodes": [
+            {
+              "id": "3042:5931",
+              "n": "status=Default, Size=Medium",
+              "t": "COMPONENT",
+              "p": "3042:5932",
+              "refs": {}
+            },
+            {
+              "id": "3042:5921",
+              "n": "Frame 5",
+              "t": "FRAME",
+              "p": "3042:5931",
+              "refs": {}
+            },
+            {
+              "id": "3042:5877",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:5921",
+              "refs": {},
+              "main": "3042:5654",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:5930",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3042:5921",
+              "refs": {}
+            },
+            {
+              "id": "3042:5883",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:5921",
+              "refs": {},
+              "main": "3042:5654",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:5889",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:5931",
+              "refs": {},
+              "main": "3042:5653",
+              "set": "Time-Picker/item"
+            }
+          ]
+        },
+        "3042:6156": {
+          "id": "3042:6156",
+          "nodes": [
+            {
+              "id": "3042:6156",
+              "n": "status=Default, Size=Large",
+              "t": "COMPONENT",
+              "p": "3042:5932",
+              "refs": {}
+            },
+            {
+              "id": "3042:6157",
+              "n": "Frame 5",
+              "t": "FRAME",
+              "p": "3042:6156",
+              "refs": {}
+            },
+            {
+              "id": "3042:6158",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6157",
+              "refs": {},
+              "main": "3042:5752",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6159",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3042:6157",
+              "refs": {}
+            },
+            {
+              "id": "3042:6160",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6157",
+              "refs": {},
+              "main": "3042:5752",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6161",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6156",
+              "refs": {},
+              "main": "3042:5757",
+              "set": "Time-Picker/item"
+            }
+          ]
+        },
+        "3042:6032": {
+          "id": "3042:6032",
+          "nodes": [
+            {
+              "id": "3042:6032",
+              "n": "status=Default, Size=Small",
+              "t": "COMPONENT",
+              "p": "3042:5932",
+              "refs": {}
+            },
+            {
+              "id": "3042:6033",
+              "n": "Frame 5",
+              "t": "FRAME",
+              "p": "3042:6032",
+              "refs": {}
+            },
+            {
+              "id": "3042:6034",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6033",
+              "refs": {},
+              "main": "3042:5704",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6035",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3042:6033",
+              "refs": {}
+            },
+            {
+              "id": "3042:6036",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6033",
+              "refs": {},
+              "main": "3042:5704",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6037",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6032",
+              "refs": {},
+              "main": "3042:5709",
+              "set": "Time-Picker/item"
+            }
+          ]
+        },
+        "3042:5933": {
+          "id": "3042:5933",
+          "nodes": [
+            {
+              "id": "3042:5933",
+              "n": "status=filled, Size=Medium",
+              "t": "COMPONENT",
+              "p": "3042:5932",
+              "refs": {}
+            },
+            {
+              "id": "3042:5934",
+              "n": "Frame 5",
+              "t": "FRAME",
+              "p": "3042:5933",
+              "refs": {}
+            },
+            {
+              "id": "3042:5935",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:5934",
+              "refs": {},
+              "main": "3042:5668",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:5936",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3042:5934",
+              "refs": {}
+            },
+            {
+              "id": "3042:5937",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:5934",
+              "refs": {},
+              "main": "3042:5668",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:5938",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:5933",
+              "refs": {},
+              "main": "3042:5673",
+              "set": "Time-Picker/item"
+            }
+          ]
+        },
+        "3042:6162": {
+          "id": "3042:6162",
+          "nodes": [
+            {
+              "id": "3042:6162",
+              "n": "status=filled, Size=Large",
+              "t": "COMPONENT",
+              "p": "3042:5932",
+              "refs": {}
+            },
+            {
+              "id": "3042:6163",
+              "n": "Frame 5",
+              "t": "FRAME",
+              "p": "3042:6162",
+              "refs": {}
+            },
+            {
+              "id": "3042:6164",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6163",
+              "refs": {},
+              "main": "3042:5762",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6165",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3042:6163",
+              "refs": {}
+            },
+            {
+              "id": "3042:6166",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6163",
+              "refs": {},
+              "main": "3042:5762",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6167",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6162",
+              "refs": {},
+              "main": "3042:5767",
+              "set": "Time-Picker/item"
+            }
+          ]
+        },
+        "3042:6038": {
+          "id": "3042:6038",
+          "nodes": [
+            {
+              "id": "3042:6038",
+              "n": "status=filled, Size=Small",
+              "t": "COMPONENT",
+              "p": "3042:5932",
+              "refs": {}
+            },
+            {
+              "id": "3042:6039",
+              "n": "Frame 5",
+              "t": "FRAME",
+              "p": "3042:6038",
+              "refs": {}
+            },
+            {
+              "id": "3042:6040",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6039",
+              "refs": {},
+              "main": "3042:5704",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6041",
+              "n": ":",
+              "t": "TEXT",
+              "p": "3042:6039",
+              "refs": {}
+            },
+            {
+              "id": "3042:6042",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6039",
+              "refs": {},
+              "main": "3042:5714",
+              "set": "Time-Picker/item"
+            },
+            {
+              "id": "3042:6043",
+              "n": "Time-Picker/item",
+              "t": "INSTANCE",
+              "p": "3042:6038",
+              "refs": {},
+              "main": "3042:5709",
+              "set": "Time-Picker/item"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-time-group",
+        "classMap": {
+          "status": {
+            "has:.gj-time-segment-filled": "filled",
+            "_default": "Default"
+          },
+          "Size": {
+            "gj-time-group-small": "Small",
+            "gj-time-group-large": "Large",
+            "_default": "Medium"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Time-Picker/item"
+              },
+              "from": ".gj-time-segment",
+              "repeat": true,
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": [
+            ":"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Time-Picker/Time-Item": {
+      "nodeId": "3042:5597",
+      "componentSetKey": "ede7b83f5522abb5f6634724daafd98703fce2ca",
+      "defaultVariantId": "3042:5596",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:5596",
+          "componentKey": "36b10876c011f14ee328664792d9af547acec4a8",
+          "properties": {
+            "status": "default"
+          }
+        },
+        {
+          "nodeId": "3042:5595",
+          "componentKey": "321dc0b4354076e8a6feafaa324bb3acc930b7b1",
+          "properties": {
+            "status": "selected"
+          }
+        },
+        {
+          "nodeId": "3042:5594",
+          "componentKey": "422c93ca52df4c502c3807c1ad86a9479a9b19cb",
+          "properties": {
+            "status": "hover"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-time-item",
+        "classMap": {
+          "status": {
+            "gj-time-item-selected": "selected",
+            "[aria-selected=true]": "selected",
+            "is-hover": "hover",
+            "_default": "default"
+          }
+        },
+        "textLayer": "00",
+        "unsupportedClasses": {
+          "gj-time-item-disabled": "Figma未发布Time-Item禁用变体，使用代码禁用态不能冒称该母版。"
+        },
+        "compositionClasses": {
+          "gj-time-item-disabled": "Figma 没有 Time-Item 禁用变体；保留基座的禁用色、尺寸和文本，不冒用 default 实例。"
+        },
+        "compositionWhen": {
+          "[disabled]": "Figma 没有 Time-Item 禁用变体；保留基座的禁用色、尺寸和文本，不冒用 default 实例。"
+        }
+      }
+    },
+    "Time-Picker/item": {
+      "nodeId": "3042:5655",
+      "componentSetKey": "2bf9faf91bb926d3f075de4aa17a3a002d86f907",
+      "defaultVariantId": "3042:5654",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:5654",
+          "componentKey": "e1e4e3a67c05825641c49224bb11b53c0f0e569f",
+          "properties": {
+            "status": "Default",
+            "AM-PM": "false",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:5704",
+          "componentKey": "d0511183c87121f6ebbace01f241d265ed592c01",
+          "properties": {
+            "status": "Default",
+            "AM-PM": "false",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5752",
+          "componentKey": "f7487863a6056257d877a1168bb65c32ce373851",
+          "properties": {
+            "status": "Default",
+            "AM-PM": "false",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:5653",
+          "componentKey": "9179a02c57c8a0a401bac3d1201219ac4c22c102",
+          "properties": {
+            "status": "Default",
+            "AM-PM": "true",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:5709",
+          "componentKey": "bbf51bd3a73408e2e151910f89d78b21a10f3e81",
+          "properties": {
+            "status": "Default",
+            "AM-PM": "true",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5757",
+          "componentKey": "b50b4b6628279611c7fd769875623e5984d732af",
+          "properties": {
+            "status": "Default",
+            "AM-PM": "true",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:5668",
+          "componentKey": "b60e09bdcd74bc5cc0fddd13fff877cce9415c17",
+          "properties": {
+            "status": "filled",
+            "AM-PM": "false",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:5794",
+          "componentKey": "bddc631dca6a6164255201ca21b1fcd03b45fd62",
+          "properties": {
+            "status": "disabled",
+            "AM-PM": "false",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:5714",
+          "componentKey": "8fdccd5a6c2163fafe387fb0823614757b21b987",
+          "properties": {
+            "status": "filled",
+            "AM-PM": "false",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5818",
+          "componentKey": "5b3d8d309dd59f969d2dc3cb791eb55e5db71939",
+          "properties": {
+            "status": "disabled",
+            "AM-PM": "false",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5762",
+          "componentKey": "52813a8bf39fb7e95637926326c1a6ec38dcee60",
+          "properties": {
+            "status": "filled",
+            "AM-PM": "false",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:5842",
+          "componentKey": "cb6d49ebe76c407514fbfd8ab4e7f572e5b88a96",
+          "properties": {
+            "status": "disabled",
+            "AM-PM": "false",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:5673",
+          "componentKey": "cfdade71b71028e0f020b2fccb11b94f4469d8c5",
+          "properties": {
+            "status": "filled",
+            "AM-PM": "true",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:5799",
+          "componentKey": "b8495eeaee9dac8b8afc61d883ce2955d752f441",
+          "properties": {
+            "status": "disabled",
+            "AM-PM": "true",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "3042:5719",
+          "componentKey": "68f3ca585df511779a72e633431b72a218d94f13",
+          "properties": {
+            "status": "filled",
+            "AM-PM": "true",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5823",
+          "componentKey": "10e04a1d7e7694836078bcbfa40d3dcd45e49f06",
+          "properties": {
+            "status": "disabled",
+            "AM-PM": "true",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "3042:5767",
+          "componentKey": "658909f83afaa2149697f88fa814973ef0b71a48",
+          "properties": {
+            "status": "filled",
+            "AM-PM": "true",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "3042:5847",
+          "componentKey": "e228e5efad4b2a4b4cf40711917bcd0bf93aeed3",
+          "properties": {
+            "status": "disabled",
+            "AM-PM": "true",
+            "Size": "Large"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-time-segment",
+        "classMap": {
+          "status": {
+            "[disabled]": "disabled",
+            "gj-time-segment-disabled": "disabled",
+            "gj-time-segment-filled": "filled",
+            "_default": "Default"
+          },
+          "AM-PM": {
+            "gj-time-segment-period": "true",
+            "_default": "false"
+          },
+          "Size": {
+            "in:.gj-time-group-small": "Small",
+            "in:.gj-time-group-large": "Large",
+            "_default": "Medium"
+          }
+        },
+        "textLayer": {
+          "AM-PM=true": "PM",
+          "_default": "00"
+        }
+      }
+    },
+    "Time-Picker-Range": {
+      "nodeId": "3042:5870",
+      "componentSetKey": "7db7304186d3be240771a147ce0c90b22774c978",
+      "defaultVariantId": "3042:5341",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:5341",
+          "componentKey": "62290d396d1ed08f95200528cdfba111d97dfd99",
+          "properties": {
+            "Size": "medium",
+            "Status": "Default",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5349",
+          "componentKey": "57d0fbd959437df8dc039ea5a2e7935d70660f41",
+          "properties": {
+            "Size": "medium",
+            "Status": "Default",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5357",
+          "componentKey": "2f1bcf18c4c47be9c6a36810993db8cb8286a090",
+          "properties": {
+            "Size": "medium",
+            "Status": "filled",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5365",
+          "componentKey": "70b39e58c2c6b4fd3dd2a38c997c956a9e679504",
+          "properties": {
+            "Size": "medium",
+            "Status": "filled",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5373",
+          "componentKey": "483da95a27f50fa09cb2cd6151c3b76360049823",
+          "properties": {
+            "Size": "Large",
+            "Status": "Default",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5381",
+          "componentKey": "690a83e4db0de4de025a46542e19a797299e8f41",
+          "properties": {
+            "Size": "Large",
+            "Status": "Default",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5389",
+          "componentKey": "4ee07878c7272c6e5ef86419f7fa902231646268",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5397",
+          "componentKey": "1225c042e480aefcbb41d9bd988e316d349a9164",
+          "properties": {
+            "Size": "Large",
+            "Status": "filled",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5405",
+          "componentKey": "33609620affbabdc402658e20c023c65b0f39813",
+          "properties": {
+            "Size": "small",
+            "Status": "Default",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5413",
+          "componentKey": "84a63dfd51e8119f4fb786eb40b4c944034cea89",
+          "properties": {
+            "Size": "small",
+            "Status": "Default",
+            "disabled": "true"
+          }
+        },
+        {
+          "nodeId": "3042:5421",
+          "componentKey": "7798bd4bb84f3f4e5d98fe98d547930d0153bb72",
+          "properties": {
+            "Size": "small",
+            "Status": "filled",
+            "disabled": "false"
+          }
+        },
+        {
+          "nodeId": "3042:5429",
+          "componentKey": "f2c9b229bfc344bc7fc4ee7bafacf95402e776c3",
+          "properties": {
+            "Size": "small",
+            "Status": "filled",
+            "disabled": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-time-trigger",
+        "classMap": {
+          "Size": {
+            "gj-time-trigger-large": "Large",
+            "gj-time-trigger-small": "small",
+            "_default": "medium"
+          },
+          "Status": {
+            "gj-time-trigger-has-value": "filled",
+            "_default": "Default"
+          },
+          "disabled": {
+            "[disabled]": "true",
+            "gj-time-trigger-disabled": "true",
+            "_default": "false"
+          }
+        },
+        "when": "gj-time-trigger-range",
+        "textMap": {
+          "text:Start Time": ".gj-time-part:1",
+          "text:End Time": ".gj-time-part:2"
+        },
+        "variantTextMap": {
+          "Status=filled": {
+            "text:10:03:56": ".gj-time-part:1",
+            "text:10:10:50": ".gj-time-part:2"
+          }
+        }
+      }
+    },
+    "Time-Picker-dropdown": {
+      "nodeId": "4287:15403",
+      "componentSetKey": "be9ac9c726bbff3a7b7fd719f358e78213a02836",
+      "defaultVariantId": "3042:6299",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3042:6299",
+          "componentKey": "36dbbb380be7f7732ad02c00e7b8cb909bd69639",
+          "properties": {
+            "style": "time"
+          }
+        },
+        {
+          "nodeId": "4287:15404",
+          "componentKey": "977a35d904c0cb2665aaab653d96d5cbddffe6f7",
+          "properties": {
+            "style": "AM-PM"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3042:6299": {
+          "id": "3042:6299",
+          "nodes": [
+            {
+              "id": "3042:6299",
+              "n": "style=time",
+              "t": "COMPONENT",
+              "p": "4287:15403",
+              "refs": {}
+            },
+            {
+              "id": "3042:6322",
+              "n": "Frame 10",
+              "t": "FRAME",
+              "p": "3042:6299",
+              "refs": {}
+            },
+            {
+              "id": "3042:6274",
+              "n": "Frame 7",
+              "t": "FRAME",
+              "p": "3042:6322",
+              "refs": {}
+            },
+            {
+              "id": "3042:6254",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6256",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6259",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6262",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6265",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6268",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6271",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6275",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6274",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "3042:6278",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3042:6322",
+              "refs": {}
+            },
+            {
+              "id": "3042:6279",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6280",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6281",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6282",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6283",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6284",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6285",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "3042:6286",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "3042:6278",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-1"
+            },
+            {
+              "id": "4292:15466",
+              "n": "button group",
+              "t": "FRAME",
+              "p": "3042:6299",
+              "refs": {}
+            },
+            {
+              "id": "4292:15467",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "4292:15466",
+              "refs": {},
+              "main": "3042:6854",
+              "set": "Button"
+            },
+            {
+              "id": "4292:15468",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "4292:15466",
+              "refs": {},
+              "main": "3042:7106",
+              "set": "Button"
+            }
+          ]
+        },
+        "4287:15404": {
+          "id": "4287:15404",
+          "nodes": [
+            {
+              "id": "4287:15404",
+              "n": "style=AM-PM",
+              "t": "COMPONENT",
+              "p": "4287:15403",
+              "refs": {}
+            },
+            {
+              "id": "4287:15405",
+              "n": "Frame 10",
+              "t": "FRAME",
+              "p": "4287:15404",
+              "refs": {}
+            },
+            {
+              "id": "4287:15406",
+              "n": "Frame 7",
+              "t": "FRAME",
+              "p": "4287:15405",
+              "refs": {}
+            },
+            {
+              "id": "4287:15408",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "4287:15406",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            },
+            {
+              "id": "4287:15409",
+              "n": "Time-Picker/Time-Item",
+              "t": "INSTANCE",
+              "p": "4287:15406",
+              "refs": {},
+              "main": "3042:5596",
+              "set": "Time-Picker/Time-Item",
+              "role": "column-0"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-time-panel",
+        "classMap": {
+          "style": {
+            "gj-time-panel-ampm": "AM-PM",
+            "_default": "time"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Button"
+              },
+              "from": ".gj-time-panel-actions .gj-btn",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Time-Picker/Time-Item",
+                "role": "column-0"
+              },
+              "from": ".gj-time-column:nth-child(1) .gj-time-item",
+              "repeat": true,
+              "required": false
+            },
+            {
+              "target": {
+                "set": "Time-Picker/Time-Item",
+                "role": "column-1"
+              },
+              "from": ".gj-time-column:nth-child(2) .gj-time-item",
+              "repeat": true,
+              "required": false
+            }
+          ],
+          "images": [],
+          "keepTexts": [],
+          "constraints": [
+            {
+              "from": ".gj-time-column",
+              "max": 2
+            }
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    }
   },
   "purpose": "选择单个时间、时间范围，或用分段下拉组合时/分/AM-PM。",
   "implementation": {
     "triggerClass": "gj-time-trigger",
-    "sizeClasses": ["gj-time-trigger-small", "gj-time-trigger-large"],
+    "sizeClasses": [
+      "gj-time-trigger-small",
+      "gj-time-trigger-large"
+    ],
     "rangeClass": "gj-time-trigger-range",
     "itemClass": "gj-time-item",
     "panelClass": "gj-time-panel",
@@ -88,10 +1370,25 @@
     ]
   },
   "properties": {
-    "mode": ["single", "range", "group"],
-    "size": ["Small", "Medium", "Large"],
-    "status": ["default", "filled", "disabled"],
-    "panelStyle": ["time", "ampm"],
+    "mode": [
+      "single",
+      "range",
+      "group"
+    ],
+    "size": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "status": [
+      "default",
+      "filled",
+      "disabled"
+    ],
+    "panelStyle": [
+      "time",
+      "ampm"
+    ],
     "disabled": "boolean",
     "value": "string|range"
   },
@@ -104,46 +1401,121 @@
   },
   "normalizedProperties": {
     "trigger": {
-      "size": ["small", "medium", "Large"],
-      "status": ["Default", "filled"],
-      "Disabled": [false, true]
+      "size": [
+        "small",
+        "medium",
+        "Large"
+      ],
+      "status": [
+        "Default",
+        "filled"
+      ],
+      "Disabled": [
+        false,
+        true
+      ]
     },
     "range": {
-      "Size": ["Small", "Medium", "Large"],
-      "Status": ["Default", "filled"],
-      "disabled": [false, true]
+      "Size": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "Status": [
+        "Default",
+        "filled"
+      ],
+      "disabled": [
+        false,
+        true
+      ]
     },
     "timeItem": {
-      "status": ["default", "hover", "selected"],
+      "status": [
+        "default",
+        "hover",
+        "selected"
+      ],
       "runtimeDisabled": "opacity 50%; not a published Figma axis"
     },
     "segment": {
-      "status": ["Default", "filled", "disabled"],
-      "AM-PM": [false, true],
-      "Size": ["Small", "medium", "Large"]
+      "status": [
+        "Default",
+        "filled",
+        "disabled"
+      ],
+      "AM-PM": [
+        false,
+        true
+      ],
+      "Size": [
+        "Small",
+        "medium",
+        "Large"
+      ]
     },
     "group": {
-      "status": ["Default", "filled"],
-      "Size": ["Small", "medium", "Large"]
+      "status": [
+        "Default",
+        "filled"
+      ],
+      "Size": [
+        "Small",
+        "medium",
+        "Large"
+      ]
     },
     "dropdown": {
-      "style": ["time", "AM-PM"]
+      "style": [
+        "time",
+        "AM-PM"
+      ]
     }
   },
   "sizes": {
     "trigger": {
       "width": 260,
-      "height": {"Small": 24, "Medium": 32, "Large": 40},
-      "paddingInline": {"Small": 8, "Medium": 12, "Large": 12},
+      "height": {
+        "Small": 24,
+        "Medium": 32,
+        "Large": 40
+      },
+      "paddingInline": {
+        "Small": 8,
+        "Medium": 12,
+        "Large": 12
+      },
       "paddingBlock": 4,
-      "radius": {"Small": 4, "Medium": 6, "Large": 8},
-      "icon": {"Small": 16, "Medium": 16, "Large": 20},
+      "radius": {
+        "Small": 4,
+        "Medium": 6,
+        "Large": 8
+      },
+      "icon": {
+        "Small": 16,
+        "Medium": 16,
+        "Large": 20
+      },
       "iconSlotPaddingInlineStart": 4,
-      "textStyle": {"Small": "中文/S8-CN-R", "Medium": "中文/S8-CN-R", "Large": "中文/S7-CN-R"}
+      "textStyle": {
+        "Small": "中文/S8-CN-R",
+        "Medium": "中文/S8-CN-R",
+        "Large": "中文/S7-CN-R"
+      }
     },
     "range": {
-      "separator": {"width": 32, "height": 24, "paddingInline": 8, "paddingBlock": 2, "icon": 16},
-      "segmentWidth": {"Small": 88, "Medium": 88, "Large": 92}
+      "separator": {
+        "width": 32,
+        "height": 24,
+        "paddingInline": 8,
+        "paddingBlock": 2,
+        "icon": 16
+      },
+      "segmentWidth": {
+        "Small": 88,
+        "Medium": 88,
+        "Large": 92
+      }
     },
     "timeItem": {
       "width": 64,
@@ -169,14 +1541,37 @@
       "shadow": "shadow-center"
     },
     "segment": {
-      "height": {"Small": 24, "Medium": 32, "Large": 40},
-      "padding": {"Small": 4, "Medium": {"inline": 8, "block": 4}},
-      "radius": {"Small": 4, "Medium": 6, "Large": 8},
+      "height": {
+        "Small": 24,
+        "Medium": 32,
+        "Large": 40
+      },
+      "padding": {
+        "Small": 4,
+        "Medium": {
+          "inline": 8,
+          "block": 4
+        }
+      },
+      "radius": {
+        "Small": 4,
+        "Medium": 6,
+        "Large": 8
+      },
       "icon": 16,
       "widthApprox": {
-        "Small": {"time": 49, "ampm": 54},
-        "Medium": {"time": 57, "ampm": 62},
-        "Large": {"time": 68, "ampm": 73}
+        "Small": {
+          "time": 49,
+          "ampm": 54
+        },
+        "Medium": {
+          "time": 57,
+          "ampm": 62
+        },
+        "Large": {
+          "time": 68,
+          "ampm": 73
+        }
       }
     },
     "group": {
@@ -185,9 +1580,23 @@
       "colonTextStyle": "中文/S7-CN-R"
     }
   },
-  "states": ["default", "hover", "filled", "disabled", "item-hover", "item-selected", "item-disabled", "group-disabled"],
+  "states": [
+    "default",
+    "hover",
+    "filled",
+    "disabled",
+    "item-hover",
+    "item-selected",
+    "item-disabled",
+    "group-disabled"
+  ],
   "behavior": {
-    "keyboard": ["ArrowUp", "ArrowDown", "Enter", "Escape"],
+    "keyboard": [
+      "ArrowUp",
+      "ArrowDown",
+      "Enter",
+      "Escape"
+    ],
     "range": "End cannot be earlier than start; cross-day ranges show date or next-day context. Not a Figma variant.",
     "panel": "Dedicated Time-Picker-dropdown. style=time is two columns plus Medium Clear/OK. Its 140px source width is intrinsic content width; when anchored below a wider single trigger, the popup surface matches the trigger and centers the fixed-width columns. style=AM-PM remains 73×72 with two Time-Items and no footer.",
     "hover": "Trigger hover uses Border/focused. Not a published Figma variant.",
@@ -212,14 +1621,49 @@
     "When a time panel is directly anchored to a wider single trigger, use gj-time-panel-match-trigger: match the popup surface to the trigger, keep 64px columns centered, and do not stretch the columns.",
     "Do not copy Figma negative margin on Large range segments."
   ],
-  "dependencies": ["Button", "Icon"],
-  "icons": ["icf_system_time.svg", "icf_Arrow_enter-right-regular.svg", "icf_Arrow_down.svg"],
-  "knownFigmaIssues": ["TMP-001", "TMP-002", "TMP-003", "TMP-004", "TMP-005", "TMP-006", "TMP-007"],
+  "dependencies": [
+    "Button",
+    "Icon"
+  ],
+  "icons": [
+    "icf_system_time.svg",
+    "icf_Arrow_enter-right-regular.svg",
+    "icf_Arrow_down.svg"
+  ],
+  "knownFigmaIssues": [
+    "TMP-001",
+    "TMP-002",
+    "TMP-003",
+    "TMP-004",
+    "TMP-005",
+    "TMP-006",
+    "TMP-007"
+  ],
   "pendingExtraction": [],
   "partialMeasurements": [
     "Large Time-Picker/item 未再拉生成代码；宽约 68/73、高 40 来自 metadata",
     "Time-Picker-group 画板宽 Small 173 / Medium 197 / Large 230 是 hug 结果，不是强制 min-width",
     "Large range 生成代码含 mr-[-1.333px]；实现按段宽 92，不复制负 margin",
     "Time-Item / Time-Picker-group 无 Disabled 轴；运行时 opacity 50% 来自 2026-09-09 确认，不是 Figma 变体"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-time-trigger",
+      "gj-time-item",
+      "gj-time-segment",
+      "gj-time-group",
+      "gj-time-panel"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-time-group",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-time-panel",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

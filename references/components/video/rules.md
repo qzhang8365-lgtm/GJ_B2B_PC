@@ -56,7 +56,7 @@
 - 权威母版为用户指定的 `5422:5202`「音视频/播放列表项」，Default=`5422:5210`、Playing=`5422:5203`。旧 `5377:1972` 仍在画布，仅保留历史盘点，不作为新增页面引用入口。
 - 单元参考320×72，宽度Fill；padding 12px 8px、gap8、radius8。左侧20px序号，当前项替换为20px `icf_media_play_fill`。信息列gap8、右内边距8；标题14/22/600单行省略，状态与时长12/18 UI、两端对齐。保留完整标题提示，不把长标题换行后撑破72px高度。
 - Default背景透明、标题Text/Primary、序号Text/Tertiary、状态和时长Text/Secondary；当前项使用Background/Selected，标题/状态/播放图标Text/blue，时长仍Text/Secondary。Figma的Text/Tiatery按现有同色Text/Tertiary归一，不新增拼写错误Token。
-- 序号严格复用Figma数字/S6-NUM-S（GJType Bold 14/22）；这是字体策略登记的精确局部例外。标题、状态、时长及标题栏计数仍使用UI字体，不推广到普通列表或其它数字。
+- 序号按数字/S6-NUM-S（GJTypeDisplay Bold 14/22）生成；原 Figma 记录的 Key 保留，源字体为 GJType，需复核并同步后才允许显式绑定；这是字体策略登记的精确局部例外。标题、状态、时长及标题栏计数仍使用UI字体，不推广到普通列表或其它数字。
 - Playing视觉表示“当前媒体”，不是鼠标Hover。全列表最多一个`.is-current`并同步`aria-current=true`；暂停仍保留当前高亮，文案改为“已暂停”。播放时为“正在播放”，其它项按访问记录显示“已播放/未播放”；“已播放”不等于已完整观看。Default Hover可用Background/Hover提示点击，当前项Hover保持Selected；Focus-visible独立焦点环，Disabled按50%兜底。
 - 列表外框来自项目组合样板`5377:2202`，宽336、radius12、Background/Background、Border/default 1px（属于有明确设计依据的二级容器）；标题栏高48、padding12、图标24 `icf_system_menu`、标题16/24/600、计数12/18，元素gap8。标题下复用共享Divider。内容左右padding8、项间gap0；默认超过6行（432px）独立滚动，标题不滚动。不得把6行当作总条目上限。
 - 计数取“当前序号/真实条目总数”，无当前项为0/N；样板3/4与实际6项不一致，代码按实际数据生成，不复刻占位错误。

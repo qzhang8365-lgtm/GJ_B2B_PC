@@ -130,3 +130,92 @@ Navbar 升级为 `figma-audited`。3 个组件集共 12 个 variant（更正此�
 验证：本地起 `http.server`，Playwright 分别访问 `index.html`（默认应落到 search-list.html）和 `index.html#object-detail`（应落到 object-detail.html 且深链生效），核实最终 URL 正确、零 pageerror、零 404，且落地页只呈现一套侧边栏+导航栏，侧边栏按当前模式页正确高亮、面包屑正确。修复后的文件通过 SendUserFile→device_commit_files 管线写回设备，重新拉取 diff 核对字节级一致。
 
 结论：`preview/patterns/index.html` 不再维护任何自己的导航 UI，纯粹作为重定向入口存在；5 个模式页无论从哪个入口打开，都只呈现共享侧边栏+顶部导航这一套真实的壳。上一节记录的"水平 tab 条"方案作废，以本节为准。
+
+## 2026-12-11：原 Menu_group 菜单项 Slot（NAV-007 已关闭）
+
+范围：只改 PC 已有 Menu_group 的重复菜单项区域。原组件集 `3143:3036`；准确 Slot 属性、逐变体地址和 Key 以 `schema.json` 为权威入口。本轮是用户授权的原位结构修改，不是新建组件或重画基座。
+
+| 原数量变体 | 原变体节点 | Items Slot | 默认尺寸不变 |
+|---|---|---|---|
+| count=Default（3项） | 3143:3035 | 5958:597 | 276×36 |
+| count=4 | 3143:3053 | 5958:1104 | 369×36 |
+| count=5 | 3143:3075 | 5958:1105 | 462×36 |
+| count=6 | 3143:3103 | 5958:1106 | 555×36 |
+
+### 改动
+
+- 四个变体共用一个真实 Items Slot；十八个原 Menu_item 节点保留 ID，只调整父层级。原组件集、变体、Menu_item 的 Key、名称、样式和变量绑定不变。
+- Slot 为水平自动布局，双轴 HUG，padding=0、gap=0；条目继续按内容 HUG，插入不自动 FILL，保留 status/default/active、图标覆盖和 collapseicon。Logo、搜索、右侧操作和整条 Navbar 原布局未修改。
+- Menu_group 的固定 instanceSlots/instanceChildren 改为真实 nativeTargets/native.slots。3/4/5/6 项仍选原变体，0/1/2/8 等其它数量使用 Default + Slot，不创建新数量变体。
+- 映射器有两个必要的可选适配：countMap.default 为未命中的数量提供已登记默认变体；native.instances[].forwardSlotContent 透传嵌套 Slot 的扫描范围。只有 Navbar 配置启用，避免完整 Navbar 吞掉菜单项独立标记。通用逻辑未改其它组件的配置或默认行为。
+
+### Figma 实测与兼容性
+
+- 实时读取四个既有 Menu_group 实例，包含两种整条 Navbar 母版里的实例，以及原页面两个完整 Navbar 示例中的实例。改造前后对比：文案、图标实例、active/default、下拉箭头、字体/填充、菜单项位置和宽高均一致。
+- 原十四个组件母版/变体和两个既有完整顶栏示例分别以2倍PNG导出，16/16 的原 Key、宽高、字节数和双校验指纹一致。选中态嵌套文本的布局在提交后复读确认稳定，没有通过固定宽度或覆盖原布局伪造一致。
+- 用户实际入口测试：在改造前创建完整白色 Navbar 实例（Menu=true），覆盖为“工作台/客户管理/报告中心”，第二项 active；改造后完整顶栏图像指纹不变，业务文案与状态保留。
+- 从完整 Navbar 内的 Menu_group/Items Slot 增加“业务四/业务五”，从三项变五项；切换唯一 active 到“业务五”，再将 count 从 Default 切到5，五项内容、图标与选中态保留。菜单组宽478、高36；整条Navbar仍1241×60，右侧搜索/操作区仍x=844、w=381，未挤走。原左右空Frame为FILL弹性留白，会自然收缩，不是Logo或固定功能区，不作错误的固定尺寸修补。
+- 从相同嵌套入口删除前三项，剩“业务四/业务五”两项，唯一 active 仍为“业务五”；可清空至零。重置Slot再切回Default后恢复三项，完整Navbar导出图像指纹与原默认母版一致。重置清除Slot自定义内容，不承诺保留业务数据。
+- 独立六项菜单组实例增加至八项，条目横向连续、高36、保持HUG宽度；切到count=4后八项自定义内容仍完整，不截成四项。resetSlot后恢复当前4项预设，369×36。
+- 临时验收容器、两个测试实例和新增菜单项副本已全部清理；页面仍为原八个顶层根，既有菜单组实例恢复为原四个。原Menu_group已选中供验收。
+
+### 本地校验与未验证范围
+
+- 144项映射回归通过。新增独立八项正向用例、四个真实Slot地址、0/1/2/3/4/5/6/8项合法变体选择、唯一选中和完整Navbar嵌套八项扫描检查。
+- 使用改造前映射脚本对比全部非Navbar正向用例：92份报告与改写后的HTML完全一致；因此可选适配没有改变这些组件的映射输出。
+- Token校验、coverage一致性、git diff --check通过。共享CSS、Navbar预览页、Dropdown/Audio四份契约及Sidebar schema的SHA-256均与本轮开始前一致。Navbar schema除Menu_group及Navbar对该子组件的forwardSlotContent开关外完全一致。
+- 未发布组件库、未提交Git。跨文件已发布库导入、真实HTML导入器和网页鼠标点击/响应式还原未在本轮验收；本轮验证源文件内完整Navbar实例的Slot编辑和映射产物，不代表浏览器或导入插件端到端已完成。
+- 条目数量不受母版容量限制，不代表横向可用空间无限。过多或长文案仍按已有导航布局和页面约束处理，不缩小组件或挤走搜索、操作区。原NAV-003阴影审计不在本轮范围内，不据此关闭。
+
+## 2026-12-11：右侧操作组 Slot 兼容性实测（NAV-008 受限，已回退）
+
+用户要求保留既有父层属性和实例覆盖，不允许为Slot改造新建组件、基座或预览页。实时核对四个Navbar变体：原Frame 8均为381×32、横向HUG、gap20，默认内容顺序为Search-Box、icongroup、Divider、usergroup、隐藏的退出Button。没有同等Actions Slot。
+
+- 先仅转换白色Menu=true变体的原Frame `3143:3562`，子节点未重排。默认母版、既有完整实例和改造前建立的自定义临时实例，PNG指纹均不变。
+- 实例中searchbox/icongroup/Avatar开关仍可关闭对应内容；但logbutton=true时退出Button仍visible=false。原退出按钮 `3143:3571` 的visible属性引用变为空；原父层属性仍存在，面板值与实际展示不一致。
+- 尝试恢复同一原绑定时，Figma明确拒绝：`Cannot set component property references on slot sublayer`。失败调用原子回滚，没有留下部分绑定。不能以直接改visible或保留失效属性来声称兼容。
+- 按用户约束停止扩散，另外三个变体没有转换。撤回Slot引用后原容器恢复Frame，恢复原Frame 8名称和退出按钮visible引用，删除本轮Actions属性。回退后的同一临时实例中logbutton=true重新让按钮visible=true，确认原功能恢复。
+- 原有开关预验收已失败，因此未继续右侧Slot增删/重置测试；这部分不能记为已通过。原右侧容器和可执行映射完整保留，未留下Actions Slot或伪地址。
+
+结论：当前结构直接转Slot不能同时保留全部既有父层属性。若未来要改，需先明确父层属性迁移策略，或等待Figma支持Slot子层的相应属性引用；本轮没有改变属性API，也没有新增子组件规避限制。
+
+## 2026-12-11：独立 Menu_dropdown 行 Slot 实测（NAV-009 受限，已回退）
+
+原母版 `3233:256`，列表Frame `3159:6557`；Title在列表外，四行分别使用父层Menu1–Menu4文本属性，图标使用同一Icon布尔属性。默认320×222，列表288×160、每行40。没有同等Rows Slot。
+
+- 将原四行Frame直接转Slot，原节点ID、标题、阴影、外壳与行样式未改变。转换后但尚未编辑时，默认母版、两份既有实例、自定义临时实例的结构/属性签名与PNG指纹一致；Title、Menu1–Menu4、Icon测试均正常。只做这一步会得到错误的通过结论。
+- 在临时实例中复制新增第五行，Slot实际变为5行，菜单320×262。Figma将原四行一起转为可编辑内容副本，原Menu1–Menu4/ Icon的componentPropertyReferences均变为空。
+- 再把Menu1改为“客户二次更新”等、Icon改false，面板值更新了，原四行实际文字却仍为“查询客户更新”等旧值，五个图标仍visible=true。Title在Slot外，不受影响。新行数没有问题，父层属性兼容失败。
+- 删除到2行成功；resetSlot恢复4行，四个文本引用和Icon引用重新出现，才实际呈现父层当前新文案并隐藏图标。这只能恢复默认绑定，不能保证下次编辑后继续可用。
+- 撤回Rows Slot、恢复Frame 25原名称并删除本轮Rows属性。四行及原Title、Menu1–Menu4、Icon定义完整恢复，没有留下Slot映射。原四行映射及超容量保留真实组合的策略不变。
+
+结论：在必须保留既有Menu1–Menu4/ Icon属性的前提下，不保留此次Slot转换。没有改通用Dropdown、已完成Menu_group、Audio、Sidebar或移动端。
+
+### 两项回退后的完整性复核
+
+- 跨6个页面读取18个真实Navbar实例、2个真实Menu_dropdown实例及14个原母版/变体，共34个根。回退后34/34的原Key、宽高、完整节点/布局/属性/文案签名和2倍PNG导出指纹与本轮开始前一致。两个临时实例不计入这34个真实来源。
+- Navbar父层6个布尔属性、style/Menu变体轴和Menu_dropdown的Title、Icon、Menu1–Menu4定义恢复原样，无新增Actions/Rows属性。已完成Menu_group的Items Slot完全未动。
+- 临时容器、两个实例及新增行副本均已清理；Navbar页保留原8个顶层根。
+- 本轮仅增加相关schema/mapping兼容性说明、规则、审计与计划记录，原可执行htmlBinding/nativeTargets、映射脚本、基座、预览页、Dropdown、Audio及Sidebar保持不变。
+- Navbar相关8项映射回归通过；Token、coverage和git diff --check通过。未提交Git，未发布。
+- 未验证：右侧Actions Slot的增删/重置（因原属性预验收失败主动停止）；跨文件发布库和HTML导入器；浏览器点击、浮层和响应式的导入还原。不能把本轮核查写成两项Slot已交付。
+
+## 2026-12-24 · NAV-008 / NAV-009 临时副本复测
+
+- [Menu_dropdown](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3233-256) 对应 .gj-navbar-dropdown。预置 Title、四行文字和 Icon 覆盖，Frame 25 转换后复读为 SLOT。增加第五行后 Title 更新，Menu1–4 仍显示先前覆盖。再次设置 Icon=false，五行图标仍可见。
+- [Navbar](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3025-394) 的 Frame 8 对应 .gj-navbar-actions。四种 style × Menu 副本的预置搜索隐藏和退出显示未完整保留。追加搜索实例、关闭父层布尔开关后，四个原搜索框与图标组仍显示，重新打开 logbutton 后原退出按钮仍隐藏。
+- 两项均停止，沿用既有映射。临时框 6101:3820、6101:3867 已移除。复核原组件、变体 Key 和属性定义一致，Menu_group 的 Items 仍为 SLOT。未改真实业务实例，未执行导入。
+
+## NAV-010 · 2026-12-24 独立扩展 Slot
+
+Menu_dropdown 开启「显示下拉扩展」后在「下拉菜单扩展区」追加自定义行。Title、Menu1–4 和 Icon 仍控制原内容。Navbar 开启「显示右侧扩展」后在「右侧扩展区」追加操作，四种 style × Menu 共用内容。原有布尔开关只控制原图层，Menu_group 的 Items 保持独立。 开关默认关闭。移除最后一项后关闭相应开关，避免空槽占位。仅登记 Figma 源地址，HTML 仍执行原绑定与组合回退。
+
+| 源组件 | Slot 节点 | 属性 | 显隐开关 | 既有实例数 |
+|---|---|---|---|---:|
+| [3233:256](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3233-256) | 6102:13065 | 下拉菜单扩展区#6102:132 | 显示下拉扩展#6102:133 | 2 |
+| [3025:317](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3025-317) | 6102:13068 | 右侧扩展区#6102:134 | 显示右侧扩展#6102:139 | 8 |
+| [3025:395](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3025-395) | 6102:13074 | 右侧扩展区#6102:134 | 显示右侧扩展#6102:139 | 8 |
+| [3143:3600](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3143-3600) | 6102:13075 | 右侧扩展区#6102:134 | 显示右侧扩展#6102:139 | 1 |
+| [3143:3542](https://www.figma.com/design/8b01I1e3TzH1IhYlr3tJzd/?node-id=3143-3542) | 6102:13076 | 右侧扩展区#6102:134 | 显示右侧扩展#6102:139 | 1 |
+
+先在隔离副本上预置覆盖，与原件对照。仅设置 displayEmptyByDefault=false 时下拉增高 1px、右侧多占 21px，因此给新槽单独绑定默认关闭的 BOOLEAN。最终副本验证添加两项、移除一项、旧属性切换、变体往返和关闭后布局。正式母版只追加节点及属性。复读原 Key、原属性定义与已有实例的逐层文案、显隐、属性引用及位置尺寸签名（坐标取至 0.001px），未见差异。正式母版新建的临时实例通过增删、开关及适用的变体往返测试，临时框均已移除。范围限当前文件可枚举实例，不含外部消费文件或 HTML 导入。未发布。

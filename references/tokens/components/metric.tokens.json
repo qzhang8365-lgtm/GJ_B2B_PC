@@ -112,7 +112,7 @@
     "colorCard.label.textStyle": { "value": "{中文/S9-CN-R}", "cssClass": "gj-type-cn-s9" },
     "colorCard.value.fontSize": { "value": 20, "unit": "px", "cssVariable": "--ds-component-metric-color-card-value-font-size" },
     "colorCard.value.fontWeight": { "value": 700, "cssVariable": "--ds-component-metric-color-card-value-font-weight" },
-    "colorCard.value.lineHeight": { "value": "normal", "cssVariable": "--ds-component-metric-color-card-value-line-height", "note": "Figma 节点为 GJType Bold 20 / normal，未绑定数字/S4-NUM-S；不要套旧 Metric 的 20/32。" },
+    "colorCard.value.lineHeight": { "value": "normal", "cssVariable": "--ds-component-metric-color-card-value-line-height", "note": "原 Figma 记录为 GJType Bold 20 / normal；生成统一用 GJTypeDisplay，实际 Figma 字体待复核，未绑定数字/S4-NUM-S；不要套旧 Metric 的 20/32。" },
     "colorCard.text": { "value": "{Text/reversal}", "resolved": "#FFFFFF", "cssVariable": "--ds-component-metric-color-card-text" },
     "colorCard.illustration.width": { "value": 80, "unit": "px", "cssVariable": "--ds-component-metric-color-card-illustration-width" },
     "colorCard.illustration.height": { "value": 60, "unit": "px", "cssVariable": "--ds-component-metric-color-card-illustration-height" },

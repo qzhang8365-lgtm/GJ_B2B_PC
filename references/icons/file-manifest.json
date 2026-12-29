@@ -27,7 +27,11 @@
         "excel",
         "file",
         "small"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1698",
+        "componentKey": "5a71434d65a518c9064dd16a4d1c38b67d2f1668"
+      }
     },
     {
       "name": "24px-img",
@@ -41,7 +45,11 @@
         "img",
         "file",
         "small"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1700",
+        "componentKey": "fd7900220927ce3c0b0cc5d1c1be4d6e8a8ef0e1"
+      }
     },
     {
       "name": "24px-pdf",
@@ -55,7 +63,11 @@
         "pdf",
         "file",
         "small"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1703",
+        "componentKey": "b34da8ca096f250deb24f57b60cfe515c7207be5"
+      }
     },
     {
       "name": "24px-ppt",
@@ -69,7 +81,11 @@
         "ppt",
         "file",
         "small"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1699",
+        "componentKey": "63211926d52838260c880062800ec4b9401b19fd"
+      }
     },
     {
       "name": "24px-text",
@@ -83,7 +99,11 @@
         "text",
         "file",
         "small"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1702",
+        "componentKey": "932d1bc64fa88a8210de171e749efdba797c3a56"
+      }
     },
     {
       "name": "24px-word",
@@ -97,7 +117,11 @@
         "word",
         "file",
         "small"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1704",
+        "componentKey": "e09714908b8be74f69cd43537ad886035a79d2e5"
+      }
     },
     {
       "name": "doc",
@@ -110,7 +134,11 @@
         "doc",
         "file",
         "std"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1696",
+        "componentKey": "b6809038ea1dd2aef0e6ca788c8336c3060cea64"
+      }
     },
     {
       "name": "pdf",
@@ -123,7 +151,11 @@
         "pdf",
         "file",
         "std"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1697",
+        "componentKey": "036fe1c7ad4fe31023dc17a10262c8774cd00e28"
+      }
     },
     {
       "name": "pptx",
@@ -136,7 +168,11 @@
         "pptx",
         "file",
         "std"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1701",
+        "componentKey": "59cb4e9a04b80cad737143a0e09a6b749859e955"
+      }
     },
     {
       "name": "xlsx",
@@ -149,7 +185,11 @@
         "xlsx",
         "file",
         "std"
-      ]
+      ],
+      "figma": {
+        "nodeId": "3495:1695",
+        "componentKey": "d937577e91cafe2ff63fe18ea0010580a30344df"
+      }
     }
   ]
 }

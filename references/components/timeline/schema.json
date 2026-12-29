@@ -7,27 +7,1672 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "3655:7446",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-10"
+    "figmaAudit": "done-2026-09-10",
+    "components": {
+      "Timeline_horizontal": {
+        "nodeId": "3666:3072",
+        "componentKey": "90cc339e651912254ff877d6d17b622088386f0e",
+        "note": "位于 Timeline",
+        "nativeTargets": {
+          "3666:3072": {
+            "id": "3666:3072",
+            "nodes": [
+              {
+                "id": "3666:3072",
+                "n": "Timeline_horizontal",
+                "t": "COMPONENT",
+                "p": "4769:2607",
+                "refs": {}
+              },
+              {
+                "id": "3666:3060",
+                "n": "arrow_left",
+                "t": "FRAME",
+                "p": "3666:3072",
+                "refs": {}
+              },
+              {
+                "id": "3666:3057",
+                "n": "icf_Arrow_left",
+                "t": "INSTANCE",
+                "p": "3666:3060",
+                "refs": {},
+                "main": "2463:1791",
+                "set": "icf_Arrow_left"
+              },
+              {
+                "id": "3666:3027",
+                "n": "Timeline_item/horizontal_detail",
+                "t": "INSTANCE",
+                "p": "3666:3072",
+                "refs": {},
+                "main": "3666:3017",
+                "set": "Timeline_item/horizontal_detail"
+              },
+              {
+                "id": "3666:3033",
+                "n": "Timeline_item/horizontal_detail",
+                "t": "INSTANCE",
+                "p": "3666:3072",
+                "refs": {},
+                "main": "3666:3017",
+                "set": "Timeline_item/horizontal_detail"
+              },
+              {
+                "id": "3666:3039",
+                "n": "Timeline_item/horizontal_detail",
+                "t": "INSTANCE",
+                "p": "3666:3072",
+                "refs": {},
+                "main": "3666:3019",
+                "set": "Timeline_item/horizontal_detail"
+              },
+              {
+                "id": "3666:3065",
+                "n": "Timeline_item/horizontal_detail",
+                "t": "INSTANCE",
+                "p": "3666:3072",
+                "refs": {},
+                "main": "3666:3019",
+                "set": "Timeline_item/horizontal_detail"
+              },
+              {
+                "id": "3666:3061",
+                "n": "arrow_left",
+                "t": "FRAME",
+                "p": "3666:3072",
+                "refs": {}
+              },
+              {
+                "id": "3666:3062",
+                "n": "icf_Arrow_right",
+                "t": "INSTANCE",
+                "p": "3666:3061",
+                "refs": {},
+                "main": "2463:1792",
+                "set": "icf_Arrow_right"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-timeline-h",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Timeline_item/horizontal_detail"
+                },
+                "from": ".gj-timeline-h-item",
+                "repeat": true,
+                "required": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_left"
+                },
+                "from": ".gj-timeline-arrow:1",
+                "asset": true
+              },
+              {
+                "target": {
+                  "set": "icf_Arrow_right"
+                },
+                "from": ".gj-timeline-arrow:2",
+                "asset": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3662:127": "Timeline / Documentation：说明或示例画板，仅含实例（42 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Timeline_item/Head": {
+      "nodeId": "3655:7458",
+      "componentSetKey": "fcf107acb9d32507abb1edc66754d5368d4767b8",
+      "defaultVariantId": "3655:7459",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3655:7459",
+          "componentKey": "6161d98ad53cdf8595b334984a1d2357b760a22c",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "true",
+            "Trail ↓": "true",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2913",
+          "componentKey": "80a9972c6bb485da0b0ee071d66b407d14a89c23",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "true",
+            "Trail ↓": "true",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7463",
+          "componentKey": "5414a3622bc0d3cc5645b6ddf100b5257e9609a1",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "true",
+            "Trail ↓": "false",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2919",
+          "componentKey": "b11e2d18e6f70679ede88299909d3d601ae3fcdd",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "true",
+            "Trail ↓": "false",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7466",
+          "componentKey": "a425063cab98dd5b6a125a058251605d35717dea",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "false",
+            "Trail ↓": "true",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2924",
+          "componentKey": "0cecd7d1ea72ff0395e720923a15e54de32571c5",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "false",
+            "Trail ↓": "true",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7470",
+          "componentKey": "e0cb4eb2c2fb1e3aa015d369805356a4dcd9ce55",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "false",
+            "Trail ↓": "false",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2928",
+          "componentKey": "8574d643524cbb88d7cec8f01075323545be3dc2",
+          "properties": {
+            "Type": "Icon",
+            "Trail ↑": "false",
+            "Trail ↓": "false",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7473",
+          "componentKey": "ec2fffdc72019dcd9da4ec17781ea7a72368c55e",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "true",
+            "Trail ↓": "true",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2931",
+          "componentKey": "76c30490bb9a92a5a4e4d675033eb35e0c593df5",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "true",
+            "Trail ↓": "true",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7477",
+          "componentKey": "7bc6bc5098d3e3cd07cf52a9e30d988a8c904684",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "false",
+            "Trail ↓": "true",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2937",
+          "componentKey": "9093bee403e5b11826bf4331d80627d0c4f87bf2",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "false",
+            "Trail ↓": "true",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7480",
+          "componentKey": "4c5e4a44e833ad0d929b0f6e5f90d92d23cb8ff3",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "true",
+            "Trail ↓": "false",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2941",
+          "componentKey": "2d2b84e8dcaabf22eb1b2fb2a2565938a6aea062",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "true",
+            "Trail ↓": "false",
+            "state": "waiting"
+          }
+        },
+        {
+          "nodeId": "3655:7483",
+          "componentKey": "3a2f9772e51de74c212fc9c9474cef9f9d787d3a",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "false",
+            "Trail ↓": "false",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "3666:2945",
+          "componentKey": "a0392ecc276c2050f9870112aad68c486f97c8fd",
+          "properties": {
+            "Type": "Circle",
+            "Trail ↑": "false",
+            "Trail ↓": "false",
+            "state": "waiting"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3655:7459": {
+          "id": "3655:7459",
+          "nodes": [
+            {
+              "id": "3655:7459",
+              "n": "Type=Icon, Trail ↑=true, Trail ↓=true, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3659:7749",
+              "n": "trail-above",
+              "t": "FRAME",
+              "p": "3655:7459",
+              "refs": {}
+            },
+            {
+              "id": "3659:7750",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7749",
+              "refs": {}
+            },
+            {
+              "id": "3655:7462",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3655:7459",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            },
+            {
+              "id": "3659:7754",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3655:7459",
+              "refs": {}
+            },
+            {
+              "id": "3659:7755",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7754",
+              "refs": {}
+            }
+          ]
+        },
+        "3666:2913": {
+          "id": "3666:2913",
+          "nodes": [
+            {
+              "id": "3666:2913",
+              "n": "Type=Icon, Trail ↑=true, Trail ↓=true, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2914",
+              "n": "trail-above",
+              "t": "FRAME",
+              "p": "3666:2913",
+              "refs": {}
+            },
+            {
+              "id": "3666:2915",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2914",
+              "refs": {}
+            },
+            {
+              "id": "3666:2916",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3666:2913",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            },
+            {
+              "id": "3666:2917",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3666:2913",
+              "refs": {}
+            },
+            {
+              "id": "3666:2918",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2917",
+              "refs": {}
+            }
+          ]
+        },
+        "3655:7463": {
+          "id": "3655:7463",
+          "nodes": [
+            {
+              "id": "3655:7463",
+              "n": "Type=Icon, Trail ↑=true, Trail ↓=false, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3659:7898",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3655:7463",
+              "refs": {}
+            },
+            {
+              "id": "3659:7899",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7898",
+              "refs": {}
+            },
+            {
+              "id": "3655:7464",
+              "n": "icon-wrapper",
+              "t": "FRAME",
+              "p": "3655:7463",
+              "refs": {}
+            },
+            {
+              "id": "3655:7465",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3655:7464",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            }
+          ]
+        },
+        "3666:2919": {
+          "id": "3666:2919",
+          "nodes": [
+            {
+              "id": "3666:2919",
+              "n": "Type=Icon, Trail ↑=true, Trail ↓=false, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2920",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3666:2919",
+              "refs": {}
+            },
+            {
+              "id": "3666:2921",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2920",
+              "refs": {}
+            },
+            {
+              "id": "3666:2922",
+              "n": "icon-wrapper",
+              "t": "FRAME",
+              "p": "3666:2919",
+              "refs": {}
+            },
+            {
+              "id": "3666:2923",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3666:2922",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            }
+          ]
+        },
+        "3655:7466": {
+          "id": "3655:7466",
+          "nodes": [
+            {
+              "id": "3655:7466",
+              "n": "Type=Icon, Trail ↑=false, Trail ↓=true, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3655:7468",
+              "n": "icon-wrapper",
+              "t": "FRAME",
+              "p": "3655:7466",
+              "refs": {}
+            },
+            {
+              "id": "3655:7469",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3655:7468",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            },
+            {
+              "id": "3659:7578",
+              "n": "trail-below",
+              "t": "INSTANCE",
+              "p": "3655:7466",
+              "refs": {},
+              "main": "3655:7453",
+              "set": "Divider"
+            }
+          ]
+        },
+        "3666:2924": {
+          "id": "3666:2924",
+          "nodes": [
+            {
+              "id": "3666:2924",
+              "n": "Type=Icon, Trail ↑=false, Trail ↓=true, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2925",
+              "n": "icon-wrapper",
+              "t": "FRAME",
+              "p": "3666:2924",
+              "refs": {}
+            },
+            {
+              "id": "3666:2926",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3666:2925",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            },
+            {
+              "id": "3666:2927",
+              "n": "trail-below",
+              "t": "INSTANCE",
+              "p": "3666:2924",
+              "refs": {},
+              "main": "3655:7453",
+              "set": "Divider"
+            }
+          ]
+        },
+        "3655:7470": {
+          "id": "3655:7470",
+          "nodes": [
+            {
+              "id": "3655:7470",
+              "n": "Type=Icon, Trail ↑=false, Trail ↓=false, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3655:7471",
+              "n": "icon-wrapper",
+              "t": "FRAME",
+              "p": "3655:7470",
+              "refs": {}
+            },
+            {
+              "id": "3655:7472",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3655:7471",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            }
+          ]
+        },
+        "3666:2928": {
+          "id": "3666:2928",
+          "nodes": [
+            {
+              "id": "3666:2928",
+              "n": "Type=Icon, Trail ↑=false, Trail ↓=false, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2929",
+              "n": "icon-wrapper",
+              "t": "FRAME",
+              "p": "3666:2928",
+              "refs": {}
+            },
+            {
+              "id": "3666:2930",
+              "n": "icf_system_check-circle-fill",
+              "t": "INSTANCE",
+              "p": "3666:2929",
+              "refs": {},
+              "main": "3107:2163",
+              "set": "icf_system_check-circle-fill"
+            }
+          ]
+        },
+        "3655:7473": {
+          "id": "3655:7473",
+          "nodes": [
+            {
+              "id": "3655:7473",
+              "n": "Type=Circle, Trail ↑=true, Trail ↓=true, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3659:7861",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3655:7473",
+              "refs": {}
+            },
+            {
+              "id": "3659:7862",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7861",
+              "refs": {}
+            },
+            {
+              "id": "3659:7617",
+              "n": "trail-above",
+              "t": "FRAME",
+              "p": "3655:7473",
+              "refs": {}
+            },
+            {
+              "id": "3659:7618",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7617",
+              "refs": {}
+            },
+            {
+              "id": "3655:7476",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3655:7473",
+              "refs": {}
+            }
+          ]
+        },
+        "3666:2931": {
+          "id": "3666:2931",
+          "nodes": [
+            {
+              "id": "3666:2931",
+              "n": "Type=Circle, Trail ↑=true, Trail ↓=true, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2932",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3666:2931",
+              "refs": {}
+            },
+            {
+              "id": "3666:2933",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2932",
+              "refs": {}
+            },
+            {
+              "id": "3666:2934",
+              "n": "trail-above",
+              "t": "FRAME",
+              "p": "3666:2931",
+              "refs": {}
+            },
+            {
+              "id": "3666:2935",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2934",
+              "refs": {}
+            },
+            {
+              "id": "3666:2936",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3666:2931",
+              "refs": {}
+            }
+          ]
+        },
+        "3655:7477": {
+          "id": "3655:7477",
+          "nodes": [
+            {
+              "id": "3655:7477",
+              "n": "Type=Circle, Trail ↑=false, Trail ↓=true, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3659:7613",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3655:7477",
+              "refs": {}
+            },
+            {
+              "id": "3659:7614",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7613",
+              "refs": {}
+            },
+            {
+              "id": "3655:7479",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3655:7477",
+              "refs": {}
+            }
+          ]
+        },
+        "3666:2937": {
+          "id": "3666:2937",
+          "nodes": [
+            {
+              "id": "3666:2937",
+              "n": "Type=Circle, Trail ↑=false, Trail ↓=true, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2938",
+              "n": "trail-below",
+              "t": "FRAME",
+              "p": "3666:2937",
+              "refs": {}
+            },
+            {
+              "id": "3666:2939",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2938",
+              "refs": {}
+            },
+            {
+              "id": "3666:2940",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3666:2937",
+              "refs": {}
+            }
+          ]
+        },
+        "3655:7480": {
+          "id": "3655:7480",
+          "nodes": [
+            {
+              "id": "3655:7480",
+              "n": "Type=Circle, Trail ↑=true, Trail ↓=false, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3659:7619",
+              "n": "trail-above",
+              "t": "FRAME",
+              "p": "3655:7480",
+              "refs": {}
+            },
+            {
+              "id": "3659:7620",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3659:7619",
+              "refs": {}
+            },
+            {
+              "id": "3655:7482",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3655:7480",
+              "refs": {}
+            }
+          ]
+        },
+        "3666:2941": {
+          "id": "3666:2941",
+          "nodes": [
+            {
+              "id": "3666:2941",
+              "n": "Type=Circle, Trail ↑=true, Trail ↓=false, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2942",
+              "n": "trail-above",
+              "t": "FRAME",
+              "p": "3666:2941",
+              "refs": {}
+            },
+            {
+              "id": "3666:2943",
+              "n": "line",
+              "t": "VECTOR",
+              "p": "3666:2942",
+              "refs": {}
+            },
+            {
+              "id": "3666:2944",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3666:2941",
+              "refs": {}
+            }
+          ]
+        },
+        "3655:7483": {
+          "id": "3655:7483",
+          "nodes": [
+            {
+              "id": "3655:7483",
+              "n": "Type=Circle, Trail ↑=false, Trail ↓=false, state=default",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3655:7484",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3655:7483",
+              "refs": {}
+            }
+          ]
+        },
+        "3666:2945": {
+          "id": "3666:2945",
+          "nodes": [
+            {
+              "id": "3666:2945",
+              "n": "Type=Circle, Trail ↑=false, Trail ↓=false, state=waiting",
+              "t": "COMPONENT",
+              "p": "3655:7458",
+              "refs": {}
+            },
+            {
+              "id": "3666:2946",
+              "n": "Rectangle",
+              "t": "RECTANGLE",
+              "p": "3666:2945",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-timeline-v-head",
+        "classMap": {
+          "Type": {
+            "has:.gj-timeline-v-check": "Icon",
+            "_default": "Circle"
+          },
+          "Trail ↑": {
+            "first-in:.gj-timeline-v": "false",
+            "_default": "true"
+          },
+          "Trail ↓": {
+            "last-in:.gj-timeline-v": "false",
+            "_default": "true"
+          },
+          "state": {
+            "in:.is-wait": "waiting",
+            "_default": "default"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "keepInstances": [
+            "icf_system_check-circle-fill"
+          ],
+          "ignoreHTML": [
+            ".gj-timeline-v-dot",
+            ".gj-timeline-v-check",
+            ".gj-icon"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "when": "in:.gj-timeline-v"
+      }
+    },
+    "Timeline_item/title": {
+      "nodeId": "3659:7525",
+      "componentSetKey": "fb34afde3cbb1e82027bb7265ff0d420950b31ef",
+      "defaultVariantId": "3659:7524",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3659:7524",
+          "componentKey": "f25f23c2def173b00dab7818cc96f2b0c6397c56",
+          "properties": {
+            "align": "vertical",
+            "slot": "false"
+          }
+        },
+        {
+          "nodeId": "3659:7529",
+          "componentKey": "bf27807fa28370bd5b2b12236772063213f196bc",
+          "properties": {
+            "align": "vertical",
+            "slot": "true"
+          }
+        },
+        {
+          "nodeId": "3659:7536",
+          "componentKey": "f8fb9d9d3581b04b8deb2f4ca364bf35c3adca41",
+          "properties": {
+            "align": "horizontal",
+            "slot": "true"
+          }
+        },
+        {
+          "nodeId": "3659:7526",
+          "componentKey": "aa59a9563309310ad07525974ed31b6038d10c6b",
+          "properties": {
+            "align": "horizontal",
+            "slot": "false"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3659:7524": {
+          "id": "3659:7524",
+          "nodes": [
+            {
+              "id": "3659:7524",
+              "n": "align=vertical, slot=false",
+              "t": "COMPONENT",
+              "p": "3659:7525",
+              "refs": {}
+            },
+            {
+              "id": "3659:7521",
+              "n": "2026-04-23",
+              "t": "TEXT",
+              "p": "3659:7524",
+              "refs": {}
+            },
+            {
+              "id": "3659:7522",
+              "n": "Solve initial network problems",
+              "t": "TEXT",
+              "p": "3659:7524",
+              "refs": {}
+            }
+          ]
+        },
+        "3659:7529": {
+          "id": "3659:7529",
+          "nodes": [
+            {
+              "id": "3659:7529",
+              "n": "align=vertical, slot=true",
+              "t": "COMPONENT",
+              "p": "3659:7525",
+              "refs": {}
+            },
+            {
+              "id": "3659:7530",
+              "n": "2026-04-23",
+              "t": "TEXT",
+              "p": "3659:7529",
+              "refs": {}
+            }
+          ]
+        },
+        "3659:7536": {
+          "id": "3659:7536",
+          "nodes": [
+            {
+              "id": "3659:7536",
+              "n": "align=horizontal, slot=true",
+              "t": "COMPONENT",
+              "p": "3659:7525",
+              "refs": {}
+            },
+            {
+              "id": "3659:7537",
+              "n": "2026-04-23",
+              "t": "TEXT",
+              "p": "3659:7536",
+              "refs": {}
+            }
+          ]
+        },
+        "3659:7526": {
+          "id": "3659:7526",
+          "nodes": [
+            {
+              "id": "3659:7526",
+              "n": "align=horizontal, slot=false",
+              "t": "COMPONENT",
+              "p": "3659:7525",
+              "refs": {}
+            },
+            {
+              "id": "3659:7527",
+              "n": "2026-04-23",
+              "t": "TEXT",
+              "p": "3659:7526",
+              "refs": {}
+            },
+            {
+              "id": "3659:7528",
+              "n": "Solve initial network problems",
+              "t": "TEXT",
+              "p": "3659:7526",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-timeline-v-copy",
+        "classMap": {
+          "align": {
+            "is-horizontal": "horizontal",
+            "_default": "vertical"
+          },
+          "slot": {
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "2026-04-23",
+              "from": "strong",
+              "required": true
+            },
+            {
+              "target": "Solve initial network problems",
+              "from": [
+                "span",
+                "p"
+              ],
+              "required": true
+            }
+          ],
+          "instances": [],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Timeline_item/horizontal_cell": {
+      "nodeId": "3659:7621",
+      "componentSetKey": "6d92769e2eeed2e228086553f1069a61e77d5325",
+      "defaultVariantId": "3659:7612",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3659:7612",
+          "componentKey": "089610de638003834cdccdb3d3d788e850cc37f5",
+          "properties": {
+            "type": "start",
+            "checkmark": "false"
+          }
+        },
+        {
+          "nodeId": "3659:7689",
+          "componentKey": "c93ba7bd0d1fb1d8c21c5c54205c1d9f0027f4cb",
+          "properties": {
+            "type": "start",
+            "checkmark": "true"
+          }
+        },
+        {
+          "nodeId": "3659:7630",
+          "componentKey": "238bdb172332bcb5e65fa0441a022b0c5e71b34b",
+          "properties": {
+            "type": "inprogress",
+            "checkmark": "false"
+          }
+        },
+        {
+          "nodeId": "3659:7692",
+          "componentKey": "f60c9b93d1f841e78dc90e942c968764602b2f18",
+          "properties": {
+            "type": "inprogress",
+            "checkmark": "true"
+          }
+        },
+        {
+          "nodeId": "3659:7651",
+          "componentKey": "8279c6d27a440acad7c3500ad9657f862cee952b",
+          "properties": {
+            "type": "end",
+            "checkmark": "false"
+          }
+        },
+        {
+          "nodeId": "3659:7695",
+          "componentKey": "6730e964674789d0036d2baf60fcb8234bc1b862",
+          "properties": {
+            "type": "end",
+            "checkmark": "true"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3659:7612": {
+          "id": "3659:7612",
+          "nodes": [
+            {
+              "id": "3659:7612",
+              "n": "type=start, checkmark=false",
+              "t": "COMPONENT",
+              "p": "3659:7621",
+              "refs": {}
+            },
+            {
+              "id": "3659:7511",
+              "n": "Timeline_item/Head",
+              "t": "INSTANCE",
+              "p": "3659:7612",
+              "refs": {},
+              "main": "3655:7477",
+              "set": "Timeline_item/Head"
+            },
+            {
+              "id": "3659:7539",
+              "n": "Timeline_item/title",
+              "t": "INSTANCE",
+              "p": "3659:7612",
+              "refs": {},
+              "main": "3659:7524",
+              "set": "Timeline_item/title"
+            }
+          ]
+        },
+        "3659:7689": {
+          "id": "3659:7689",
+          "nodes": [
+            {
+              "id": "3659:7689",
+              "n": "type=start, checkmark=true",
+              "t": "COMPONENT",
+              "p": "3659:7621",
+              "refs": {}
+            },
+            {
+              "id": "3659:7690",
+              "n": "Timeline_item/Head",
+              "t": "INSTANCE",
+              "p": "3659:7689",
+              "refs": {},
+              "main": "3655:7466",
+              "set": "Timeline_item/Head"
+            },
+            {
+              "id": "3659:7691",
+              "n": "Timeline_item/title",
+              "t": "INSTANCE",
+              "p": "3659:7689",
+              "refs": {},
+              "main": "3659:7524",
+              "set": "Timeline_item/title"
+            }
+          ]
+        },
+        "3659:7630": {
+          "id": "3659:7630",
+          "nodes": [
+            {
+              "id": "3659:7630",
+              "n": "type=inprogress, checkmark=false",
+              "t": "COMPONENT",
+              "p": "3659:7621",
+              "refs": {}
+            },
+            {
+              "id": "3659:7631",
+              "n": "Timeline_item/Head",
+              "t": "INSTANCE",
+              "p": "3659:7630",
+              "refs": {},
+              "main": "3655:7473",
+              "set": "Timeline_item/Head"
+            },
+            {
+              "id": "3659:7632",
+              "n": "Timeline_item/title",
+              "t": "INSTANCE",
+              "p": "3659:7630",
+              "refs": {},
+              "main": "3659:7524",
+              "set": "Timeline_item/title"
+            }
+          ]
+        },
+        "3659:7692": {
+          "id": "3659:7692",
+          "nodes": [
+            {
+              "id": "3659:7692",
+              "n": "type=inprogress, checkmark=true",
+              "t": "COMPONENT",
+              "p": "3659:7621",
+              "refs": {}
+            },
+            {
+              "id": "3659:7693",
+              "n": "Timeline_item/Head",
+              "t": "INSTANCE",
+              "p": "3659:7692",
+              "refs": {},
+              "main": "3655:7459",
+              "set": "Timeline_item/Head"
+            },
+            {
+              "id": "3659:7694",
+              "n": "Timeline_item/title",
+              "t": "INSTANCE",
+              "p": "3659:7692",
+              "refs": {},
+              "main": "3659:7524",
+              "set": "Timeline_item/title"
+            }
+          ]
+        },
+        "3659:7651": {
+          "id": "3659:7651",
+          "nodes": [
+            {
+              "id": "3659:7651",
+              "n": "type=end, checkmark=false",
+              "t": "COMPONENT",
+              "p": "3659:7621",
+              "refs": {}
+            },
+            {
+              "id": "3659:7652",
+              "n": "Timeline_item/Head",
+              "t": "INSTANCE",
+              "p": "3659:7651",
+              "refs": {},
+              "main": "3655:7480",
+              "set": "Timeline_item/Head"
+            },
+            {
+              "id": "3659:7653",
+              "n": "Timeline_item/title",
+              "t": "INSTANCE",
+              "p": "3659:7651",
+              "refs": {},
+              "main": "3659:7524",
+              "set": "Timeline_item/title"
+            }
+          ]
+        },
+        "3659:7695": {
+          "id": "3659:7695",
+          "nodes": [
+            {
+              "id": "3659:7695",
+              "n": "type=end, checkmark=true",
+              "t": "COMPONENT",
+              "p": "3659:7621",
+              "refs": {}
+            },
+            {
+              "id": "3659:7890",
+              "n": "Timeline_item/Head",
+              "t": "INSTANCE",
+              "p": "3659:7695",
+              "refs": {},
+              "main": "3655:7463",
+              "set": "Timeline_item/Head"
+            },
+            {
+              "id": "3659:7697",
+              "n": "Timeline_item/title",
+              "t": "INSTANCE",
+              "p": "3659:7695",
+              "refs": {},
+              "main": "3659:7524",
+              "set": "Timeline_item/title"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-timeline-v-item",
+        "classMap": {
+          "type": {
+            "first-in:.gj-timeline-v": "start",
+            "last-in:.gj-timeline-v": "end",
+            "_default": "inprogress"
+          },
+          "checkmark": {
+            "has:.gj-timeline-v-check": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Timeline_item/Head"
+              },
+              "from": ".gj-timeline-v-head",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Timeline_item/title"
+              },
+              "from": ".gj-timeline-v-copy",
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Timeline_vertical": {
+      "nodeId": "3659:7810",
+      "componentSetKey": "06ca853a2358d510e28624693d9b5380b142c4f5",
+      "defaultVariantId": "3659:7809",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3659:7809",
+          "componentKey": "a932668f76e56f2238c15755c9f9a099b7c71ddf",
+          "properties": {
+            "style": "dot"
+          }
+        },
+        {
+          "nodeId": "3659:7811",
+          "componentKey": "36b4b895093918e1ed41c7ff912961ed0f79bb08",
+          "properties": {
+            "style": "checkmark"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3659:7809": {
+          "id": "3659:7809",
+          "nodes": [
+            {
+              "id": "3659:7809",
+              "n": "style=dot",
+              "t": "COMPONENT",
+              "p": "3659:7810",
+              "refs": {}
+            },
+            {
+              "id": "3659:7763",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7809",
+              "refs": {},
+              "main": "3659:7612",
+              "set": "Timeline_item/horizontal_cell"
+            },
+            {
+              "id": "3659:7780",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7809",
+              "refs": {},
+              "main": "3659:7630",
+              "set": "Timeline_item/horizontal_cell"
+            },
+            {
+              "id": "3659:7798",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7809",
+              "refs": {},
+              "main": "3659:7630",
+              "set": "Timeline_item/horizontal_cell"
+            },
+            {
+              "id": "3659:7790",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7809",
+              "refs": {},
+              "main": "3659:7651",
+              "set": "Timeline_item/horizontal_cell"
+            }
+          ]
+        },
+        "3659:7811": {
+          "id": "3659:7811",
+          "nodes": [
+            {
+              "id": "3659:7811",
+              "n": "style=checkmark",
+              "t": "COMPONENT",
+              "p": "3659:7810",
+              "refs": {}
+            },
+            {
+              "id": "3659:7848",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7811",
+              "refs": {},
+              "main": "3659:7689",
+              "set": "Timeline_item/horizontal_cell"
+            },
+            {
+              "id": "3659:7992",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7811",
+              "refs": {},
+              "main": "3659:7692",
+              "set": "Timeline_item/horizontal_cell"
+            },
+            {
+              "id": "3659:8036",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7811",
+              "refs": {},
+              "main": "3659:7692",
+              "set": "Timeline_item/horizontal_cell"
+            },
+            {
+              "id": "3659:8014",
+              "n": "Timeline_item/horizontal_cell",
+              "t": "INSTANCE",
+              "p": "3659:7811",
+              "refs": {},
+              "main": "3659:7695",
+              "set": "Timeline_item/horizontal_cell"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-timeline-v",
+        "classMap": {
+          "style": {
+            "has:.gj-timeline-v-check": "checkmark",
+            "_default": "dot"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Timeline_item/horizontal_cell"
+              },
+              "from": ".gj-timeline-v-item",
+              "repeat": true,
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Timeline_item/vertical_Head": {
+      "nodeId": "3666:3005",
+      "componentSetKey": "171cf06ac16be23ecc99cb22a60753752c4910f7",
+      "defaultVariantId": "3666:3004",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3666:3004",
+          "componentKey": "d1bc702de4e1d5a2fbb27945d8e56f594e8415f5",
+          "properties": {
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "3666:3006",
+          "componentKey": "1a2e047268ae4d5b279b66cc1a248abd816fb91c",
+          "properties": {
+            "state": "waiting"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-timeline-v-head",
+        "classMap": {
+          "state": {
+            "in:.is-wait": "waiting",
+            "_default": "finished"
+          }
+        },
+        "unless": "in:.gj-timeline-v"
+      }
+    },
+    "Timeline_item/horizontal_detail": {
+      "nodeId": "3666:3018",
+      "componentSetKey": "904ae81df416415d54c7715f7eca6089dd316099",
+      "defaultVariantId": "3666:3017",
+      "componentProperties": {
+        "date#3666:0": {
+          "type": "TEXT",
+          "default": "2024年10-12月"
+        },
+        "discription#3666:3": {
+          "type": "TEXT",
+          "default": "成功签约波段掘金，服务有效期延长至2023-12-31"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3666:3017",
+          "componentKey": "9b7f4010b910cec616b8653a3caa6ad549721968",
+          "properties": {
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "3666:3019",
+          "componentKey": "c10687266e01f8dfd9c8eda3ae3f07cd8e9557c1",
+          "properties": {
+            "state": "waiting"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-timeline-h-item",
+        "classMap": {
+          "state": {
+            "is-finished": "finished",
+            "_default": "waiting"
+          }
+        },
+        "textMap": {
+          "date#3666:0": "strong",
+          "discription#3666:3": "p"
+        }
+      }
+    }
   },
   "purpose": "呈现事件历史或有限阶段记录。",
   "figma": {
     "componentSets": 6,
     "standaloneSymbols": 1,
     "componentSetNodes": [
-      {"nodeId": "3655:7458", "name": "Timeline_item/Head", "variants": 16, "defaultVariant": "3655:7459"},
-      {"nodeId": "3659:7525", "name": "Timeline_item/title", "variants": 4, "defaultVariant": "3659:7524"},
-      {"nodeId": "3659:7621", "name": "Timeline_item/horizontal_cell", "variants": 6, "defaultVariant": "3659:7612"},
-      {"nodeId": "3659:7810", "name": "Timeline_vertical", "variants": 2, "defaultVariant": "3659:7809"},
-      {"nodeId": "3666:3005", "name": "Timeline_item/vertical_Head", "variants": 2, "defaultVariant": "3666:3004"},
-      {"nodeId": "3666:3018", "name": "Timeline_item/horizontal_cell", "variants": 2, "defaultVariant": "3666:3017"}
+      {
+        "nodeId": "3655:7458",
+        "name": "Timeline_item/Head",
+        "variants": 16,
+        "defaultVariant": "3655:7459"
+      },
+      {
+        "nodeId": "3659:7525",
+        "name": "Timeline_item/title",
+        "variants": 4,
+        "defaultVariant": "3659:7524"
+      },
+      {
+        "nodeId": "3659:7621",
+        "name": "Timeline_item/horizontal_cell",
+        "variants": 6,
+        "defaultVariant": "3659:7612"
+      },
+      {
+        "nodeId": "3659:7810",
+        "name": "Timeline_vertical",
+        "variants": 2,
+        "defaultVariant": "3659:7809"
+      },
+      {
+        "nodeId": "3666:3005",
+        "name": "Timeline_item/vertical_Head",
+        "variants": 2,
+        "defaultVariant": "3666:3004"
+      },
+      {
+        "nodeId": "3666:3018",
+        "name": "Timeline_item/horizontal_cell",
+        "variants": 2,
+        "defaultVariant": "3666:3017"
+      }
     ],
-    "standaloneNodes": [{"nodeId": "3666:3072", "name": "Timeline_horizontal", "width": 676, "height": 112}]
+    "standaloneNodes": [
+      {
+        "nodeId": "3666:3072",
+        "name": "Timeline_horizontal",
+        "width": 676,
+        "height": 112
+      }
+    ]
   },
-  "properties": {"direction": ["Vertical", "Horizontal"], "nodeStyle": ["Dot", "Checkmark"], "items": "TimelineItem[]", "order": ["ascending", "descending"]},
-  "defaults": {"direction": "Vertical", "nodeStyle": "Dot", "order": "ascending"},
-  "itemStates": ["Finished", "Waiting"],
-  "dimensions": {"nodeContainer": 20, "dot": 10, "checkmark": 16, "title": "中文/S5-CN-S", "verticalDescription": "中文/S9-CN-R", "horizontalDescription": "中文/S8-CN-R", "horizontalItem": [155, 112]},
-  "behavior": {"order": "Use real-time ascending order by default; descending must be explicit and consistent.", "interaction": "Items are noninteractive unless detail navigation is explicitly enabled."},
+  "properties": {
+    "direction": [
+      "Vertical",
+      "Horizontal"
+    ],
+    "nodeStyle": [
+      "Dot",
+      "Checkmark"
+    ],
+    "items": "TimelineItem[]",
+    "order": [
+      "ascending",
+      "descending"
+    ]
+  },
+  "defaults": {
+    "direction": "Vertical",
+    "nodeStyle": "Dot",
+    "order": "ascending"
+  },
+  "itemStates": [
+    "Finished",
+    "Waiting"
+  ],
+  "dimensions": {
+    "nodeContainer": 20,
+    "dot": 10,
+    "checkmark": 16,
+    "title": "中文/S5-CN-S",
+    "verticalDescription": "中文/S9-CN-R",
+    "horizontalDescription": "中文/S8-CN-R",
+    "horizontalItem": [
+      155,
+      112
+    ]
+  },
+  "behavior": {
+    "order": "Use real-time ascending order by default; descending must be explicit and consistent.",
+    "interaction": "Items are noninteractive unless detail navigation is explicitly enabled."
+  },
   "constraints": [
     "Finished nodes are continuous; Waiting cannot appear between Finished nodes.",
     "Checkmark means completed only.",
@@ -36,10 +1681,46 @@
     "Waiting 只改节点色，不改标题/说明颜色。",
     "纵向连接线绑定 Border/hover，不是 Border/secondary。"
   ],
-  "dependencies": ["Empty", "Icon"],
+  "dependencies": [
+    "Empty",
+    "Icon"
+  ],
   "confirmedDecisions": [
     "2026-09-10：页 3655:7446 实收 6 套 / 32 variants / 1 standalone，与 inventory 一致。",
     "标题 Text Style 为 中文/S5-CN-S；纵向说明 S9 + Text/Secondary；横向 cell 说明 S8 + Text/Tertiary。",
     "纵向圆点 finished 绑 Brand/GJ_Blue；勾选绑 Feedback/brand。"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-timeline-v",
+      "gj-timeline-v-item",
+      "gj-timeline-v-head",
+      "gj-timeline-h",
+      "gj-timeline-h-item",
+      "gj-timeline-v-copy"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-timeline-v",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-timeline-v-item",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-timeline-h",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-timeline-v-head",
+        "reason": "旧方向命名母版归 Timeline_item/horizontal_cell 内部使用，不能替代现有 vertical_Head；保留实际连线方向。"
+      },
+      {
+        "rootClass": "gj-timeline-v-copy",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

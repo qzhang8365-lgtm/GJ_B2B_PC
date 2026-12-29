@@ -4,7 +4,8 @@
   "source": {
     "componentSchema": "references/components/radio/schema.json",
     "confirmedRules": "references/design-system-rules.md#radio-单选框",
-    "implementation": "assets/styles/gj-b2b-components.css#.gj-radio"
+    "implementation": "assets/styles/gj-b2b-components.css#.gj-radio",
+    "uncheckedMousedownAudit": "2026-12-10 在原 Radio button 集补齐 unchecked + mousedown，16×16 占位、0.96 视觉缩放；颜色 Token 未改。"
   },
   "properties": {
     "checked": {

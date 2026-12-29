@@ -14,7 +14,856 @@
       "4208:19104"
     ],
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09; re-verified-2026-09-10-SEA-002-and-SEA-003-closed"
+    "figmaAudit": "done-2026-09-09; re-verified-2026-09-10-SEA-002-and-SEA-003-closed",
+    "components": {
+      "Search_result_list": {
+        "nodeId": "4208:19104",
+        "componentKey": "c132a7ce32177a7c674c36d9fd1506d35a3c8bbb",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "4208:19104": {
+            "id": "4208:19104",
+            "nodes": [
+              {
+                "id": "4208:19104",
+                "n": "Search_result_list",
+                "t": "COMPONENT",
+                "p": "2638:2417",
+                "refs": {}
+              },
+              {
+                "id": "4208:19092",
+                "n": "Search_item/result",
+                "t": "INSTANCE",
+                "p": "4208:19104",
+                "refs": {},
+                "main": "4208:19088",
+                "set": "Search_item/result"
+              },
+              {
+                "id": "4208:19094",
+                "n": "Search_item/result",
+                "t": "INSTANCE",
+                "p": "4208:19104",
+                "refs": {},
+                "main": "4208:19088",
+                "set": "Search_item/result"
+              },
+              {
+                "id": "4208:19098",
+                "n": "Search_item/result",
+                "t": "INSTANCE",
+                "p": "4208:19104",
+                "refs": {},
+                "main": "4208:19088",
+                "set": "Search_item/result"
+              },
+              {
+                "id": "4208:19101",
+                "n": "Search_item/result",
+                "t": "INSTANCE",
+                "p": "4208:19104",
+                "refs": {},
+                "main": "4208:19088",
+                "set": "Search_item/result"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-search-results",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [
+              {
+                "target": {
+                  "set": "Search_item/result"
+                },
+                "from": ".gj-search-result",
+                "repeat": true,
+                "required": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "2982:5786": "搜索框SearchBox：说明或示例画板，仅含实例（9 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Search-component": {
+      "nodeId": "2982:4993",
+      "componentSetKey": "188b3fbe11246be4c3e9c5c1b3c60c4d58fc1e3a",
+      "defaultVariantId": "2982:4992",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2982:4992",
+          "componentKey": "4595ca0f4a7969ea7eb479aa54bcf0df42289ed7",
+          "properties": {
+            "state": "default",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "2982:5070",
+          "componentKey": "7475d7818031768284ca9d0178a1e5b61ad1301b",
+          "properties": {
+            "state": "default",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "2982:5184",
+          "componentKey": "91b9055f39b6b1f41e453c4b3521d767323dab15",
+          "properties": {
+            "state": "default",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "2982:4991",
+          "componentKey": "5245fec5f8aafa1926d7095498af08918be876da",
+          "properties": {
+            "state": "focused",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "2982:5073",
+          "componentKey": "bd03438d5b31592d446f5d1968ba0b8ec6a63329",
+          "properties": {
+            "state": "focused",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "2982:5187",
+          "componentKey": "b77d01610ff7171467a3589a765405b28431f4f8",
+          "properties": {
+            "state": "focused",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "2982:4990",
+          "componentKey": "405c97274e6b84d1a8a5f850eae38d8945cea007",
+          "properties": {
+            "state": "filled",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "2982:5076",
+          "componentKey": "84e8e12887a6e0d42f685029bd4bf3be9f7e50e9",
+          "properties": {
+            "state": "filled",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "2982:5190",
+          "componentKey": "98b5349d9dad977ea1dde92c6f0892a37c32a964",
+          "properties": {
+            "state": "filled",
+            "Size": "Large"
+          }
+        },
+        {
+          "nodeId": "2982:4989",
+          "componentKey": "d08cad2b35393f9d088536d3bf41a727a4c85227",
+          "properties": {
+            "state": "disabled",
+            "Size": "Medium"
+          }
+        },
+        {
+          "nodeId": "2982:5079",
+          "componentKey": "80714bf0134235c27085a47ff4df22b5d9c5c906",
+          "properties": {
+            "state": "disabled",
+            "Size": "Small"
+          }
+        },
+        {
+          "nodeId": "2982:5193",
+          "componentKey": "c3cc08253fa832ad409e26defb7adb52fef008d6",
+          "properties": {
+            "state": "disabled",
+            "Size": "Large"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "2982:4992": {
+          "id": "2982:4992",
+          "nodes": [
+            {
+              "id": "2982:4992",
+              "n": "state=default, Size=Medium",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:4923",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:4992",
+              "refs": {},
+              "main": "2982:4910",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:4915",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:4992",
+              "refs": {},
+              "main": "2647:908",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5070": {
+          "id": "2982:5070",
+          "nodes": [
+            {
+              "id": "2982:5070",
+              "n": "state=default, Size=Small",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5071",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5070",
+              "refs": {},
+              "main": "2982:4912",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5072",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5070",
+              "refs": {},
+              "main": "2647:876",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5184": {
+          "id": "2982:5184",
+          "nodes": [
+            {
+              "id": "2982:5184",
+              "n": "state=default, Size=Large",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5185",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5184",
+              "refs": {},
+              "main": "2982:4911",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5186",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5184",
+              "refs": {},
+              "main": "2647:844",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:4991": {
+          "id": "2982:4991",
+          "nodes": [
+            {
+              "id": "2982:4991",
+              "n": "state=focused, Size=Medium",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:4932",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:4991",
+              "refs": {},
+              "main": "2982:4903",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:4933",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:4991",
+              "refs": {},
+              "main": "2647:908",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5073": {
+          "id": "2982:5073",
+          "nodes": [
+            {
+              "id": "2982:5073",
+              "n": "state=focused, Size=Small",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5074",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5073",
+              "refs": {},
+              "main": "2982:4904",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5075",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5073",
+              "refs": {},
+              "main": "2647:876",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5187": {
+          "id": "2982:5187",
+          "nodes": [
+            {
+              "id": "2982:5187",
+              "n": "state=focused, Size=Large",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5188",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5187",
+              "refs": {},
+              "main": "2982:4902",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5189",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5187",
+              "refs": {},
+              "main": "2647:844",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:4990": {
+          "id": "2982:4990",
+          "nodes": [
+            {
+              "id": "2982:4990",
+              "n": "state=filled, Size=Medium",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:4951",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:4990",
+              "refs": {},
+              "main": "2982:4906",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:4952",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:4990",
+              "refs": {},
+              "main": "2647:908",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5076": {
+          "id": "2982:5076",
+          "nodes": [
+            {
+              "id": "2982:5076",
+              "n": "state=filled, Size=Small",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5077",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5076",
+              "refs": {},
+              "main": "2982:4905",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5078",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5076",
+              "refs": {},
+              "main": "2647:876",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5190": {
+          "id": "2982:5190",
+          "nodes": [
+            {
+              "id": "2982:5190",
+              "n": "state=filled, Size=Large",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5191",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5190",
+              "refs": {},
+              "main": "2982:4913",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5192",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5190",
+              "refs": {},
+              "main": "2647:844",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:4989": {
+          "id": "2982:4989",
+          "nodes": [
+            {
+              "id": "2982:4989",
+              "n": "state=disabled, Size=Medium",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:4973",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:4989",
+              "refs": {},
+              "main": "2982:4909",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:4974",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:4989",
+              "refs": {},
+              "main": "2647:914",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5079": {
+          "id": "2982:5079",
+          "nodes": [
+            {
+              "id": "2982:5079",
+              "n": "state=disabled, Size=Small",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5080",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5079",
+              "refs": {},
+              "main": "2982:4908",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5081",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5079",
+              "refs": {},
+              "main": "2647:882",
+              "set": "Button"
+            }
+          ]
+        },
+        "2982:5193": {
+          "id": "2982:5193",
+          "nodes": [
+            {
+              "id": "2982:5193",
+              "n": "state=disabled, Size=Large",
+              "t": "COMPONENT",
+              "p": "2982:4993",
+              "refs": {}
+            },
+            {
+              "id": "2982:5194",
+              "n": "Component 2",
+              "t": "INSTANCE",
+              "p": "2982:5193",
+              "refs": {},
+              "main": "2982:4907",
+              "set": "Search-Box"
+            },
+            {
+              "id": "2982:5195",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "2982:5193",
+              "refs": {},
+              "main": "2647:850",
+              "set": "Button"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-search-group",
+        "classMap": {
+          "state": {
+            "has:.gj-search-disabled": "disabled",
+            "has:.gj-search-focused": "focused",
+            "has:.gj-search-filled": "filled",
+            "_default": "default"
+          },
+          "Size": {
+            "has:.gj-search-small": "Small",
+            "has:.gj-search-large": "Large",
+            "_default": "Medium"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Search-Box"
+              },
+              "from": ".gj-search",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Button"
+              },
+              "from": ".gj-btn",
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Search-Box": {
+      "nodeId": "2982:4914",
+      "componentSetKey": "1e1893e517cde7f37c57bb60cca33e155b65a06d",
+      "defaultVariantId": "2982:4910",
+      "componentProperties": {
+        "Search icon#2982:0": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "placeholder#4286:193": {
+          "type": "TEXT",
+          "default": "输入关键词搜索"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2982:4910",
+          "componentKey": "823bfd9d6c9e8b39f18882512caf4257864c54f1",
+          "properties": {
+            "Size": "Medium",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "2982:4912",
+          "componentKey": "8e3e7b9366e4e30f26310970296be898670578cb",
+          "properties": {
+            "Size": "Small",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "2982:4911",
+          "componentKey": "2f8f2b8a248b50f76a3c213cf2b11c2285c66d34",
+          "properties": {
+            "Size": "Large",
+            "state": "default"
+          }
+        },
+        {
+          "nodeId": "2982:4909",
+          "componentKey": "7c0150d4bc24e521980b9f5a32232aee4fbe33e0",
+          "properties": {
+            "Size": "Medium",
+            "state": "disabled"
+          }
+        },
+        {
+          "nodeId": "2982:4908",
+          "componentKey": "72b12569edccdf7e2c893d9608e704bd35afaaf1",
+          "properties": {
+            "Size": "Small",
+            "state": "disabled"
+          }
+        },
+        {
+          "nodeId": "2982:4907",
+          "componentKey": "1e387cf38cd269150c5e629e7ffffbbd4db8430c",
+          "properties": {
+            "Size": "Large",
+            "state": "disabled"
+          }
+        },
+        {
+          "nodeId": "2982:4906",
+          "componentKey": "e035176a000a070ba60957f9d2779f65012a8fd3",
+          "properties": {
+            "Size": "Medium",
+            "state": "filled"
+          }
+        },
+        {
+          "nodeId": "2982:4905",
+          "componentKey": "af05cf5666437a3fe0ce4e4b614f916dd10542cf",
+          "properties": {
+            "Size": "Small",
+            "state": "filled"
+          }
+        },
+        {
+          "nodeId": "2982:4913",
+          "componentKey": "2aa5df31fa0c272a153777f364176cbc662aba8e",
+          "properties": {
+            "Size": "Large",
+            "state": "filled"
+          }
+        },
+        {
+          "nodeId": "2982:4903",
+          "componentKey": "045c5fc8eb8c2e34a4a6db38bc5df36f1925c62a",
+          "properties": {
+            "Size": "Medium",
+            "state": "focused"
+          }
+        },
+        {
+          "nodeId": "2982:4904",
+          "componentKey": "48681b58156e53e5b5947fc2d38f6185d29a06e4",
+          "properties": {
+            "Size": "Small",
+            "state": "focused"
+          }
+        },
+        {
+          "nodeId": "2982:4902",
+          "componentKey": "8244c35cbd4442d6ff763810f2f89284721f3bc2",
+          "properties": {
+            "Size": "Large",
+            "state": "focused"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-search",
+        "classMap": {
+          "Size": {
+            "gj-search-small": "Small",
+            "gj-search-large": "Large",
+            "_default": "Medium"
+          },
+          "state": {
+            "gj-search-disabled": "disabled",
+            "has:input[disabled]": "disabled",
+            "gj-search-focused": "focused",
+            "gj-search-filled": "filled",
+            "has:input[value]": "filled",
+            "_default": "default"
+          }
+        },
+        "textMap": {
+          "placeholder#4286:193": [
+            "input@value",
+            "input@placeholder"
+          ]
+        },
+        "boolMap": {
+          "Search icon#2982:0": "has:.gj-search-icon"
+        },
+        "note": "搜索框外侧的搜索按钮是独立 Button 组件，单独标记；带按钮的组合 Search-component 暂不对应。"
+      }
+    },
+    "Search_item/result": {
+      "nodeId": "4208:19089",
+      "componentSetKey": "e1ee9112f5e9cf55afc36ae964ce40b64ab3d397",
+      "defaultVariantId": "4208:19088",
+      "componentProperties": {
+        "result#4208:26": {
+          "type": "TEXT",
+          "default": "搜索结果"
+        },
+        "highlight#4208:29": {
+          "type": "TEXT",
+          "default": "高亮"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4208:19088",
+          "componentKey": "69022a119b0e31322394162da5f58d8f6fe27fac",
+          "properties": {
+            "state": "result_highlight"
+          }
+        },
+        {
+          "nodeId": "4208:19090",
+          "componentKey": "beeaf6d7283cab14ab859cfc4b741cda0074452b",
+          "properties": {
+            "state": "hover"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "4208:19088": {
+          "id": "4208:19088",
+          "nodes": [
+            {
+              "id": "4208:19088",
+              "n": "state=result_highlight",
+              "t": "COMPONENT",
+              "p": "4208:19089",
+              "refs": {}
+            },
+            {
+              "id": "4208:19086",
+              "n": "搜索结果",
+              "t": "TEXT",
+              "p": "4208:19088",
+              "refs": {
+                "characters": "result#4208:26"
+              }
+            },
+            {
+              "id": "4208:19105",
+              "n": "高亮",
+              "t": "TEXT",
+              "p": "4208:19088",
+              "refs": {
+                "characters": "highlight#4208:29"
+              }
+            }
+          ]
+        },
+        "4208:19090": {
+          "id": "4208:19090",
+          "nodes": [
+            {
+              "id": "4208:19090",
+              "n": "state=hover",
+              "t": "COMPONENT",
+              "p": "4208:19089",
+              "refs": {}
+            },
+            {
+              "id": "4208:19091",
+              "n": "搜索结果",
+              "t": "TEXT",
+              "p": "4208:19090",
+              "refs": {
+                "characters": "result#4208:26"
+              }
+            },
+            {
+              "id": "4208:19111",
+              "n": "高亮",
+              "t": "TEXT",
+              "p": "4208:19090",
+              "refs": {
+                "characters": "highlight#4208:29"
+              }
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-search-result",
+        "classMap": {
+          "state": {
+            "gj-search-result-active": "hover",
+            "_default": "result_highlight"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "richTexts": [
+            {
+              "target": {
+                "name": "搜索结果"
+              },
+              "from": "@self",
+              "highlight": ".gj-search-highlight",
+              "required": true
+            }
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    }
   },
   "purpose": "输入查询词并通过确认按钮或即时联想发起搜索。",
   "implementation": {
@@ -201,5 +1050,28 @@
       "decision": "SEA-002 已全部关闭。Search-Box 与 Search-component 的 state 均统一为 default/focused/filled/disabled；Search-component 原 defalut/typing/disable 已分别修正为 default/focused/disabled。现行 schema、mapping 与 Token 只使用规范值。",
       "source": "用户告知 + Figma 只读复查（get_metadata/get_design_context，节点 2982:4914、2982:4993）"
     }
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-search",
+      "gj-search-group",
+      "gj-search-results",
+      "gj-search-result"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-search-group",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-search-results",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      },
+      {
+        "rootClass": "gj-search-result",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

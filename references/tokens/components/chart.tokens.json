@@ -323,7 +323,7 @@
   "behavior": {
     "series": "按出现顺序使用全局 Chart/CH01–CH10 与 --ds-chart-ch01–10；不在组件层再复制一套色。",
     "legend": "默认横向 16px；饼/环右侧或空间不足时纵向 8px。",
-    "numericFont": "仅 Gauge / Progress / Progress Ring 核心值使用 GJType；轴、标签、普通图表数字使用 UI 字体。",
+    "numericFont": "仅 Gauge / Progress / Progress Ring 核心值使用 GJTypeDisplay；轴、标签、普通图表数字使用 UI 字体。",
     "indicator": "默认不铺满数据圆点；Hover 临时出现，Selected 持续。",
     "layout": "轴线预留宽高按内容实测，不固定像素；柱宽/类目间距按公式计算，详见 rules.md「整体比例与轴线搭配」。响应式收缩顺序：图例收纳到下方 → 类目间距压缩到 8px 下限 → 减少可见刻度密度 → 柱状图横向滚动或切横向布局。"
   }

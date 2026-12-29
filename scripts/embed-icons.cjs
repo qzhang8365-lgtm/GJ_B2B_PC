@@ -3,16 +3,24 @@
  * 将 PC 原型页使用的 SVG 图标、Skill 图片和转换运行时写进 HTML 本身，
  * 让 Chrome file:// 与 Figma「Capture design / 网页导入」能保留图标、图片和 1px 描边。
  *
+ * 设计画幅：可选 --design-width=宽度，--check 同时校验根标签的平台与设计宽度。
  * 用法：node scripts/embed-icons.cjs <页面.html> [更多页面.html] [--check]
- * 默认直接改写原文件；--check 只检查固定内嵌区块是否存在且与当前依赖一致。
+ * 默认直接改写原文件；--check 检查画幅及固定内嵌区块是否存在且与当前依赖一致。
  */
 const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
+const general = require('./lib/general-icons.cjs');
+const { normalizeHTML } = require('./lib/color-source.cjs');
+const { readStyles, markTextStyles } = require('./lib/text-style-key.cjs');
+const textStyles = readStyles();
+const {readRegistry, markVariableKeys} = require('./lib/variable-key.cjs');
+const variableRegistry = readRegistry();
 const ASSET_ROOT = path.join(ROOT, 'assets');
 const ICON_ROOT = path.join(ASSET_ROOT, 'icons', 'iconfont');
 const COMPONENT_CSS = path.join(ASSET_ROOT, 'styles', 'gj-b2b-components.css');
+const refs = require('./lib/references.cjs');
 const COMPONENT_ROOT = path.join(ROOT, 'references', 'components');
 const SCRIPT_ROOT = path.join(ASSET_ROOT, 'scripts');
 const RUNTIME_PATH = path.join(SCRIPT_ROOT, 'gj-b2b-inline-icons.js');
@@ -44,7 +52,7 @@ const sharedScripts = fs.readdirSync(SCRIPT_ROOT)
   .map(filename => ({ file: path.join(SCRIPT_ROOT, filename), text: fs.readFileSync(path.join(SCRIPT_ROOT, filename), 'utf8') }));
 const componentTemplates = walkFiles(COMPONENT_ROOT)
   .filter(filename => /\.(?:css|html|js|json|md)$/i.test(filename))
-  .map(filename => ({ file: filename, text: fs.readFileSync(filename, 'utf8') }));
+  .map(filename => ({ file: filename, text: refs.readFileSync(filename, 'utf8') }));
 
 const commonIcons = new Set([
   ...iconNamesIn(componentCss),
@@ -67,6 +75,33 @@ for (const pageArgument of pages) {
   }
 
   const original = fs.readFileSync(file, 'utf8');
+  let marked;
+  try { marked = markDesignWidth(original, 'pc', 1440); }
+  catch (error) { console.error(pageArgument, error.message); failures++; continue; }
+  if (check && marked !== original) {
+    console.error('设计画幅标记缺失或与指定值不符：', file);
+    failures++;
+    continue;
+  }
+  const textMetadata = markTextStyles(marked, textStyles);
+  if (textMetadata.issues.length || (check && textMetadata.html !== marked)) {
+    console.error('文字样式 Key 检查失败：', file, textMetadata.issues.join('; ') || '需要重新执行 embed-icons.cjs');
+    failures++; continue;
+  }
+  marked = textMetadata.html;
+  const withColors = normalizeHTML(marked);
+  if (check && withColors !== marked) {
+    console.error('颜色变量缺少独立声明，请重新执行 embed-icons.cjs：', file);
+    failures++;
+    continue;
+  }
+  marked = withColors;
+  const variableMetadata = markVariableKeys(marked, variableRegistry);
+  if (variableMetadata.issues.length || (check && variableMetadata.html !== marked)) {
+    console.error('变量 Key 检查失败：', file, variableMetadata.issues.join('; ') || '需要重新执行 embed-icons.cjs');
+    failures++; continue;
+  }
+  marked = variableMetadata.html;
   if (original.includes(START) !== original.includes(END)) {
     console.error(`内嵌标记不完整，请先修复：${pageArgument}`);
     failures++;
@@ -100,8 +135,8 @@ for (const pageArgument of pages) {
   const iconData = {};
   for (const name of [...icons].sort()) {
     const iconFile = path.join(ICON_ROOT, `${name}.svg`);
-    if (!fs.existsSync(iconFile)) continue;
-    iconData[name] = cleanMaskSvg(fs.readFileSync(iconFile, 'utf8'));
+    if (!general.exists(iconFile)) continue;
+    iconData[name] = cleanMaskSvg(general.read(iconFile, 'utf8'));
   }
 
   const assetData = {};
@@ -117,9 +152,10 @@ for (const pageArgument of pages) {
   const maskPreflight = buildMaskPreflight(cssSources, assetData);
 
   const embedded = `${START}\n<style data-gj-pc-mask-preflight>/* 在正文解析前阻止 file:// 外部 SVG mask 请求；运行时随后转换载体。 */\n${maskPreflight}\n</style>\n<script>/* 由 scripts/embed-icons.cjs 生成；请勿手改。图标 ${Object.keys(iconData).length} 个，图片资源 ${Object.keys(assetData).length} 个。 */\nwindow.GJ_PC_ICONS=${safeJson(iconData)};\nwindow.GJ_PC_ASSETS=${safeJson(assetData)};</script>\n<script>${runtime}</script>\n${END}`;
+  const prepared = general.inlineImages(marked, assetData);
   const next = original.includes(START) && original.includes(END)
-    ? original.replace(BLOCK, () => embedded)
-    : insertBlock(original, embedded);
+    ? prepared.replace(BLOCK, () => embedded)
+    : insertBlock(prepared, embedded);
 
   if (check) {
     if (next !== original) {
@@ -141,7 +177,7 @@ function escapeRegExp(value) {
 function walkFiles(directory) {
   if (!fs.existsSync(directory)) return [];
   const result = [];
-  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+  for (const entry of refs.readdirSync(directory, { withFileTypes: true })) {
     const target = path.join(directory, entry.name);
     if (entry.isDirectory()) result.push(...walkFiles(target));
     else if (entry.isFile()) result.push(target);
@@ -151,7 +187,7 @@ function walkFiles(directory) {
 
 function iconNamesIn(text) {
   return [...new Set((text.match(ICON_NAME) || []).map(name => name.replace(/\.$/, '')))]
-    .filter(name => fs.existsSync(path.join(ICON_ROOT, `${name}.svg`)));
+    .filter(name => general.exists(path.join(ICON_ROOT, `${name}.svg`)));
 }
 
 function assetsIn(text, ownerFile) {
@@ -167,10 +203,10 @@ function assetsIn(text, ownerFile) {
 
 function expandTemplateAsset(relative, hint, result) {
   const directory = path.join(ASSET_ROOT, path.dirname(relative));
-  if (!fs.existsSync(directory)) return;
   const escaped = path.basename(relative).replace(/[.*+?^()|[\]\\]/g, '\\$&');
   const pattern = new RegExp('^' + escaped.replace(/\\\$\\\{[^}]*\}|\$\{[^}]*\}|\{\{[^}]*\}\}/g, '.+') + '$');
-  const matches = fs.readdirSync(directory).filter(filename => pattern.test(filename));
+  const files = general.list(directory);
+  const matches = files.filter(filename => pattern.test(filename));
   const selected = matches.length > 12
     ? matches.filter(filename => hint.includes(filename) || hint.includes(filename.replace(/\.[^.]+$/, '')))
     : matches;
@@ -185,7 +221,7 @@ function cssAssetsIn(text, ownerFile) {
     if (!/\.(?:svg|png|jpe?g)(?:[?#].*)?$/i.test(reference) || /^(?:data:|blob:|https?:|\/\/)/i.test(reference)) continue;
     const resolved = path.resolve(path.dirname(ownerFile), reference.replace(/[?#].*$/, ''));
     const relative = path.relative(ASSET_ROOT, resolved).replace(/\\/g, '/');
-    if (!relative.startsWith('..') && /^(?:icons|images)\//.test(relative) && fs.existsSync(resolved)) result.add(relative);
+    if (!relative.startsWith('..') && /^(?:icons|images)\//.test(relative) && general.exists(resolved)) result.add(relative);
   }
   return result;
 }
@@ -211,7 +247,7 @@ function resolveLocalReference(reference, baseDir) {
 
 function locateAsset(relative, pageDir) {
   const canonical = path.join(ASSET_ROOT, relative);
-  if (fs.existsSync(canonical)) return canonical;
+  if (general.exists(canonical)) return canonical;
   const local = path.resolve(pageDir, 'assets', relative);
   return fs.existsSync(local) ? local : null;
 }
@@ -239,7 +275,7 @@ function cleanMaskSvg(svg) {
 
 function dataUrl(file) {
   const extension = path.extname(file).slice(1).toLowerCase();
-  return `data:${MIME[extension] || 'application/octet-stream'};base64,${fs.readFileSync(file).toString('base64')}`;
+  return `data:${MIME[extension] || 'application/octet-stream'};base64,${general.read(file).toString('base64')}`;
 }
 
 function buildMaskPreflight(sources, assetData) {
@@ -283,4 +319,38 @@ function insertBlock(html, embedded) {
   if (/<\/head>/i.test(html)) return html.replace(/<\/head>/i, embedded + '\n</head>');
   if (/<\/body>/i.test(html)) return html.replace(/<\/body>/i, embedded + '\n</body>');
   throw new Error('HTML 缺少 </head> 或 </body>，无法写入内嵌区块。');
+}
+
+// HTML2Figma reads this metadata independently of the browser viewport.
+function markDesignWidth(html, platform, fallback) {
+  const root = /^(?:\s|<!doctype\b[^>]*>|<!--[\s\S]*?-->)*(<html\b(?:[^>"']|"[^"]*"|'[^']*')*>)/i.exec(html);
+  if (!root) throw Error('请提供含 <html> 根标签的完整页面');
+  const tag = root[1];
+  function attr(node, name) {
+    const attrs = [...node.matchAll(/\s+([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g)]
+      .filter(m => m[1].toLowerCase() === name);
+    if (attrs.length > 1) throw Error(name + ' 重复');
+    const m = attrs[0];
+    return m && { raw: m[0], value: m[2] ?? m[3] ?? m[4] ?? '' };
+  }
+  const type = attr(tag, 'data-gj-platform');
+  const width = attr(tag, 'data-gj-width');
+  if (type && type.value !== platform) throw Error('data-gj-platform 与当前 Skill 不一致');
+  const options = process.argv.slice(2).filter(a => /^--design-width(?:=|$)/.test(a));
+  if (options.length > 1) throw Error('只能指定一个 --design-width');
+  let value = options.length ? options[0].slice('--design-width='.length) : width?.value;
+  if (value == null) {
+    const manifest = html.match(/<script\b[^>]*\btype=["']application\/canvas-manifest["'][^>]*>([\s\S]*?)<\/script>/i);
+    if (manifest) value = JSON.parse(manifest[1])?.page?.viewport?.width;
+    const head = html.split(/<\/head\s*>/i, 1)[0].replace(/<!--[\s\S]*?-->|<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
+    const meta = (head.match(/<meta\b[^>]*>/gi) || []).find(n => attr(n, 'name')?.value.toLowerCase() === 'viewport');
+    value ??= meta && attr(meta, 'content')?.value.match(/(?:^|[,;\s])width\s*=\s*(\d+)(?=[,;\s]|$)/i)?.[1];
+    value ??= fallback;
+  }
+  if (!/^[1-9]\d*$/.test(String(value)) || !Number.isSafeInteger(Number(value))) throw Error('设计宽度必须为正整数，例如 --design-width=1280');
+  let updated = tag;
+  if (!type) updated = updated.slice(0,-1) + ' data-gj-platform="' + platform + '">';
+  if (!width) updated = updated.slice(0,-1) + ' data-gj-width="' + value + '">';
+  else if (width.value !== String(value)) updated = updated.replace(width.raw, ' data-gj-width="' + value + '"');
+  return root[0].slice(0, -tag.length) + updated + html.slice(root[0].length);
 }

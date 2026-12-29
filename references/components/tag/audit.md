@@ -73,3 +73,13 @@ Tag 的 1 个主组件集（132 variants）、1 个附属图标组件（2 varian
 未新增 Token，全部取自既有 `--ds-component-tag-corner-*` 与语义色变量。
 
 - **TAG-007**（待前端验证，P3）：`preview/tag/index.html` 的边角标签示例仍是私有 `.corner-tag` + 内联背景色，应迁移到 `.gj-tag-corner` 并清理私有 CSS；迁移后关闭本项。
+
+## 2026-12-24：P0 共享实现与规范对齐（TAG-008 已关闭）
+
+- Neutral Filled 的组件Token与既有审计早已为N07/#8D96A3，但共享CSS的颜色档位仍借用Text/disable（N06/#B8C0CC）。现改为直接引用 `--ds-component-tag-filledneutral-background`。Neutral Line的N06边框保持原值，未作全局换色。
+- 全量主Tag矩阵实测同时发现Blue Line背景为B02，而Token要求B01/#F2F7FF。默认色和显式Blue的Line底色均改用 `--ds-component-tag-lineblue-background`；Filled/Light等其它色值保持契约定义。
+- 修正mapping中“Filled Neutral例外N06”和旧对比度说明，将调整前观察标记为历史记录；schema中Pill实现半径统一为已确认999，原Figma字面12单独保留为sourceRadiusPill，未修改Figma。
+- 清理rules里要求Tag本体另加Hover/Pressed的矛盾句，保持TAG-004已确认规则：展示Tag不变色，选中通过style/color切换，关闭和新增入口具有各自Hover。
+- Chromium核对11色×3风格×2尺寸×2形态，共132个主Tag组合：Regular高22、12/18/600；Small高18、10/14/400；颜色、文字、Line边框、圆角与Token一致。展示Tag真实Hover不改变视觉；关闭/新增Hover通过。
+- 实际Tag预览页HTTP加载：Neutral Filled计算背景rgb(141,150,163)、Blue Line为rgb(242,247,255)，Regular均22px/12-18-600；页面无JS异常或失败资源。截图仅存临时目录，不进入Skill包。
+- 新增可复用浏览器回归 `scripts/tests/core-component-visual.test.cjs`，与Tabs/Button合计160个组合、1457项断言通过；通过library-index登记。此次按已确认本地契约修正实现，没有重审或改写Figma母版。

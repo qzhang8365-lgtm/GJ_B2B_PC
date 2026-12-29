@@ -5,6 +5,16 @@ description: 使用国金 PC 端 B 端设计系统的设计 Token、组件规则
 
 # 国金 PC 端 B 端设计系统
 
+## 精简安装包的本地使用
+
+若存在 `preview/pages.js`，直接打开 `preview/index.html` 进行离线预览，使用导航切换页面。组件清单中的 `preview/…/index.html` 是逻辑路径。增量验收继续使用原页面路径或组件 ID，按单页及实际资源判定影响范围。可用 `node scripts/lib/references.cjs preview/button/index.html` 读取原页面。图片与辅助图标按原路径生成，需要单独文件时用 `node scripts/lib/general-icons.cjs --extract <原路径> <新文件路径>` 按需提取。业务页面使用原有资源归档和内嵌流程，不复制预览合集。开发测试用例在源码工作区运行。
+
+## 读取组件资料
+
+先按下文的组件索引定位组件。安装包中如有 `references/guide-index.json`，本文件及规范里提到的 rules.md、mapping.json、schema.json、audit.md 等是逻辑路径。直接打开 `references/components/<id>/guide.md`，按原路径标题查找对应段落，保持任务规定的阅读顺序和范围。PC 组件 Token 的原路径 `references/tokens/components/<id>.tokens.json` 在同一份组件文档中。全局 Token 入口不变。
+
+支持 Node 的环境可用 `node scripts/lib/references.cjs references/components/button/mapping.json` 单独读取原文，把参数换成索引中的任一原路径即可。无 Node 时直接按标题读 Markdown，不需要解包或加载全部组件。引用出处沿用原路径。遇到缺失或校验异常时报告具体路径。维护规范时在源码目录编辑原文件，合并文档由打包脚本生成。
+
 ## 目标
 
 依据本地设计系统生成或检查 PC 端 B 端界面。优先复用现有设计 Token、组件和图标；不创造未经确认的视觉规则，也不把示意代码描述成真实组件库 API。
@@ -33,6 +43,33 @@ bash scripts/check-update.sh
 
 机制：本地版本 = 根目录 `package.json` 的 `version`；版本源 = GitHub Releases 的 latest（与规范站「下载 Skill」按钮同源）。落后则下载对应 zip、校验包内版本号一致后整目录替换，旧版备份到 `~/.cache/gj-b2b-pc-design-skill/`，并保留用户已安装的 `node_modules`。带 `.git` 的目录（维护方开发仓库）不会被覆盖。
 
+## 颜色变量与导入检查
+
+- 文字、背景、边框、图标按语义引用已登记的颜色 Token。优先单独写 color、background-color、border-color、fill、stroke。边框有单边差异时保留对应方向。自定义别名应能沿 var() 追溯到来源，不能按相同色值猜 Key。无母版绑定的间距和尺寸保留实测值。
+- 渐变逐个保留色标来源，阴影保留颜色引用，伪元素单独检查。涉及混色、透明度或多个来源时保留表达式，不能把结果强绑到其中一个变量。自定义业务色单列说明。
+- embed-icons.cjs 为内嵌样式和行内样式中可识别的边框、轮廓简写补齐独立颜色声明。--check 检查这些声明。外链样式和动态生成样式在源文件处理。交付时分别核查 CSS 来源、插件提取的各属性 token、Figma 实际绑定。组件 Key 命中或截图一致不能替代变量验收。插件未识别的来源列为待联调。
+- 可用 `node scripts/audit-colors.cjs 文件.json` 复核插件 extractPage 的单页结果或移动端图层快照。前者按 RGBA 记录列出缺少 Token 的路径，含备用图层和重复项。后者检查已声明的颜色来源是否有 Key，并列出待确认表达式。结果只用于复核，不能当成实际 Figma 绑定数。
+
+## 文字样式 Key 与静态导入验收
+
+- 选定本端已登记的完整文字样式时，在实际文字承载元素标记 `data-gj-text-style="<规范样式原名>"`；交付运行 `embed-icons.cjs` 会从本端统一 Token JSON 补充 `data-figma-text-style-key`。不得根据相同字号/字重、页面宽度或另一端样式猜 Key。已经明确标注的 Key 冲突由 `--check` 拒绝；未标注的文字不自动绑定。
+- TEXT Style Key 与独立字体变量 Key 是不同机制。样式 Key 命中不保证插件识别、库已发布、实际绑定或视觉一致。检查实际字号/行高/字重和字体来源；数字字体与源样式冲突时保留批准的网页样式，标记待核实。非 375 的移动端画幅要确认 Figma 实际目标尺寸与 rem 换算；不得因绑定而回退到 375 尺寸。
+- 静态导入的渐变优先逐个保留真实色标 `var()`，单边边框只在其他边视觉不受影响时补通用 `border-color`。伪元素的 Token 若插件丢失，仅对明确确认的装饰性静态状态可使用 `scripts/lib/color-source.cjs` 的 `prepareStaticColorPlan(page, plan, {baselineScreenshot})`：指定 selector/pseudo/count/Token 声明，严格对比同条件截图，失败撤销；正式序列化输出须重新加载复验。不要修改网页站点、交互源、图标/内容/触控伪元素。无来源的业务尺寸/圆角或混色结果保留实测值。
+- 验收分别报告声明来源、IR Key、Figma 实际绑定及视觉差异；明确区分有意固定值、无 Key、未提取、数值/字体冲突、未发布/无权限和未验证状态。不得将 IR 提取通过称为 Figma 绑定通过。
+
+
+## 属性级显式变量 Key 交付协议
+
+- 生成使用已登记语义变量的 HTML 时，将实际使用的属性和真实 Token 名在目标元素写入 `data-gj-variable-tokens='{"background-color":"--ds-background-container","border-radius":"<本端真实圆角 Token>"}'`。双端 `embed-icons.cjs` 通过本端变量登记表补出 `data-figma-variables`，每个属性为 `{token,key,type}`，其中 key 是真实 Figma Variable Key，type 是 COLOR/FLOAT；CSS 仍负责视觉。组件母版、文字样式原有 Key 协议不变，已有原生实例内部变量绑定优先保留。
+- 明示属性级来源，不以数值匹配推导变量。同一个颜色/数值可有多个语义 Key；按声明的本端语义选择，禁止跨端复用同名 Key。四边间距/边框、各角圆角、row-gap/column-gap 分别声明；渐变单层色标使用 `background-image.stop[0]` 等，装饰伪元素例如 `::after.background-color`。混色、非直接来源、复杂表达式、无登记业务值保持原 CSS 并记录待插件适配；不要制造 Key。如修改来源需同步更新/删除过期输出字段再生成。
+- `node scripts/embed-icons.cjs <页面.html> --check` 校验生成的属性 Key。可用 `node scripts/lib/variable-key.cjs <页面.html> --render --width=375`（PC 换成实际画幅）在 Chromium 对照明示 Token 的 CSS 实测值；这不等同于证明真实 CSS 胜出声明关联或 Figma 建图绑定。未声明属性、未观测状态和不匹配字段不可计入通过。动态 DOM 应在冻结/导入前明确生成标记并复验，不把初始静态标记扩展为未经验证的动态状态。
+
+## HTML 设计画幅与 Figma 导入
+
+- 生成原型、验证页、独立 HTML 和静态导入版时，在根标签写入 `<html lang="zh-CN" data-gj-platform="pc" data-gj-width="1440">`。宽度为实际设计画板的 CSS 像素正整数，示例值仅用于没有其他依据的页面。不要使用内容区最大宽度、截图物理像素或当前浏览器窗口宽度。
+- 原样保留已有 viewport 和响应式布局。新建自适应页面使用 `width=device-width, initial-scale=1`。两个 data 属性仅供导入工具读取，禁止用它们设置 CSS 宽度或改变浏览器视口。
+- 交付时运行 `node scripts/embed-icons.cjs 页面.html --design-width=1440`，将示例数字换成约定画幅，再用同一命令加 `--check` 核对。不同画幅分别处理。未传参时依次沿用根标签宽度、canvas-manifest 的 page.viewport.width、已有数字 viewport 宽度，最后回退 1440。静态导出后也须保留根标签标记。插件需支持读取 data-gj-width 才能按此宽度导入。
+
 ## 工作流
 
 1. 明确页面目标、使用角色、核心任务和信息优先级。
@@ -42,6 +79,7 @@ bash scripts/check-update.sh
 5. 从 `aiWorkflow.icons` 指向的图标子索引先判断类型，再按其 catalog 打开对应 manifest 并解析资源路径。`library-index.json` 不重复图标清单。不得使用 Emoji、临时 Unicode 字符、CSS 手绘或清单外名称。
 6. 检查层级、间距、状态、异常内容、响应式和组件组合关系。
 7. 输出结果前按本文件的自检清单复核。原型、验证页或 Figma Capture design / 网页导入用 HTML 还必须运行 `scripts/embed-icons.cjs` 写入交付转换块，再以 `--check` 复核；不得用浏览器里“看起来正常”替代该门禁。
+8. 完成内嵌转换后，同类 HTML 还必须运行 `scripts/figma-keys.cjs` 并以 `--check` 复核。优先执行 schema 已有的整件绑定，按真实源地址写 `data-figma-children` 与 `data-figma-nodes`，覆盖文字、图片、几何和连续数值；不能只因母版含示例内容就改登记为组合。仅在真实数据形状、结构或数量无法完整覆盖时写 `data-figma-compose`，并保留具体原因和内部子组件映射。内部部件登记在所属实例的 `data-figma-parts`，不得重复创建实例。用 `--coverage --json` 区分整件实例覆盖与全量处理策略覆盖，二者不能互相冒充；详见 `references/figma-key-delivery.md`。
 
 ## 按需读取
 
@@ -55,6 +93,8 @@ bash scripts/check-update.sh
 - 业务方接入验收：审计业务团队自己编写、消费本 skill 共享资产的页面（而非本仓库自己生成的规范页/组件预览页）时，读取 `references/business-integration-checklist.md`——里面收录的是已核实的真实翻车模式（如表单标签宽度写死导致溢出、程序化设置组件默认值未走共享事件机制导致视觉不同步），发现新的同类问题时应补充进这份清单，而不是只写进当次审计报告。
 - 页面结构与组合：从 `aiWorkflow.core.pagePatterns` 读取文字规则，并从 `aiWorkflow.core.pagePatternMetadata` 读取所选模式的结构化元信息。生成前必须逐项解析十个字段，未知业务信息标记“待确认”，不得留空后自行补造；只在需要人工视觉验收时打开 `humanPreviewSite.entryPoints.pagePatterns` 及对应页面。页面模式不得重新并入组件工作台。
 - 图标查找：始终从 `aiWorkflow.icons` 指向的唯一图标索引进入；具体 catalog、manifest、资源根目录和 System 源 SVG 审计关系均由图标子索引维护，`SKILL.md` 不再复制该清单。General 图标的分类与 line/fill 风格以 manifest 和字体映射为准，不根据名称是否包含 `line`、`fill`、`regular`、`filled` 推断。
+- 安装包保留字体及普通图标 SVG 合集。`assets/icons/iconfont/icf_*.svg` 是可解析的逻辑路径，生成时仍按 manifest 写原名称及路径，运行 `scripts/embed-icons.cjs` 并用 `--check` 核对。不要因为安装目录没有单个 SVG 就换用其他图标。需要交给外部工具的独立文件可用 `node scripts/lib/general-icons.cjs --extract icf_system_search.svg ./search.svg` 导出到新路径。
+- 安装包把系统与通用图标、文件图标、高清玻璃 PNG按类合并。仍按清单写原始相对路径，禁止在业务 HTML 中直接加载 packed-*.js。玻璃图标只取 `glass-manifest.json` 的 `png` 路径，保留透明留白，不使用旧版 PNG 或玻璃 SVG 代替。交付前执行上述内嵌及复查。外部工具需要单个文件时，按需提取，例如 `node scripts/lib/general-icons.cjs --extract assets/icons/glassicon/png/account.png ./account.png`，输出路径须为新文件。不要直接复制整套图标。
 - 组件预览：在 `preview/` 查找对应组件页面，仅用于理解和验收。
 - 术语与前缀速查：遇到不熟悉的 Token 前缀、状态取值枚举或文件缩写，先查 `GLOSSARY.md`，不在 `SKILL.md` 或各组件 `rules.md` 里重复解释；`GLOSSARY.md` 与正文冲突时以正文为准。
 - 待确认项总览：读取 `references/audit-tracker.md`。各组件与 Token/Styles/Icon 的 `audit.md` 保存证据详情，跟踪表是开放项、优先级和状态的唯一汇总入口；处理或关闭审计问题时必须同步两处。禁止整份 Read 该文件；按组件代号或问题 ID（如 `AVT-`、`TBL-`）定点检索命中的行及其上下文，只加载命中条目。
@@ -135,6 +175,10 @@ bash scripts/check-update.sh
 
 ### 实现后：交互验收
 
+- **日常组件库维护**使用本端[随包基线和增量入口](scripts/ui-acceptance/README.md)，暂停扩展检查维度。在当前 Skill 根目录运行 `node scripts/ui-acceptance/incremental.cjs <受影响的组件ID或端内文件路径...>`，按影响范围复测页面、宿主和原有状态。可先加 `--list` 查看范围。已知输入稳定时加 `--stable` 复用有效的个人实测，存疑时用 `--force`。纯说明修改只检查文档与链接。历史对照不计作本次实测，待核不计通过，不自动替换基线。新生成页面、双页走查及交付仍走下方原流程。
+
+- **统一验收入口**。先按任务选择范围，咨询跳过浏览器，快速预览用 `quick`，修复用 `repair`，交付用 `delivery`，双页走查用 `review`。运行 `node scripts/verify-page.mjs <被测页> --task delivery`，双页改用 `--task review --reference <原型页>`。多状态及增量复验见 [共用验收说明](scripts/ui-acceptance/README.md)。增强入口已调用下列原有页面自动检查，同范围只跑一次，保留未覆盖的专项、交互及人工检查。待确认、未验证与通过分列。
+
 - 对每个组件逐一触发并核对所有适用状态，不得只检查静态 Default 截图。
 - 同时检查鼠标、键盘焦点、原生 disabled 行为和必要的 ARIA；交互控件不得只依靠颜色传达状态。
 - 检查父子状态联动，例如 Checkbox 全选/反选/Indeterminate、Radio 互斥、Tabs 单一选中、分页边界禁用、表单错误与字段定位、弹层打开/关闭与焦点返回。
@@ -145,9 +189,10 @@ bash scripts/check-update.sh
 
 - 公共 Skill 安装目录只允许在生成阶段读取，禁止成为业务页面运行时依赖。不得复制整个 Skill 或完整资源库；只把本页实际引用的文件及其 CSS/运行时静态依赖复制到目标项目根目录 `assets/`，并将 HTML/CSS/JS 改为项目内相对路径。不得使用指回公共 Skill 的绝对路径、`file://` URL 或符号链接。
 - 原型、验证页或 Figma 网页导入用 HTML 生成后必须执行 `scripts/embed-icons.cjs`，并在交付前执行 `--check`。导入工具无法可靠读取 CSS mask、伪元素 mask、本地图片和作为 1px 描边使用的 inset box-shadow；兼容运行时只改变载体，不得改变任何视觉、布局或交互。此内嵌交付层默认不写入真实前端生产源码；是否对真实前端代码使用，必须先由用户确认。
+- 原型、验证页或 Figma 网页导入用 HTML 交付前必须执行 `scripts/figma-keys.cjs` 并通过 `--check`；报错（Figma 无对应变体、多图标、清单外图标等）不得忽略，须修正或向用户说明该处无法还原为组件实例。
 - 优先使用语义 Token；已有语义变量时不直接写 HEX、随意尺寸或近似阴影。
 - UI 字体只调用用户本机字体，并固定成对使用：苹方 + SF Pro、微软雅黑 + Arial、思源黑体 + Source Sans Pro；同一页面不得任意混搭。Figma 字体仅作视觉参考。
-- GJType 默认仅用于 Metric、Gauge、Progress、Progress Ring 的核心指标；精确Figma组件例外只按 `references/styles/font-policy.json` 的 `confirmedExceptions` 使用（当前为视频播放列表项左侧序号）。表格数据、普通图表标签、日期时间、分页、Badge 和正文仍使用UI字体，不能扩散例外。
+- GJTypeDisplay 默认仅用于 Metric、Gauge、Progress、Progress Ring 的核心指标；精确Figma组件例外只按 `references/styles/font-policy.json` 的 `confirmedExceptions` 使用（当前为视频播放列表项左侧序号）。表格数据、普通图表标签、日期时间、分页、Badge 和正文仍使用UI字体，不能扩散例外。
 - 默认设计基准宽度为 1440px；最低支持视口暂定 1280px，按已有 PC 断点适配。
 - 页面结构和内容布局以 4px 倍数为基础，主要间距优先使用 `8 / 12 / 16 / 20 / 24 / 32 / 40 / 48`。
 - 页面与组件优先复用现有模式；具体设计稿中的已确认实例可覆盖默认规则。
@@ -192,14 +237,18 @@ bash scripts/check-update.sh
 - 是否避免虚构前端组件库、API、依赖和设计变量？
 - 是否已按 `references/project-asset-delivery.md` 只归档本页依赖，并运行 `scripts/stage-project-assets.mjs --check`，确认页面换目录、换电脑或移除公共 Skill 后仍能加载全部样式、脚本、Icon、字体和图片？
 - 原型、验证页或 Figma 网页导入用 HTML 是否已运行 `scripts/embed-icons.cjs`，并以 `--check` 验证内嵌块与当前页面依赖一致？
+- 原型、验证页或 Figma 网页导入用 HTML 是否已运行 `scripts/figma-keys.cjs` 并通过 `--check`，可直接匹配的实例带有 `data-figma-key`，组合容器及动态 DOM 的检查边界已说明？
 - 若交付方式包含直接双击 HTML，是否已用 Chromium 内核与 WebKit/Safari 直接打开 `file://` 页面验证 Icon、图片、描边、字体、样式和交互，并确认控制台无本地资源加载错误？
 
 ## 维护
 
+- Slot 改造仅限同时具有现成共享代码基座和真实 Figma 容器母版的已有组件。先核对两端对应关系；只有映射标记类、页面私有样式或普通布局 Frame 均不算现成组件。不得把页面中的筛选/表单/详情布局擅自提升为新组件，也不得为此新增基座或预览页。已有真实 Slot 的组件只核验，不重复重构；缺少基座/母版的项列为本次不适用。新增容器须由用户另行明确要求。
+
 - 用户提出组件修改意见或规则调整时，必须先落到该组件规范层：`references/components/<name>/rules.md`、`schema.json`（必要时 `mapping.json` / `audit.md` / 组件 Token），再改共享 `gj-*` 基座。禁止只改模式页、预览页或页面私有 CSS。页面模式只记录组合，不保存可复用组件规则。
+- 登记或更新组件的 Figma Key 时，按 `references/figma-key-delivery.md`「登记一个组件」维护 `schema.json` 的 `variantSets`（含 `htmlBinding`），Key 一律从 Figma 实读并反向核对；不适合整件替换的母版须维护有证据的 `htmlMapping`，不能为了数量直接套默认 Key。重复槽位按各变体回读 `instanceSlots`，整件内部按各变体回读 `nativeTargets`，不得从默认变体猜其它变体的地址。主映射器与 `scripts/figma-native.cjs` 依赖一起维护；新增整件路径须有内容覆盖的正向测试与超容量/未覆盖内容回退测试。维护后运行 `figma-keys.cjs --coverage --json`、映射测试及 `build-coverage.mjs`；新增母版缺处理策略时应阻断门禁。Figma 组件库改动后需重新发布。Figma 变量增删改后，同步更新 `references/tokens/figma-variable-keys.json`，规则见同一文档「Figma 变量 Key」。
 - 修改源 Token 后，运行 `node scripts/build-tokens.mjs` 重新生成统一 JSON 和 CSS。
 - 运行 `node scripts/validate-tokens.mjs` 检查 Token、别名和 CSS 变量一致性。
 - 不直接手工修改标记为派生产物的文件。
 - `preview/*/index.html` 里对共享文件（`gj-b2b-tokens.css`/`gj-b2b-components.css`/`component-docs.css`/`data-table.css`/`font-runtime.js`）的引用一律不带 `?v=` 版本号，全站共用同一份浏览器缓存。不要在修某个组件时顺手给这几个共享文件的引用加专属版本号——历史上曾经这样做（如 `carousel-1`→`carousel-2`），导致同一份共享文件在 40+ 个页面下被切成了几十份互不相认的缓存，浏览器完全无法复用，实测切页会多出几百毫秒到一秒的等待。共享文件内容变更后如需要强制浏览器重新拉取，应统一在 Netlify 缓存策略（`_headers`）层面处理，不要靠改单个页面的引用字符串。
 - 仓库配置了本地提交门禁（`scripts/git-hooks/`，`npm run install-hooks` 安装，等价于 `git config core.hooksPath scripts/git-hooks`）：提交前自动检查 JSON/CSS/HTML 结构完整性、`audit.md` 与 `audit-tracker.md` 是否同一提交同步更新、预览页/共享样式改动是否已按 `generation-verification.md` 完成渲染实测（`scripts/verify-page.mjs`），以及三项静态一致性检查——组件覆盖看板是否与实际文件同步（自动跑 `scripts/build-coverage.mjs --check`）、`references/components/` 下是否存在建好了但未在 `inventory.json` 登记的“孤儿组件目录”、组件 `rules.md` 里形如“8px（Radius/Radius-MD）”的标注是否与 `references/tokens/dimensions.json` 里的真实数值一致。命中明确违规会阻断提交；命中历史上已确认的合理例外类型（详见该脚本文件头注释）只提示、不阻断。紧急情况可用 `git commit --no-verify` 跳过，但应在提交信息中注明原因。
-- 发版约定（升级自检依赖它）：① 改 `package.json` 的 `version`（唯一版本号来源，不另设 VERSION 文件）；② 打包为 `gj-b2b-pc-design-skill-v{版本}.zip`，包内顶层目录含 `SKILL.md`、`package.json`、`scripts/check-update.sh`，不要带 `.git`、`node_modules`、`.update-check`；③ 在 GitHub 建 tag 为 `v{版本}` 的 Release、上传该 zip 并设为 Latest，且 zip 内 `package.json` 版本必须与 tag 一致，否则自检会拒绝覆盖；④ 同步更新规范站 `preview/overview`、`preview/guide` 里的下载链接。
+- 发版约定（升级自检依赖它）：① 改 `package.json` 的 `version`（唯一版本号来源，不另设 VERSION 文件）；② 用 `python3 scripts/skill-files.py --zip <新ZIP路径>` 生成含合并规范的安装包，无参数只列出包内路径，保留 scripts/ui-acceptance、scripts/ui-baseline.json 和 package-lock.json，排除个人缓存和开发记录。打包为 `gj-b2b-pc-design-skill-v{版本}.zip`，包内顶层目录含 `SKILL.md`、`package.json`、`scripts/check-update.sh`，不要带 `.git`、`node_modules`、`.update-check`；③ 在 GitHub 建 tag 为 `v{版本}` 的 Release、上传该 zip 并设为 Latest，且 zip 内 `package.json` 版本必须与 tag 一致，否则自检会拒绝覆盖；④ 同步更新规范站 `preview/overview`、`preview/guide` 里的下载链接。

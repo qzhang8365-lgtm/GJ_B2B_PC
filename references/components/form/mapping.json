@@ -4,5 +4,80 @@
   "figmaToContract":{"Input_horizontal":"layout=horizontal","Input_vertical":"layout=vertical","status":"status","help_text":"helpText","toolip":"tooltip","required":"required","preffix-label":"prefix-label","preffix-select":"prefix-select"},
   "implementation":{"item":"gj-form-item","vertical":"gj-form-item-vertical","horizontal":"gj-form-item-horizontal","label":"gj-form-label","colon":"gj-form-colon","content":"gj-form-content","help":"gj-form-help","error":"gj-form-error","grid":"gj-form-grid","actions":"gj-form-actions","addonRow":"gj-form-addon-row","addon":"gj-input-addon","horizontalLabelColumn":"label flex 0 0 auto，控件列 flex 1 占满剩余宽度，column-gap 8px"},
   "composition":{"control":"Input or another registered form control","actions":"Button","tooltip":"Tooltip","suffix":"Input-Addon type=label XOR type=setting"},
-  "accessibility":{"label":"label[for] or aria-labelledby","required":"required and aria-required","error":"aria-invalid and aria-describedby"}
+  "accessibility":{"label":"label[for] or aria-labelledby","required":"required and aria-required","error":"aria-invalid and aria-describedby"},
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2638:2418",
+    "sets": 5,
+    "variants": 43,
+    "standalone": 0,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "横纵 Form_item 组合 Input_outlined，label 和 Addon 有独立变体。整表网格、控件组合与校验时机按本地规则。",
+    "dependencies": {
+      "Form_item/Input_vertical": {
+        "nodeId": "3097:1674",
+        "instances": [
+          "Input_outlined",
+          "icf_system_info"
+        ],
+        "variables": [
+          "Text/Tertiary",
+          "Text/Primary",
+          "Feedback/error&rise"
+        ]
+      },
+      "Form_item/Input_horizontal": {
+        "nodeId": "3041:3366",
+        "instances": [
+          "Input_outlined",
+          "icf_system_info"
+        ],
+        "variables": [
+          "Text/Tertiary",
+          "Text/Primary",
+          "Feedback/error&rise"
+        ]
+      },
+      "Input-Addon/prefix": {
+        "nodeId": "3036:981",
+        "instances": [
+          "icf_Arrow_down"
+        ],
+        "variables": [
+          "Radius/Radius-SM",
+          "Background/Background",
+          "Border/secondary",
+          "Text/Primary",
+          "Components/control-S",
+          "Radius/Radius-XS",
+          "Components/control-L",
+          "Radius/Radius-MD"
+        ]
+      },
+      "Input-Addon": {
+        "nodeId": "3037:982",
+        "instances": [
+          "icf_system_settings"
+        ],
+        "variables": [
+          "Radius/Radius-SM",
+          "Background/Background",
+          "Border/secondary",
+          "Text/Primary",
+          "Components/control-L",
+          "Radius/Radius-MD",
+          "Components/control-S",
+          "Radius/Radius-XS"
+        ]
+      },
+      "Form_item/label": {
+        "nodeId": "4774:19488",
+        "instances": [
+          "icf_system_info"
+        ],
+        "variables": []
+      }
+    }
+  }
 }

@@ -13,7 +13,7 @@
 
 - `items`：层级数据，数量按产品真实信息架构自定义，最少包含一个上级和当前页面。
 - `current`：末级当前页面，必须唯一。
-- `icon`：`false / true`；每一级可选显示 16px 图标，与文字间距 4px；图标必须来自图标库，颜色跟随该级文字。
+- `icon`：`false / true`；每一级可选显示 16px 图标，与文字间距 4px；图标必须来自图标库，颜色跟随该级文字。HTML 写法：`<span class="gj-breadcrumb-icon" aria-hidden="true" style="--gj-icon:url(<图标库路径>/icf_xxx.svg)"></span>`，必须写出图标名，Figma 导入才能换成对应图标。
 - `collapse`：是否折叠中间层级；这是长路径展示选项，不是业务层级数量限制。
 - Figma 的 `Count: 2 / 3 / 4 / 4+` 是常用展示预设；实际实现允许自定义层级数量。
 

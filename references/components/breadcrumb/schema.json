@@ -7,7 +7,274 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "2638:2638",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-09-BCR-001"
+    "figmaAudit": "done-2026-09-09-BCR-001",
+    "keyRegistrationExcluded": {
+      "2981:4127": "面包屑 Breadcrumb：说明或示例画板，仅含实例（19 个），不是母版",
+      "5032:9469": "Frame 3：说明或示例画板，仅含实例（17 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Breadcrumb_item/nav_item": {
+      "nodeId": "2718:976",
+      "componentSetKey": "2223c3c634df1ebdfc64c34790e84339590eb6ae",
+      "defaultVariantId": "2718:1015",
+      "componentProperties": {
+        "icon#4176:20": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "e30f276c14106fd494c76ffbaee94d2691163263",
+          "defaultName": "icf_system_home"
+        },
+        "Text Content#157361:455": {
+          "type": "TEXT",
+          "default": "Home"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#4176:20",
+          "name": "icf_system_home",
+          "componentKey": "e30f276c14106fd494c76ffbaee94d2691163263",
+          "nodeId": "2399:75",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 2,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "2718:999",
+          "componentKey": "6bf664f4bf5ae85d59a2fcb04475538054b3bce3",
+          "properties": {
+            "Current": "true",
+            "iconvisible": "true"
+          }
+        },
+        {
+          "nodeId": "2718:1002",
+          "componentKey": "cbd594992119ec90c047df13f927a1355ec0b020",
+          "properties": {
+            "Current": "false",
+            "iconvisible": "true"
+          }
+        },
+        {
+          "nodeId": "2718:1013",
+          "componentKey": "f0485f60295fbd1be4bc98a9ea1a54521eae0968",
+          "properties": {
+            "Current": "true",
+            "iconvisible": "false"
+          }
+        },
+        {
+          "nodeId": "2718:1015",
+          "componentKey": "5d7980492ed6c332e1a4e964627465030dcbb5f4",
+          "properties": {
+            "Current": "false",
+            "iconvisible": "false"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-breadcrumb-item",
+        "classMap": {
+          "Current": {
+            "[aria-current=page]": "true",
+            "_default": "false"
+          },
+          "iconvisible": {
+            "has:.gj-breadcrumb-icon": "true",
+            "_default": "false"
+          }
+        },
+        "label": "Text Content#157361:455",
+        "note": "图标写在 .gj-breadcrumb-icon 的 style=\"--gj-icon:url(…/icf_xxx.svg)\"（或 data-icon=\"icf_xxx\"），脚本据此覆盖 icon#4176:20 插槽；与母版默认 icf_system_home 相同时不写覆盖。",
+        "icon": {
+          "childClass": "gj-breadcrumb-icon",
+          "slot": "icon#4176:20"
+        }
+      }
+    },
+    "Breadcrumb1": {
+      "nodeId": "2718:1017",
+      "componentSetKey": "1739f7ac30970896d4011bdf81acb6328f309a52",
+      "defaultVariantId": "2718:1042",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2718:1042",
+          "componentKey": "537ade6156351cf2d30bb772b1584b77b925166e",
+          "properties": {
+            "Count": "2"
+          }
+        },
+        {
+          "nodeId": "2718:1036",
+          "componentKey": "c51072db3ba018bcfce565f3216e4b4abecf0d9e",
+          "properties": {
+            "Count": "3"
+          }
+        },
+        {
+          "nodeId": "2718:1028",
+          "componentKey": "b9de4e0b4ccbd0f7c31d915a022e2c0b32ca1671",
+          "properties": {
+            "Count": "4"
+          }
+        },
+        {
+          "nodeId": "2718:1018",
+          "componentKey": "15a573d31a30b49001b4aef3af88037c6b6e4a9c",
+          "properties": {
+            "Count": "4+"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "2718:1042": [
+          {
+            "nodeId": "2718:1043",
+            "name": "1st-item"
+          },
+          {
+            "nodeId": "4176:17995",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1045",
+            "name": "last-item"
+          }
+        ],
+        "2718:1036": [
+          {
+            "nodeId": "2718:1037",
+            "name": "1st-item"
+          },
+          {
+            "nodeId": "4176:17998",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1039",
+            "name": "2nd-item"
+          },
+          {
+            "nodeId": "4176:18011",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1041",
+            "name": "last-item"
+          }
+        ],
+        "2718:1028": [
+          {
+            "nodeId": "2718:1029",
+            "name": "1st-item"
+          },
+          {
+            "nodeId": "4176:18001",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1031",
+            "name": "2nd-item"
+          },
+          {
+            "nodeId": "4176:18014",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1033",
+            "name": "2nd-to-last-item"
+          },
+          {
+            "nodeId": "4176:18024",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1035",
+            "name": "last-item"
+          }
+        ],
+        "2718:1018": [
+          {
+            "nodeId": "2718:1019",
+            "name": "1st-item"
+          },
+          {
+            "nodeId": "4176:18004",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1021",
+            "name": "2nd-item"
+          },
+          {
+            "nodeId": "4176:18017",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1023",
+            "name": "Breadcrumb_item/nav_item"
+          },
+          {
+            "nodeId": "4176:18027",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1025",
+            "name": "2nd-to-last-item"
+          },
+          {
+            "nodeId": "4176:18034",
+            "name": "CoBreadcrumb_item"
+          },
+          {
+            "nodeId": "2718:1027",
+            "name": "last-item"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-breadcrumb",
+        "classMap": {},
+        "instanceChildren": {
+          "components": [
+            "Breadcrumb"
+          ]
+        },
+        "fallbackComposition": "实际子项数量或布局与固定母版不同，保留真实容器和子项映射。",
+        "countMap": {
+          "Count": {
+            "selector": ".gj-breadcrumb-item"
+          }
+        }
+      }
+    },
+    "CoBreadcrumb_item": {
+      "nodeId": "4176:18037",
+      "componentSetKey": "e7239d827f20e5d465fb282b2efc4ae1c0b3b861",
+      "defaultVariantId": "4176:17976",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4176:17976",
+          "componentKey": "08cf2b80480f350b5352c8ec35ef84cb5d0cd1a9",
+          "properties": {
+            "Property 1": "Separator"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-breadcrumb-separator",
+        "classMap": {
+          "Property 1": {
+            "_default": "Separator"
+          }
+        }
+      }
+    }
   },
   "purpose": "显示当前页面在层级中的位置，并允许返回历史上级。",
   "implementation": {
@@ -22,7 +289,11 @@
     "pageNodeId": "2638:2638",
     "pageName": "面包屑Breadcrumb✅",
     "documentationNodeId": "2981:4127",
-    "inventoryListed": {"sets": 2, "variants": 16, "standalone": 0},
+    "inventoryListed": {
+      "sets": 2,
+      "variants": 16,
+      "standalone": 0
+    },
     "auditedThisPass": {
       "sets": 3,
       "variants": 9,
@@ -54,7 +325,12 @@
     "items": "BreadcrumbItem[]",
     "Current": "boolean",
     "icon": "boolean",
-    "Count": ["2", "3", "4", "4+"],
+    "Count": [
+      "2",
+      "3",
+      "4",
+      "4+"
+    ],
     "collapse": "boolean"
   },
   "defaults": {
@@ -62,7 +338,12 @@
     "icon": false,
     "collapse": false
   },
-  "structure": ["history-items", "separators", "optional-ellipsis", "current-item"],
+  "structure": [
+    "history-items",
+    "separators",
+    "optional-ellipsis",
+    "current-item"
+  ],
   "dimensions": {
     "height": 22,
     "icon": 16,
@@ -71,8 +352,19 @@
     "separatorSize": 22
   },
   "typography": {
-    "item": {"textStyle": "中文/S8-CN-R", "size": 14, "lineHeight": 22, "weight": 400},
-    "separator": {"textStyle": "Body/regular", "size": 14, "lineHeight": 22, "weight": 400, "implementation": "UI font 14/22/400"}
+    "item": {
+      "textStyle": "中文/S8-CN-R",
+      "size": 14,
+      "lineHeight": 22,
+      "weight": 400
+    },
+    "separator": {
+      "textStyle": "Body/regular",
+      "size": 14,
+      "lineHeight": 22,
+      "weight": 400,
+      "implementation": "UI font 14/22/400"
+    }
   },
   "colorBindings": {
     "history": "Text/Tertiary",
@@ -94,8 +386,31 @@
     "Do not mix separator glyphs on one trail.",
     "Do not ship Roboto from the separator Body/regular binding."
   ],
-  "dependencies": ["Icon", "Dropdown", "Tooltip"],
-  "icons": ["icf_system_home.svg", "icf_system_grid.svg", "icf_system_list.svg", "icf_device_cellphone.svg"],
+  "dependencies": [
+    "Icon",
+    "Dropdown",
+    "Tooltip"
+  ],
+  "icons": [
+    "icf_system_home.svg",
+    "icf_system_grid.svg",
+    "icf_system_list.svg",
+    "icf_device_cellphone.svg"
+  ],
   "knownFigmaIssues": [],
-  "pendingExtraction": []
+  "pendingExtraction": [],
+  "htmlCoverage": {
+    "roots": [
+      "gj-breadcrumb-item",
+      "gj-breadcrumb-separator",
+      "gj-breadcrumb"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-breadcrumb",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

@@ -7,7 +7,598 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "5153:14",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-10-26"
+    "figmaAudit": "done-2026-10-26",
+    "components": {
+      "News_item/news_time": {
+        "nodeId": "5153:70",
+        "componentKey": "989850b62eed3a863793956e303d1e45e6bc28ac",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-news-meta-item",
+          "when": "has:.gj-news-meta-icon-date",
+          "textMap": {
+            "text:2026-09-17 星期四": "@own"
+          }
+        }
+      },
+      "News_item/news_view": {
+        "nodeId": "5153:71",
+        "componentKey": "cf34d07a87a4ac58ddee37dc8800832576e7c954",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-news-meta-item",
+          "when": "has:.gj-news-meta-icon-view",
+          "textMap": {
+            "text:230": "@own"
+          }
+        }
+      },
+      "News_item/author": {
+        "nodeId": "5377:145",
+        "componentKey": "3d0a0d5d48784983ff3264a221ea8cd4b45c9dc1",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-news-meta-item",
+          "when": "has:.gj-news-meta-icon-author",
+          "textMap": {
+            "text:某某某": "@own"
+          }
+        }
+      },
+      "News_item/Title": {
+        "nodeId": "5153:89",
+        "componentKey": "0d1b0aab775110a69fc9a7de59ec352a17469257",
+        "note": "页面顶层独立主组件",
+        "instanceSlots": {
+          "5153:89": [
+            {
+              "nodeId": "5376:1080",
+              "name": "Tag"
+            },
+            {
+              "nodeId": "5153:72",
+              "name": "Tag"
+            }
+          ]
+        },
+        "htmlBinding": {
+          "rootClass": "gj-news-title",
+          "classMap": {},
+          "textMap": {
+            "Text#5153:1": ".gj-news-title-text"
+          },
+          "instanceChildren": {
+            "components": [
+              "Tag"
+            ],
+            "layerNames": [
+              "Tag"
+            ],
+            "anchor": ".gj-news-title-text",
+            "visibilityProperties": [
+              "LeftTag#5376:4",
+              "RightTag#5153:0"
+            ]
+          },
+          "fallbackComposition": "标题锚点缺失或同侧超过一枚 Tag，保留真实标题和标签位置。"
+        }
+      },
+      "News_item/thumbnail_large": {
+        "nodeId": "5153:182",
+        "componentKey": "136472addfc2a5a466ecf7a0f12d60c51e7a169c",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "5153:182": {
+            "id": "5153:182",
+            "nodes": [
+              {
+                "id": "5153:182",
+                "n": "News_item/thumbnail_large",
+                "t": "COMPONENT",
+                "p": "5153:14",
+                "refs": {},
+                "image": true
+              },
+              {
+                "id": "5153:163",
+                "n": "Frame 4",
+                "t": "FRAME",
+                "p": "5153:182",
+                "refs": {}
+              },
+              {
+                "id": "5153:162",
+                "n": "资讯标题",
+                "t": "TEXT",
+                "p": "5153:163",
+                "refs": {}
+              },
+              {
+                "id": "5377:163",
+                "n": "Frame 5",
+                "t": "FRAME",
+                "p": "5153:163",
+                "refs": {}
+              },
+              {
+                "id": "5377:158",
+                "n": "News_item/author",
+                "t": "INSTANCE",
+                "p": "5377:163",
+                "refs": {},
+                "main": "5377:145",
+                "set": "News_item/author"
+              },
+              {
+                "id": "5153:180",
+                "n": "2026-09-17",
+                "t": "TEXT",
+                "p": "5377:163",
+                "refs": {}
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-news-card",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "资讯标题",
+                "from": ".gj-news-card-title",
+                "required": true
+              },
+              {
+                "target": "2026-09-17",
+                "from": [
+                  ".gj-news-card-date",
+                  ".gj-news-card-meta > span:last-child"
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "set": "News_item/author"
+                },
+                "from": ".gj-news-meta-item:has(.gj-news-meta-icon-author)"
+              }
+            ],
+            "images": [
+              {
+                "target": {
+                  "root": true
+                },
+                "from": ".gj-news-card-img",
+                "required": false
+              }
+            ],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      },
+      "列表统计栏": {
+        "nodeId": "5377:383",
+        "componentKey": "1051407333c242abdea7b69e71bb0b503c5cf6e9",
+        "note": "页面顶层独立主组件",
+        "htmlBinding": {
+          "rootClass": "gj-news-stats",
+          "textMap": {
+            "text:9999+": ".gj-news-stats-count",
+            "text:按发布时间排序": ".gj-news-stats-sort"
+          }
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "5377:981": "资讯详情：说明或示例画板，仅含实例（48 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "News_List": {
+      "nodeId": "5153:183",
+      "componentSetKey": "7903c624876e4a22db6fc3858ccc4ba3cf59eb59",
+      "defaultVariantId": "5153:122",
+      "componentProperties": {
+        "摘要#5153:3": {
+          "type": "TEXT",
+          "default": "研销团队的 AI 业务助手，聊天、全流会议、参会名单截图秒转服务记录、联系人新增、委托课题登记等指令直接执行，还支持个股、机构、联系人搜索；并能参照客户画像与会议纪要，生成多客话术风格的「一句话」推荐话术供销售选用，助力研究产品精准投递。"
+        },
+        "摘要#5376:1": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "author#5377:0": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "date#5377:3": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "view#5377:6": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5153:122",
+          "componentKey": "75ebfea7c599f959b344ee06aeb967af195698ac",
+          "properties": {
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "5153:204",
+          "componentKey": "93062fa1e18b63680341be3c00886fd91f824029",
+          "properties": {
+            "state": "hover"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "5153:122": {
+          "id": "5153:122",
+          "nodes": [
+            {
+              "id": "5153:122",
+              "n": "state=Default",
+              "t": "COMPONENT",
+              "p": "5153:183",
+              "refs": {}
+            },
+            {
+              "id": "5153:116",
+              "n": "News_item",
+              "t": "INSTANCE",
+              "p": "5153:122",
+              "refs": {},
+              "main": "5153:115",
+              "set": "News_item",
+              "image": true
+            },
+            {
+              "id": "5153:109",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "5153:122",
+              "refs": {}
+            },
+            {
+              "id": "5153:94",
+              "n": "News_item/Title",
+              "t": "INSTANCE",
+              "p": "5153:109",
+              "refs": {},
+              "main": "5153:89",
+              "set": "News_item/Title"
+            },
+            {
+              "id": "5153:98",
+              "n": "研销团队的 AI 业务助手，聊天、全流会议、参会名单截图秒转服务记录、联系人新增、委托课题登记等指令直接执行，还支持个股、机构、联系人搜索；并能参照客户画像与会议纪要，生成多客话术风格的「一句话」推荐话术供销售选用，助力研究产品精准投递。",
+              "t": "TEXT",
+              "p": "5153:109",
+              "refs": {
+                "visible": "摘要#5376:1",
+                "characters": "摘要#5153:3"
+              }
+            },
+            {
+              "id": "5153:108",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "5153:109",
+              "refs": {}
+            },
+            {
+              "id": "5377:146",
+              "n": "News_item/author",
+              "t": "INSTANCE",
+              "p": "5153:108",
+              "refs": {
+                "visible": "author#5377:0"
+              },
+              "main": "5377:145",
+              "set": "News_item/author"
+            },
+            {
+              "id": "5153:99",
+              "n": "News_item/news_time",
+              "t": "INSTANCE",
+              "p": "5153:108",
+              "refs": {
+                "visible": "date#5377:3"
+              },
+              "main": "5153:70",
+              "set": "News_item/news_time"
+            },
+            {
+              "id": "5153:100",
+              "n": "News_item/news_view",
+              "t": "INSTANCE",
+              "p": "5153:108",
+              "refs": {
+                "visible": "view#5377:6"
+              },
+              "main": "5153:71",
+              "set": "News_item/news_view"
+            }
+          ]
+        },
+        "5153:204": {
+          "id": "5153:204",
+          "nodes": [
+            {
+              "id": "5153:204",
+              "n": "state=hover",
+              "t": "COMPONENT",
+              "p": "5153:183",
+              "refs": {}
+            },
+            {
+              "id": "5153:205",
+              "n": "News_item",
+              "t": "INSTANCE",
+              "p": "5153:204",
+              "refs": {},
+              "main": "5153:115",
+              "set": "News_item",
+              "image": true
+            },
+            {
+              "id": "5153:206",
+              "n": "Frame 3",
+              "t": "FRAME",
+              "p": "5153:204",
+              "refs": {}
+            },
+            {
+              "id": "5153:207",
+              "n": "News_item/Title",
+              "t": "INSTANCE",
+              "p": "5153:206",
+              "refs": {},
+              "main": "5153:89",
+              "set": "News_item/Title"
+            },
+            {
+              "id": "5153:208",
+              "n": "研销团队的 AI 业务助手，聊天、全流会议、参会名单截图秒转服务记录、联系人新增、委托课题登记等指令直接执行，还支持个股、机构、联系人搜索；并能参照客户画像与会议纪要，生成多客话术风格的「一句话」推荐话术供销售选用，助力研究产品精准投递。",
+              "t": "TEXT",
+              "p": "5153:206",
+              "refs": {
+                "visible": "摘要#5376:1",
+                "characters": "摘要#5153:3"
+              }
+            },
+            {
+              "id": "5153:209",
+              "n": "Frame 2",
+              "t": "FRAME",
+              "p": "5153:206",
+              "refs": {}
+            },
+            {
+              "id": "5377:151",
+              "n": "News_item/author",
+              "t": "INSTANCE",
+              "p": "5153:209",
+              "refs": {
+                "visible": "author#5377:0"
+              },
+              "main": "5377:145",
+              "set": "News_item/author"
+            },
+            {
+              "id": "5153:210",
+              "n": "News_item/news_time",
+              "t": "INSTANCE",
+              "p": "5153:209",
+              "refs": {
+                "visible": "date#5377:3"
+              },
+              "main": "5153:70",
+              "set": "News_item/news_time"
+            },
+            {
+              "id": "5153:211",
+              "n": "News_item/news_view",
+              "t": "INSTANCE",
+              "p": "5153:209",
+              "refs": {
+                "visible": "view#5377:6"
+              },
+              "main": "5153:71",
+              "set": "News_item/news_view"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-news-item",
+        "classMap": {
+          "state": {
+            "is-hover": "hover",
+            "_default": "Default"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": {
+                "name": "研销团队的 AI 业务助手，聊天、全流会议、参会名单截图秒转服务记录、联系人新增、委托课题登记等指令直接执行，还支持个股、机构、联系人搜索；并能参照客户画像与会议纪要，生成多客话术风格的「一句话」推荐话术供销售选用，助力研究产品精准投递。"
+              },
+              "from": ".gj-news-summary"
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "News_item"
+              },
+              "from": ".gj-news-thumb",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "News_item/Title"
+              },
+              "from": ".gj-news-title",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "News_item/author"
+              },
+              "from": ".gj-news-meta-item:has(.gj-news-meta-icon-author)"
+            },
+            {
+              "target": {
+                "set": "News_item/news_time"
+              },
+              "from": ".gj-news-meta-item:has(.gj-news-meta-icon-date)"
+            },
+            {
+              "target": {
+                "set": "News_item/news_view"
+              },
+              "from": ".gj-news-meta-item:has(.gj-news-meta-icon-view)"
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "boolMap": {
+          "摘要#5376:1": "has:.gj-news-summary",
+          "author#5377:0": "has:.gj-news-meta-icon-author",
+          "date#5377:3": "has:.gj-news-meta-icon-date",
+          "view#5377:6": "has:.gj-news-meta-icon-view"
+        }
+      }
+    },
+    "News_item": {
+      "nodeId": "5377:358",
+      "componentSetKey": "bcb6e3835eaacdee1742ddcdc79f660993a8db22",
+      "defaultVariantId": "5153:115",
+      "componentProperties": {
+        "Cornertag#5377:9": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5153:115",
+          "componentKey": "485a1e478e8dd514432e616f87ceaf7881e82619",
+          "properties": {
+            "type": "image"
+          }
+        },
+        {
+          "nodeId": "5377:359",
+          "componentKey": "c53a0806c3f6ed9acb4dfb5e9984c8bc87a06f26",
+          "properties": {
+            "type": "placeholder"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-news-thumb",
+        "classMap": {
+          "type": {
+            "has:img": "image",
+            "[style*=background-image]": "image",
+            "[data-gj-pc-background]": "image",
+            "_default": "placeholder"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Tag_corner"
+              },
+              "from": ".gj-tag-corner"
+            }
+          ],
+          "images": [
+            {
+              "target": {
+                "root": true
+              },
+              "from": [
+                "img",
+                "@self"
+              ],
+              "sourceOptional": true
+            }
+          ],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "boolMap": {
+          "Cornertag#5377:9": "has:.gj-tag-corner"
+        }
+      },
+      "nativeTargets": {
+        "5153:115": {
+          "id": "5153:115",
+          "nodes": [
+            {
+              "id": "5153:115",
+              "n": "type=image",
+              "t": "COMPONENT",
+              "p": "5377:358",
+              "refs": {},
+              "image": true
+            },
+            {
+              "id": "5153:110",
+              "n": "Tag_corner",
+              "t": "INSTANCE",
+              "p": "5153:115",
+              "refs": {
+                "visible": "Cornertag#5377:9"
+              },
+              "main": "3217:9157",
+              "set": "Tag_corner"
+            }
+          ]
+        },
+        "5377:359": {
+          "id": "5377:359",
+          "nodes": [
+            {
+              "id": "5377:359",
+              "n": "type=placeholder",
+              "t": "COMPONENT",
+              "p": "5377:358",
+              "refs": {},
+              "image": true
+            },
+            {
+              "id": "5377:360",
+              "n": "Tag_corner",
+              "t": "INSTANCE",
+              "p": "5377:359",
+              "refs": {
+                "visible": "Cornertag#5377:9"
+              },
+              "main": "3217:9157",
+              "set": "Tag_corner"
+            }
+          ]
+        }
+      }
+    }
   },
   "category": {
     "level1": "业务组件 Business",
@@ -262,7 +853,7 @@
     "largeTitle": "中文/S4-CN-S",
     "largeMeta": "中文/S9-CN-R",
     "statsText": "中文/S9-CN-R + Text/Secondary",
-    "statsCount": "中文/S5-CN-S + Text/Primary（UI 字体，非 GJType）"
+    "statsCount": "中文/S5-CN-S + Text/Primary（UI 字体，非 GJTypeDisplay）"
   },
   "colorBindings": {
     "item.hover.background": "Background/Hover（#2B73FF0D）",
@@ -455,5 +1046,43 @@
       },
       "openItems": []
     }
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-news-item",
+      "gj-news-title",
+      "gj-news-thumb",
+      "gj-news-card",
+      "gj-news-list",
+      "gj-news-stats",
+      "gj-news-meta-item"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-news-item",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-news-thumb",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-news-card",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-news-list",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-news-stats",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-news-title",
+        "reason": "标题母版含两个同名 Tag 槽位，现有协议无法逐个定位；保留实际标题与标签，各 Tag 独立映射，避免显示默认标签。"
+      }
+    ],
+    "strategyVersion": 2
   }
 }

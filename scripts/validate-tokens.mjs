@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 
+import general from './lib/general-icons.cjs';
+import refs from './lib/references.cjs';
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
@@ -7,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(scriptDir, "..");
-const read = relativePath => JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
+const read = relativePath => JSON.parse(refs.readFileSync(path.join(root, relativePath), "utf8"));
 const fail = message => { throw new Error(message); };
 
 const primitive = read("references/tokens/colors-primitive.json").colors;
@@ -123,7 +125,7 @@ if (libraryIndex.aiWorkflow?.audience !== "ai-readable") fail("Library index mus
 if (libraryIndex.aiWorkflow?.components !== "components/inventory.json") fail("Library index components must point only to the component inventory child index");
 if (libraryIndex.aiWorkflow?.icons !== "icons/index.json") fail("Library index icons must point only to the icon child index");
 const sourceIconDir = path.join(root, "assets/icons/general/system");
-const underscoredSourceFiles = fs.readdirSync(sourceIconDir).filter(file => file.endsWith(".svg") && file.includes("_"));
+const underscoredSourceFiles = general.list(sourceIconDir).filter(file => file.endsWith(".svg") && file.includes("_"));
 if (underscoredSourceFiles.length) fail(`System source SVG filenames must use hyphens, found: ${underscoredSourceFiles.join(", ")}`);
 const ico003Sources = {
   "system/icon-code-regular": "system/icon-code_regular",
@@ -135,13 +137,13 @@ for (const [canonical, legacy] of Object.entries(ico003Sources)) {
   const entry = systemIconManifest.icons.find(icon => icon.name === canonical);
   if (!entry) fail(`ICO-003 canonical source icon missing: ${canonical}`);
   if (!entry.aliases?.includes(legacy)) fail(`ICO-003 source alias missing: ${legacy} -> ${canonical}`);
-  if (!fs.existsSync(path.join(root, "assets/icons/general", entry.file))) fail(`ICO-003 canonical source file missing: ${entry.file}`);
+  if (!general.exists(path.join(root, "assets/icons/general", entry.file))) fail(`ICO-003 canonical source file missing: ${entry.file}`);
 }
 const compiledDeleteBackFill = iconManifest.icons.find(icon => icon.name === "icf_system_delete-back-fill");
 if (!compiledDeleteBackFill) fail("ICO-003 canonical compiled icon missing: icf_system_delete-back-fill");
 if (!compiledDeleteBackFill.aliases?.includes("icf_system_delete_back-fill")) fail("ICO-003 compiled compatibility alias is missing");
 if (iconManifest.icons.some(icon => icon.name === "icf_system_delete_back-fill")) fail("ICO-003 legacy compiled name must not remain in the primary catalog");
-if (!fs.existsSync(path.join(root, "assets/icons", compiledDeleteBackFill.file))) fail(`ICO-003 canonical compiled file missing: ${compiledDeleteBackFill.file}`);
+if (!general.exists(path.join(root, "assets/icons", compiledDeleteBackFill.file))) fail(`ICO-003 canonical compiled file missing: ${compiledDeleteBackFill.file}`);
 const iconfontMapSource = fs.readFileSync(path.join(root, "assets/icons/iconfont/font/iconfont-map.js"), "utf8");
 const iconCatalogSource = fs.readFileSync(path.join(root, "assets/icons/iconfont/all-icons.js"), "utf8");
 const iconfontLineCss = fs.readFileSync(path.join(root, "assets/icons/iconfont/font/gj-icon-line.css"), "utf8");
@@ -166,10 +168,10 @@ if (libraryIndex.scripts?.deliveryRuntimes?.audience !== "prototype-delivery-onl
 const referencesRoot = path.join(root, "references");
 // 正式 Skill 发布包不包含人工预览站；仓库内存在 preview/ 时才校验其页面入口。
 // AI 工作流、输出资产与交付脚本无论在哪种形态下都必须继续通过路径校验。
-const hasHumanPreviewSite = fs.existsSync(path.join(root, "preview"));
+const hasHumanPreviewSite = refs.existsSync(path.join(root, "preview"));
 const assertLibraryPath = (relativePath, label) => {
   if (!relativePath || relativePath.includes("<") || relativePath.includes("*") || relativePath === "aiWorkflow.icons") return;
-  if (!fs.existsSync(path.resolve(referencesRoot, relativePath))) fail(`Library index path missing: ${label} -> ${relativePath}`);
+  if (!refs.existsSync(path.resolve(referencesRoot, relativePath))) fail(`Library index path missing: ${label} -> ${relativePath}`);
 };
 for (const [name, relativePath] of Object.entries(libraryIndex.aiWorkflow.core)) assertLibraryPath(relativePath, `aiWorkflow.core.${name}`);
 for (const sectionName of ["tokens", "styles", "layout"]) {
@@ -179,7 +181,7 @@ assertLibraryPath(libraryIndex.aiWorkflow.components, "aiWorkflow.components");
 assertLibraryPath(libraryIndex.aiWorkflow.icons, "aiWorkflow.icons");
 for (const [index, relativePath] of libraryIndex.outputAssets.styles.loadOrder.entries()) assertLibraryPath(relativePath, `outputAssets.styles.loadOrder[${index}]`);
 assertLibraryPath(libraryIndex.outputAssets.fonts.root, "outputAssets.fonts.root");
-const maintenanceScriptNames = ["tokenBuild", "coverageBuild", "validation", "semanticColorMigration", "previewServer", "pageVerification", "localFileDelivery", "projectAssetStaging", "figmaImportEmbedding"];
+const maintenanceScriptNames = ["tokenBuild", "coverageBuild", "validation", "semanticColorMigration", "previewServer", "pageVerification", "uiAcceptance", "uiAcceptanceSync", "localFileDelivery", "projectAssetStaging", "figmaImportEmbedding", "figmaKeys", "figmaNativePlanner", "colorAudit"];
 for (const name of maintenanceScriptNames) assertLibraryPath(libraryIndex.scripts[name].path, `scripts.${name}.path`);
 assertLibraryPath(libraryIndex.scripts.figmaImportEmbedding.runtimePath, "scripts.figmaImportEmbedding.runtimePath");
 for (const [name, runtime] of Object.entries(libraryIndex.scripts.previewRuntimes)) {
@@ -239,11 +241,11 @@ for (const entry of inventoryEntries) {
 
   const schemaPath = path.resolve(componentRoot, entry.path);
   if (!schemaPath.startsWith(`${componentRoot}${path.sep}`) || path.basename(schemaPath) !== "schema.json") fail(`Invalid component inventory schema path: ${entry.component} -> ${entry.path}`);
-  if (!fs.existsSync(schemaPath)) fail(`Inventory component missing schema.json: ${entry.component} -> ${entry.path}`);
+  if (!refs.existsSync(schemaPath)) fail(`Inventory component missing schema.json: ${entry.component} -> ${entry.path}`);
   const directory = path.dirname(schemaPath);
   const directoryName = path.basename(directory);
   inventoryDirectories.add(directoryName);
-  const schema = JSON.parse(fs.readFileSync(schemaPath, "utf8"));
+  const schema = JSON.parse(refs.readFileSync(schemaPath, "utf8"));
   if (!["gj-design-skill/component-schema/v1", "gj-design-skill/component/v1"].includes(schema["$schema"])) fail(`Invalid component schema version: ${entry.component}`);
   if (schema.component !== entry.component) fail(`Inventory/schema component mismatch: ${entry.component} != ${schema.component}`);
 
@@ -257,7 +259,7 @@ for (const entry of inventoryEntries) {
         ? ["rules.md"]
         : [];
   for (const filename of requiredFiles) {
-    if (!fs.existsSync(path.join(directory, filename))) fail(`Inventory status ${entry.status} requires ${filename}: ${entry.component}`);
+    if (!refs.existsSync(path.join(directory, filename))) fail(`Inventory status ${entry.status} requires ${filename}: ${entry.component}`);
   }
   const pendingExtraction = schema.pendingExtraction || [];
   if (entry.status === "rules-derived" && pendingExtraction.length === 0) fail(`rules-derived component must declare pendingExtraction: ${entry.component}`);
@@ -270,14 +272,14 @@ const actualComponentDirectories = fs.readdirSync(componentRoot, { withFileTypes
 for (const directoryName of actualComponentDirectories) {
   if (!inventoryDirectories.has(directoryName)) fail(`Component directory is not registered in inventory: components/${directoryName}`);
   for (const filename of ["schema.json", "rules.md"]) {
-    if (!fs.existsSync(path.join(componentRoot, directoryName, filename))) fail(`Registered component directory missing ${filename}: components/${directoryName}`);
+    if (!refs.existsSync(path.join(componentRoot, directoryName, filename))) fail(`Registered component directory missing ${filename}: components/${directoryName}`);
   }
 }
 for (const directoryName of inventoryDirectories) {
   if (!actualComponentDirectories.includes(directoryName)) fail(`Inventory component directory is missing: components/${directoryName}`);
 }
 
-const componentTokenFiles = fs.readdirSync(path.join(root, "references/tokens/components"), { withFileTypes: true })
+const componentTokenFiles = refs.readdirSync(path.join(root, "references/tokens/components"), { withFileTypes: true })
   .filter(entry => entry.isFile() && entry.name.endsWith(".tokens.json"));
 for (const file of componentTokenFiles) {
   const directoryName = file.name.replace(/\.tokens\.json$/, "");
@@ -288,10 +290,10 @@ for (const file of componentTokenFiles) {
 }
 if (hasHumanPreviewSite) {
   for (const retiredName of ["patterns.css", "patterns.js"]) {
-    if (fs.existsSync(path.join(root, "preview/patterns", retiredName))) fail(`Retired generic page-pattern asset still exists: preview/patterns/${retiredName}`);
+    if (refs.existsSync(path.join(root, "preview/patterns", retiredName))) fail(`Retired generic page-pattern asset still exists: preview/patterns/${retiredName}`);
   }
   for (const filename of ["search-list.html", "form-edit.html", "object-detail.html", "step-task.html", "dashboard.html"]) {
-    const source = fs.readFileSync(path.join(root, "preview/patterns", filename), "utf8");
+    const source = refs.readFileSync(path.join(root, "preview/patterns", filename), "utf8");
     if (!source.includes("page-patterns.css")) fail(`Page pattern missing namespaced stylesheet: ${filename}`);
     if (/(?:^|[/'"=])patterns\.(?:css|js)(?:[?"'\s]|$)/m.test(source)) fail(`Page pattern retains generic shared asset name: ${filename}`);
     const navbar = source.match(/<header class="gj-navbar"[^>]*>[\s\S]*?<\/header>/)?.[0];
@@ -366,14 +368,14 @@ const requiredStates = {
 };
 for (const component of componentSources.slice(2)) {
   if (component["$schema"] !== "gj-design-skill/component-tokens/v1") fail(`${component.component} component token schema is invalid`);
-  if (!fs.existsSync(path.join(root, component.source.componentSchema))) fail(`${component.component} component schema source is missing`);
+  if (!refs.existsSync(path.join(root, component.source.componentSchema))) fail(`${component.component} component schema source is missing`);
   for (const state of requiredStates[component.component] ?? []) {
     if (!component.stateMatrix[state]) fail(`${component.component} state matrix missing required state: ${state}`);
   }
 }
 
-if (fontPolicy.rules.numeric.preferredFamily !== "GJType") fail("Numeric preferred font must be GJType");
-if (!fontPolicy.rules.numeric.fontFaceRequired) fail("GJType must require @font-face");
+if (fontPolicy.rules.numeric.preferredFamily !== "GJTypeDisplay") fail("Numeric preferred font must be GJTypeDisplay");
+if (!fontPolicy.rules.numeric.fontFaceRequired) fail("GJTypeDisplay must require @font-face");
 if (!fontPolicy.rules.ui?.pairingRequired) fail("UI font pairing must be required");
 if (contentLayout.componentSizing?.defaultPolicy !== "same-size-per-visual-level-or-control-group") fail("Global same-level component size policy is missing");
 if ((contentLayout.componentSizing?.requirements || []).length < 3) fail("Global component size policy is incomplete");
@@ -388,8 +390,8 @@ if (JSON.stringify(fontPolicy.rules.numeric.allowedComponents) !== JSON.stringif
 for (const exception of fontPolicy.rules.numeric.confirmedExceptions || []) {
   if (!exception.component || !exception.figmaNode || !exception.scope || !exception.source) fail("Numeric font exception must be scoped and backed by an explicit Figma source");
 }
-for (const filename of ["GJType-Regular.ttf", "GJType-Medium.ttf", "GJType-Bold.ttf"]) {
-  if (!fs.existsSync(path.join(root, "assets/fonts", filename))) fail(`Missing bundled font: ${filename}`);
+for (const filename of ["GJTypeDisplay-Regular.ttf", "GJTypeDisplay-Medium.ttf", "GJTypeDisplay-Bold.ttf"]) {
+  if (!refs.existsSync(path.join(root, "assets/fonts", filename))) fail(`Missing bundled font: ${filename}`);
 }
 
 if (selectorContract.selection_model?.single?.selectedOptionCardinality !== "0..1") fail("Selector single-selection cardinality must remain 0..1");
@@ -412,24 +414,24 @@ const datePickerRuntime = fs.readFileSync(path.join(root, "assets/scripts/gj-dat
 const componentCss = fs.readFileSync(path.join(root, "assets/styles/gj-b2b-components.css"), "utf8");
 const componentDocsCss = fs.readFileSync(path.join(root, "assets/styles/component-docs.css"), "utf8");
 if (hasHumanPreviewSite) {
-const queryListHtml = fs.readFileSync(path.join(root, "preview/patterns/search-list.html"), "utf8");
-const queryListRuntime = fs.readFileSync(path.join(root, "preview/patterns/search-list.js"), "utf8");
-const tablePreviewHtml = fs.readFileSync(path.join(root, "preview/table/index.html"), "utf8");
-const avatarPreviewHtml = fs.readFileSync(path.join(root, "preview/avatar/index.html"), "utf8");
-const paginationPreviewHtml = fs.readFileSync(path.join(root, "preview/pagination/index.html"), "utf8");
-const navbarPreviewHtml = fs.readFileSync(path.join(root, "preview/navbar/index.html"), "utf8");
-const breadcrumbPreviewHtml = fs.readFileSync(path.join(root, "preview/breadcrumb/index.html"), "utf8");
-const inputPreviewHtml = fs.readFileSync(path.join(root, "preview/input/index.html"), "utf8");
-const selectorPreviewHtml = fs.readFileSync(path.join(root, "preview/selector/index.html"), "utf8");
-const formPreviewHtml = fs.readFileSync(path.join(root, "preview/form/index.html"), "utf8");
-const dropdownPreviewHtml = fs.readFileSync(path.join(root, "preview/dropdown/index.html"), "utf8");
-const cascaderPreviewHtml = fs.readFileSync(path.join(root, "preview/cascader/index.html"), "utf8");
-const timePickerPreviewHtml = fs.readFileSync(path.join(root, "preview/time-picker/index.html"), "utf8");
-const inputNumberPreviewHtml = fs.readFileSync(path.join(root, "preview/input-number/index.html"), "utf8");
-const uploadPreviewHtml = fs.readFileSync(path.join(root, "preview/upload/index.html"), "utf8");
-const imagePreviewHtml = fs.readFileSync(path.join(root, "preview/image/index.html"), "utf8");
-const formPatternHtml = fs.readFileSync(path.join(root, "preview/patterns/form-edit.html"), "utf8");
-const tabsPreviewHtml = fs.readFileSync(path.join(root, "preview/tabs/index.html"), "utf8");
+const queryListHtml = refs.readFileSync(path.join(root, "preview/patterns/search-list.html"), "utf8");
+const queryListRuntime = refs.readFileSync(path.join(root, "preview/patterns/search-list.js"), "utf8");
+const tablePreviewHtml = refs.readFileSync(path.join(root, "preview/table/index.html"), "utf8");
+const avatarPreviewHtml = refs.readFileSync(path.join(root, "preview/avatar/index.html"), "utf8");
+const paginationPreviewHtml = refs.readFileSync(path.join(root, "preview/pagination/index.html"), "utf8");
+const navbarPreviewHtml = refs.readFileSync(path.join(root, "preview/navbar/index.html"), "utf8");
+const breadcrumbPreviewHtml = refs.readFileSync(path.join(root, "preview/breadcrumb/index.html"), "utf8");
+const inputPreviewHtml = refs.readFileSync(path.join(root, "preview/input/index.html"), "utf8");
+const selectorPreviewHtml = refs.readFileSync(path.join(root, "preview/selector/index.html"), "utf8");
+const formPreviewHtml = refs.readFileSync(path.join(root, "preview/form/index.html"), "utf8");
+const dropdownPreviewHtml = refs.readFileSync(path.join(root, "preview/dropdown/index.html"), "utf8");
+const cascaderPreviewHtml = refs.readFileSync(path.join(root, "preview/cascader/index.html"), "utf8");
+const timePickerPreviewHtml = refs.readFileSync(path.join(root, "preview/time-picker/index.html"), "utf8");
+const inputNumberPreviewHtml = refs.readFileSync(path.join(root, "preview/input-number/index.html"), "utf8");
+const uploadPreviewHtml = refs.readFileSync(path.join(root, "preview/upload/index.html"), "utf8");
+const imagePreviewHtml = refs.readFileSync(path.join(root, "preview/image/index.html"), "utf8");
+const formPatternHtml = refs.readFileSync(path.join(root, "preview/patterns/form-edit.html"), "utf8");
+const tabsPreviewHtml = refs.readFileSync(path.join(root, "preview/tabs/index.html"), "utf8");
 if (!selectorRuntime.includes("option.setAttribute('aria-selected', String(isSelected))")) fail("Shared Selector runtime must synchronize aria-selected");
 if (!selectorRuntime.includes("item.native.dispatchEvent(new Event('change'")) fail("Shared Selector runtime must emit native change");
 if (!selectorRuntime.includes("if (source.value === '') return;")) fail("Shared Selector runtime must exclude empty-value placeholders from Dropdown options");
@@ -465,7 +467,7 @@ if (tabsContract.status !== "figma-audited" || tabsContract.source?.inventory?.c
 if (componentTabs.pendingExtraction?.length) fail("Tabs audit must not retain resolved pendingExtraction items");
 if (componentTabs.tokens["highlight.icon-size"]?.value !== 16 || componentTabs.tokens["left.group-width"]?.value !== 96 || componentTabs.tokens["button.height.small"]?.value !== 24) fail("Tabs audited dimensions changed");
 if (["small", "medium", "large"].some((size) => componentTabs.typography?.leftItem?.[size]?.active !== "中文/S4-CN-S")) fail("Tabs Left active Text Style must remain S4-CN-S across all sizes");
-if (!componentCss.includes('.gj-tabs-left .gj-tab-active{padding-left:calc(var(--ds-component-tabs-left-padding-inline) - var(--ds-component-tabs-left-indicator-width));border-left:var(--ds-component-tabs-left-indicator-width) solid var(--ds-component-tabs-left-active-text);color:var(--ds-component-tabs-left-active-text);font-family:var(--ds-type-cn-s8-font-family);font-size:var(--ds-type-cn-s8-font-size);font-weight:600;line-height:var(--ds-type-cn-s8-line-height)}')) fail("Tabs Left active implementation must keep the default Medium font metrics and text baseline");
+if (!componentCss.includes('.gj-tabs-left .gj-tab-active{padding-left:calc(var(--ds-component-tabs-left-padding-inline) - var(--ds-component-tabs-left-indicator-width));border-left:var(--ds-component-tabs-left-indicator-width) solid var(--ds-component-tabs-left-active-text);border-left-color:var(--ds-component-tabs-left-active-text);color:var(--ds-component-tabs-left-active-text);font-family:var(--ds-type-cn-s8-font-family);font-size:var(--ds-type-cn-s8-font-size);font-weight:600;line-height:var(--ds-type-cn-s8-line-height)}')) fail("Tabs Left active implementation must keep the default Medium font metrics and text baseline");
 if (["checked", "indeterminate"].some((state) => componentCheckbox.stateMatrix?.[state]?.background !== "Brand/GJ_Blue" || componentCheckbox.stateMatrix?.[state]?.border !== "Brand/GJ_Blue")) fail("Checkbox checked and indeterminate fill must remain Brand/GJ_Blue");
 if (componentDatePicker.stateMatrix?.["month.hover"]?.background !== "Background/Hover" || componentDatePicker.stateMatrix?.["month.hover"]?.text !== "Text/Primary") fail("DatePicker Month hover must remain Background/Hover with Text/Primary");
 if (JSON.stringify(componentSearch.properties?.visualState?.values) !== JSON.stringify(["default", "focused", "filled", "disabled"]) || componentSearch.openItems?.["SEA-002"]) fail("Search state names must remain normalized after SEA-002 closure");
@@ -581,7 +583,7 @@ if (!queryListRuntime.includes('class="query-name-link"')) fail("Query-list prim
 if (/id="(?:downloadSelected|deleteSelected)"[^>]*gj-btn-small/.test(queryListHtml)) fail("Query-list bulk Button group must stay Medium");
 if (!queryListHtml.includes("icf_Arrow_caret.svg") || !queryListHtml.includes('class="gj-table-sort"')) fail("Query-list sorting must compose the shared Table sort control and icon");
 if (queryListHtml.includes("icf_editor_sort.svg")) fail("Query-list must not substitute a generic editor sort icon for the Table sort icon");
-const queryPatternCss = fs.readFileSync(path.join(root, "preview/patterns/page-patterns.css"), "utf8");
+const queryPatternCss = refs.readFileSync(path.join(root, "preview/patterns/page-patterns.css"), "utf8");
 if (!/\.card\{[^}]*border:0[^}]*background:var\(--ds-background-container\)/.test(queryPatternCss)) fail("L1 page-pattern cards must be borderless by default");
 if (!queryPatternCss.includes(".query-filter-grid>.query-filter-pair{flex:0 0 240px}")) fail("Query-list filter items must retain stable left-aligned widths");
 if (queryPatternCss.includes(".query-filter-grid{display:grid;grid-template-columns:repeat(4")) fail("Query-list filters must not use an equal-fill four-column grid");
@@ -616,7 +618,7 @@ if (hasHumanPreviewSite) {
 const previewRoot = path.join(root, "preview");
 const previewFiles = [];
 const walkPreview = directory => {
-  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+  for (const entry of refs.readdirSync(directory, { withFileTypes: true })) {
     const fullPath = path.join(directory, entry.name);
     if (entry.isDirectory()) walkPreview(fullPath);
     else if (/\.(html|css)$/.test(entry.name)) previewFiles.push(fullPath);
@@ -624,7 +626,7 @@ const walkPreview = directory => {
 };
 walkPreview(previewRoot);
 for (const file of previewFiles) {
-  const source = fs.readFileSync(file, "utf8");
+  const source = refs.readFileSync(file, "utf8");
   if (source.includes("semantic-colors.css") || source.includes("fonts.css") || source.includes("preview-lightweight.css") || source.includes("design-styles.css") || source.includes("responsive.css")) fail(`Legacy stylesheet import remains: ${path.relative(root, file)}`);
   if (/\bRoboto\b/i.test(source)) fail(`Unapproved Roboto binding remains: ${path.relative(root, file)}`);
   if (file.endsWith(".html") && !source.includes("gj-b2b-tokens.css")) fail(`Unified token import missing: ${path.relative(root, file)}`);

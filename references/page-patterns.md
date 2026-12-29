@@ -118,7 +118,7 @@
 - 异常、风险和待办优先于装饰性趋势；卡片应有明确的点击结果或保持不可点击。
 - 数据加载失败时按模块反馈，避免单个次要模块导致整个工作台不可用。
 - 样板内容宽 1204px：顶部 4 张等宽 Metric 卡；第二行左侧为约 2/3 宽的正负柱状图，右侧为约 1/3 宽的单月 DatePicker 面板与三条待办摘要；第三行为全宽异常表格。模块间距 16px，卡片内边距 20px、圆角 12px。
-- 顶部数据卡引用 Figma 节点 `4653:22752` 的 `Metric_card_withgraph` 结构：卡高 122px、内边距 20px、内容区高 82px并垂直均分；标签使用中文 14/22 Regular 与 `Text/Secondary`，数值使用 GJType Bold 24/32 与 `Text/Primary`，比较标签使用中文 12/18 Regular 与 `Text/Primary`。趋势值使用中文 12/18 Semibold，Rise 为错误红、Decline 为成功绿；14px 趋势图标必须来自图标库并通过 `currentColor` 与文字保持同色。
+- 顶部数据卡引用 Figma 节点 `4653:22752` 的 `Metric_card_withgraph` 结构：卡高 122px、内边距 20px、内容区高 82px并垂直均分；标签使用中文 14/22 Regular 与 `Text/Secondary`，数值使用 GJTypeDisplay Bold 24/32 与 `Text/Primary`，比较标签使用中文 12/18 Regular 与 `Text/Primary`。趋势值使用中文 12/18 Semibold，Rise 为错误红、Decline 为成功绿；14px 趋势图标必须来自图标库并通过 `currentColor` 与文字保持同色。
 - 正负柱状图使用 Chart 的 Positive / Negative · Vertical 变体：正负值共用明确零基线，正值使用 `Chart/CH01`、负值使用 `Chart/CH02`，柱宽保持 12–40px、圆角 4px；必须显示单位、横纵轴刻度与数据标签，不能用普通 `div` 高度模拟柱体。
 - 待办日历必须引用 DatePicker 的完整单月面板及 Date Item 状态，不得以普通网格伪造；当前日期、选中日期、跨月日期和通知点分别使用组件定义状态。
 - 工作台同一栅格行不得分别写死左右卡片高度。待办卡由日历和任务条目自然撑高，趋势卡通过 Grid 拉伸到相同高度；图表画布再在卡片剩余空间内自适应，避免内容溢出或两侧底边错位。

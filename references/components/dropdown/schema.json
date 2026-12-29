@@ -1,30 +1,928 @@
 {
-  "$schema":"gj-design-skill/component-schema/v1",
-  "component":"Dropdown",
-  "status":"local-contract",
-  "source":{"figma_file_key":"8b01I1e3TzH1IhYlr3tJzd","page_node_id":"2401:12","read_only":true},
-  "description":"Popup menu panel for selecting one or multiple options.",
-  "component_sets":[
-    {"name":"dropdown_singleselect","node_id":"3271:6737"},
-    {"name":"dropdown_multiselect","node_id":"3271:6785"},
-    {"name":"dropdown menu","node_id":"2896:1464","properties":{"arrow":"boolean","direction":["top-left","top-center","top-right","bottom-left","bottom-center","bottom-right"]}},
-    {"name":"dropdown_item/scroll","node_id":"2896:353","properties":{"state":["default","hover"]}}
-  ],
-  "metrics":{"container_padding":8,"container_radius":8,"item_height":32,"item_radius":4,"default_width":198,"default_height":240},
-  "normalized_api":{"mode":"single|multiple","placement":"none|top-left|top-center|top-right|bottom-left|bottom-center|bottom-right","maxHeight":"number","closeOnSelect":"boolean","closeOnOutside":"boolean"},
-  "selection_behavior":{
-    "single":{"selectedOptionCardinality":"0..1","closeOnSelect":true,"indicator":"Exactly one check icon is visible when a value is selected."},
-    "multiple":{"selectedOptionCardinality":"0..n","closeOnSelect":false,"indicator":"Checkbox state is independent for every option."},
-    "focus":"Arrow-key focus is transient and must not change aria-selected, value, selected background semantics or check icons.",
-    "placeholder":"Placeholder belongs to the Selector trigger and must not be inserted into the Dropdown option collection.",
-    "dismiss":["outside pointer","Escape","Tab navigation"],
-    "reopen":"Focus the selected option; if none is selected, focus the first enabled option."
+  "$schema": "gj-design-skill/component-schema/v1",
+  "component": "Dropdown",
+  "status": "local-contract",
+  "source": {
+    "figma_file_key": "8b01I1e3TzH1IhYlr3tJzd",
+    "page_node_id": "2401:12",
+    "components": {
+      "dropdown_multiselect": {
+        "nodeId": "3271:6785",
+        "componentKey": "e67e8625004e51490315f6d4973dc8d69d4acf65",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3271:6785": {
+            "id": "3271:6785",
+            "nodes": [
+              {
+                "id": "3271:6785",
+                "n": "dropdown_multiselect",
+                "t": "COMPONENT",
+                "p": "2401:12",
+                "refs": {}
+              },
+              {
+                "id": "3271:6740",
+                "n": "dropdown menu",
+                "t": "INSTANCE",
+                "p": "3271:6785",
+                "refs": {},
+                "main": "2896:1463",
+                "set": "dropdown menu"
+              },
+              {
+                "id": "I3271:6740;5937:249",
+                "n": "Options",
+                "t": "SLOT",
+                "p": "3271:6740",
+                "refs": {
+                  "slotContentId": "Options#5937:0"
+                }
+              },
+              {
+                "id": "I3271:6740;2896:1300",
+                "n": "dropdown_item/scroll",
+                "t": "INSTANCE",
+                "p": "3271:6740",
+                "refs": {},
+                "main": "2896:352",
+                "set": "dropdown_item/scroll"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-dropdown-multiple",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [],
+            "images": [],
+            "keepTexts": [],
+            "keepInstances": [
+              "dropdown menu"
+            ],
+            "slots": [
+              {
+                "target": {
+                  "reference": "Options#5937:0"
+                },
+                "from": "@self"
+              }
+            ]
+          },
+          "fallbackComposition": "缺少真实嵌套 Options Slot 或内容无法安全映射时保留组合。",
+          "note": "保留包装内原菜单实例，直接定位其真实 Options Slot；内部选项独立扫描并带 Key，不经过固定七行委托。"
+        }
+      },
+      "dropdown_singleselect": {
+        "nodeId": "3271:6737",
+        "componentKey": "4a8c8289661383dd3763b27426528c2433e97d92",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3271:6737": {
+            "id": "3271:6737",
+            "nodes": [
+              {
+                "id": "3271:6737",
+                "n": "dropdown_singleselect",
+                "t": "COMPONENT",
+                "p": "2401:12",
+                "refs": {}
+              },
+              {
+                "id": "3271:6710",
+                "n": "dropdown menu",
+                "t": "INSTANCE",
+                "p": "3271:6737",
+                "refs": {},
+                "main": "2896:1463",
+                "set": "dropdown menu"
+              },
+              {
+                "id": "I3271:6710;5937:249",
+                "n": "Options",
+                "t": "SLOT",
+                "p": "3271:6710",
+                "refs": {
+                  "slotContentId": "Options#5937:0"
+                }
+              },
+              {
+                "id": "I3271:6710;2896:1300",
+                "n": "dropdown_item/scroll",
+                "t": "INSTANCE",
+                "p": "3271:6710",
+                "refs": {},
+                "main": "2896:352",
+                "set": "dropdown_item/scroll"
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-dropdown-single",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [],
+            "images": [],
+            "keepTexts": [],
+            "keepInstances": [
+              "dropdown menu"
+            ],
+            "slots": [
+              {
+                "target": {
+                  "reference": "Options#5937:0"
+                },
+                "from": "@self"
+              }
+            ]
+          },
+          "fallbackComposition": "缺少真实嵌套 Options Slot 或内容无法安全映射时保留组合。",
+          "note": "保留包装内原菜单实例，直接定位其真实 Options Slot；内部选项独立扫描并带 Key，不经过固定七行委托。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "2907:4130": "Frame 1：说明或示例画板，仅含实例（39 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
   },
-  "state_priority":["disabled","selected","focused","hover","default"],
-  "viewport_behavior":{"width":"At least the trigger width; expand for content within viewport constraints.","collision":"Flip vertically before constraining height.","overflow":"Scroll the option region only; never let an ancestor clip the popup."},
-  "data_states":["loading","empty","error"],
-  "dynamic_options":"Synchronize selection by stable value. Remove missing single values and restore the trigger placeholder; remove only invalid values in multiple mode.",
-  "keyboard":{"navigate":["ArrowDown","ArrowUp","Home","End"],"activate":["Enter","Space"],"dismiss":["Escape","Tab"]},
-  "tokens":{"background":"Background/Container","hover":"Background/Hover","text":"Text/Primary","accent":"Text/blue","checkboxBorder":"Border/secondary","shadow":"shadow-down"},
-  "sourceAudit":{"status":"pending-figma-binding-audit","issue":"DRP-002","localInteractionContract":"complete"}
+  "variantSets": {
+    "dropdown_item/scroll": {
+      "nodeId": "2896:353",
+      "componentSetKey": "68c6752286c5b30adb3162f4affc513eff43d69b",
+      "defaultVariantId": "2896:352",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2896:352",
+          "componentKey": "bef2f8ad62ad9985c258f39a7fc39feccd4fe3b8",
+          "properties": {
+            "state": "Default"
+          }
+        },
+        {
+          "nodeId": "2896:357",
+          "componentKey": "fc78a203c5ab77491aa98510a344e66f68d341fb",
+          "properties": {
+            "state": "hover"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-dropdown"
+        ],
+        "reason": "原生滚动条的轨道/滑块参考，不是菜单项。由浏览器捕获滚动容器几何；不得套到菜单文字上。",
+        "evidence": {
+          "nodeId": "2896:352",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    },
+    "dropdown menu": {
+      "nodeId": "2896:1464",
+      "componentSetKey": "56bebbba3c16efd86d77e12cfd45c39d7c740132",
+      "defaultVariantId": "2896:1463",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "2896:1463",
+          "componentKey": "9b77a2e3fb21f7413e2abbaff300862f088f7d7c",
+          "properties": {
+            "arrow": "false",
+            "direction": "top-left"
+          }
+        },
+        {
+          "nodeId": "2896:1462",
+          "componentKey": "d747e952ab6095ffb0ce6d27f863e9303c6a694a",
+          "properties": {
+            "arrow": "true",
+            "direction": "top-left"
+          }
+        },
+        {
+          "nodeId": "2896:1460",
+          "componentKey": "e2461be86c641cc6719d247f9c3f7f1b9c47f187",
+          "properties": {
+            "arrow": "true",
+            "direction": "bottom-left"
+          }
+        },
+        {
+          "nodeId": "2896:1461",
+          "componentKey": "71c955aeb2dd8d4cc6f7e03fd763c1a2fea57fcd",
+          "properties": {
+            "arrow": "true",
+            "direction": "top-center"
+          }
+        },
+        {
+          "nodeId": "2896:1459",
+          "componentKey": "1f04d309337f357cc159570a46ce3d1a88aada97",
+          "properties": {
+            "arrow": "true",
+            "direction": "bottom-center"
+          }
+        },
+        {
+          "nodeId": "2896:1458",
+          "componentKey": "b8a88d3ee566e6629ec97c66539d4c3dbe8c2a26",
+          "properties": {
+            "arrow": "true",
+            "direction": "top-right"
+          }
+        },
+        {
+          "nodeId": "2896:1457",
+          "componentKey": "09910a7211917a1c6bde2294ed69de2af566d256",
+          "properties": {
+            "arrow": "true",
+            "direction": "bottom-right"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "2896:1463": {
+          "id": "2896:1463",
+          "nodes": [
+            {
+              "id": "2896:1463",
+              "n": "arrow=false, direction=top-left",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "5937:249",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1463",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1300",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1463",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1300;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1300",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1300;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1300",
+              "refs": {}
+            }
+          ]
+        },
+        "2896:1462": {
+          "id": "2896:1462",
+          "nodes": [
+            {
+              "id": "2896:1462",
+              "n": "arrow=true, direction=top-left",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "2896:1342",
+              "n": "arrow",
+              "t": "FRAME",
+              "p": "2896:1462",
+              "refs": {}
+            },
+            {
+              "id": "2896:1343",
+              "n": "arrow-wrapper",
+              "t": "FRAME",
+              "p": "2896:1342",
+              "refs": {}
+            },
+            {
+              "id": "2896:1344",
+              "n": "arrow",
+              "t": "VECTOR",
+              "p": "2896:1343",
+              "refs": {}
+            },
+            {
+              "id": "2896:1319",
+              "n": "dropdown menu",
+              "t": "FRAME",
+              "p": "2896:1462",
+              "refs": {}
+            },
+            {
+              "id": "5937:411",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1319",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1327",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1319",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1327;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1327",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1327;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1327",
+              "refs": {}
+            }
+          ]
+        },
+        "2896:1460": {
+          "id": "2896:1460",
+          "nodes": [
+            {
+              "id": "2896:1460",
+              "n": "arrow=true, direction=bottom-left",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "2896:1395",
+              "n": "dropdown menu",
+              "t": "FRAME",
+              "p": "2896:1460",
+              "refs": {}
+            },
+            {
+              "id": "5937:412",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1395",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1403",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1395",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1403;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1403",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1403;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1403",
+              "refs": {}
+            },
+            {
+              "id": "2896:1392",
+              "n": "arrow",
+              "t": "FRAME",
+              "p": "2896:1460",
+              "refs": {}
+            },
+            {
+              "id": "2896:1393",
+              "n": "arrow-wrapper",
+              "t": "FRAME",
+              "p": "2896:1392",
+              "refs": {}
+            },
+            {
+              "id": "2896:1394",
+              "n": "arrow",
+              "t": "VECTOR",
+              "p": "2896:1393",
+              "refs": {}
+            }
+          ]
+        },
+        "2896:1461": {
+          "id": "2896:1461",
+          "nodes": [
+            {
+              "id": "2896:1461",
+              "n": "arrow=true, direction=top-center",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "2896:1348",
+              "n": "arrow",
+              "t": "FRAME",
+              "p": "2896:1461",
+              "refs": {}
+            },
+            {
+              "id": "2896:1349",
+              "n": "arrow-wrapper",
+              "t": "FRAME",
+              "p": "2896:1348",
+              "refs": {}
+            },
+            {
+              "id": "2896:1350",
+              "n": "arrow",
+              "t": "VECTOR",
+              "p": "2896:1349",
+              "refs": {}
+            },
+            {
+              "id": "2896:1351",
+              "n": "dropdown menu",
+              "t": "FRAME",
+              "p": "2896:1461",
+              "refs": {}
+            },
+            {
+              "id": "5937:413",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1351",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1359",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1351",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1359;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1359",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1359;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1359",
+              "refs": {}
+            }
+          ]
+        },
+        "2896:1459": {
+          "id": "2896:1459",
+          "nodes": [
+            {
+              "id": "2896:1459",
+              "n": "arrow=true, direction=bottom-center",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "2896:1408",
+              "n": "dropdown menu",
+              "t": "FRAME",
+              "p": "2896:1459",
+              "refs": {}
+            },
+            {
+              "id": "5937:414",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1408",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1416",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1408",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1416;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1416",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1416;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1416",
+              "refs": {}
+            },
+            {
+              "id": "2896:1405",
+              "n": "arrow",
+              "t": "FRAME",
+              "p": "2896:1459",
+              "refs": {}
+            },
+            {
+              "id": "2896:1406",
+              "n": "arrow-wrapper",
+              "t": "FRAME",
+              "p": "2896:1405",
+              "refs": {}
+            },
+            {
+              "id": "2896:1407",
+              "n": "arrow",
+              "t": "VECTOR",
+              "p": "2896:1406",
+              "refs": {}
+            }
+          ]
+        },
+        "2896:1458": {
+          "id": "2896:1458",
+          "nodes": [
+            {
+              "id": "2896:1458",
+              "n": "arrow=true, direction=top-right",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "2896:1370",
+              "n": "arrow",
+              "t": "FRAME",
+              "p": "2896:1458",
+              "refs": {}
+            },
+            {
+              "id": "2896:1371",
+              "n": "arrow-wrapper",
+              "t": "FRAME",
+              "p": "2896:1370",
+              "refs": {}
+            },
+            {
+              "id": "2896:1372",
+              "n": "arrow",
+              "t": "VECTOR",
+              "p": "2896:1371",
+              "refs": {}
+            },
+            {
+              "id": "2896:1373",
+              "n": "dropdown menu",
+              "t": "FRAME",
+              "p": "2896:1458",
+              "refs": {}
+            },
+            {
+              "id": "5937:415",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1373",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1381",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1373",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1381;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1381",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1381;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1381",
+              "refs": {}
+            }
+          ]
+        },
+        "2896:1457": {
+          "id": "2896:1457",
+          "nodes": [
+            {
+              "id": "2896:1457",
+              "n": "arrow=true, direction=bottom-right",
+              "t": "COMPONENT",
+              "p": "2896:1464",
+              "refs": {}
+            },
+            {
+              "id": "2896:1421",
+              "n": "dropdown menu",
+              "t": "FRAME",
+              "p": "2896:1457",
+              "refs": {}
+            },
+            {
+              "id": "5937:416",
+              "n": "Options",
+              "t": "SLOT",
+              "p": "2896:1421",
+              "refs": {
+                "slotContentId": "Options#5937:0"
+              }
+            },
+            {
+              "id": "2896:1429",
+              "n": "dropdown_item/scroll",
+              "t": "INSTANCE",
+              "p": "2896:1421",
+              "refs": {},
+              "main": "2896:352",
+              "set": "dropdown_item/scroll"
+            },
+            {
+              "id": "I2896:1429;2896:347",
+              "n": "Rectangle 1",
+              "t": "RECTANGLE",
+              "p": "2896:1429",
+              "refs": {}
+            },
+            {
+              "id": "I2896:1429;2896:348",
+              "n": "Rectangle 2",
+              "t": "RECTANGLE",
+              "p": "2896:1429",
+              "refs": {}
+            },
+            {
+              "id": "2896:1418",
+              "n": "arrow",
+              "t": "FRAME",
+              "p": "2896:1457",
+              "refs": {}
+            },
+            {
+              "id": "2896:1419",
+              "n": "arrow-wrapper",
+              "t": "FRAME",
+              "p": "2896:1418",
+              "refs": {}
+            },
+            {
+              "id": "2896:1420",
+              "n": "arrow",
+              "t": "VECTOR",
+              "p": "2896:1419",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-dropdown",
+        "classMap": {
+          "arrow": {
+            "gj-dropdown-arrowed": "true",
+            "_default": "false"
+          },
+          "direction": {
+            "_default": "top-left"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "slots": [
+            {
+              "target": {
+                "reference": "Options#5937:0"
+              },
+              "from": "@self"
+            }
+          ]
+        },
+        "fallbackComposition": "缺少真实 Options Slot 或内容无法安全映射时保留真实组合；不再按默认 7 个选项限制数量。",
+        "note": "菜单内层 HTML 放入 Options Slot；内部菜单项仍各自使用 Cascader-Menu/Item 的真实 Key。箭头、面板和滚动条保持在 Slot 外。"
+      },
+      "componentProperties": {
+        "Options#5937:0": {
+          "type": "SLOT",
+          "default": null,
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        }
+      }
+    }
+  },
+  "description": "Popup menu panel for selecting one or multiple options.",
+  "component_sets": [
+    {
+      "name": "dropdown_singleselect",
+      "node_id": "3271:6737"
+    },
+    {
+      "name": "dropdown_multiselect",
+      "node_id": "3271:6785"
+    },
+    {
+      "name": "dropdown menu",
+      "node_id": "2896:1464",
+      "properties": {
+        "arrow": "boolean",
+        "direction": [
+          "top-left",
+          "top-center",
+          "top-right",
+          "bottom-left",
+          "bottom-center",
+          "bottom-right"
+        ]
+      }
+    },
+    {
+      "name": "dropdown_item/scroll",
+      "node_id": "2896:353",
+      "properties": {
+        "state": [
+          "default",
+          "hover"
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "container_padding": 8,
+    "container_radius": 8,
+    "item_height": 32,
+    "item_radius": 4,
+    "default_width": 198,
+    "default_height": 240
+  },
+  "normalized_api": {
+    "mode": "single|multiple",
+    "placement": "none|top-left|top-center|top-right|bottom-left|bottom-center|bottom-right",
+    "maxHeight": "number",
+    "closeOnSelect": "boolean",
+    "closeOnOutside": "boolean"
+  },
+  "selection_behavior": {
+    "single": {
+      "selectedOptionCardinality": "0..1",
+      "closeOnSelect": true,
+      "indicator": "Exactly one check icon is visible when a value is selected."
+    },
+    "multiple": {
+      "selectedOptionCardinality": "0..n",
+      "closeOnSelect": false,
+      "indicator": "Checkbox state is independent for every option."
+    },
+    "focus": "Arrow-key focus is transient and must not change aria-selected, value, selected background semantics or check icons.",
+    "placeholder": "Placeholder belongs to the Selector trigger and must not be inserted into the Dropdown option collection.",
+    "dismiss": [
+      "outside pointer",
+      "Escape",
+      "Tab navigation"
+    ],
+    "reopen": "Focus the selected option; if none is selected, focus the first enabled option."
+  },
+  "state_priority": [
+    "disabled",
+    "selected",
+    "focused",
+    "hover",
+    "default"
+  ],
+  "viewport_behavior": {
+    "width": "At least the trigger width; expand for content within viewport constraints.",
+    "collision": "Flip vertically before constraining height.",
+    "overflow": "Scroll the option region only; never let an ancestor clip the popup."
+  },
+  "data_states": [
+    "loading",
+    "empty",
+    "error"
+  ],
+  "dynamic_options": "Synchronize selection by stable value. Remove missing single values and restore the trigger placeholder; remove only invalid values in multiple mode.",
+  "keyboard": {
+    "navigate": [
+      "ArrowDown",
+      "ArrowUp",
+      "Home",
+      "End"
+    ],
+    "activate": [
+      "Enter",
+      "Space"
+    ],
+    "dismiss": [
+      "Escape",
+      "Tab"
+    ]
+  },
+  "tokens": {
+    "background": "Background/Container",
+    "hover": "Background/Hover",
+    "text": "Text/Primary",
+    "accent": "Text/blue",
+    "checkboxBorder": "Border/secondary",
+    "shadow": "shadow-down"
+  },
+  "sourceAudit": {
+    "status": "pending-figma-binding-audit",
+    "issue": "DRP-002",
+    "localInteractionContract": "complete"
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-dropdown",
+      "gj-dropdown-item",
+      "gj-dropdown-shell",
+      "gj-dropdown-multiple",
+      "gj-dropdown-single"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-dropdown",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-dropdown-shell",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-dropdown-multiple",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-dropdown-single",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  },
+  "sourceReview": {
+    "date": "2026-12-24",
+    "pageId": "2401:12",
+    "sets": 2,
+    "variants": 9,
+    "standalone": 2,
+    "scope": "keys-variant-properties-direct-dependencies",
+    "evidence": "mapping.json#sourceReview",
+    "boundary": "单选与多选外壳引用 dropdown menu，内部复用 Cascader-Menu/Item 和滚动条。动态选项数、键盘与视口避让按本地规则。"
+  }
 }

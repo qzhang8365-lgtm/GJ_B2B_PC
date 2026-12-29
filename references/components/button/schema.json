@@ -7,7 +7,2854 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "pageNodeId": "3042:6843",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-08-13; re-verified-2026-09-09-BTN-001..BTN-005; re-verified-2026-09-10-BTN-001; re-verified-2026-09-10-BTN-004; written-2026-09-10-BTN-005"
+    "figmaAudit": "done-2026-08-13; re-verified-2026-09-09-BTN-001..BTN-005; re-verified-2026-09-10-BTN-001; re-verified-2026-09-10-BTN-004; written-2026-09-10-BTN-005; user-authorized-write-and-verified-2026-12-10",
+    "componentSetKey": "a27b55158c3447c69f31e769593b12805704b5e5",
+    "defaultVariantId": "3042:7106",
+    "keyRegistrationExcluded": {
+      "3959:3750": "Text_Button 组件集，属于 Button 分类下的 TextButton，在 text-button/schema.json 中登记",
+      "2587:1716": "按钮设计规范说明画板，内含 6 个 Component 1#2600:5042 示意实例",
+      "3042:6801": "按钮组件 外框：内含 20 个 .Documentation Label 标注实例；Button 组件集本身已登记",
+      "5860:368": "危险按钮说明与三档组件的排版容器；内部 3 个组件集分别登记。"
+    },
+    "keyRegisteredAt": "2026-11-11",
+    "keyUpdatedAt": "2026-12-10",
+    "lastAuthorizedWrite": {
+      "date": "2026-12-10",
+      "pageNodeId": "861:828",
+      "reason": "用户确认补齐 5 处 HTML/Figma 变体缺口，按现有 PC Skill 基座制作",
+      "requiresLibraryPublish": true
+    },
+    "figmaPage": "861:828",
+    "keyVerification": {
+      "verifiedAt": "2026-12-10",
+      "method": "Figma use_figma read-back; fnv1a-32",
+      "fingerprint": "92a9c7b0",
+      "variantCount": 240,
+      "rowFormat": "JSON.stringify([setName,nodeId,componentKey,sorted property entries]); rows sorted and joined by newline"
+    }
+  },
+  "variantSets": {
+    "Button": {
+      "nodeId": "3042:6843",
+      "componentSetKey": "a27b55158c3447c69f31e769593b12805704b5e5",
+      "defaultVariantId": "3042:7106",
+      "propertyMap": {
+        "level": {
+          "figmaProperty": "Level"
+        },
+        "size": {
+          "figmaProperty": "Size",
+          "values": {
+            "Large": "Large(40px)",
+            "Medium": "Medium(32px)",
+            "Small": "Small(24px)"
+          }
+        },
+        "state": {
+          "figmaProperty": "State"
+        },
+        "icon": {
+          "figmaProperty": "Icon"
+        },
+        "label": {
+          "figmaProperty": "Label#2410:0",
+          "type": "TEXT"
+        },
+        "iconName": {
+          "figmaProperty": "icon#4275:0",
+          "type": "INSTANCE_SWAP"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#4275:0",
+          "name": "icf_system_search",
+          "componentKey": "de00c5fdf2224b6d684e54cc9b767e05d8f3c528",
+          "nodeId": "2399:60",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "appliesTo": "Icon=right_icon|left_icon|icon_only（144 个变体）",
+          "matchedBy": "references/icons/manifest.json icf_system_search 的 nodeId 与 componentKey 一致"
+        }
+      ],
+      "note": "Figma 实读 192 个变体 = Level 4 × Size 3 × State 4 × Icon 4。Size 取值带像素后缀，生成 HTML 时用 propertyMap 转换。默认变体 Icon=none 不含图标实例，插槽绑定在 144 个带图标变体上核实。",
+      "variants": [
+        {
+          "nodeId": "3042:6844",
+          "componentKey": "02ec4869c398f8402480c9a8da90e160bbd4a1e0",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6846",
+          "componentKey": "23a932b6603d61dc3100885d282e0630336bd44b",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6848",
+          "componentKey": "bfaff12e2f982a71bb63b0134dea0c1c092ed832",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6850",
+          "componentKey": "8b6384b3bd6f681c2d8ab781cf9adee9c8be289c",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6852",
+          "componentKey": "8a69732679abbe7c8ef4e92a98904d05e879fa2f",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6854",
+          "componentKey": "0b26be38332bb84473a7d4f12e534dfeceb87536",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6856",
+          "componentKey": "94c27227c7661e079e0df55c55774f5b22e41abc",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6858",
+          "componentKey": "c04358e06568a9bb76e9be002ca59c226cca9f9b",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6860",
+          "componentKey": "074ef7028e2a05fe3ac9fe4958903a4cb8f7c459",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6862",
+          "componentKey": "15b1cf1d7af38d91394b6f075e769a766d815173",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6864",
+          "componentKey": "507563c8f255292a4abd30d40480e5d96df25397",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6866",
+          "componentKey": "cd21e7367bd2e77a2e8747b8170ad080ea190621",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6868",
+          "componentKey": "039786c04d790e094229de620f42230d7db1070e",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6870",
+          "componentKey": "7b044f0a3056419c3bc3282be146a42343dbdfb3",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6872",
+          "componentKey": "06f98de35df3729557d31aebd967e7f4b6358ad6",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6874",
+          "componentKey": "46676fddc1db58cba27081ffc544f1e37c8c79c9",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6876",
+          "componentKey": "06608d2bc2b1853641738cf34b68279d20a927c1",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6878",
+          "componentKey": "d79b3e330f0ab83f412095677ad960dac88ed1a8",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6880",
+          "componentKey": "ad8a750ade85f0f64cd01ee84cc7242d2e0fa4a4",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6882",
+          "componentKey": "330a9e506ee5baed0fa3d419b81574d53109cdff",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6884",
+          "componentKey": "e2ee6d494558fa52ce31c2f09b5e7ae8d0591944",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6886",
+          "componentKey": "7be71e07ce3723b72eb7e8ac4f3ffafe8715b3d8",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6888",
+          "componentKey": "bdf9487274e518ec7b6000fbbb1a3a7c7c4d0739",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6890",
+          "componentKey": "6c01a1abafec1f9cec0e4cd9b5ed2a5b38831313",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6892",
+          "componentKey": "f92a40e0cdc32a9b7e5ec54605337e2d5fe209f5",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6894",
+          "componentKey": "1066f8f80f00871493837d03951de3ccf2112a64",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6896",
+          "componentKey": "c848c439473976c7e7286ac235de3473e50d3b2e",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6898",
+          "componentKey": "34cca626d5f4a47cdbce5fbef0262f700d335c26",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6900",
+          "componentKey": "6d7ec69fbd978923c5b869b3b82100354df303b8",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6902",
+          "componentKey": "174a0bd427a40e8441b37d04c0f6eeae7a37f7ee",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6904",
+          "componentKey": "5ed5ae2bf2d9778a50e15c073f4d84b4cf84e70a",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6906",
+          "componentKey": "110b4e8801c809af12281026963317c1a7fba9ae",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6908",
+          "componentKey": "f749d0c8b7a2ee65e8f86ea70dd3b4021e778339",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6910",
+          "componentKey": "504b235074b9474d0c81fa199352290c9f23cbe3",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6912",
+          "componentKey": "22cc6c3bcd2cb156bab446d6267f8b833c0827b1",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6914",
+          "componentKey": "4ccd7bcb6e4cfe1433af9b9be7ab7b78fe434bcb",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6916",
+          "componentKey": "1c770534116bbeeef05bd2c2b1831df1181cc1c8",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6918",
+          "componentKey": "3bfb99a053c1b893965933dab6ecf0fa36068944",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6920",
+          "componentKey": "cf38bbafba4cd5ea93aca661119f80dc60069250",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6922",
+          "componentKey": "ea15f46925449c23c3dd31c4ce1891b46fb590a1",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6924",
+          "componentKey": "8758d7581341161842e1bd71083828eee511cddc",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6926",
+          "componentKey": "5a87f06ad4475e2519d1790daa838bca9d22f690",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6928",
+          "componentKey": "fd298134cf083fb2ff09ee76ae635f71abb8aafa",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6930",
+          "componentKey": "35c21bedbc8357fa1b62955a43722813df9cb411",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6932",
+          "componentKey": "8e5decc6df4fd9825431dafb8952dd5321164672",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6934",
+          "componentKey": "0d089dd3f092d02d503da2f5d3dcab6395ed9dde",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6936",
+          "componentKey": "19526f827b84e526b7bec5b2b203ff0ee8b5fcc2",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:6938",
+          "componentKey": "5ca8a5453a9a7a29a4b91de44e3b0f216e4321ca",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6943",
+          "componentKey": "51dd0b3ebe507012bb8f08cb76b5f5956219f95f",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6948",
+          "componentKey": "e2228a1d1e48d1aee56722c175aa63fd95e0bca6",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6953",
+          "componentKey": "004fbead82179fffec4786d9eaaccb78dc8a0175",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6958",
+          "componentKey": "c1f60ed853d2faf32916062c0c4d368a343c19d5",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6963",
+          "componentKey": "66b44d6b4177da06ddabbbe65d351d81c789fcf2",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6968",
+          "componentKey": "23df7e2ba95d6574f7c076d7c4ada70f65c50ff6",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:6972",
+          "componentKey": "28df99e03a9fc9a133ddae7690b8fd74fd3dc528",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:6976",
+          "componentKey": "3aa0f44e3473bcdaa94fd0a3f4bae01521b8821f",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:6980",
+          "componentKey": "2b1905323bb91a433256c84e79f4a8a2446f8465",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6985",
+          "componentKey": "46a95df0eba7b38dd9033922dbe983c8f801fb13",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6990",
+          "componentKey": "1451334f6dc773dd71dafeeea37a6c87296defc7",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:6995",
+          "componentKey": "b687fd662364c0ade4ea7041eb477dfb5b87ac12",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7000",
+          "componentKey": "0dfd72a23e99f42877bdd5d0591da905e6644332",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7005",
+          "componentKey": "d225c53dea07722f0b07b60c445f127fbb47555c",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7010",
+          "componentKey": "8c48b2faa89cdeae772c9daa07421e7e5a737832",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7015",
+          "componentKey": "1e515a417d0c6e7ced08d63b7f2c56dcb9efdcbc",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7020",
+          "componentKey": "30921db107cf9f06560b6d33e6bd3bfa21ff6724",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7025",
+          "componentKey": "dff7bf1aff9da8b2ce3bc304d899222322de5512",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7030",
+          "componentKey": "bbcbcabfab6ecdad0117ec61126c59ff4e2512f2",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7035",
+          "componentKey": "cd907693dd8de7fc948e37d7bd790382c8ed5fb0",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7040",
+          "componentKey": "55aefa028234fb3784571e48e67a00938409ebf6",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7045",
+          "componentKey": "b917bcdbc0568098a581631af3659c4df214c55d",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7050",
+          "componentKey": "1cf718dcb55f46de97aa3d37e8b1a37bd55e28d5",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7055",
+          "componentKey": "897c5045c275099f30bb25302d690d56f8aed641",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7060",
+          "componentKey": "6f1ed3f089ec6c709f8c54a05abe0e91f284dd0f",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7065",
+          "componentKey": "de7238002da265dd2e14a390c8af2f951638cbeb",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7070",
+          "componentKey": "a0a63e83e1de9c8b9663434effda31c7e699f2a2",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7074",
+          "componentKey": "b27eee1101da665e8937e3d0bf59588554c81722",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7078",
+          "componentKey": "6f961ec2037bab43d444bf4e5f3a8968e4b839b1",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7082",
+          "componentKey": "5c92d355be57f7948203aa9f763e1cbacf730b62",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7086",
+          "componentKey": "0058ff850bfca5b687e7092351027f9925d73473",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7090",
+          "componentKey": "f53de25a2fba057d3c50e6368f839605d67fac7b",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7094",
+          "componentKey": "39319bb95829f5683f73d988d5cbe0b4dc7e1d84",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7098",
+          "componentKey": "1dcd2b9c12c88d58ffab13f10b30811739c9730f",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7102",
+          "componentKey": "2bff860f742935a172c41c3c320f743e7b552b2f",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7106",
+          "componentKey": "735bd9946ac2dbec5e2fe98c77cce5e623e571e3",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "3042:7108",
+          "componentKey": "534a435faa1a8a9640e346ffc013200f98e035ae",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7113",
+          "componentKey": "6f6a27f8669a698ced53a20a56a0c3e52dc6f476",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7118",
+          "componentKey": "bf586961c4bff85f2063e183d0abef474fcbc08d",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7123",
+          "componentKey": "5c9138118f7d9b1479cbbdc8d2d5d8b81511605a",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7128",
+          "componentKey": "21261844c19c9de66e0602eae4f5b53fdf7cb359",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7133",
+          "componentKey": "0c34e9da2651792e525811e8b30b0d83f592bc4a",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7138",
+          "componentKey": "5ea82937fb81fb60070bab2afc7bce7d5df87d37",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7143",
+          "componentKey": "7d2e30af445e54f469f52c51d992851f72b3ab97",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7148",
+          "componentKey": "b4da3aface5a1cdbecbee7899c6adb84bb1503ec",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7153",
+          "componentKey": "4121281ec770585c61f20a22dbd461e7ddccb1a9",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7158",
+          "componentKey": "d204c177175b3a6a5a84f8f2c184259f8596e85f",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7163",
+          "componentKey": "6fc6dec93176d551576ee761f2a848075f23dcfa",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7168",
+          "componentKey": "68693348f233ea32613ea7fa283be6af6fd7af1c",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7173",
+          "componentKey": "f465e029729a8da34ce5444e54af43e84d48d46d",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7178",
+          "componentKey": "09f83bede4ed97524407af896919f28518a5ef22",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7183",
+          "componentKey": "ad9c0d32937e02519d948f14870e39b9040f0233",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7188",
+          "componentKey": "204a212fb017451cceeadabef8eabf9950d4762d",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7193",
+          "componentKey": "f818612f924c733a86bc578247dcdffa09c43b6c",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7198",
+          "componentKey": "41016259890f29ee48f0688aeadc4857bac4c150",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7203",
+          "componentKey": "ec9df8ac292dbf445e9dedf1e6eba0ec10f2b1ff",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7208",
+          "componentKey": "70fc3dfed2668d307f2d79feaeafe79196a0da7e",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7213",
+          "componentKey": "4fd4f22414e18c5c716150209e3314d219ad2e65",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7218",
+          "componentKey": "970d1549e86bf26d9a9bd9888011ab8f63d91545",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7223",
+          "componentKey": "b56fbf39e854dae01b9f0ded04e88c64f9a24afb",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7228",
+          "componentKey": "04d94a9ee1a24134565edc072d0fe2f8e5e0cee4",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7233",
+          "componentKey": "3c6f0a0b9211f35fb333c90e2087952a74c777fe",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7238",
+          "componentKey": "5e29ef93fcc215a582b2e3e911dee2d3a2fd1c87",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7243",
+          "componentKey": "1c4e73043f3e79c0b8476cc4b1fb7331e888adc0",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7248",
+          "componentKey": "bc2946feebf566b3684e01a2622fcf30240374ba",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7253",
+          "componentKey": "85e530618d87522b17ab2166fcafc391976247bc",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7258",
+          "componentKey": "fa6a212eb8ee1d455322753cdd1c68302dac3485",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7263",
+          "componentKey": "3ad82106a85bd0330a82668f98956162355e532f",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7268",
+          "componentKey": "90e39eba89189978ca8e395c69ee896c8008ac75",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7273",
+          "componentKey": "3bd150d660fc68757c5f6126da9897b4cc5169d7",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7278",
+          "componentKey": "13d66bb49e52709587a9400af213d4aa906a554e",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7283",
+          "componentKey": "5ddf83f04bce106021ada8fb56525257bc922c88",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7288",
+          "componentKey": "223186bb0f4acdae2fe720446d43d300faf25b14",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7293",
+          "componentKey": "ba297ecbfbd3c3a7ef05b892da3e6cc9c7c23125",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7298",
+          "componentKey": "5f6a249dbe56438e30e8d9a1d5f88f419aaeab77",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7303",
+          "componentKey": "7e3909b3e2a490980c282ac558637ecb2e6414b0",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7308",
+          "componentKey": "0881ebd414c85941c18d4687ab7fb28a3720ba8b",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7313",
+          "componentKey": "5228204e8970e8c9ce9d43552b8d53b9655bd849",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7318",
+          "componentKey": "1af1a7563c85ca804d47fb4707c98a51330ad70e",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7323",
+          "componentKey": "601b0a5352755dd21d68204a0d15b4dd7138a0ab",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7328",
+          "componentKey": "cae01829f5debb88311ca5a99e55e7d6f8d5a25c",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7333",
+          "componentKey": "3c660ba57b5f8972e314f90db237ca28f4750414",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7338",
+          "componentKey": "9d2afee2422b8fcf37cc72b5591bd58d81c8d407",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7343",
+          "componentKey": "2d5a7f314b3d620ed14d327c796aad4b5a9b5679",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7348",
+          "componentKey": "638252f6204a7b598fa86119371dc647e6ccd5ad",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7353",
+          "componentKey": "18c1328197273f62e873892ef32a44c5e816fb9b",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7358",
+          "componentKey": "0de2b4c3fb6eea2b325e17b94b2e2faa0515e94f",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7363",
+          "componentKey": "df935c844687bc503c105c47bcc6a6921752182e",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7368",
+          "componentKey": "68c5c79ac872f5a1acb5d377a4628765da492041",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7373",
+          "componentKey": "7fbef6362349fd37cc874b4c53ba3c5510234f94",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7378",
+          "componentKey": "68598e51f91de546e124e70e5c1e168e1749eb49",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7383",
+          "componentKey": "26b3dab7e99c3cc31aff0f6761fbae6a629dfefa",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7388",
+          "componentKey": "dfba4c138599d410126d00c058bf69dc834bbd14",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7393",
+          "componentKey": "8e329419bc842024f7f458e36a75d4d695251afc",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7398",
+          "componentKey": "3c547511c56e395bd41f6a497e036c3e3e08e5e2",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7403",
+          "componentKey": "fc5dbe0cbb177cae06fa51a7210c8ba7b08fd1b6",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7408",
+          "componentKey": "67f7f12d3871c950ecb4d3cede1642926a7c9e19",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7413",
+          "componentKey": "cdb97d46191127f9bff9bdc3b1719301cf97b275",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7418",
+          "componentKey": "9392277d2001f94b06d022638fa5d62ac49a8067",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7423",
+          "componentKey": "1dff1c5b5b79563ad1b5b45952c8f2af2de2d769",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7428",
+          "componentKey": "7ff6582ce9d457947eda8aae3c5d7425dabaccd8",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7433",
+          "componentKey": "22ea22eb03a99f08e59d9d85b50a0da7bf3b4c8b",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7438",
+          "componentKey": "eebf8a0749e045c7e61481b53d4b002e0c101a08",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7443",
+          "componentKey": "4076e697df97c29894732e40910bcfd38e301d5f",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7448",
+          "componentKey": "ff8628da7b1b182a28dc7b30531b06c92d58ef22",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7453",
+          "componentKey": "fb74e7fbfe1a947d558cab7d8ba498489ce6b9cc",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7458",
+          "componentKey": "a858a525f411091836cd1b57fadecb8a84ccda3a",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7463",
+          "componentKey": "261ae5a8125fefb0d1ec3b010ca4a636c8be7a27",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "3042:7468",
+          "componentKey": "1a210efcadebb7d96e37eeb8e9e44cb7972a524c",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7472",
+          "componentKey": "467d478cb18edcaa6e1214369c9af93142a4ce03",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7476",
+          "componentKey": "4d7d7f725b3eb3d474560a12ec18db5ce7db3b45",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7480",
+          "componentKey": "0461ecc0b74cc41333755a643e00866415859b65",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7484",
+          "componentKey": "451e7454e8f9a0995b57909f0d658d4fef9cba66",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7488",
+          "componentKey": "33dcdb2255a9c2530553d00f07cb232020a58653",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7492",
+          "componentKey": "2b94709b548a6a89731f660ce25045eeb21e4060",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7496",
+          "componentKey": "c5c7fe68c8ae18958afc232c58dcf1fa8e980311",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7500",
+          "componentKey": "ebf3fd4d5fc4fa0dbfea1e8e33501f57340c28e4",
+          "properties": {
+            "Level": "Primary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7504",
+          "componentKey": "059b34a185c78b2c34054898050a8dd753a0623c",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7508",
+          "componentKey": "d98a5d0884c0003ffe0bfc7c9f5f159b8ac88b42",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7512",
+          "componentKey": "2ad999171f64f4cff4e44d6a05019470a24870fd",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7516",
+          "componentKey": "8eb852f811173596b6ecf12479d177b0b0a6b373",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7520",
+          "componentKey": "dc08e469fb58389a09fd24a98b441fca882d9da8",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7524",
+          "componentKey": "a8514bfbd45ec812e4603da5d67e2db0ae8ef18e",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7528",
+          "componentKey": "c5d6d916de438c375724c14f35e9be699f858bf8",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7532",
+          "componentKey": "c27f0e2eece87b9490e77ab0b9fad6882ff4c862",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7536",
+          "componentKey": "d087f20ab5cb9aeedd42f7b824ce94428b0362a4",
+          "properties": {
+            "Level": "Secondary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7540",
+          "componentKey": "c3801336ae3fc430f60bd170245458350d2ebd5d",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7544",
+          "componentKey": "5bbfdfad093e38951377c76a71a66b5272c299ec",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7548",
+          "componentKey": "13602ed0295e329ffa87fe444bdca0fb09d8b41a",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7552",
+          "componentKey": "343e8e1cbf03e15e6695a7ac35e45592bcb54b92",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7556",
+          "componentKey": "57cd54a98cd500c97b0cebb0c611a6886c428c58",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7560",
+          "componentKey": "5076e5a8e6e0236f549f9191c24926073fc72b20",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7564",
+          "componentKey": "7c75f1046ef55c2be6725472442061282bff5533",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7568",
+          "componentKey": "1368aa85e3a28670405e2a5b9ad29e60588ee856",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7572",
+          "componentKey": "3437093e52dca3e4090d80984bffd9aa21996665",
+          "properties": {
+            "Level": "Tertiary",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7576",
+          "componentKey": "46832aeee438b67d0bce861645e84ee2f8d24a5c",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7580",
+          "componentKey": "9ab24245ea090f510a0950d7109d7638eed51b66",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7584",
+          "componentKey": "8b58ebdcdea76abb29a84ce274f557d66709e4a2",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7588",
+          "componentKey": "196a6f7daa398a3205e3be46e99295f26e872c81",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7592",
+          "componentKey": "b1aa5c848d583988431c3bcc404126870e2185c2",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7596",
+          "componentKey": "fd1f3d4221a53d2f4292ced49efe989ad5337dd3",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7600",
+          "componentKey": "15f640cb4ef4bc10a5f45f11ba7235f691716bb7",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7604",
+          "componentKey": "47089471ed83b648065fbb8892184dfa540d9a93",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "3042:7608",
+          "componentKey": "f2705bc66d14e9e41a09d487578ad63a4cb2112a",
+          "properties": {
+            "Level": "Ghost",
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-btn",
+        "classMap": {
+          "Level": {
+            "gj-btn-primary": "Primary",
+            "gj-btn-secondary": "Secondary",
+            "gj-btn-tertiary": "Tertiary",
+            "gj-btn-ghost": "Ghost",
+            "_default": "Tertiary"
+          },
+          "Size": {
+            "gj-btn-large": "Large(40px)",
+            "gj-btn-small": "Small(24px)",
+            "_default": "Medium(32px)"
+          }
+        },
+        "state": {
+          "figmaProperty": "State",
+          "default": "default",
+          "hover": "hover",
+          "pressed": "pressed",
+          "disabled": "disabled"
+        },
+        "icon": {
+          "figmaProperty": "Icon",
+          "childClass": "gj-btn-icon",
+          "onlyClass": "gj-btn-icon-only",
+          "values": {
+            "none": "none",
+            "left": "left_icon",
+            "right": "right_icon",
+            "only": "icon_only"
+          },
+          "slot": "icon#4275:0"
+        },
+        "label": "Label#2410:0",
+        "unsupportedClasses": {
+          "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+          "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+          "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+        },
+        "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+        "when": "!gj-btn-danger&&!gj-btn-delete",
+        "compositionClasses": {
+          "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+          "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+        }
+      }
+    },
+    "Button_Danger/Medium": {
+      "nodeId": "5856:408",
+      "componentSetKey": "b7838900dcd08519500dbacf20d8cbade218502b",
+      "defaultVariantId": "5856:333",
+      "propertyMap": {
+        "size": {
+          "figmaProperty": "Size",
+          "values": {
+            "Medium": "Medium(32px)",
+            "Large": "Large(40px)",
+            "Small": "Small(24px)"
+          }
+        },
+        "state": {
+          "figmaProperty": "State"
+        },
+        "icon": {
+          "figmaProperty": "Icon"
+        },
+        "label": {
+          "figmaProperty": "Label#5856:0",
+          "type": "TEXT"
+        },
+        "iconName": {
+          "figmaProperty": "icon#5856:1",
+          "type": "INSTANCE_SWAP"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#5856:1",
+          "name": "icf_system_delete",
+          "componentKey": "aa47d434840cea91ea79e5daeec4e4ad244c52b9",
+          "nodeId": "2399:19",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd"
+        }
+      ],
+      "note": "2026-12-10 用户授权按基座补齐；按尺寸拆集，每集 State 4 × Icon 4 = 16。高度/圆角/内边距继承已确认 Token，1px 透明边框计入布局；文案与图标为可编辑属性。",
+      "variants": [
+        {
+          "nodeId": "5854:332",
+          "componentKey": "bf2a3b661de2756e8153647110c2410ab2109887",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5856:333",
+          "componentKey": "38428c4d4ae3c86246f21a52abea63f483fa49b4",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5856:338",
+          "componentKey": "70cc93f00561af8dd967d7b317272e7957c453df",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5856:343",
+          "componentKey": "b39d6145338ae34e0cce222e09092a63d1cefd2e",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5856:348",
+          "componentKey": "12732843ccff1edf1bac75a2705e73f1d1b7e05e",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5856:353",
+          "componentKey": "0fd7ca608103b5f5ab1ad9b3453ce220c8659334",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5856:358",
+          "componentKey": "9adb20c197628e0972a0c988385423fb6064b626",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5856:363",
+          "componentKey": "b4cbeaeba52e7541c937051d1d56dcc1390db708",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5856:368",
+          "componentKey": "2d5fa70f4a51460e3fcf3ef039f0db43f7d3bbe2",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5856:373",
+          "componentKey": "3464887c6b82d3edf7739fe1cc090170700a3d40",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5856:378",
+          "componentKey": "a31de637304dbacbc086ac9204a1a19129d9c156",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5856:383",
+          "componentKey": "d18844afb59834269e9b1ccad6939ad06361d156",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5856:388",
+          "componentKey": "5d8e75dfc794e1f6eacc687623b1bbbe5dbc2c3f",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5856:393",
+          "componentKey": "b4efe427017b58ad5be13a2ab3024658ab1c0a38",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5856:398",
+          "componentKey": "0b6e7cade7525e5e458321b75182fe04baefdde1",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5856:403",
+          "componentKey": "6cf73e5b8420c8520065fb7282842e4867f6dc50",
+          "properties": {
+            "Size": "Medium(32px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        }
+      ],
+      "htmlBinding": [
+        {
+          "rootClass": "gj-btn",
+          "classMap": {
+            "Size": {
+              "gj-btn-large": "Large(40px)",
+              "gj-btn-small": "Small(24px)",
+              "_default": "Medium(32px)"
+            }
+          },
+          "state": {
+            "figmaProperty": "State",
+            "default": "default",
+            "hover": "hover",
+            "pressed": "pressed",
+            "disabled": "disabled"
+          },
+          "icon": {
+            "figmaProperty": "Icon",
+            "childClass": "gj-btn-icon",
+            "onlyClass": "gj-btn-icon-only",
+            "values": {
+              "none": "none",
+              "left": "left_icon",
+              "right": "right_icon",
+              "only": "icon_only"
+            },
+            "slot": "icon#5856:1"
+          },
+          "label": "Label#5856:0",
+          "unsupportedClasses": {
+            "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+            "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+            "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+          },
+          "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+          "when": "gj-btn-danger&&!gj-btn-large&&!gj-btn-small",
+          "compositionClasses": {
+            "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+            "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+          }
+        },
+        {
+          "rootClass": "gj-btn",
+          "classMap": {
+            "Size": {
+              "gj-btn-large": "Large(40px)",
+              "gj-btn-small": "Small(24px)",
+              "_default": "Medium(32px)"
+            }
+          },
+          "state": {
+            "figmaProperty": "State",
+            "default": "default",
+            "hover": "hover",
+            "pressed": "pressed",
+            "disabled": "disabled"
+          },
+          "icon": {
+            "figmaProperty": "Icon",
+            "childClass": "gj-btn-icon",
+            "onlyClass": "gj-btn-icon-only",
+            "values": {
+              "none": "none",
+              "left": "left_icon",
+              "right": "right_icon",
+              "only": "icon_only"
+            },
+            "slot": "icon#5856:1"
+          },
+          "label": "Label#5856:0",
+          "unsupportedClasses": {
+            "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+            "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+            "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+          },
+          "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+          "when": "gj-btn-delete&&!gj-btn-large&&!gj-btn-small",
+          "compositionClasses": {
+            "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+            "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+          }
+        }
+      ]
+    },
+    "Button_Danger/Large": {
+      "nodeId": "5858:424",
+      "componentSetKey": "1daf34279806af2612a422fd5357440f26134f47",
+      "defaultVariantId": "5858:349",
+      "propertyMap": {
+        "size": {
+          "figmaProperty": "Size",
+          "values": {
+            "Medium": "Medium(32px)",
+            "Large": "Large(40px)",
+            "Small": "Small(24px)"
+          }
+        },
+        "state": {
+          "figmaProperty": "State"
+        },
+        "icon": {
+          "figmaProperty": "Icon"
+        },
+        "label": {
+          "figmaProperty": "Label#5858:2",
+          "type": "TEXT"
+        },
+        "iconName": {
+          "figmaProperty": "icon#5858:3",
+          "type": "INSTANCE_SWAP"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#5858:3",
+          "name": "icf_system_delete",
+          "componentKey": "aa47d434840cea91ea79e5daeec4e4ad244c52b9",
+          "nodeId": "2399:19",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd"
+        }
+      ],
+      "note": "2026-12-10 用户授权按基座补齐；按尺寸拆集，每集 State 4 × Icon 4 = 16。高度/圆角/内边距继承已确认 Token，1px 透明边框计入布局；文案与图标为可编辑属性。",
+      "variants": [
+        {
+          "nodeId": "5858:344",
+          "componentKey": "ac6664270015cc1bb85ee4aa053b1d9617f72ac9",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:349",
+          "componentKey": "5898996bf085279fae0b27107c27a55062346437",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:354",
+          "componentKey": "f7191e1e32dc34b8172e38cc5976de591eace328",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:359",
+          "componentKey": "37cee1b0c3d8907e9f8299474a716d3ab5a0deb0",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5858:364",
+          "componentKey": "3d575fa15872de0320165c18a8b16e81b542661c",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:369",
+          "componentKey": "a8ca3d013d821df682936c21f636bbe47ad483e4",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:374",
+          "componentKey": "96553be88c8d29732dcdd47518e85adac0e45eb2",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:379",
+          "componentKey": "62be58c46a614918a8942297dbab9963c7c0808f",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5858:384",
+          "componentKey": "1f2e6c74494c57daeb626db979b5b91f6a853bbb",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:389",
+          "componentKey": "61222a8c0ff167367dfa6604f88c2e529f048436",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:394",
+          "componentKey": "f5826df0d677dbc4f63809925aed7f02ceb99dc0",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:399",
+          "componentKey": "0bcfe12aeabf975e7d210bad0b866f310c997442",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5858:404",
+          "componentKey": "d48ab40c87ba4122b3ea4b2e238b25bdd15b6721",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:409",
+          "componentKey": "749cf6bbb57e7a3c870837cf2aa40e49a7d5f851",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:414",
+          "componentKey": "24e4a26dcaf6651de786e68aef492e7c039791e8",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:419",
+          "componentKey": "eb892aac09df7ad8239cdb9fbc7c7ddce862be67",
+          "properties": {
+            "Size": "Large(40px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        }
+      ],
+      "htmlBinding": [
+        {
+          "rootClass": "gj-btn",
+          "classMap": {
+            "Size": {
+              "gj-btn-large": "Large(40px)",
+              "gj-btn-small": "Small(24px)",
+              "_default": "Medium(32px)"
+            }
+          },
+          "state": {
+            "figmaProperty": "State",
+            "default": "default",
+            "hover": "hover",
+            "pressed": "pressed",
+            "disabled": "disabled"
+          },
+          "icon": {
+            "figmaProperty": "Icon",
+            "childClass": "gj-btn-icon",
+            "onlyClass": "gj-btn-icon-only",
+            "values": {
+              "none": "none",
+              "left": "left_icon",
+              "right": "right_icon",
+              "only": "icon_only"
+            },
+            "slot": "icon#5858:3"
+          },
+          "label": "Label#5858:2",
+          "unsupportedClasses": {
+            "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+            "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+            "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+          },
+          "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+          "when": "gj-btn-danger&&gj-btn-large",
+          "compositionClasses": {
+            "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+            "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+          }
+        },
+        {
+          "rootClass": "gj-btn",
+          "classMap": {
+            "Size": {
+              "gj-btn-large": "Large(40px)",
+              "gj-btn-small": "Small(24px)",
+              "_default": "Medium(32px)"
+            }
+          },
+          "state": {
+            "figmaProperty": "State",
+            "default": "default",
+            "hover": "hover",
+            "pressed": "pressed",
+            "disabled": "disabled"
+          },
+          "icon": {
+            "figmaProperty": "Icon",
+            "childClass": "gj-btn-icon",
+            "onlyClass": "gj-btn-icon-only",
+            "values": {
+              "none": "none",
+              "left": "left_icon",
+              "right": "right_icon",
+              "only": "icon_only"
+            },
+            "slot": "icon#5858:3"
+          },
+          "label": "Label#5858:2",
+          "unsupportedClasses": {
+            "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+            "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+            "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+          },
+          "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+          "when": "gj-btn-delete&&gj-btn-large",
+          "compositionClasses": {
+            "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+            "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+          }
+        }
+      ]
+    },
+    "Button_Danger/Small": {
+      "nodeId": "5858:505",
+      "componentSetKey": "ebcbd9ce7ac44f3fafcf5800a70cbd25dececb47",
+      "defaultVariantId": "5858:430",
+      "propertyMap": {
+        "size": {
+          "figmaProperty": "Size",
+          "values": {
+            "Medium": "Medium(32px)",
+            "Large": "Large(40px)",
+            "Small": "Small(24px)"
+          }
+        },
+        "state": {
+          "figmaProperty": "State"
+        },
+        "icon": {
+          "figmaProperty": "Icon"
+        },
+        "label": {
+          "figmaProperty": "Label#5858:6",
+          "type": "TEXT"
+        },
+        "iconName": {
+          "figmaProperty": "icon#5858:7",
+          "type": "INSTANCE_SWAP"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#5858:7",
+          "name": "icf_system_delete",
+          "componentKey": "aa47d434840cea91ea79e5daeec4e4ad244c52b9",
+          "nodeId": "2399:19",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd"
+        }
+      ],
+      "note": "2026-12-10 用户授权按基座补齐；按尺寸拆集，每集 State 4 × Icon 4 = 16。高度/圆角/内边距继承已确认 Token，1px 透明边框计入布局；文案与图标为可编辑属性。",
+      "variants": [
+        {
+          "nodeId": "5858:425",
+          "componentKey": "19c5b51f17abfee4b3e534081289aeef15d7a9e1",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:430",
+          "componentKey": "b66256f38507d9abf267388b3e1e03d6a4e3cfef",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:435",
+          "componentKey": "2fa2cdaaf379cdb05f4a3ffcbe7ca5a8e0d6f768",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:440",
+          "componentKey": "ffcf266b59590360c48bcd93cf9c54b373a9005c",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "default",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5858:445",
+          "componentKey": "e4ba731e41739e094e8cf3a34bbf8ec62132fcc7",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:450",
+          "componentKey": "253649e888769a5c0bf5bf26e11cc10173645ff4",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:455",
+          "componentKey": "194dc9a8c5a58167445afa56ab2a639628b5da07",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:460",
+          "componentKey": "33cc9337420cf347e29c1fb627856655dc81f59e",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "hover",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5858:465",
+          "componentKey": "5ff74430ed191b49a2c44f1d4a86bbf44ab79ba3",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:470",
+          "componentKey": "4a2e3b32464640714075deda41e0e0895a0da010",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:475",
+          "componentKey": "a0552a7f8bd14688c81a4c4012cf2b2c072bcd4b",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:480",
+          "componentKey": "bed0b819bb2ee55edbb24d0c37bc376672909184",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "pressed",
+            "Icon": "icon_only"
+          }
+        },
+        {
+          "nodeId": "5858:485",
+          "componentKey": "413a599176a3c760516fb03ff2f6a4273d26bd2e",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "none"
+          }
+        },
+        {
+          "nodeId": "5858:490",
+          "componentKey": "d28896210916a61cb096652da002f9d8feb8f0b4",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "left_icon"
+          }
+        },
+        {
+          "nodeId": "5858:495",
+          "componentKey": "86cb631585f9bf277cbbbee3b6cac17cbb5224b8",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "right_icon"
+          }
+        },
+        {
+          "nodeId": "5858:500",
+          "componentKey": "ad2e2c85abc68f9b57cc8574eb834e8e78a4b1d4",
+          "properties": {
+            "Size": "Small(24px)",
+            "State": "disabled",
+            "Icon": "icon_only"
+          }
+        }
+      ],
+      "htmlBinding": [
+        {
+          "rootClass": "gj-btn",
+          "classMap": {
+            "Size": {
+              "gj-btn-large": "Large(40px)",
+              "gj-btn-small": "Small(24px)",
+              "_default": "Medium(32px)"
+            }
+          },
+          "state": {
+            "figmaProperty": "State",
+            "default": "default",
+            "hover": "hover",
+            "pressed": "pressed",
+            "disabled": "disabled"
+          },
+          "icon": {
+            "figmaProperty": "Icon",
+            "childClass": "gj-btn-icon",
+            "onlyClass": "gj-btn-icon-only",
+            "values": {
+              "none": "none",
+              "left": "left_icon",
+              "right": "right_icon",
+              "only": "icon_only"
+            },
+            "slot": "icon#5858:7"
+          },
+          "label": "Label#5858:6",
+          "unsupportedClasses": {
+            "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+            "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+            "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+          },
+          "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+          "when": "gj-btn-danger&&gj-btn-small",
+          "compositionClasses": {
+            "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+            "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+          }
+        },
+        {
+          "rootClass": "gj-btn",
+          "classMap": {
+            "Size": {
+              "gj-btn-large": "Large(40px)",
+              "gj-btn-small": "Small(24px)",
+              "_default": "Medium(32px)"
+            }
+          },
+          "state": {
+            "figmaProperty": "State",
+            "default": "default",
+            "hover": "hover",
+            "pressed": "pressed",
+            "disabled": "disabled"
+          },
+          "icon": {
+            "figmaProperty": "Icon",
+            "childClass": "gj-btn-icon",
+            "onlyClass": "gj-btn-icon-only",
+            "values": {
+              "none": "none",
+              "left": "left_icon",
+              "right": "right_icon",
+              "only": "icon_only"
+            },
+            "slot": "icon#5858:7"
+          },
+          "label": "Label#5858:6",
+          "unsupportedClasses": {
+            "gj-btn-success": "Success 是意图填充色，Figma 无对应 Level 变体",
+            "gj-btn-loading": "Loading 是代码态，Figma 无对应 State 变体",
+            "gj-btn-completed": "Completed 是代码态，Figma 无对应 State 变体"
+          },
+          "note": "无层级类时 .gj-btn 视觉为 Tertiary，故 _default 取 Tertiary。",
+          "when": "gj-btn-delete&&gj-btn-small",
+          "compositionClasses": {
+            "gj-btn-loading": "Loading 为基座代码态，Figma 无对应变体；保留原按钮的视觉、尺寸和图标，不冒用默认实例。",
+            "gj-btn-completed": "Completed 为基座代码态，Figma 无对应变体；保留完成图标与真实文字，不冒用默认实例。"
+          }
+        }
+      ]
+    }
   },
   "figma": {
     "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
@@ -16,7 +2863,26 @@
     "description": "按钮用于触发操作、提交任务或确认选择。前端应实现 hover、pressed、focus-visible 和 disabled。",
     "localDescription": "2026-09-09 只读核对：Figma 组件集已有 description。本地 documentation 与之同向。",
     "variantCount": 192,
-    "readOnly": true
+    "readOnly": true,
+    "variantCountScope": "variantCount 仅普通 Button；familyVariantCount 为普通 192 + 危险 48，不含同页单独登记的 TextButton 72。",
+    "dangerComponentSets": [
+      {
+        "name": "Button_Danger/Medium",
+        "nodeId": "5856:408",
+        "variants": 16
+      },
+      {
+        "name": "Button_Danger/Large",
+        "nodeId": "5858:424",
+        "variants": 16
+      },
+      {
+        "name": "Button_Danger/Small",
+        "nodeId": "5858:505",
+        "variants": 16
+      }
+    ],
+    "familyVariantCount": 240
   },
   "documentation": {
     "source": "local-2026-09-09",
@@ -75,6 +2941,16 @@
     "onClick": {
       "type": "event",
       "payload": "MouseEvent"
+    },
+    "intent": {
+      "type": "enum",
+      "default": "normal",
+      "values": [
+        "normal",
+        "danger",
+        "success"
+      ],
+      "note": "danger 命中 Button_Danger 三档母版；success 仍仅有代码基座扩展，不声称有 Figma Key。"
     }
   },
   "sizes": {
@@ -132,8 +3008,9 @@
     "primary.text": "Text/reversal",
     "secondary.border": "Border/focused",
     "secondary.text": "Text/blue",
-    "secondary.disabled.text": "Button/Secondary/Disable",
-    "secondary.disabled.border": "Button/Secondary/Disable",
+    "secondary.disabled.text": "Text/blue",
+    "secondary.disabled.border": "Border/focused",
+    "secondary.disabled.opacity": 0.4,
     "tertiary.border": "Border/secondary",
     "tertiary.text": "Text/Primary",
     "neutral.hover.background": "Primitive/Neutral/N02",
@@ -161,7 +3038,8 @@
     "2026-09-10 BTN-004：设计确认稿上不制作 focused，按钮暂不需要 focused 展示态；规范页不再冻结 is-focus。代码继续保留原生 :focus-visible。",
     "2026-09-10 BTN-005：GJ_B2B 按 Fill / Stroke / Text Fill / Height / Radius / Gap 收窄 Scope，并回归绑定 Button 192 variants。Text 另含 SHAPE_FILL 以覆盖图标矢量。Primitive / Brand / Table / Feedback / Chart 仍为 ALL_SCOPES。",
     "icon-only 热区为正方形 40/32/24，图标 20/16/12。带级别操作用 gj-btn-icon-only；弹窗关闭和卡片工具用 gj-icon-button。Text Button 没有 icon-only。",
-    "2026-09-10 BTN-006：gj-icon-button 的 Hover 态取消背景色叠加，改为仅改变图标颜色（Text/primary），热区保持透明；Pressed（Background/Hover_2 + 缩放）、Focus 环、Disabled 灰化均不变。Timeline 横向翻页箭头复用同一基座，同步受影响。"
+    "2026-09-10 BTN-006：gj-icon-button 的 Hover 态取消背景色叠加，改为仅改变图标颜色（Text/primary），热区保持透明；Pressed（Background/Hover_2 + 缩放）、Focus 环、Disabled 灰化均不变。Timeline 横向翻页箭头复用同一基座，同步受影响。",
+    "2026-12-10：用户授权按基座新增 Button_Danger/Medium、Large、Small，各 16 个变体；Danger 仍为填充意图，不改原 Button 的 Level 轴，保留原 Key。"
   ],
   "constraints": [
     "同一区块尽量只出现一个 Primary。",
@@ -242,5 +3120,12 @@
       "Medium": 8,
       "Large": 12
     }
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-btn"
+    ],
+    "compositions": [],
+    "strategyVersion": 2
   }
 }

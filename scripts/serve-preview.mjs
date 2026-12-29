@@ -16,6 +16,7 @@
 // default browser. Run with `npm run serve` (or `node scripts/serve-preview.mjs`).
 // Pass `--no-open` when a wrapper wants to choose a specific browser itself.
 
+import general from './lib/general-icons.cjs';
 import fs from "node:fs";
 import path from "node:path";
 import http from "node:http";
@@ -92,6 +93,9 @@ const server = http.createServer((req, res) => {
   const urlPath = req.url === "/" ? "/" : req.url;
   const filePath = fileToServe(urlPath);
   if (!filePath) {
+    const requested = resolveSafePath(urlPath);
+    if (requested && general.serve(requested, res)) return;
+    if (requested && general.serve(path.join(requested,'index.html'),res)) return;
     res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     res.end(`404 Not Found: ${urlPath}`);
     return;

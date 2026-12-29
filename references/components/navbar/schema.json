@@ -11,17 +11,1532 @@
     "readOnly": true,
     "figmaIsSourceOfTruth": true,
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-10-NAV-001"
+    "figmaAudit": "done-2026-09-10-NAV-001",
+    "components": {
+      "Menu_dropdown": {
+        "nodeId": "3233:256",
+        "componentKey": "353d3f1b377fe12bbe9ba3bb86fb3a983af4a6d6",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "3233:256": {
+            "id": "3233:256",
+            "nodes": [
+              {
+                "id": "3233:256",
+                "n": "Menu_dropdown",
+                "t": "COMPONENT",
+                "p": "2638:1002",
+                "refs": {}
+              },
+              {
+                "id": "3159:6565",
+                "n": "Frame 26",
+                "t": "FRAME",
+                "p": "3233:256",
+                "refs": {}
+              },
+              {
+                "id": "3159:6545",
+                "n": "菜单标题",
+                "t": "TEXT",
+                "p": "3159:6565",
+                "refs": {
+                  "characters": "Title#4148:325"
+                }
+              },
+              {
+                "id": "3159:6557",
+                "n": "Frame 25",
+                "t": "FRAME",
+                "p": "3233:256",
+                "refs": {}
+              },
+              {
+                "id": "3159:6551",
+                "n": "hover",
+                "t": "FRAME",
+                "p": "3159:6557",
+                "refs": {}
+              },
+              {
+                "id": "4172:5431",
+                "n": "icf_business_briefcase",
+                "t": "INSTANCE",
+                "p": "3159:6551",
+                "refs": {
+                  "visible": "Icon#4172:10"
+                },
+                "main": "2399:86",
+                "set": "icf_business_briefcase"
+              },
+              {
+                "id": "3159:6549",
+                "n": "下拉菜单入口",
+                "t": "TEXT",
+                "p": "3159:6551",
+                "refs": {
+                  "characters": "Menu1#4172:11"
+                }
+              },
+              {
+                "id": "4148:17125",
+                "n": "default",
+                "t": "FRAME",
+                "p": "3159:6557",
+                "refs": {}
+              },
+              {
+                "id": "4172:5433",
+                "n": "icf_data_chart4",
+                "t": "INSTANCE",
+                "p": "4148:17125",
+                "refs": {
+                  "visible": "Icon#4172:10"
+                },
+                "main": "2399:92",
+                "set": "icf_data_chart4"
+              },
+              {
+                "id": "4148:17126",
+                "n": "下拉菜单入口",
+                "t": "TEXT",
+                "p": "4148:17125",
+                "refs": {
+                  "characters": "Menu2#4172:12"
+                }
+              },
+              {
+                "id": "4148:17128",
+                "n": "default",
+                "t": "FRAME",
+                "p": "3159:6557",
+                "refs": {}
+              },
+              {
+                "id": "4172:5435",
+                "n": "icf_business_building-1-line",
+                "t": "INSTANCE",
+                "p": "4148:17128",
+                "refs": {
+                  "visible": "Icon#4172:10"
+                },
+                "main": "4026:10262",
+                "set": "icf_business_building-1-line"
+              },
+              {
+                "id": "4148:17129",
+                "n": "下拉菜单入口",
+                "t": "TEXT",
+                "p": "4148:17128",
+                "refs": {
+                  "characters": "Menu3#4172:13"
+                }
+              },
+              {
+                "id": "4148:17131",
+                "n": "default",
+                "t": "FRAME",
+                "p": "3159:6557",
+                "refs": {}
+              },
+              {
+                "id": "4172:5437",
+                "n": "icf_business_stock",
+                "t": "INSTANCE",
+                "p": "4148:17131",
+                "refs": {
+                  "visible": "Icon#4172:10"
+                },
+                "main": "2399:96",
+                "set": "icf_business_stock"
+              },
+              {
+                "id": "4148:17132",
+                "n": "下拉菜单入口",
+                "t": "TEXT",
+                "p": "4148:17131",
+                "refs": {
+                  "characters": "Menu4#4172:14"
+                }
+              },
+              {
+                "id": "6102:13065",
+                "n": "下拉菜单扩展区",
+                "t": "SLOT",
+                "p": "3159:6557",
+                "refs": {
+                  "visible": "显示下拉扩展#6102:133",
+                  "slotContentId": "下拉菜单扩展区#6102:132"
+                }
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-navbar-dropdown",
+          "classMap": {},
+          "native": {
+            "texts": [
+              {
+                "target": "菜单标题",
+                "from": [
+                  ".gj-navbar-dropdown-title",
+                  "h3"
+                ]
+              },
+              {
+                "target": "下拉菜单入口",
+                "from": ".gj-navbar-dropdown-item",
+                "repeat": true,
+                "exclude": [
+                  ".gj-navbar-menu-icon",
+                  ".gj-navbar-dropdown-icon"
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "target": {
+                  "setPrefix": "icf_"
+                },
+                "from": [
+                  ".gj-navbar-dropdown-icon",
+                  ".gj-navbar-menu-icon"
+                ],
+                "repeat": true,
+                "asset": true
+              }
+            ],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        },
+        "slotCompatibility": {
+          "status": "blocked-preserve-existing-properties",
+          "checkedAt": "2026-12-11",
+          "nativeSlotApplied": false,
+          "finalStructure": "original Frame 25 and four original rows restored",
+          "reason": "After the first insertion the editable Slot materializes row copies without parent Menu1–Menu4 and Icon property references. Property values can change while rendered text/icons remain stale. resetSlot restores bindings only until contents are edited again.",
+          "requiredParentProperties": [
+            "Menu1#4172:11",
+            "Menu2#4172:12",
+            "Menu3#4172:13",
+            "Menu4#4172:14",
+            "Icon#4172:10"
+          ],
+          "titleOutsideSlotUnaffected": true,
+          "audit": "NAV-009 in audit.md"
+        },
+        "componentProperties": {
+          "Title#4148:325": {
+            "type": "TEXT",
+            "default": "菜单标题"
+          },
+          "Icon#4172:10": {
+            "type": "BOOLEAN",
+            "default": true
+          },
+          "Menu1#4172:11": {
+            "type": "TEXT",
+            "default": "下拉菜单入口"
+          },
+          "Menu2#4172:12": {
+            "type": "TEXT",
+            "default": "下拉菜单入口"
+          },
+          "Menu3#4172:13": {
+            "type": "TEXT",
+            "default": "下拉菜单入口"
+          },
+          "Menu4#4172:14": {
+            "type": "TEXT",
+            "default": "下拉菜单入口"
+          },
+          "下拉菜单扩展区#6102:132": {
+            "type": "SLOT",
+            "default": null,
+            "description": "追加自定义行，保留原四行的文案和图标控制。",
+            "slotSettings": {
+              "stretchChildOnInsert": true,
+              "displayEmptyByDefault": false,
+              "minChildren": null,
+              "maxChildren": null,
+              "allowPreferredValuesOnly": false
+            }
+          },
+          "显示下拉扩展#6102:133": {
+            "type": "BOOLEAN",
+            "default": false
+          }
+        }
+      },
+      "system_Logo": {
+        "nodeId": "4171:5261",
+        "componentKey": "2079ff20d56b6ab15b628d13ea6c372249a7a3fe",
+        "note": "页面顶层独立主组件",
+        "nativeTargets": {
+          "4171:5261": {
+            "id": "4171:5261",
+            "nodes": [
+              {
+                "id": "4171:5261",
+                "n": "system_Logo",
+                "t": "COMPONENT",
+                "p": "2638:1002",
+                "refs": {}
+              },
+              {
+                "id": "4171:5137",
+                "n": "logo",
+                "t": "RECTANGLE",
+                "p": "4171:5261",
+                "refs": {},
+                "image": true
+              }
+            ]
+          }
+        },
+        "htmlBinding": {
+          "rootClass": "gj-navbar-logo",
+          "classMap": {},
+          "native": {
+            "texts": [],
+            "instances": [],
+            "images": [
+              {
+                "target": "logo",
+                "from": "img",
+                "required": true
+              }
+            ],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+        }
+      }
+    },
+    "keyRegistrationExcluded": {
+      "3151:2093": "Navbar：说明或示例画板，仅含实例（16 个），不是母版",
+      "4171:4760": "顶部导航栏：说明或示例画板，仅含实例（47 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Navbar": {
+      "nodeId": "3025:394",
+      "componentSetKey": "517ecfbc20bcb7b5b5859c1710f60e93f82e02bb",
+      "defaultVariantId": "3025:317",
+      "componentProperties": {
+        "Bulletin#3025:6": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "searchbox#3025:7": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "icongroup#3025:8": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Avatar#3025:9": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "Logo#3143:3": {
+          "type": "BOOLEAN",
+          "default": true
+        },
+        "logbutton#4172:5": {
+          "type": "BOOLEAN",
+          "default": false
+        },
+        "右侧扩展区#6102:134": {
+          "type": "SLOT",
+          "default": null,
+          "description": "追加右侧操作，原搜索、图标和用户开关独立控制。",
+          "slotSettings": {
+            "stretchChildOnInsert": false,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          }
+        },
+        "显示右侧扩展#6102:139": {
+          "type": "BOOLEAN",
+          "default": false
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3025:317",
+          "componentKey": "d4946d6df603cbc60a8bb97b84c4d77d85b3bc5e",
+          "properties": {
+            "style": "white",
+            "Menu": "false"
+          }
+        },
+        {
+          "nodeId": "3025:395",
+          "componentKey": "a479a791f88d2d2caa4f00cb33233320aace71a0",
+          "properties": {
+            "style": "background",
+            "Menu": "false"
+          }
+        },
+        {
+          "nodeId": "3143:3600",
+          "componentKey": "cbb03d09dedfc08d85cdc90b5529407fe4c6484d",
+          "properties": {
+            "style": "background",
+            "Menu": "true"
+          }
+        },
+        {
+          "nodeId": "3143:3542",
+          "componentKey": "735d8d6d7b5f22647326135bfc3ae2cde14250d8",
+          "properties": {
+            "style": "white",
+            "Menu": "true"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3025:317": {
+          "id": "3025:317",
+          "nodes": [
+            {
+              "id": "3025:317",
+              "n": "style=white, Menu=false",
+              "t": "COMPONENT",
+              "p": "3025:394",
+              "refs": {}
+            },
+            {
+              "id": "3025:279",
+              "n": "Bulletin",
+              "t": "GROUP",
+              "p": "3025:317",
+              "visible": false,
+              "refs": {
+                "visible": "Bulletin#3025:6"
+              }
+            },
+            {
+              "id": "3025:280",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3025:279",
+              "refs": {}
+            },
+            {
+              "id": "3025:281",
+              "n": "公告",
+              "t": "GROUP",
+              "p": "3025:280",
+              "refs": {}
+            },
+            {
+              "id": "3025:282",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3025:281",
+              "refs": {}
+            },
+            {
+              "id": "3025:287",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3025:281",
+              "refs": {}
+            },
+            {
+              "id": "3025:291",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3025:280",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-bulletin-divider"
+            },
+            {
+              "id": "3025:292",
+              "n": "暂时没有需要特别关注的公告哦～",
+              "t": "TEXT",
+              "p": "3025:280",
+              "refs": {}
+            },
+            {
+              "id": "3025:293",
+              "n": "Frame 11",
+              "t": "FRAME",
+              "p": "3025:317",
+              "refs": {}
+            },
+            {
+              "id": "3143:3534",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3025:317",
+              "refs": {}
+            },
+            {
+              "id": "3025:294",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3025:317",
+              "refs": {}
+            },
+            {
+              "id": "3025:295",
+              "n": "Search-Box",
+              "t": "INSTANCE",
+              "p": "3025:294",
+              "refs": {
+                "visible": "searchbox#3025:7"
+              },
+              "main": "2982:4910",
+              "set": "Search-Box"
+            },
+            {
+              "id": "3025:296",
+              "n": "icongroup",
+              "t": "FRAME",
+              "p": "3025:294",
+              "refs": {
+                "visible": "icongroup#3025:8"
+              }
+            },
+            {
+              "id": "3025:297",
+              "n": "icf_contact_mail",
+              "t": "INSTANCE",
+              "p": "3025:296",
+              "refs": {},
+              "main": "2399:53",
+              "set": "icf_contact_mail"
+            },
+            {
+              "id": "3025:298",
+              "n": "system/icon-notification",
+              "t": "INSTANCE",
+              "p": "3025:296",
+              "refs": {},
+              "main": "2399:140",
+              "set": "system/icon-notification"
+            },
+            {
+              "id": "3025:299",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3025:294",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-user-divider"
+            },
+            {
+              "id": "3025:300",
+              "n": "usergroup",
+              "t": "FRAME",
+              "p": "3025:294",
+              "refs": {}
+            },
+            {
+              "id": "3025:301",
+              "n": "Avatar",
+              "t": "INSTANCE",
+              "p": "3025:300",
+              "refs": {
+                "visible": "Avatar#3025:9"
+              },
+              "main": "2982:618",
+              "set": "Avatar"
+            },
+            {
+              "id": "3025:302",
+              "n": "用户",
+              "t": "TEXT",
+              "p": "3025:300",
+              "refs": {}
+            },
+            {
+              "id": "3025:303",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "3025:294",
+              "visible": false,
+              "refs": {
+                "visible": "logbutton#4172:5"
+              },
+              "main": "2647:876",
+              "set": "Button"
+            },
+            {
+              "id": "6102:13068",
+              "n": "右侧扩展区",
+              "t": "SLOT",
+              "p": "3025:294",
+              "refs": {
+                "visible": "显示右侧扩展#6102:139",
+                "slotContentId": "右侧扩展区#6102:134"
+              }
+            }
+          ]
+        },
+        "3025:395": {
+          "id": "3025:395",
+          "nodes": [
+            {
+              "id": "3025:395",
+              "n": "style=background, Menu=false",
+              "t": "COMPONENT",
+              "p": "3025:394",
+              "refs": {}
+            },
+            {
+              "id": "3025:396",
+              "n": "Bulletin",
+              "t": "GROUP",
+              "p": "3025:395",
+              "visible": false,
+              "refs": {
+                "visible": "Bulletin#3025:6"
+              }
+            },
+            {
+              "id": "3025:397",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3025:396",
+              "refs": {}
+            },
+            {
+              "id": "3025:398",
+              "n": "公告",
+              "t": "GROUP",
+              "p": "3025:397",
+              "refs": {}
+            },
+            {
+              "id": "3025:399",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3025:398",
+              "refs": {}
+            },
+            {
+              "id": "3025:404",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3025:398",
+              "refs": {}
+            },
+            {
+              "id": "3025:408",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3025:397",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-bulletin-divider"
+            },
+            {
+              "id": "3025:409",
+              "n": "暂时没有需要特别关注的公告哦～",
+              "t": "TEXT",
+              "p": "3025:397",
+              "refs": {}
+            },
+            {
+              "id": "3025:410",
+              "n": "Frame 11",
+              "t": "FRAME",
+              "p": "3025:395",
+              "refs": {}
+            },
+            {
+              "id": "3143:3540",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3025:395",
+              "refs": {}
+            },
+            {
+              "id": "3025:411",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3025:395",
+              "refs": {}
+            },
+            {
+              "id": "3025:412",
+              "n": "Search-Box",
+              "t": "INSTANCE",
+              "p": "3025:411",
+              "refs": {
+                "visible": "searchbox#3025:7"
+              },
+              "main": "2982:4910",
+              "set": "Search-Box"
+            },
+            {
+              "id": "3025:413",
+              "n": "icongroup",
+              "t": "FRAME",
+              "p": "3025:411",
+              "refs": {
+                "visible": "icongroup#3025:8"
+              }
+            },
+            {
+              "id": "3025:414",
+              "n": "icf_contact_mail",
+              "t": "INSTANCE",
+              "p": "3025:413",
+              "refs": {},
+              "main": "2399:53",
+              "set": "icf_contact_mail"
+            },
+            {
+              "id": "3025:415",
+              "n": "system/icon-notification",
+              "t": "INSTANCE",
+              "p": "3025:413",
+              "refs": {},
+              "main": "2399:140",
+              "set": "system/icon-notification"
+            },
+            {
+              "id": "3025:416",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3025:411",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-user-divider"
+            },
+            {
+              "id": "3025:417",
+              "n": "usergroup",
+              "t": "FRAME",
+              "p": "3025:411",
+              "refs": {}
+            },
+            {
+              "id": "3025:418",
+              "n": "Avatar",
+              "t": "INSTANCE",
+              "p": "3025:417",
+              "refs": {
+                "visible": "Avatar#3025:9"
+              },
+              "main": "2982:618",
+              "set": "Avatar"
+            },
+            {
+              "id": "3025:419",
+              "n": "用户",
+              "t": "TEXT",
+              "p": "3025:417",
+              "refs": {}
+            },
+            {
+              "id": "3025:420",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "3025:411",
+              "visible": false,
+              "refs": {
+                "visible": "logbutton#4172:5"
+              },
+              "main": "2647:876",
+              "set": "Button"
+            },
+            {
+              "id": "6102:13074",
+              "n": "右侧扩展区",
+              "t": "SLOT",
+              "p": "3025:411",
+              "refs": {
+                "visible": "显示右侧扩展#6102:139",
+                "slotContentId": "右侧扩展区#6102:134"
+              }
+            }
+          ]
+        },
+        "3143:3600": {
+          "id": "3143:3600",
+          "nodes": [
+            {
+              "id": "3143:3600",
+              "n": "style=background, Menu=true",
+              "t": "COMPONENT",
+              "p": "3025:394",
+              "refs": {}
+            },
+            {
+              "id": "3143:3603",
+              "n": "Bulletin",
+              "t": "GROUP",
+              "p": "3143:3600",
+              "visible": false,
+              "refs": {
+                "visible": "Bulletin#3025:6"
+              }
+            },
+            {
+              "id": "3143:3604",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3143:3603",
+              "refs": {}
+            },
+            {
+              "id": "3143:3605",
+              "n": "公告",
+              "t": "GROUP",
+              "p": "3143:3604",
+              "refs": {}
+            },
+            {
+              "id": "3143:3606",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3143:3605",
+              "refs": {}
+            },
+            {
+              "id": "3143:3611",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3143:3605",
+              "refs": {}
+            },
+            {
+              "id": "3143:3615",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3143:3604",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-bulletin-divider"
+            },
+            {
+              "id": "3143:3616",
+              "n": "暂时没有需要特别关注的公告哦～",
+              "t": "TEXT",
+              "p": "3143:3604",
+              "refs": {}
+            },
+            {
+              "id": "3143:3617",
+              "n": "Frame 11",
+              "t": "FRAME",
+              "p": "3143:3600",
+              "refs": {}
+            },
+            {
+              "id": "3143:3642",
+              "n": "Menu_group",
+              "t": "INSTANCE",
+              "p": "3143:3600",
+              "refs": {},
+              "main": "3143:3035",
+              "set": "Menu_group"
+            },
+            {
+              "id": "3143:3618",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3143:3600",
+              "refs": {}
+            },
+            {
+              "id": "3143:3619",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3143:3600",
+              "refs": {}
+            },
+            {
+              "id": "3143:3620",
+              "n": "Search-Box",
+              "t": "INSTANCE",
+              "p": "3143:3619",
+              "refs": {
+                "visible": "searchbox#3025:7"
+              },
+              "main": "2982:4910",
+              "set": "Search-Box"
+            },
+            {
+              "id": "3143:3621",
+              "n": "icongroup",
+              "t": "FRAME",
+              "p": "3143:3619",
+              "refs": {
+                "visible": "icongroup#3025:8"
+              }
+            },
+            {
+              "id": "3143:3622",
+              "n": "icf_contact_mail",
+              "t": "INSTANCE",
+              "p": "3143:3621",
+              "refs": {},
+              "main": "2399:53",
+              "set": "icf_contact_mail"
+            },
+            {
+              "id": "3143:3623",
+              "n": "system/icon-notification",
+              "t": "INSTANCE",
+              "p": "3143:3621",
+              "refs": {},
+              "main": "2399:140",
+              "set": "system/icon-notification"
+            },
+            {
+              "id": "3143:3624",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3143:3619",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-user-divider"
+            },
+            {
+              "id": "3143:3625",
+              "n": "usergroup",
+              "t": "FRAME",
+              "p": "3143:3619",
+              "refs": {}
+            },
+            {
+              "id": "3143:3626",
+              "n": "Avatar",
+              "t": "INSTANCE",
+              "p": "3143:3625",
+              "refs": {
+                "visible": "Avatar#3025:9"
+              },
+              "main": "2982:618",
+              "set": "Avatar"
+            },
+            {
+              "id": "3143:3627",
+              "n": "用户",
+              "t": "TEXT",
+              "p": "3143:3625",
+              "refs": {}
+            },
+            {
+              "id": "3143:3628",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "3143:3619",
+              "visible": false,
+              "refs": {
+                "visible": "logbutton#4172:5"
+              },
+              "main": "2647:876",
+              "set": "Button"
+            },
+            {
+              "id": "6102:13075",
+              "n": "右侧扩展区",
+              "t": "SLOT",
+              "p": "3143:3619",
+              "refs": {
+                "visible": "显示右侧扩展#6102:139",
+                "slotContentId": "右侧扩展区#6102:134"
+              }
+            }
+          ]
+        },
+        "3143:3542": {
+          "id": "3143:3542",
+          "nodes": [
+            {
+              "id": "3143:3542",
+              "n": "style=white, Menu=true",
+              "t": "COMPONENT",
+              "p": "3025:394",
+              "refs": {}
+            },
+            {
+              "id": "3143:3545",
+              "n": "Bulletin",
+              "t": "GROUP",
+              "p": "3143:3542",
+              "visible": false,
+              "refs": {
+                "visible": "Bulletin#3025:6"
+              }
+            },
+            {
+              "id": "3143:3546",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3143:3545",
+              "refs": {}
+            },
+            {
+              "id": "3143:3547",
+              "n": "公告",
+              "t": "GROUP",
+              "p": "3143:3546",
+              "refs": {}
+            },
+            {
+              "id": "3143:3548",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3143:3547",
+              "refs": {}
+            },
+            {
+              "id": "3143:3553",
+              "n": "形状",
+              "t": "BOOLEAN_OPERATION",
+              "p": "3143:3547",
+              "refs": {}
+            },
+            {
+              "id": "3143:3557",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3143:3546",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-bulletin-divider"
+            },
+            {
+              "id": "3143:3558",
+              "n": "暂时没有需要特别关注的公告哦～",
+              "t": "TEXT",
+              "p": "3143:3546",
+              "refs": {}
+            },
+            {
+              "id": "3143:3559",
+              "n": "Frame 11",
+              "t": "FRAME",
+              "p": "3143:3542",
+              "refs": {}
+            },
+            {
+              "id": "3143:3560",
+              "n": "Menu_group",
+              "t": "INSTANCE",
+              "p": "3143:3542",
+              "refs": {},
+              "main": "3143:3035",
+              "set": "Menu_group"
+            },
+            {
+              "id": "3143:3561",
+              "n": "Frame 12",
+              "t": "FRAME",
+              "p": "3143:3542",
+              "refs": {}
+            },
+            {
+              "id": "3143:3562",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3143:3542",
+              "refs": {}
+            },
+            {
+              "id": "3143:3563",
+              "n": "Search-Box",
+              "t": "INSTANCE",
+              "p": "3143:3562",
+              "refs": {
+                "visible": "searchbox#3025:7"
+              },
+              "main": "2982:4910",
+              "set": "Search-Box"
+            },
+            {
+              "id": "3143:3564",
+              "n": "icongroup",
+              "t": "FRAME",
+              "p": "3143:3562",
+              "refs": {
+                "visible": "icongroup#3025:8"
+              }
+            },
+            {
+              "id": "3143:3565",
+              "n": "icf_contact_mail",
+              "t": "INSTANCE",
+              "p": "3143:3564",
+              "refs": {},
+              "main": "2399:53",
+              "set": "icf_contact_mail"
+            },
+            {
+              "id": "3143:3566",
+              "n": "system/icon-notification",
+              "t": "INSTANCE",
+              "p": "3143:3564",
+              "refs": {},
+              "main": "2399:140",
+              "set": "system/icon-notification"
+            },
+            {
+              "id": "3143:3567",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3143:3562",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider",
+              "role": "navbar-user-divider"
+            },
+            {
+              "id": "3143:3568",
+              "n": "usergroup",
+              "t": "FRAME",
+              "p": "3143:3562",
+              "refs": {}
+            },
+            {
+              "id": "3143:3569",
+              "n": "Avatar",
+              "t": "INSTANCE",
+              "p": "3143:3568",
+              "refs": {
+                "visible": "Avatar#3025:9"
+              },
+              "main": "2982:618",
+              "set": "Avatar"
+            },
+            {
+              "id": "3143:3570",
+              "n": "用户",
+              "t": "TEXT",
+              "p": "3143:3568",
+              "refs": {}
+            },
+            {
+              "id": "3143:3571",
+              "n": "Button",
+              "t": "INSTANCE",
+              "p": "3143:3562",
+              "visible": false,
+              "refs": {
+                "visible": "logbutton#4172:5"
+              },
+              "main": "2647:876",
+              "set": "Button"
+            },
+            {
+              "id": "6102:13076",
+              "n": "右侧扩展区",
+              "t": "SLOT",
+              "p": "3143:3562",
+              "refs": {
+                "visible": "显示右侧扩展#6102:139",
+                "slotContentId": "右侧扩展区#6102:134"
+              }
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-navbar",
+        "classMap": {
+          "style": {
+            "gj-navbar-background": "background",
+            "_default": "white"
+          },
+          "Menu": {
+            "has:.gj-navbar-menu": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [
+            {
+              "target": "暂时没有需要特别关注的公告哦～",
+              "from": ".gj-navbar-bulletin"
+            },
+            {
+              "target": "用户",
+              "from": ".gj-navbar-user > span:last-child"
+            }
+          ],
+          "instances": [
+            {
+              "target": {
+                "set": "Menu_group"
+              },
+              "from": ".gj-navbar-menu",
+              "required": false,
+              "forwardSlotContent": true
+            },
+            {
+              "target": {
+                "set": "Search-Box"
+              },
+              "from": ".gj-search"
+            },
+            {
+              "target": {
+                "set": "Avatar"
+              },
+              "from": ".gj-avatar"
+            },
+            {
+              "target": {
+                "set": "Button"
+              },
+              "from": ".gj-navbar-logout",
+              "delegate": "Button::Button",
+              "addClasses": [
+                "gj-btn-small"
+              ]
+            },
+            {
+              "target": {
+                "set": "Divider",
+                "role": "navbar-user-divider"
+              },
+              "from": ".gj-navbar-divider",
+              "repeat": true,
+              "delegate": "Divider::Divider"
+            },
+            {
+              "target": {
+                "set": "icf_contact_mail"
+              },
+              "from": ".gj-navbar-icon-btn:1",
+              "asset": true
+            },
+            {
+              "target": {
+                "set": "system/icon-notification"
+              },
+              "from": ".gj-navbar-icon-btn:2",
+              "asset": true
+            }
+          ],
+          "images": [],
+          "keepTexts": [],
+          "controls": [
+            ".gj-navbar-user"
+          ]
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "unless": "has:.gj-navbar-logo",
+        "boolMap": {
+          "Bulletin#3025:6": "has:.gj-navbar-bulletin",
+          "searchbox#3025:7": "has:.gj-search",
+          "icongroup#3025:8": "has:.gj-navbar-icon-group",
+          "Avatar#3025:9": "has:.gj-avatar",
+          "Logo#3143:3": "has:.gj-navbar-logo",
+          "logbutton#4172:5": "has:.gj-navbar-logout"
+        }
+      },
+      "slotCompatibility": {
+        "actions": {
+          "status": "blocked-preserve-existing-properties",
+          "checkedAt": "2026-12-11",
+          "nativeSlotApplied": false,
+          "finalStructure": "original Frame 8; all original children and bindings restored",
+          "reason": "Actions Slot conversion removed the hidden logout button visibility binding; Figma refuses setting component property references on slot sublayers. Retaining the original parent Boolean API is required.",
+          "requiredParentProperties": [
+            "searchbox#3025:7",
+            "icongroup#3025:8",
+            "Avatar#3025:9",
+            "logbutton#4172:5"
+          ],
+          "audit": "NAV-008 in audit.md"
+        }
+      }
+    },
+    "Menu_item": {
+      "nodeId": "3143:2981",
+      "componentSetKey": "7e09db1a9b14d89865c3e6695403a184a19d138e",
+      "defaultVariantId": "3143:2980",
+      "componentProperties": {
+        "icon#4172:15": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "e061c30b96b28342599607acccfdfafa112c2633",
+          "defaultName": "icf_business_coin"
+        }
+      },
+      "iconSlots": [
+        {
+          "property": "icon#4172:15",
+          "name": "icf_business_coin",
+          "componentKey": "e061c30b96b28342599607acccfdfafa112c2633",
+          "nodeId": "2399:95",
+          "fileKey": "8b01I1e3TzH1IhYlr3tJzd",
+          "boundInstances": 3,
+          "matchedBy": "references/icons/manifest.json 同名同 componentKey"
+        }
+      ],
+      "variants": [
+        {
+          "nodeId": "3143:2980",
+          "componentKey": "1b65e817cb7cbc2ab1be2d6a6876166bd57a1437",
+          "properties": {
+            "status": "default",
+            "collapseicon": "true"
+          }
+        },
+        {
+          "nodeId": "3143:3013",
+          "componentKey": "992767fb1cb858942b40d30f2f4d1dc0acfd7c32",
+          "properties": {
+            "status": "default",
+            "collapseicon": "false"
+          }
+        },
+        {
+          "nodeId": "4172:5505",
+          "componentKey": "24914375ec60f78345d2bd3f10ae6d409dbcf4a9",
+          "properties": {
+            "status": "active",
+            "collapseicon": "false"
+          }
+        },
+        {
+          "nodeId": "3143:2991",
+          "componentKey": "bdc70423426f639c0c0ae070edbc6e4ea7547202",
+          "properties": {
+            "status": "active",
+            "collapseicon": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-navbar-menu-item",
+        "classMap": {
+          "status": {
+            "is-active": "active",
+            "[aria-current=page]": "active",
+            "_default": "default"
+          },
+          "collapseicon": {
+            "has:.gj-navbar-menu-caret": "true",
+            "_default": "false"
+          }
+        },
+        "textLayer": "Menu",
+        "icon": {
+          "childClass": "gj-navbar-menu-icon",
+          "slot": "icon#4172:15"
+        }
+      }
+    },
+    "Menu_group": {
+      "nodeId": "3143:3036",
+      "componentSetKey": "c9df987f23afe6029fb7c013ccd27a1a710383ee",
+      "defaultVariantId": "3143:3035",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3143:3035",
+          "componentKey": "a17f3a077150445c29a747d51e2647d2215ca988",
+          "properties": {
+            "count": "Default"
+          }
+        },
+        {
+          "nodeId": "3143:3053",
+          "componentKey": "5c862b1aef4cffbc292ac5b25ba661cd77df4a3a",
+          "properties": {
+            "count": "4"
+          }
+        },
+        {
+          "nodeId": "3143:3075",
+          "componentKey": "53fa55542942c49b4e4920839a0dece770fa64ef",
+          "properties": {
+            "count": "5"
+          }
+        },
+        {
+          "nodeId": "3143:3103",
+          "componentKey": "94210e0f4eb3ac6c7331caa7ab05bc732dfa5fb1",
+          "properties": {
+            "count": "6"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-navbar-menu",
+        "classMap": {},
+        "fallbackComposition": "缺少真实 Items Slot 或存在无法安全覆盖的内容时保留真实组合；菜单项数量不再受原3/4/5/6项母版容量限制。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-navbar-menu-item",
+            "values": {
+              "3": "Default",
+              "4": "4",
+              "5": "5",
+              "6": "6"
+            },
+            "default": "Default"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [],
+          "images": [],
+          "keepTexts": [],
+          "slots": [
+            {
+              "target": {
+                "reference": "Items#5958:0"
+              },
+              "from": "@self"
+            }
+          ]
+        },
+        "note": "原四种数量变体保留；对应3至6项仍选原变体，其它数量选Default并填入真实Items Slot。Menu_item独立保留Key、文案、图标、选中态与下拉箭头。"
+      },
+      "componentProperties": {
+        "Items#5958:0": {
+          "type": "SLOT",
+          "default": null,
+          "description": "可变数量的 Menu_item 顶部导航菜单项；保持内容自适应宽度和选中态，不包含 Logo、搜索或右侧操作。",
+          "slotSettings": {
+            "stretchChildOnInsert": false,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "7e09db1a9b14d89865c3e6695403a184a19d138e"
+            }
+          ]
+        }
+      },
+      "nativeTargets": {
+        "3143:3035": {
+          "id": "3143:3035",
+          "nodes": [
+            {
+              "id": "3143:3035",
+              "n": "count=Default",
+              "t": "COMPONENT",
+              "p": "3143:3036",
+              "refs": {}
+            },
+            {
+              "id": "5958:597",
+              "n": "Items",
+              "t": "SLOT",
+              "p": "3143:3035",
+              "refs": {
+                "slotContentId": "Items#5958:0"
+              }
+            }
+          ]
+        },
+        "3143:3053": {
+          "id": "3143:3053",
+          "nodes": [
+            {
+              "id": "3143:3053",
+              "n": "count=4",
+              "t": "COMPONENT",
+              "p": "3143:3036",
+              "refs": {}
+            },
+            {
+              "id": "5958:1104",
+              "n": "Items",
+              "t": "SLOT",
+              "p": "3143:3053",
+              "refs": {
+                "slotContentId": "Items#5958:0"
+              }
+            }
+          ]
+        },
+        "3143:3075": {
+          "id": "3143:3075",
+          "nodes": [
+            {
+              "id": "3143:3075",
+              "n": "count=5",
+              "t": "COMPONENT",
+              "p": "3143:3036",
+              "refs": {}
+            },
+            {
+              "id": "5958:1105",
+              "n": "Items",
+              "t": "SLOT",
+              "p": "3143:3075",
+              "refs": {
+                "slotContentId": "Items#5958:0"
+              }
+            }
+          ]
+        },
+        "3143:3103": {
+          "id": "3143:3103",
+          "nodes": [
+            {
+              "id": "3143:3103",
+              "n": "count=6",
+              "t": "COMPONENT",
+              "p": "3143:3036",
+              "refs": {}
+            },
+            {
+              "id": "5958:1106",
+              "n": "Items",
+              "t": "SLOT",
+              "p": "3143:3103",
+              "refs": {
+                "slotContentId": "Items#5958:0"
+              }
+            }
+          ]
+        }
+      }
+    }
   },
   "componentSets": {
     "Navbar": {
       "nodeId": "3025:394",
       "variants": 4,
       "note": "style(white/background) × Menu(false/true) = 2×2=4，4 个 variant 已逐一用 get_design_context 核实：white+false(3025:317，默认)、background+false(3025:395)、white+true(3143:3542)、background+true(3143:3600)。",
-      "size": {"height": 60, "referenceWidth": 1241},
+      "size": {
+        "height": 60,
+        "referenceWidth": 1241
+      },
       "properties": {
-        "style": ["white", "background"],
-        "Menu": [false, true],
+        "style": [
+          "white",
+          "background"
+        ],
+        "Menu": [
+          false,
+          true
+        ],
         "Avatar": "boolean",
         "Bulletin": "boolean",
         "IconGroup": "boolean",
@@ -52,10 +1567,22 @@
       "nodeId": "3143:2981",
       "variants": 4,
       "note": "status(default/active) × collapseIcon(true/false) = 2×2=4，4 个 variant 已全部核实：3143:2980(default+true)、3143:3013(default+false)、4172:5505(active+false)、3143:2991(active+true)。",
-      "size": {"height": 36, "paddingHorizontal": 12, "paddingVertical": 8, "radius": 8, "gap": 8},
+      "size": {
+        "height": 36,
+        "paddingHorizontal": 12,
+        "paddingVertical": 8,
+        "radius": 8,
+        "gap": 8
+      },
       "properties": {
-        "status": ["default", "active"],
-        "collapseIcon": [true, false]
+        "status": [
+          "default",
+          "active"
+        ],
+        "collapseIcon": [
+          true,
+          false
+        ]
       },
       "states": {
         "default": {
@@ -72,15 +1599,32 @@
           "icon": "default 态用 icf_Arrow_down.svg，active 态用 icf_Arrow_up.svg，均 14×14，跟随 status 切换方向，不是固定图标"
         }
       },
-      "leadingIcon": {"size": 16, "example": "icf_business_coin.svg（示例图标，非固定语义）"}
+      "leadingIcon": {
+        "size": 16,
+        "example": "icf_business_coin.svg（示例图标，非固定语义）"
+      }
     },
     "Menu_group": {
       "nodeId": "3143:3036",
       "variants": 4,
       "note": "count(Default/4/5/6) = 4 个 variant。本轮已读取整个组件集上下文，并分别读取 4 个 variant 的变量绑定；四档均为同一 Menu_item 结构的水平重复排列，无额外样式差异。",
-      "size": {"height": 36},
-      "properties": {"count": ["Default", 4, 5, 6]},
-      "verified": {"Default": "confirmed-figma", "4": "confirmed-figma", "5": "confirmed-figma", "6": "confirmed-figma"}
+      "size": {
+        "height": 36
+      },
+      "properties": {
+        "count": [
+          "Default",
+          4,
+          5,
+          6
+        ]
+      },
+      "verified": {
+        "4": "confirmed-figma",
+        "5": "confirmed-figma",
+        "6": "confirmed-figma",
+        "Default": "confirmed-figma"
+      }
     },
     "Menu_dropdown": {
       "nodeId": "3233:256",
@@ -113,8 +1657,16 @@
     "Divider": {
       "nodeId": "2394:866",
       "usage": "Navbar 内复用两次：Bulletin 文案与图标之间、icongroup 与 usergroup 之间。",
-      "defaults": {"type": "vertical", "dashed": false, "position": "center", "title": false},
-      "size": {"height": 20, "width": 1},
+      "defaults": {
+        "type": "vertical",
+        "dashed": false,
+        "position": "center",
+        "title": false
+      },
+      "size": {
+        "height": 20,
+        "width": 1
+      },
       "token": "Border/default (#ebeef2)"
     },
     "Bulletin": {
@@ -129,14 +1681,26 @@
     },
     "LogButton": {
       "structure": "复用通用 Button 组件（Figma 内部命名为 Button）",
-      "size": {"height": 24, "paddingHorizontal": 8, "paddingVertical": 5, "radius": 4},
+      "size": {
+        "height": 24,
+        "paddingHorizontal": 8,
+        "paddingVertical": 5,
+        "radius": 4
+      },
       "background": "Button/Primary/Bg-default (#2b73ff)",
-      "text": {"content": "退出", "font": "PingFang SC Regular 12/18", "color": "白色"}
+      "text": {
+        "content": "退出",
+        "font": "PingFang SC Regular 12/18",
+        "color": "白色"
+      }
     },
     "IconGroup": {
       "gap": 12,
       "iconSize": 20,
-      "example": ["icf_contact_mail.svg", "system/icon-notification.svg"]
+      "example": [
+        "icf_contact_mail.svg",
+        "system/icon-notification.svg"
+      ]
     },
     "SearchBox": {
       "note": "Navbar 内固定用 200px 宽度覆盖 SearchBox 组件自身默认的 233px，属于 Navbar 场景化覆盖，不代表 SearchBox 组件本身默认值变化（SearchBox 组件自身 schema 请见 searchbox/schema.json）。",
@@ -146,7 +1710,11 @@
     "usergroup": {
       "structure": "Avatar + 「用户」文案",
       "gap": 8,
-      "text": {"font": "PingFang SC Regular 14/22", "token": "Text/Primary (#101828)", "textStyle": "中文/S8-CN-R"}
+      "text": {
+        "font": "PingFang SC Regular 14/22",
+        "token": "Text/Primary (#101828)",
+        "textStyle": "中文/S8-CN-R"
+      }
     }
   },
   "layout": {
@@ -155,12 +1723,28 @@
     "paddingHorizontal": 16,
     "functionalGroupGap": 20,
     "iconButtonGap": 12,
-    "searchBox": {"height": 32, "referenceWidth": 200, "radius": 6},
-    "avatar": {"size": 32, "shape": "circle"},
+    "searchBox": {
+      "height": 32,
+      "referenceWidth": 200,
+      "radius": 6
+    },
+    "avatar": {
+      "size": 32,
+      "shape": "circle"
+    },
     "actionIconSize": 20,
     "menuIconSize": 16,
-    "menuItem": {"height": 36, "paddingHorizontal": 12, "paddingVertical": 8, "radius": 8},
-    "dropdownItem": {"height": 40, "paddingHorizontal": 8, "radius": 8}
+    "menuItem": {
+      "height": 36,
+      "paddingHorizontal": 12,
+      "paddingVertical": 8,
+      "radius": 8
+    },
+    "dropdownItem": {
+      "height": 40,
+      "paddingHorizontal": 8,
+      "radius": 8
+    }
   },
   "usage": [
     "用于提供全局搜索、通知入口、个人主页入口及登录或退出等基础通用功能。",
@@ -182,5 +1766,33 @@
     "figmaFacts": "componentSets、elements、layout、surface token、文字样式及组件属性默认值均来自上述审计节点。",
     "localResponsivePolicy": "收缩优先级、最多 6 个横向菜单、更多菜单与 Sidebar 切换、Sticky/Fixed 选择均是本地生成规则，不是 Figma variant。",
     "rule": "不得把本地响应式建议写回 Figma 默认属性，也不得用窄屏覆盖值替换组件 Token。"
+  },
+  "htmlCoverage": {
+    "roots": [
+      "gj-navbar",
+      "gj-navbar-menu-item",
+      "gj-navbar-menu",
+      "gj-navbar-dropdown",
+      "gj-navbar-logo"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-navbar",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-navbar-menu",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-navbar-dropdown",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-navbar-logo",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
   }
 }

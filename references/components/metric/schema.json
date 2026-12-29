@@ -8,7 +8,3264 @@
     "figmaPage": "3143:5677",
     "figmaDocBoard": "3372:4534",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-08; re-verified-2026-09-10-MET-001-007; extended-2026-09-15-colorstyle"
+    "figmaAudit": "done-2026-09-08; re-verified-2026-09-10-MET-001-007; extended-2026-09-15-colorstyle",
+    "keyRegistrationExcluded": {
+      "3372:4534": "指标 Metric：说明或示例画板，仅含实例（207 个），不是母版",
+      "5037:11056": "单产品查询：说明或示例画板，仅含实例（21 个），不是母版",
+      "5048:6506": "内容：说明或示例画板，仅含实例（16 个），不是母版"
+    },
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "Metric_item/Trend Badge": {
+      "nodeId": "3241:2347",
+      "componentSetKey": "ddf91e573b491abc297598a03c7edc85bd43b471",
+      "defaultVariantId": "3241:2346",
+      "componentProperties": {
+        "text#3241:21": {
+          "type": "TEXT",
+          "default": "0.45%"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3241:2346",
+          "componentKey": "7fd16f286c7c7847dd39ddd49014727b16c50706",
+          "properties": {
+            "trend": "Decline",
+            "style": "fill"
+          }
+        },
+        {
+          "nodeId": "3241:2423",
+          "componentKey": "2cfc129e3e87d3126cb74cfe2dda3bb809340b79",
+          "properties": {
+            "trend": "Decline",
+            "style": "none"
+          }
+        },
+        {
+          "nodeId": "3241:2345",
+          "componentKey": "2fb6c0c849be80339f9a2312c3075fb3b3217fe3",
+          "properties": {
+            "trend": "Rise",
+            "style": "fill"
+          }
+        },
+        {
+          "nodeId": "3241:2426",
+          "componentKey": "546b43643bfa31f519fa8236e0c6c3c0791aa818",
+          "properties": {
+            "trend": "Rise",
+            "style": "none"
+          }
+        },
+        {
+          "nodeId": "3241:2348",
+          "componentKey": "4608b05454c28f2bc8c0f8ce3128462254d4645e",
+          "properties": {
+            "trend": "Flat",
+            "style": "fill"
+          }
+        },
+        {
+          "nodeId": "3241:2429",
+          "componentKey": "83866cd83aba6b70562253c3fb34c739c28484fd",
+          "properties": {
+            "trend": "Flat",
+            "style": "none"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-metric-badge",
+        "classMap": {
+          "trend": {
+            "is-rise": "Rise",
+            "is-decline": "Decline",
+            "_default": "Flat"
+          },
+          "style": {
+            "is-fill": "fill",
+            "_default": "none"
+          }
+        },
+        "textMap": {
+          "text#3241:21": "@own"
+        }
+      }
+    },
+    "Metric_vertical": {
+      "nodeId": "3238:1538",
+      "componentSetKey": "4cb62639ca576a21e0f4fb7aaa1da541e041de9e",
+      "defaultVariantId": "3238:1537",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3238:1537",
+          "componentKey": "6993087a43fc258b9663e6e1b6dc7059136ee875",
+          "properties": {
+            "order": "metric_first",
+            "center": "false"
+          }
+        },
+        {
+          "nodeId": "3241:2788",
+          "componentKey": "e166a3f472f9f4eeb40baf42efdb9632041e2dd3",
+          "properties": {
+            "order": "metric_first",
+            "center": "true"
+          }
+        },
+        {
+          "nodeId": "3238:1591",
+          "componentKey": "399ca5a254882ea80fd829ef4ba3c1b2b8ef86ff",
+          "properties": {
+            "order": "label_first",
+            "center": "false"
+          }
+        },
+        {
+          "nodeId": "3241:2796",
+          "componentKey": "7eab77e4128f2a39ed88174fc7d890bacc5e89b1",
+          "properties": {
+            "order": "label_first",
+            "center": "true"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "3238:1537": [
+          {
+            "nodeId": "3238:1515",
+            "name": "Metric_item/number"
+          },
+          {
+            "nodeId": "3238:1534",
+            "name": "Metric_item/label"
+          }
+        ],
+        "3241:2788": [
+          {
+            "nodeId": "3241:2789",
+            "name": "Metric_item/number"
+          },
+          {
+            "nodeId": "3241:2790",
+            "name": "Metric_item/label"
+          }
+        ],
+        "3238:1591": [
+          {
+            "nodeId": "3238:1593",
+            "name": "Metric_item/label"
+          },
+          {
+            "nodeId": "3238:1592",
+            "name": "Metric_item/number"
+          }
+        ],
+        "3241:2796": [
+          {
+            "nodeId": "3241:2797",
+            "name": "Metric_item/label"
+          },
+          {
+            "nodeId": "3241:2798",
+            "name": "Metric_item/number"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-stack",
+        "classMap": {
+          "order": {
+            "is-label-first": "label_first",
+            "_default": "metric_first"
+          },
+          "center": {
+            "is-center": "true",
+            "_default": "false"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "Metric"
+          ],
+          "layerNames": [
+            "Metric_item/number",
+            "Metric_item/label"
+          ]
+        },
+        "fallbackComposition": "实际子项数量/布局不在固定槽位母版范围内；保留真实容器和每个子项的独立映射。"
+      }
+    },
+    "Metric_item/number": {
+      "nodeId": "3238:1407",
+      "componentSetKey": "be722b74fc8a8e7f64c9e4cd7d20fe17862b28ac",
+      "defaultVariantId": "3238:1406",
+      "componentProperties": {
+        "unit#3238:0": {
+          "type": "BOOLEAN",
+          "default": false
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3238:1406",
+          "componentKey": "1d8d3deb894d1636aa2bb157769190657fecbf58",
+          "properties": {
+            "color": "black",
+            "Size": "Medium",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1426",
+          "componentKey": "98f79628bd569337237d2ab5b789f14ddd698e9c",
+          "properties": {
+            "color": "black",
+            "Size": "Small",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1468",
+          "componentKey": "98e7ca5e387f8ae3a6bc7c88aa5719e33a4854cd",
+          "properties": {
+            "color": "black",
+            "Size": "Xsmall",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1503",
+          "componentKey": "e72664e5848088e2143a13e02a883b9034775e64",
+          "properties": {
+            "color": "black",
+            "Size": "Large",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1410",
+          "componentKey": "237e036606b6c2a341e421bc87e6f3e24d5de6f9",
+          "properties": {
+            "color": "green",
+            "Size": "Medium",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1428",
+          "componentKey": "dda4f0dc1c88b23a987558e7d87eb3723e1b27db",
+          "properties": {
+            "color": "green",
+            "Size": "Small",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1470",
+          "componentKey": "3016437a99c9065e8b6488f86ab6a0d78d8de53c",
+          "properties": {
+            "color": "green",
+            "Size": "Xsmall",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1505",
+          "componentKey": "8348eed70ddfe6aebe6c40ab0f1dd5fbfd4c72c9",
+          "properties": {
+            "color": "green",
+            "Size": "Large",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1408",
+          "componentKey": "98e276836ef0d5c3b44bcc3b61fa295bcd1a15c4",
+          "properties": {
+            "color": "red",
+            "Size": "Medium",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1430",
+          "componentKey": "5395778d6b95aa10fbbc0278e0145bacc13ad10a",
+          "properties": {
+            "color": "red",
+            "Size": "Small",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1472",
+          "componentKey": "24c9cf1e656b9303203c8976135a95f9acc1b109",
+          "properties": {
+            "color": "red",
+            "Size": "Xsmall",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1507",
+          "componentKey": "bb5ad2fb558765574d6a6e0f2154f9c3f00a3e44",
+          "properties": {
+            "color": "red",
+            "Size": "Large",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1412",
+          "componentKey": "b472e4b0918d786b00e3d474ed14959c6490ab8e",
+          "properties": {
+            "color": "blue",
+            "Size": "Medium",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1432",
+          "componentKey": "949c3979674c9c72234235e08947dc1f3a8a96e6",
+          "properties": {
+            "color": "blue",
+            "Size": "Small",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1474",
+          "componentKey": "557b70dd5ffb3f0494a772ca909a23af361ba9d4",
+          "properties": {
+            "color": "blue",
+            "Size": "Xsmall",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1509",
+          "componentKey": "7953abac5338f2c4c406748af7dc299ae36b9bcb",
+          "properties": {
+            "color": "blue",
+            "Size": "Large",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1414",
+          "componentKey": "4f1fc6814eff285c9f1230118658fdd5ae3156ea",
+          "properties": {
+            "color": "grey",
+            "Size": "Medium",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3283:10077",
+          "componentKey": "32bcadead3e330291fed0bf41a08ac6a9af5e933",
+          "properties": {
+            "color": "grey",
+            "Size": "Medium",
+            "nodata": "true"
+          }
+        },
+        {
+          "nodeId": "3238:1434",
+          "componentKey": "12fa0acab1728a34330b51295a062c32d6f26b79",
+          "properties": {
+            "color": "grey",
+            "Size": "Small",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3283:10080",
+          "componentKey": "b0ec91f9a8985c30a72564136af6d826755e6c51",
+          "properties": {
+            "color": "grey",
+            "Size": "Small",
+            "nodata": "true"
+          }
+        },
+        {
+          "nodeId": "3238:1476",
+          "componentKey": "c69f078ab83087748ee77a43e89d4160ae0c44e4",
+          "properties": {
+            "color": "grey",
+            "Size": "Xsmall",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3283:10083",
+          "componentKey": "83e432aa0590119d0efea992f91108bacfc4a88a",
+          "properties": {
+            "color": "grey",
+            "Size": "Xsmall",
+            "nodata": "true"
+          }
+        },
+        {
+          "nodeId": "3238:1511",
+          "componentKey": "78e7a7a56de84321dec5da3aa06abd2899be8640",
+          "properties": {
+            "color": "grey",
+            "Size": "Large",
+            "nodata": "false"
+          }
+        },
+        {
+          "nodeId": "3283:10086",
+          "componentKey": "00169e1d21a92c65ea1c2a4b2acf0dfd1052f7c2",
+          "properties": {
+            "color": "grey",
+            "Size": "Large",
+            "nodata": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-metric-number",
+        "classMap": {
+          "color": {
+            "is-rise": "red",
+            "is-decline": "green",
+            "is-brand": "blue",
+            "is-nodata": "grey",
+            "_default": "black"
+          },
+          "Size": {
+            "is-large": "Large",
+            "is-small": "Small",
+            "is-xsmall": "Xsmall",
+            "_default": "Medium"
+          },
+          "nodata": {
+            "is-nodata": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "text:432": "@own",
+          "text:元": ".gj-metric-unit"
+        },
+        "boolMap": {
+          "unit#3238:0": "has:.gj-metric-unit"
+        }
+      }
+    },
+    "Metric_item/label": {
+      "nodeId": "3209:8691",
+      "componentSetKey": "d44b453f77da396ffdccfc4604ddb20539b3d308",
+      "defaultVariantId": "3209:8690",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3209:8690",
+          "componentKey": "c2601b9b9df52211c6a47190a6be622947622ace",
+          "properties": {
+            "Size": "small",
+            "tooltip": "false"
+          }
+        },
+        {
+          "nodeId": "3238:1633",
+          "componentKey": "daef0bb387f455abfa03843dd75b6650998fa3a5",
+          "properties": {
+            "Size": "medium",
+            "tooltip": "false"
+          }
+        },
+        {
+          "nodeId": "3209:8708",
+          "componentKey": "24d1bdfca72c5b07700a30a2299c81824606a83c",
+          "properties": {
+            "Size": "small",
+            "tooltip": "true"
+          }
+        },
+        {
+          "nodeId": "3238:1635",
+          "componentKey": "4e0af5f9b54b1355cbc34dbdf3253f82272f50d7",
+          "properties": {
+            "Size": "medium",
+            "tooltip": "true"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-metric-label",
+        "classMap": {
+          "Size": {
+            "is-medium": "medium",
+            "_default": "small"
+          },
+          "tooltip": {
+            "has:.metric-tooltip-trigger": "true",
+            "_default": "false"
+          }
+        },
+        "textMap": {
+          "text:Metric label": "@own"
+        }
+      }
+    },
+    "Metric_group_basic": {
+      "nodeId": "3241:2592",
+      "componentSetKey": "386f23d3af7bf5c3abd7f672eb1193473f150757",
+      "defaultVariantId": "3241:2591",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3241:2591",
+          "componentKey": "f76a91154120f022f8cff531f194e6074c5c181c",
+          "properties": {
+            "Count": "2"
+          }
+        },
+        {
+          "nodeId": "3241:2618",
+          "componentKey": "19a1293fa20cabe175350222498925f7a24b14e4",
+          "properties": {
+            "Count": "3"
+          }
+        },
+        {
+          "nodeId": "3241:2643",
+          "componentKey": "961381b6eac6f55f0ab1898e634a7480a514c072",
+          "properties": {
+            "Count": "4"
+          }
+        },
+        {
+          "nodeId": "3241:2668",
+          "componentKey": "d3a895c00e7f25534a959943a4189db55fa0da21",
+          "properties": {
+            "Count": "5"
+          }
+        },
+        {
+          "nodeId": "3241:2693",
+          "componentKey": "07ccc984ec9baa1b6ea38cd8e4a428021a44efd3",
+          "properties": {
+            "Count": "6"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3241:2591": {
+          "id": "3241:2591",
+          "nodes": [
+            {
+              "id": "3241:2591",
+              "n": "Count=2",
+              "t": "COMPONENT",
+              "p": "3241:2592",
+              "refs": {}
+            },
+            {
+              "id": "3241:2566",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2591",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2572",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2591",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3241:2618": {
+          "id": "3241:2618",
+          "nodes": [
+            {
+              "id": "3241:2618",
+              "n": "Count=3",
+              "t": "COMPONENT",
+              "p": "3241:2592",
+              "refs": {}
+            },
+            {
+              "id": "3241:2619",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2618",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2620",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2618",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2621",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2618",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3241:2643": {
+          "id": "3241:2643",
+          "nodes": [
+            {
+              "id": "3241:2643",
+              "n": "Count=4",
+              "t": "COMPONENT",
+              "p": "3241:2592",
+              "refs": {}
+            },
+            {
+              "id": "3241:2644",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2643",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2645",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2643",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2646",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2643",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2647",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2643",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3241:2668": {
+          "id": "3241:2668",
+          "nodes": [
+            {
+              "id": "3241:2668",
+              "n": "Count=5",
+              "t": "COMPONENT",
+              "p": "3241:2592",
+              "refs": {}
+            },
+            {
+              "id": "3241:2669",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2668",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2670",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2668",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2671",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2668",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2672",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2668",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2718",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2668",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3241:2693": {
+          "id": "3241:2693",
+          "nodes": [
+            {
+              "id": "3241:2693",
+              "n": "Count=6",
+              "t": "COMPONENT",
+              "p": "3241:2592",
+              "refs": {}
+            },
+            {
+              "id": "3241:2694",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2693",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2695",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2693",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2696",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2693",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2697",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2693",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2725",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2693",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3241:2732",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3241:2693",
+              "refs": {},
+              "main": "3238:1537",
+              "set": "Metric_vertical"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-group",
+        "classMap": {},
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_vertical"
+              },
+              "from": ".gj-metric-stack",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "countMap": {
+          "Count": {
+            "selector": ".gj-metric-stack"
+          }
+        }
+      }
+    },
+    "Metric_horizontal": {
+      "nodeId": "3241:2873",
+      "componentSetKey": "a4c988838c5d92b86cc202cbc26e2e980717fca2",
+      "defaultVariantId": "3241:2831",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3241:2831",
+          "componentKey": "0f95685c1f7eea842971f3effd5a3d7b98b224c3",
+          "properties": {
+            "Size": "XS"
+          }
+        },
+        {
+          "nodeId": "3241:2893",
+          "componentKey": "ae75d185a242a58e975d510aacb87bcaa4c4ae18",
+          "properties": {
+            "Size": "S"
+          }
+        },
+        {
+          "nodeId": "3241:2899",
+          "componentKey": "b3cb9f0a7d772c369b77ba419fc9dac346d8c05f",
+          "properties": {
+            "Size": "M"
+          }
+        },
+        {
+          "nodeId": "3241:2911",
+          "componentKey": "f223b416f83383c8a9b435182b6fba977dd6a2ae",
+          "properties": {
+            "Size": "L"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3241:2831": {
+          "id": "3241:2831",
+          "nodes": [
+            {
+              "id": "3241:2831",
+              "n": "Size=XS",
+              "t": "COMPONENT",
+              "p": "3241:2873",
+              "refs": {}
+            },
+            {
+              "id": "3241:2823",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3241:2831",
+              "refs": {},
+              "main": "3209:8690",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3241:2825",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3241:2831",
+              "refs": {},
+              "main": "3238:1468",
+              "set": "Metric_item/number"
+            }
+          ]
+        },
+        "3241:2893": {
+          "id": "3241:2893",
+          "nodes": [
+            {
+              "id": "3241:2893",
+              "n": "Size=S",
+              "t": "COMPONENT",
+              "p": "3241:2873",
+              "refs": {}
+            },
+            {
+              "id": "3241:2894",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3241:2893",
+              "refs": {},
+              "main": "3209:8690",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3241:2895",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3241:2893",
+              "refs": {},
+              "main": "3238:1426",
+              "set": "Metric_item/number"
+            }
+          ]
+        },
+        "3241:2899": {
+          "id": "3241:2899",
+          "nodes": [
+            {
+              "id": "3241:2899",
+              "n": "Size=M",
+              "t": "COMPONENT",
+              "p": "3241:2873",
+              "refs": {}
+            },
+            {
+              "id": "3241:2900",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3241:2899",
+              "refs": {},
+              "main": "3238:1633",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3241:2901",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3241:2899",
+              "refs": {},
+              "main": "3238:1406",
+              "set": "Metric_item/number"
+            }
+          ]
+        },
+        "3241:2911": {
+          "id": "3241:2911",
+          "nodes": [
+            {
+              "id": "3241:2911",
+              "n": "Size=L",
+              "t": "COMPONENT",
+              "p": "3241:2873",
+              "refs": {}
+            },
+            {
+              "id": "3241:2912",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3241:2911",
+              "refs": {},
+              "main": "3238:1633",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3241:2913",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3241:2911",
+              "refs": {},
+              "main": "3238:1503",
+              "set": "Metric_item/number"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-horizontal",
+        "classMap": {
+          "Size": {
+            "has:.is-large": "L",
+            "has:.is-small": "S",
+            "has:.is-xsmall": "XS",
+            "_default": "M"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_item/label"
+              },
+              "from": ".gj-metric-label",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Metric_item/number"
+              },
+              "from": ".gj-metric-number",
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Metric_item/Trend graph": {
+      "nodeId": "3241:2958",
+      "componentSetKey": "5047f7be9c2b51ef007fc17f816f60d91c15f16e",
+      "defaultVariantId": "3241:2957",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3241:2957",
+          "componentKey": "653300402d103cfe2df993c333b481974ccd5886",
+          "properties": {
+            "Trend": "Rise"
+          },
+          "nativeAssetFile": "assets/images/metric/trend-rise.svg"
+        },
+        {
+          "nodeId": "3241:2959",
+          "componentKey": "88e5cded8d3ffcf2a83f2617a7dca8167f6dd0f1",
+          "properties": {
+            "Trend": "Decline"
+          },
+          "nativeAssetFile": "assets/images/metric/trend-decline.svg"
+        },
+        {
+          "nodeId": "3290:12314",
+          "componentKey": "f16fb8d65fb475cb0b87fb45f00ceaaf08e9f250",
+          "properties": {
+            "Trend": "regular"
+          },
+          "nativeAssetFile": "assets/images/metric/trend-regular.svg"
+        }
+      ],
+      "nativeTargets": {
+        "3241:2957": {
+          "id": "3241:2957",
+          "nodes": [
+            {
+              "id": "3241:2957",
+              "n": "Trend=Rise",
+              "t": "COMPONENT",
+              "p": "3241:2958",
+              "refs": {}
+            }
+          ]
+        },
+        "3241:2959": {
+          "id": "3241:2959",
+          "nodes": [
+            {
+              "id": "3241:2959",
+              "n": "Trend=Decline",
+              "t": "COMPONENT",
+              "p": "3241:2958",
+              "refs": {}
+            }
+          ]
+        },
+        "3290:12314": {
+          "id": "3290:12314",
+          "nodes": [
+            {
+              "id": "3290:12314",
+              "n": "Trend=regular",
+              "t": "COMPONENT",
+              "p": "3241:2958",
+              "refs": {}
+            }
+          ]
+        }
+      },
+      "htmlBinding": [
+        {
+          "rootClass": "gj-metric-trend-asset",
+          "classMap": {
+            "Trend": {
+              "[src*=trend-decline.svg]": "Decline",
+              "[src*=trend-regular.svg]": "regular",
+              "_default": "Rise"
+            }
+          },
+          "native": {
+            "texts": [],
+            "instances": [],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "rootTag": "img",
+          "when": "[src*=/metric/trend-]"
+        },
+        {
+          "rootClass": "gj-metric-graph",
+          "classMap": {
+            "Trend": {
+              "is-decline": "Decline",
+              "is-flat": "regular",
+              "_default": "Rise"
+            }
+          },
+          "native": {
+            "texts": [],
+            "instances": [],
+            "images": [],
+            "keepTexts": []
+          },
+          "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+          "unless": "[data-series]",
+          "compositionWhen": {
+            "_default": "当前 mask/SVG 并非已核对的 Metric 母版资源，不能用默认趋势图替换真实图形。使用 assets/images/metric/trend-*.svg 可整件映射。"
+          }
+        }
+      ]
+    },
+    "Metric_card_withgraph": {
+      "nodeId": "3241:2976",
+      "componentSetKey": "d37b4ea1b6ca18788a0b0d3ef1fd0e0a130102e0",
+      "defaultVariantId": "3241:2975",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3241:2975",
+          "componentKey": "03be3a167eec488ced8f7dcc3e3a3958f499737a",
+          "properties": {
+            "Trend": "Rise"
+          }
+        },
+        {
+          "nodeId": "3241:2977",
+          "componentKey": "32b6ae7932842d7ca6b0649923f0d0975de7366a",
+          "properties": {
+            "Trend": "Decline"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3241:2975": {
+          "id": "3241:2975",
+          "nodes": [
+            {
+              "id": "3241:2975",
+              "n": "Trend=Rise",
+              "t": "COMPONENT",
+              "p": "3241:2976",
+              "refs": {}
+            },
+            {
+              "id": "3241:2956",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3241:2975",
+              "refs": {}
+            },
+            {
+              "id": "3241:2944",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3241:2956",
+              "refs": {},
+              "main": "3238:1633",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3241:2948",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3241:2956",
+              "refs": {},
+              "main": "3238:1503",
+              "set": "Metric_item/number"
+            },
+            {
+              "id": "3241:2951",
+              "n": "Metric_item/Trend Badge",
+              "t": "INSTANCE",
+              "p": "3241:2956",
+              "refs": {},
+              "main": "3241:2426",
+              "set": "Metric_item/Trend Badge"
+            },
+            {
+              "id": "3241:2962",
+              "n": "Metric_item/Trend graph",
+              "t": "INSTANCE",
+              "p": "3241:2975",
+              "refs": {},
+              "main": "3241:2957",
+              "set": "Metric_item/Trend graph"
+            }
+          ]
+        },
+        "3241:2977": {
+          "id": "3241:2977",
+          "nodes": [
+            {
+              "id": "3241:2977",
+              "n": "Trend=Decline",
+              "t": "COMPONENT",
+              "p": "3241:2976",
+              "refs": {}
+            },
+            {
+              "id": "3241:2978",
+              "n": "Frame 8",
+              "t": "FRAME",
+              "p": "3241:2977",
+              "refs": {}
+            },
+            {
+              "id": "3241:2979",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3241:2978",
+              "refs": {},
+              "main": "3238:1633",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3241:2980",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3241:2978",
+              "refs": {},
+              "main": "3238:1503",
+              "set": "Metric_item/number"
+            },
+            {
+              "id": "3241:2981",
+              "n": "Metric_item/Trend Badge",
+              "t": "INSTANCE",
+              "p": "3241:2978",
+              "refs": {},
+              "main": "3241:2423",
+              "set": "Metric_item/Trend Badge"
+            },
+            {
+              "id": "3241:2982",
+              "n": "Metric_item/Trend graph",
+              "t": "INSTANCE",
+              "p": "3241:2977",
+              "refs": {},
+              "main": "3241:2959",
+              "set": "Metric_item/Trend graph"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-graph-card",
+        "classMap": {
+          "Trend": {
+            "has:.is-decline": "Decline",
+            "_default": "Rise"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_item/label"
+              },
+              "from": ".gj-metric-label",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Metric_item/number"
+              },
+              "from": ".gj-metric-number",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Metric_item/Trend Badge"
+              },
+              "from": ".gj-metric-badge"
+            },
+            {
+              "target": {
+                "set": "Metric_item/Trend graph"
+              },
+              "from": [
+                ".gj-metric-trend-asset",
+                ".gj-metric-graph"
+              ],
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "rootClasses": [
+          "gj-metric-graph-card",
+          "metric-graph-card"
+        ]
+      }
+    },
+    "Metric_trend": {
+      "nodeId": "3276:8147",
+      "componentSetKey": "6a5360109520abfe477c44278f0f24c5bba95d73",
+      "defaultVariantId": "3276:8146",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3276:8146",
+          "componentKey": "8a51dc9fb0fb57255ba9d599db06fbe0e082cb21",
+          "properties": {
+            "trend": "Rise"
+          }
+        },
+        {
+          "nodeId": "3276:8148",
+          "componentKey": "9e5678854137f07b5fc64db1c3bb8654bc126a73",
+          "properties": {
+            "trend": "Decline"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3276:8146": {
+          "id": "3276:8146",
+          "nodes": [
+            {
+              "id": "3276:8146",
+              "n": "trend=Rise",
+              "t": "COMPONENT",
+              "p": "3276:8147",
+              "refs": {}
+            },
+            {
+              "id": "3276:8139",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3276:8146",
+              "refs": {},
+              "main": "3209:8690",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3276:8141",
+              "n": "Metric_item/Trend Badge",
+              "t": "INSTANCE",
+              "p": "3276:8146",
+              "refs": {},
+              "main": "3241:2426",
+              "set": "Metric_item/Trend Badge"
+            }
+          ]
+        },
+        "3276:8148": {
+          "id": "3276:8148",
+          "nodes": [
+            {
+              "id": "3276:8148",
+              "n": "trend=Decline",
+              "t": "COMPONENT",
+              "p": "3276:8147",
+              "refs": {}
+            },
+            {
+              "id": "3276:8149",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3276:8148",
+              "refs": {},
+              "main": "3209:8690",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3276:8150",
+              "n": "Metric_item/Trend Badge",
+              "t": "INSTANCE",
+              "p": "3276:8148",
+              "refs": {},
+              "main": "3241:2423",
+              "set": "Metric_item/Trend Badge"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-trend",
+        "classMap": {
+          "trend": {
+            "has:.is-decline": "Decline",
+            "_default": "Rise"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_item/label"
+              },
+              "from": ".gj-metric-label",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Metric_item/Trend Badge"
+              },
+              "from": ".gj-metric-badge",
+              "required": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Metric_grid": {
+      "nodeId": "3285:10543",
+      "componentSetKey": "384433f3e8ac4c51d2c34f85fc1017ac7c93b87f",
+      "defaultVariantId": "3285:10540",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3285:10542",
+          "componentKey": "df79485aba88bf0c4f07cb7c8cef92e536e55d08",
+          "properties": {
+            "count": "3*2"
+          }
+        },
+        {
+          "nodeId": "3285:10541",
+          "componentKey": "7900a306096e3298ac93ea12a9745cdae175765a",
+          "properties": {
+            "count": "4*2"
+          }
+        },
+        {
+          "nodeId": "3285:10540",
+          "componentKey": "bb9ba994c96c18db4de29029630a2fad5f838bc6",
+          "properties": {
+            "count": "2*2"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3285:10542": {
+          "id": "3285:10542",
+          "nodes": [
+            {
+              "id": "3285:10542",
+              "n": "count=3*2",
+              "t": "COMPONENT",
+              "p": "3285:10543",
+              "refs": {}
+            },
+            {
+              "id": "3285:10399",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10542",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10400",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10542",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10401",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10542",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10433",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10542",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10434",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10542",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10435",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10542",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10541": {
+          "id": "3285:10541",
+          "nodes": [
+            {
+              "id": "3285:10541",
+              "n": "count=4*2",
+              "t": "COMPONENT",
+              "p": "3285:10543",
+              "refs": {}
+            },
+            {
+              "id": "3285:10490",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10491",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10492",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10493",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10494",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10495",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10526",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10533",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10541",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10540": {
+          "id": "3285:10540",
+          "nodes": [
+            {
+              "id": "3285:10540",
+              "n": "count=2*2",
+              "t": "COMPONENT",
+              "p": "3285:10543",
+              "refs": {}
+            },
+            {
+              "id": "3285:10453",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10540",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10454",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10540",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10456",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10540",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10457",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10540",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-grid",
+        "classMap": {},
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_vertical"
+              },
+              "from": ".gj-metric-stack",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-metric-stack",
+            "values": {
+              "4": "2*2",
+              "6": "3*2",
+              "8": "4*2"
+            }
+          }
+        }
+      }
+    },
+    "Metric_card_grid": {
+      "nodeId": "3285:10544",
+      "componentSetKey": "b3da263f4c0de7713825a1374e0bc249919e697f",
+      "defaultVariantId": "3285:10561",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3285:10545",
+          "componentKey": "b2c3ffcdaca9af614a30a0419d252e6bf22e1439",
+          "properties": {
+            "count": "3*2",
+            "style": "gradient"
+          }
+        },
+        {
+          "nodeId": "3285:10767",
+          "componentKey": "9d1b70fbdcb17b809408cfd20b511bdbabf89910",
+          "properties": {
+            "count": "3*2",
+            "style": "grey"
+          }
+        },
+        {
+          "nodeId": "3285:10552",
+          "componentKey": "9701d5597669b531ae237dd8e2f86fc921ba57ba",
+          "properties": {
+            "count": "4*2",
+            "style": "gradient"
+          }
+        },
+        {
+          "nodeId": "3285:10774",
+          "componentKey": "e6f70e73c6feccb28bc456ea16ce7b3bdfe739ec",
+          "properties": {
+            "count": "4*2",
+            "style": "grey"
+          }
+        },
+        {
+          "nodeId": "3285:10561",
+          "componentKey": "97a9b0bac449db6672c2d178a01873162e80e35b",
+          "properties": {
+            "count": "2*2",
+            "style": "gradient"
+          }
+        },
+        {
+          "nodeId": "3285:10783",
+          "componentKey": "355b6d099a37bdf80461c8d9c20939e8e06744ae",
+          "properties": {
+            "count": "2*2",
+            "style": "grey"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3285:10545": {
+          "id": "3285:10545",
+          "nodes": [
+            {
+              "id": "3285:10545",
+              "n": "count=3*2, style=gradient",
+              "t": "COMPONENT",
+              "p": "3285:10544",
+              "refs": {}
+            },
+            {
+              "id": "3285:10546",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10545",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10547",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10545",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10548",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10545",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10549",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10545",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10550",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10545",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10551",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10545",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10767": {
+          "id": "3285:10767",
+          "nodes": [
+            {
+              "id": "3285:10767",
+              "n": "count=3*2, style=grey",
+              "t": "COMPONENT",
+              "p": "3285:10544",
+              "refs": {}
+            },
+            {
+              "id": "3285:10768",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10767",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10769",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10767",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10770",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10767",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10771",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10767",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10772",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10767",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10773",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10767",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10552": {
+          "id": "3285:10552",
+          "nodes": [
+            {
+              "id": "3285:10552",
+              "n": "count=4*2, style=gradient",
+              "t": "COMPONENT",
+              "p": "3285:10544",
+              "refs": {}
+            },
+            {
+              "id": "3285:10553",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10554",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10555",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10556",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10557",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10558",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10559",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10560",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10552",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10774": {
+          "id": "3285:10774",
+          "nodes": [
+            {
+              "id": "3285:10774",
+              "n": "count=4*2, style=grey",
+              "t": "COMPONENT",
+              "p": "3285:10544",
+              "refs": {}
+            },
+            {
+              "id": "3285:10775",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10776",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10777",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10778",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10779",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10780",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10781",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10782",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10774",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10561": {
+          "id": "3285:10561",
+          "nodes": [
+            {
+              "id": "3285:10561",
+              "n": "count=2*2, style=gradient",
+              "t": "COMPONENT",
+              "p": "3285:10544",
+              "refs": {}
+            },
+            {
+              "id": "3285:10562",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10561",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10563",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10561",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10564",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10561",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10565",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10561",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        },
+        "3285:10783": {
+          "id": "3285:10783",
+          "nodes": [
+            {
+              "id": "3285:10783",
+              "n": "count=2*2, style=grey",
+              "t": "COMPONENT",
+              "p": "3285:10544",
+              "refs": {}
+            },
+            {
+              "id": "3285:10784",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10783",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10785",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10783",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10786",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10783",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            },
+            {
+              "id": "3285:10787",
+              "n": "Metric_vertical",
+              "t": "INSTANCE",
+              "p": "3285:10783",
+              "refs": {},
+              "main": "3241:2788",
+              "set": "Metric_vertical"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-card-grid",
+        "classMap": {
+          "style": {
+            "is-grey": "grey",
+            "_default": "gradient"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_vertical"
+              },
+              "from": ".gj-metric-stack",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-metric-stack",
+            "values": {
+              "4": "2*2",
+              "6": "3*2",
+              "8": "4*2"
+            }
+          }
+        }
+      }
+    },
+    "Metric_item/list_item": {
+      "nodeId": "3290:11455",
+      "componentSetKey": "1c97aa067256a3249ee037646a61d7e6eb6e0f4b",
+      "defaultVariantId": "3290:11454",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3290:11454",
+          "componentKey": "93d4baac454e89966e7ec5161103d0ff4aaa2f3c",
+          "properties": {
+            "Size": "medium",
+            "Trend": "false"
+          }
+        },
+        {
+          "nodeId": "3290:11506",
+          "componentKey": "2384fa9df8cfca6fdd6035feb140255e2a902ffb",
+          "properties": {
+            "Size": "medium",
+            "Trend": "true"
+          }
+        },
+        {
+          "nodeId": "3290:11456",
+          "componentKey": "c201ec03244f0c8430dc65b2c7872a1cacfdb41f",
+          "properties": {
+            "Size": "small",
+            "Trend": "false"
+          }
+        },
+        {
+          "nodeId": "3290:11509",
+          "componentKey": "3d97ebf2556431b75453d5b353a27b7e2c2d7069",
+          "properties": {
+            "Size": "small",
+            "Trend": "true"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3290:11454": {
+          "id": "3290:11454",
+          "nodes": [
+            {
+              "id": "3290:11454",
+              "n": "Size=medium, Trend=false",
+              "t": "COMPONENT",
+              "p": "3290:11455",
+              "refs": {}
+            },
+            {
+              "id": "3290:11415",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3290:11454",
+              "refs": {},
+              "main": "3238:1635",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3290:11418",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3290:11454",
+              "refs": {},
+              "main": "3238:1426",
+              "set": "Metric_item/number"
+            }
+          ]
+        },
+        "3290:11506": {
+          "id": "3290:11506",
+          "nodes": [
+            {
+              "id": "3290:11506",
+              "n": "Size=medium, Trend=true",
+              "t": "COMPONENT",
+              "p": "3290:11455",
+              "refs": {}
+            },
+            {
+              "id": "3290:11507",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3290:11506",
+              "refs": {},
+              "main": "3238:1635",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3290:11527",
+              "n": "Frame 9",
+              "t": "FRAME",
+              "p": "3290:11506",
+              "refs": {}
+            },
+            {
+              "id": "3290:11522",
+              "n": "Metric_item/Trend Badge",
+              "t": "INSTANCE",
+              "p": "3290:11527",
+              "refs": {},
+              "main": "3241:2426",
+              "set": "Metric_item/Trend Badge"
+            },
+            {
+              "id": "3290:11508",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3290:11527",
+              "refs": {},
+              "main": "3238:1426",
+              "set": "Metric_item/number"
+            }
+          ]
+        },
+        "3290:11456": {
+          "id": "3290:11456",
+          "nodes": [
+            {
+              "id": "3290:11456",
+              "n": "Size=small, Trend=false",
+              "t": "COMPONENT",
+              "p": "3290:11455",
+              "refs": {}
+            },
+            {
+              "id": "3290:11457",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3290:11456",
+              "refs": {},
+              "main": "3209:8708",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3290:11458",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3290:11456",
+              "refs": {},
+              "main": "3238:1468",
+              "set": "Metric_item/number"
+            }
+          ]
+        },
+        "3290:11509": {
+          "id": "3290:11509",
+          "nodes": [
+            {
+              "id": "3290:11509",
+              "n": "Size=small, Trend=true",
+              "t": "COMPONENT",
+              "p": "3290:11455",
+              "refs": {}
+            },
+            {
+              "id": "3290:11510",
+              "n": "Metric_item/label",
+              "t": "INSTANCE",
+              "p": "3290:11509",
+              "refs": {},
+              "main": "3209:8708",
+              "set": "Metric_item/label"
+            },
+            {
+              "id": "3290:11533",
+              "n": "Frame 10",
+              "t": "FRAME",
+              "p": "3290:11509",
+              "refs": {}
+            },
+            {
+              "id": "3290:11528",
+              "n": "Metric_item/Trend Badge",
+              "t": "INSTANCE",
+              "p": "3290:11533",
+              "refs": {},
+              "main": "3241:2426",
+              "set": "Metric_item/Trend Badge"
+            },
+            {
+              "id": "3290:11511",
+              "n": "Metric_item/number",
+              "t": "INSTANCE",
+              "p": "3290:11533",
+              "refs": {},
+              "main": "3238:1468",
+              "set": "Metric_item/number"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-list-item",
+        "classMap": {
+          "Size": {
+            "is-small": "small",
+            "_default": "medium"
+          },
+          "Trend": {
+            "has:.gj-metric-badge": "true",
+            "_default": "false"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_item/label"
+              },
+              "from": ".gj-metric-label",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Metric_item/number"
+              },
+              "from": ".gj-metric-number",
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Metric_item/Trend Badge"
+              },
+              "from": ".gj-metric-badge"
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    },
+    "Metric_list": {
+      "nodeId": "3290:11561",
+      "componentSetKey": "03c7c31f4d6bebea0e700c942243dddc6c9e786a",
+      "defaultVariantId": "3290:11560",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3290:11560",
+          "componentKey": "99e0283f306ff46b2ca15b30c1354db79deb4e6f",
+          "properties": {
+            "count": "3",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "3290:11836",
+          "componentKey": "b87b8e1fcf6748ad0b465ea80cf8fbc0238a116f",
+          "properties": {
+            "count": "8",
+            "Size": "small"
+          }
+        },
+        {
+          "nodeId": "3290:11562",
+          "componentKey": "f8568ffd8d49fc3f36fdae969c2d229a826f6f45",
+          "properties": {
+            "count": "4",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "3290:11840",
+          "componentKey": "d73ed388fad4e1b320df58d6c3d056f03349a73e",
+          "properties": {
+            "count": "7",
+            "Size": "small"
+          }
+        },
+        {
+          "nodeId": "3290:11596",
+          "componentKey": "849b24b73a924753f2eb116a5c23fa452682f620",
+          "properties": {
+            "count": "5",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "3290:11845",
+          "componentKey": "18d013ab27f3ce390ba38db571c8dabef22a2cc8",
+          "properties": {
+            "count": "6",
+            "Size": "small"
+          }
+        },
+        {
+          "nodeId": "3290:11638",
+          "componentKey": "37a5c72fe657feb08fc8bf47110e8d90e61a8bb7",
+          "properties": {
+            "count": "6",
+            "Size": "medium"
+          }
+        },
+        {
+          "nodeId": "3290:11851",
+          "componentKey": "c734ef21d4424a787f06c943b790a17d396b4124",
+          "properties": {
+            "count": "5",
+            "Size": "small"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3290:11560": {
+          "id": "3290:11560",
+          "nodes": [
+            {
+              "id": "3290:11560",
+              "n": "count=3, Size=medium",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11534",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11560",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11542",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11560",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11551",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11560",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11836": {
+          "id": "3290:11836",
+          "nodes": [
+            {
+              "id": "3290:11836",
+              "n": "count=8, Size=small",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11837",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11836",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11838",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11836",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11839",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11836",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11562": {
+          "id": "3290:11562",
+          "nodes": [
+            {
+              "id": "3290:11562",
+              "n": "count=4, Size=medium",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11563",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11562",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11564",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11562",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11565",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11562",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11587",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11562",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11840": {
+          "id": "3290:11840",
+          "nodes": [
+            {
+              "id": "3290:11840",
+              "n": "count=7, Size=small",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11841",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11840",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11842",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11840",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11843",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11840",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11844",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11840",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11596": {
+          "id": "3290:11596",
+          "nodes": [
+            {
+              "id": "3290:11596",
+              "n": "count=5, Size=medium",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11597",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11596",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11598",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11596",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11599",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11596",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11600",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11596",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11629",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11596",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11845": {
+          "id": "3290:11845",
+          "nodes": [
+            {
+              "id": "3290:11845",
+              "n": "count=6, Size=small",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11846",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11845",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11847",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11845",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11848",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11845",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11849",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11845",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11850",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11845",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11638": {
+          "id": "3290:11638",
+          "nodes": [
+            {
+              "id": "3290:11638",
+              "n": "count=6, Size=medium",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11639",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11638",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11640",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11638",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11641",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11638",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11642",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11638",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11643",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11638",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11679",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11638",
+              "refs": {},
+              "main": "3290:11454",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        },
+        "3290:11851": {
+          "id": "3290:11851",
+          "nodes": [
+            {
+              "id": "3290:11851",
+              "n": "count=5, Size=small",
+              "t": "COMPONENT",
+              "p": "3290:11561",
+              "refs": {}
+            },
+            {
+              "id": "3290:11852",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11851",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11853",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11851",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11854",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11851",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11855",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11851",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11856",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11851",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            },
+            {
+              "id": "3290:11857",
+              "n": "Metric_item/list_item",
+              "t": "INSTANCE",
+              "p": "3290:11851",
+              "refs": {},
+              "main": "3290:11456",
+              "set": "Metric_item/list_item"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-list",
+        "classMap": {
+          "Size": {
+            "is-small": "small",
+            "_default": "medium"
+          }
+        },
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_item/list_item"
+              },
+              "from": ".gj-metric-list-item",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-metric-list-item"
+          }
+        }
+      }
+    },
+    "Metric_dashboard": {
+      "nodeId": "3290:12231",
+      "componentSetKey": "169c8aed2a224e6a207a605344d38efb6e979ec1",
+      "defaultVariantId": "3290:12230",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "3290:12230",
+          "componentKey": "ff0e4005531915662fab91debfde700c20ce937b",
+          "properties": {
+            "count": "3"
+          }
+        },
+        {
+          "nodeId": "3290:12232",
+          "componentKey": "80720aeaa95383abc8e7f72cbdec0233b2bd28d0",
+          "properties": {
+            "count": "4"
+          }
+        }
+      ],
+      "nativeTargets": {
+        "3290:12230": {
+          "id": "3290:12230",
+          "nodes": [
+            {
+              "id": "3290:12230",
+              "n": "count=3",
+              "t": "COMPONENT",
+              "p": "3290:12231",
+              "refs": {}
+            },
+            {
+              "id": "3290:12110",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12230",
+              "refs": {},
+              "main": "3241:2975",
+              "set": "Metric_card_withgraph"
+            },
+            {
+              "id": "3290:12167",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3290:12230",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "3290:12124",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12230",
+              "refs": {},
+              "main": "3241:2977",
+              "set": "Metric_card_withgraph"
+            },
+            {
+              "id": "3290:12198",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3290:12230",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "3290:12138",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12230",
+              "refs": {},
+              "main": "3241:2975",
+              "set": "Metric_card_withgraph"
+            },
+            {
+              "id": "3290:12201",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3290:12230",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            }
+          ]
+        },
+        "3290:12232": {
+          "id": "3290:12232",
+          "nodes": [
+            {
+              "id": "3290:12232",
+              "n": "count=4",
+              "t": "COMPONENT",
+              "p": "3290:12231",
+              "refs": {}
+            },
+            {
+              "id": "3290:12233",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "3241:2975",
+              "set": "Metric_card_withgraph"
+            },
+            {
+              "id": "3290:12234",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "3290:12235",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "3241:2977",
+              "set": "Metric_card_withgraph"
+            },
+            {
+              "id": "3290:12236",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "3290:12237",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "3241:2975",
+              "set": "Metric_card_withgraph"
+            },
+            {
+              "id": "3290:12238",
+              "n": "Divider",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "2394:866",
+              "set": "Divider"
+            },
+            {
+              "id": "3290:12239",
+              "n": "Metric_card_withgraph",
+              "t": "INSTANCE",
+              "p": "3290:12232",
+              "refs": {},
+              "main": "3241:2977",
+              "set": "Metric_card_withgraph"
+            }
+          ]
+        }
+      },
+      "htmlBinding": {
+        "rootClass": "gj-metric-dashboard",
+        "classMap": {},
+        "native": {
+          "texts": [],
+          "instances": [
+            {
+              "target": {
+                "set": "Metric_card_withgraph"
+              },
+              "from": ".gj-metric-graph-card",
+              "repeat": true,
+              "required": true
+            },
+            {
+              "target": {
+                "set": "Divider"
+              },
+              "from": ".gj-divider",
+              "repeat": true
+            }
+          ],
+          "images": [],
+          "keepTexts": []
+        },
+        "fallbackComposition": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。",
+        "countMap": {
+          "count": {
+            "selector": ".gj-metric-graph-card"
+          }
+        }
+      }
+    },
+    "Metric_card_colorstyle": {
+      "nodeId": "5048:5750",
+      "componentSetKey": "fcaa8497dd69758a0bad2dbf34e00b990d0ac12d",
+      "defaultVariantId": "5048:5687",
+      "componentProperties": {
+        "illustration#5048:3": {
+          "type": "INSTANCE_SWAP",
+          "defaultComponentKey": "94829adb3a996979a6f1142dedae5a1ebb10be7c",
+          "defaultName": "Transparent_illustration/1"
+        },
+        "Label#5048:4": {
+          "type": "TEXT",
+          "default": "近1年收益率"
+        },
+        "data#5048:5": {
+          "type": "TEXT",
+          "default": "+8.52%"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "5048:5687",
+          "componentKey": "748e98dd712f41b31bdf587cd55bbac0c88e03a7",
+          "properties": {
+            "Color": "blue"
+          }
+        },
+        {
+          "nodeId": "5048:5751",
+          "componentKey": "54b4d55bff3e1a8e7446e7802732d4a5b085ac77",
+          "properties": {
+            "Color": "purple"
+          }
+        },
+        {
+          "nodeId": "5048:5769",
+          "componentKey": "e6a29e1e67f84c421e262ff794c39f3f793ee5e0",
+          "properties": {
+            "Color": "cyan"
+          }
+        },
+        {
+          "nodeId": "5048:5763",
+          "componentKey": "8edf1091d8d30942820c9f689eb2d2c0da002751",
+          "properties": {
+            "Color": "pink"
+          }
+        },
+        {
+          "nodeId": "5048:5775",
+          "componentKey": "7dd35854c5bf11adf0f45604cf39efe5a9144284",
+          "properties": {
+            "Color": "deepblue"
+          }
+        },
+        {
+          "nodeId": "5048:5781",
+          "componentKey": "5f22aec1945761ddc41c7d09f410e5fd8511d0c4",
+          "properties": {
+            "Color": "sky"
+          }
+        },
+        {
+          "nodeId": "5048:5757",
+          "componentKey": "8fa34b4bc19998c811b01e1f5c9c5a72baffc518",
+          "properties": {
+            "Color": "orange"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-metric-color-card",
+        "classMap": {
+          "Color": {
+            "_default": "blue"
+          }
+        },
+        "attrMap": {
+          "Color": {
+            "attribute": "data-color",
+            "default": "blue",
+            "values": {
+              "blue": "blue",
+              "purple": "purple",
+              "sky": "sky",
+              "deepblue": "deepblue",
+              "cyan": "cyan",
+              "orange": "orange",
+              "pink": "pink"
+            }
+          }
+        },
+        "textMap": {
+          "Label#5048:4": ".gj-metric-color-card-label",
+          "data#5048:5": ".gj-metric-color-card-value"
+        },
+        "assetMap": {
+          "illustration#5048:3": ".gj-metric-color-card-illustration"
+        },
+        "visibleMap": {
+          "Transparent_illustration/1": "has:.gj-metric-color-card-illustration"
+        }
+      }
+    }
   },
   "purpose": "展示指标名称、核心数值、单位、说明和可选趋势；组合组件覆盖横向/纵向、分组、网格、列表与仪表盘卡片。",
   "figma": {
@@ -111,10 +3368,30 @@
       }
     ],
     "standaloneComponents": [
-      { "nodeId": "5048:5684", "name": "Transparent_illustration/1", "width": 80, "height": 60 },
-      { "nodeId": "5048:5683", "name": "Transparent_illustration/2", "width": 80, "height": 60 },
-      { "nodeId": "5048:5682", "name": "Transparent_illustration/3", "width": 80, "height": 60 },
-      { "nodeId": "5048:5681", "name": "Transparent_illustration/4", "width": 80, "height": 60 }
+      {
+        "nodeId": "5048:5684",
+        "name": "Transparent_illustration/1",
+        "width": 80,
+        "height": 60
+      },
+      {
+        "nodeId": "5048:5683",
+        "name": "Transparent_illustration/2",
+        "width": 80,
+        "height": 60
+      },
+      {
+        "nodeId": "5048:5682",
+        "name": "Transparent_illustration/3",
+        "width": 80,
+        "height": 60
+      },
+      {
+        "nodeId": "5048:5681",
+        "name": "Transparent_illustration/4",
+        "width": 80,
+        "height": 60
+      }
     ]
   },
   "properties": {
@@ -333,18 +3610,25 @@
       "illustrationHeight": 60,
       "illustrationRight": 0,
       "illustrationBottom": 0,
-      "groupCount": [2, 3, 4],
+      "groupCount": [
+        2,
+        3,
+        4
+      ],
       "groupGapDefault": 16,
-      "groupGapRange": [12, 20]
+      "groupGapRange": [
+        12,
+        20
+      ]
     }
   },
   "typography": {
-    "value": "GJType Bold（数字/S2–S5-NUM-S，按 Size 选用）",
+    "value": "GJTypeDisplay Bold（数字/S2–S5-NUM-S，按 Size 选用）",
     "label": "中文/S9-CN-R 或 中文/S8-CN-R",
     "unit": "中文/S10-CN-R（Medium 及以下）或 中文/S9-CN-R（Large）",
     "trendBadge": "中文/S6-CN-S",
     "colorCardLabel": "中文/S9-CN-R（PingFang SC Regular 12/18）",
-    "colorCardValue": "GJType Bold 20px / normal line-height（Figma 未绑定数字 Text Style）"
+    "colorCardValue": "GJTypeDisplay Bold 20px / normal line-height（原 Figma 指标卡未绑定数字 Text Style，字体待复核）"
   },
   "colorBindings": {
     "number.black": "Text/Primary（#101828）",
@@ -383,7 +3667,7 @@
     "colorCardIllustration": "插图是可配置的装饰资源；固定 80×60，贴右下角且 right/bottom 均为 0，不占用业务语义，也不接收指针事件。"
   },
   "constraints": [
-    "核心数值必须使用 GJType 数字 Text Style；名称、单位、说明使用中文 UI 字体。",
+    "核心数值必须使用 GJTypeDisplay 数字 Text Style；名称、单位、说明使用中文 UI 字体。",
     "涨跌平只能使用 Feedback/error&rise、Feedback/success&decline、Feedback/plain，不创建临时红绿灰。",
     "数字 Size 字面值是 Xsmall（不是旧 schema 的 XSmall）；横向组合 Size 是 XS/S/M/L。",
     "旧 schema 的 status=Base/Rise/Decline/Brand/Plain 不是 Figma 属性；数字色轴是 color=black/red/green/blue/grey。",
@@ -396,7 +3680,7 @@
     "彩色指标卡默认 gap 16px（L1 卡片组）；允许按父级层级在 12–20px 调整，不得超出该范围。",
     "彩色指标卡优先使用 blue、purple、cyan、deepblue、sky；orange、pink 仅作卡片数量较多时的备用。",
     "彩色指标卡装饰插图固定 80×60，必须贴右下角且无边距；只能使用登记的 Transparent_illustration 资源，不得用 CSS 临摹。",
-    "彩色指标卡的文字统一使用 Text/reversal；标签 12/18 Regular，数值 GJType Bold 20px / normal line-height。不得机械套用旧 Metric number 的 20/32 Text Style。"
+    "彩色指标卡的文字统一使用 Text/reversal；标签 12/18 Regular，数值 GJTypeDisplay Bold 20px / normal line-height。不得机械套用旧 Metric number 的 20/32 Text Style。"
   ],
   "dependencies": [
     "Icon",
@@ -455,5 +3739,82 @@
       "decision": "inventory 按组件集母版计数，不算嵌套子组件。Metric 页 14 套 / 77 variants / 0 standalone。旧 85 是把组合内子组件算进去的误记。",
       "source": "用户设计确认"
     }
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-metric-number",
+      "gj-metric-label",
+      "gj-metric-badge",
+      "gj-metric-stack",
+      "gj-metric-color-card",
+      "gj-metric-color-card-group",
+      "gj-metric-graph",
+      "gj-metric-horizontal",
+      "gj-metric-trend",
+      "gj-metric-graph-card",
+      "metric-graph-card",
+      "gj-metric-list-item",
+      "gj-metric-group",
+      "gj-metric-grid",
+      "gj-metric-card-grid",
+      "gj-metric-list",
+      "gj-metric-dashboard",
+      "gj-metric-trend-asset"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-metric-stack",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-metric-color-card-group",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-metric-graph",
+        "reason": "组合布局保留HTML结构与业务数据，由内部已登记子组件分别匹配；不替换成固定数量/占位数据的整件母版。"
+      },
+      {
+        "rootClass": "gj-metric-horizontal",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-trend",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-graph-card",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "metric-graph-card",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-list-item",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-group",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-grid",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-card-grid",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-list",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      },
+      {
+        "rootClass": "gj-metric-dashboard",
+        "reason": "实际结构、数量或状态超出此母版的安全覆盖范围，保留真实内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }

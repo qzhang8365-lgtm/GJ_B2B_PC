@@ -7,7 +7,732 @@
     "figmaFile": "8b01I1e3TzH1IhYlr3tJzd",
     "figmaPage": "4465:8293",
     "status": "figma-audited",
-    "figmaAudit": "done-2026-09-08"
+    "figmaAudit": "done-2026-09-08",
+    "keyRegistrationExcluded": {},
+    "keyRegisteredAt": "2026-11-11"
+  },
+  "variantSets": {
+    "progress_item/indicator_serial": {
+      "nodeId": "4465:8298",
+      "componentSetKey": "e761ecee1ace3fc5b57010337fe50fe2717ad012",
+      "defaultVariantId": "4465:8330",
+      "componentProperties": {
+        "serial#4465:0": {
+          "type": "TEXT",
+          "default": "1"
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4465:8330",
+          "componentKey": "c5902daf726684ce3a80e830df16811950f4c034",
+          "properties": {
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4465:8332",
+          "componentKey": "ac74c09e814bcffdf5268a2598ea7fea79a53585",
+          "properties": {
+            "state": "progress"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-step"
+        ],
+        "reason": "序号由 progress_item/serial_cell 内部实例与 serial 文字覆盖处理。",
+        "evidence": {
+          "nodeId": "4465:8330",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    },
+    "progress_dot": {
+      "nodeId": "4493:8772",
+      "componentSetKey": "4154d9484b7ec69277c74e8561606f13e7d2c630",
+      "defaultVariantId": "4493:8771",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:8771",
+          "componentKey": "e76a51e8041f6ed5229f16ccee18dd5b05cd9ccc",
+          "properties": {
+            "step": "step1"
+          }
+        },
+        {
+          "nodeId": "4493:8804",
+          "componentKey": "78c02cb0a869e5848eaadbe12cbd2856c2f3acd0",
+          "properties": {
+            "step": "step2"
+          }
+        },
+        {
+          "nodeId": "4493:8849",
+          "componentKey": "08376201fb1ab2dafeb181b313e2b33a8acb9a77",
+          "properties": {
+            "step": "step3"
+          }
+        },
+        {
+          "nodeId": "4493:8895",
+          "componentKey": "d640f88e7564370a048cfa49dd965daffbac2ee3",
+          "properties": {
+            "step": "step4"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "4493:8771": [
+          {
+            "nodeId": "4493:8733",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8740",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8748",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8756",
+            "name": "progress_item/dot_cell"
+          }
+        ],
+        "4493:8804": [
+          {
+            "nodeId": "4493:8805",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8806",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8807",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8808",
+            "name": "progress_item/dot_cell"
+          }
+        ],
+        "4493:8849": [
+          {
+            "nodeId": "4493:8850",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8851",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8852",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8853",
+            "name": "progress_item/dot_cell"
+          }
+        ],
+        "4493:8895": [
+          {
+            "nodeId": "4493:8896",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8897",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8898",
+            "name": "progress_item/dot_cell"
+          },
+          {
+            "nodeId": "4493:8899",
+            "name": "progress_item/dot_cell"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-steps",
+        "classMap": {
+          "step": {
+            "_default": "step1"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "Steps"
+          ],
+          "layerNames": [
+            "progress_item/dot_cell"
+          ]
+        },
+        "fallbackComposition": "实际子项数量或布局与固定母版不同，保留真实容器和子项映射。",
+        "when": "gj-steps-dot",
+        "indexMap": {
+          "step": {
+            "selector": ".gj-step",
+            "condition": "gj-step-process",
+            "prefix": "step",
+            "default": 4
+          }
+        }
+      }
+    },
+    "progress_item/dot_cell": {
+      "nodeId": "4493:8732",
+      "componentSetKey": "e9d1127205cb2f6a672526ff36f15137089e611b",
+      "defaultVariantId": "4493:8731",
+      "componentProperties": {
+        "Title#4493:11": {
+          "type": "TEXT",
+          "default": "步骤"
+        },
+        "info#4493:19": {
+          "type": "TEXT",
+          "default": "这里是说明文字"
+        },
+        "infovisible#4493:36": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:8731",
+          "componentKey": "db94f2f32ae35876af9c70804086fe56281ca3e9",
+          "properties": {
+            "position": "start",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:8729",
+          "componentKey": "3c1063899d8450b01fd4ba2c9341ce9bf10e44e7",
+          "properties": {
+            "position": "middle",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:8728",
+          "componentKey": "e2f4264faf128c5e5b0850d3f4c9927788712ebd",
+          "properties": {
+            "position": "end",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:8730",
+          "componentKey": "f9c6d050c6d3756769a74c62486fa279aa8459f9",
+          "properties": {
+            "position": "start",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:8727",
+          "componentKey": "3162dcbbef168b2f576b5840a847451576bc1244",
+          "properties": {
+            "position": "middle",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:8726",
+          "componentKey": "716e9a1f6345a5b9958d6999e9730b4bffccabce",
+          "properties": {
+            "position": "middle",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:8725",
+          "componentKey": "d29eb4be1a5755b57339d8128605b12b392d5c6a",
+          "properties": {
+            "position": "end",
+            "state": "process"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-step",
+        "when": "in:.gj-steps-dot",
+        "classMap": {
+          "position": {
+            "first-in:.gj-steps": "start",
+            "last-in:.gj-steps": "end",
+            "_default": "middle"
+          },
+          "state": {
+            "gj-step-finished": "finished",
+            "gj-step-process": "process",
+            "gj-step-wait": "wait",
+            "_default": "wait"
+          }
+        },
+        "textMap": {
+          "Title#4493:11": "b",
+          "info#4493:19": ".gj-step-desc"
+        },
+        "boolMap": {
+          "infovisible#4493:36": "has:.gj-step-desc"
+        },
+        "note": "position 按该步骤在 .gj-steps 中的位置（第一个 start / 最后一个 end）。"
+      }
+    },
+    "progress_item/serial_cell": {
+      "nodeId": "4493:9059",
+      "componentSetKey": "ad1550dda99be487a2db245c97f74add67c94a68",
+      "defaultVariantId": "4493:9060",
+      "componentProperties": {
+        "Title#4493:11": {
+          "type": "TEXT",
+          "default": "步骤"
+        },
+        "info#4493:19": {
+          "type": "TEXT",
+          "default": "这里是说明文字"
+        },
+        "infovisible#4493:28": {
+          "type": "BOOLEAN",
+          "default": true
+        }
+      },
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:9060",
+          "componentKey": "8712bc1ca0a2867fff2ce238a17b7cba47198370",
+          "properties": {
+            "position": "start",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:9065",
+          "componentKey": "c73e51aeb008a5f4a9851698662c40a37e5a3ade",
+          "properties": {
+            "position": "middle",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:9070",
+          "componentKey": "8fbc1bf56da4c249481ac68a4d8243a01cfe0732",
+          "properties": {
+            "position": "end",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:9075",
+          "componentKey": "3d81291aae938f29145ea3d4b11613c9f4425cca",
+          "properties": {
+            "position": "start",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:9080",
+          "componentKey": "c84d8153a0e5e2f64530c08eb6d4cf701abb8530",
+          "properties": {
+            "position": "middle",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:9085",
+          "componentKey": "a902124b4b7b1100abe9af8e9244000b04eabbf8",
+          "properties": {
+            "position": "middle",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:9090",
+          "componentKey": "0fe6d8472c91ae7b1e7f8b022231a9dd43a21ed6",
+          "properties": {
+            "position": "end",
+            "state": "process"
+          }
+        }
+      ],
+      "htmlBinding": {
+        "rootClass": "gj-step",
+        "when": "!in:.gj-steps-dot",
+        "classMap": {
+          "position": {
+            "first-in:.gj-steps": "start",
+            "last-in:.gj-steps": "end",
+            "_default": "middle"
+          },
+          "state": {
+            "gj-step-finished": "finished",
+            "gj-step-process": "process",
+            "gj-step-wait": "wait",
+            "_default": "wait"
+          }
+        },
+        "textMap": {
+          "Title#4493:11": "b",
+          "info#4493:19": ".gj-step-desc",
+          "progress_item/indicator_serial/serial#4465:0": ".gj-step-indicator"
+        },
+        "boolMap": {
+          "infovisible#4493:28": "has:.gj-step-desc"
+        },
+        "note": "position 按该步骤在 .gj-steps 中的位置（第一个 start / 最后一个 end）。序号写入嵌套实例 progress_item/indicator_serial 的 serial 属性。"
+      }
+    },
+    "progress_item/dot": {
+      "nodeId": "4493:8534",
+      "componentSetKey": "325d1d853caca089a5ba9b71faba907af86bb388",
+      "defaultVariantId": "4493:8533",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:8533",
+          "componentKey": "49f1b863b788de681b83af00aa2f3af09aae5339",
+          "properties": {
+            "position": "start",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:8530",
+          "componentKey": "3577b83231abc021388ced28a4e753bd53ff9a8e",
+          "properties": {
+            "position": "start",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:8531",
+          "componentKey": "e43517be35d985d753b027cb2e2d092f778185ba",
+          "properties": {
+            "position": "start",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:8529",
+          "componentKey": "e051dda44fe43bfb3bcafcb283015a33e26294a5",
+          "properties": {
+            "position": "middle",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:8524",
+          "componentKey": "b950338e9593137dd55dcb6dd5a14f2f2b2cef97",
+          "properties": {
+            "position": "middle",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:8523",
+          "componentKey": "f6a09a0a0bf45b159d8ecfc4ed3bfa5eee2c0e2e",
+          "properties": {
+            "position": "middle",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:8532",
+          "componentKey": "29103eff649b03a42dd363169c06d106b2d595f5",
+          "properties": {
+            "position": "end",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:8527",
+          "componentKey": "c7656197d3cad3a6ca674419476a0aa746479307",
+          "properties": {
+            "position": "end",
+            "state": "finished"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-step"
+        ],
+        "reason": "圆点、连线的起中末状态由对应 dot_cell 变体包含。",
+        "evidence": {
+          "nodeId": "4493:8533",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    },
+    "progress_item/serial": {
+      "nodeId": "4493:9007",
+      "componentSetKey": "e663b0e8cc12a9b0fc77e77410c2b21b254a51d2",
+      "defaultVariantId": "4493:9008",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:9008",
+          "componentKey": "fd74b3202832144eba019c9661257ab7f7b2393d",
+          "properties": {
+            "position": "start",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:9011",
+          "componentKey": "c7ff558ec0ca840c5299ee30ed26ba3db9d8ebfb",
+          "properties": {
+            "position": "start",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:9014",
+          "componentKey": "02f736f7114a5538770f515b34ed4645d879d9f7",
+          "properties": {
+            "position": "start",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:9017",
+          "componentKey": "1e4eaae05b9df8b3a8157aeba94928ef5eeefaf3",
+          "properties": {
+            "position": "middle",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:9021",
+          "componentKey": "2493f756ff3db58f8e0cafad65caa9e37978cf49",
+          "properties": {
+            "position": "middle",
+            "state": "process"
+          }
+        },
+        {
+          "nodeId": "4493:9025",
+          "componentKey": "226dddec1ed14f240aafffac879f4acc5dfedab7",
+          "properties": {
+            "position": "middle",
+            "state": "finished"
+          }
+        },
+        {
+          "nodeId": "4493:9029",
+          "componentKey": "6b5bfd882df78fd7a2f6ef369269331774be222e",
+          "properties": {
+            "position": "end",
+            "state": "wait"
+          }
+        },
+        {
+          "nodeId": "4493:9032",
+          "componentKey": "184271bfa7edf33ba017a9805411febdd3278895",
+          "properties": {
+            "position": "end",
+            "state": "process"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-step"
+        ],
+        "reason": "序号、连线的起中末状态由对应 serial_cell 变体包含。",
+        "evidence": {
+          "nodeId": "4493:9008",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    },
+    "progress_serial": {
+      "nodeId": "4493:9205",
+      "componentSetKey": "8b62e87fa354c43dd0233939f47d9a2d33fb228f",
+      "defaultVariantId": "4493:9204",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:9204",
+          "componentKey": "68f0015355d4031c8e7d43134fb4a2390388d3d0",
+          "properties": {
+            "step": "step1"
+          }
+        },
+        {
+          "nodeId": "4493:9354",
+          "componentKey": "a547d973eeea0393461184cc41c066d7111a5497",
+          "properties": {
+            "step": "step2"
+          }
+        },
+        {
+          "nodeId": "4493:9391",
+          "componentKey": "02d434202b71c2ac7976e872382d07f1dd327ddd",
+          "properties": {
+            "step": "step3"
+          }
+        },
+        {
+          "nodeId": "4493:9428",
+          "componentKey": "12f7b9d60f8c13d08026fbab891710a1654cca34",
+          "properties": {
+            "step": "step4"
+          }
+        }
+      ],
+      "instanceSlots": {
+        "4493:9204": [
+          {
+            "nodeId": "4493:9150",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9158",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9175",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9167",
+            "name": "progress_item/serial_cell"
+          }
+        ],
+        "4493:9354": [
+          {
+            "nodeId": "4493:9355",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9356",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9357",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9358",
+            "name": "progress_item/serial_cell"
+          }
+        ],
+        "4493:9391": [
+          {
+            "nodeId": "4493:9392",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9393",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9394",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9395",
+            "name": "progress_item/serial_cell"
+          }
+        ],
+        "4493:9428": [
+          {
+            "nodeId": "4493:9429",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9430",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9431",
+            "name": "progress_item/serial_cell"
+          },
+          {
+            "nodeId": "4493:9432",
+            "name": "progress_item/serial_cell"
+          }
+        ]
+      },
+      "htmlBinding": {
+        "rootClass": "gj-steps",
+        "classMap": {
+          "step": {
+            "_default": "step1"
+          }
+        },
+        "instanceChildren": {
+          "components": [
+            "Steps"
+          ],
+          "layerNames": [
+            "progress_item/serial_cell"
+          ]
+        },
+        "fallbackComposition": "实际子项数量或布局与固定母版不同，保留真实容器和子项映射。",
+        "unless": "gj-steps-dot",
+        "indexMap": {
+          "step": {
+            "selector": ".gj-step",
+            "condition": "gj-step-process",
+            "prefix": "step",
+            "default": 4
+          }
+        }
+      }
+    },
+    "progress_item/indicator_dot": {
+      "nodeId": "4493:9559",
+      "componentSetKey": "0e7dfcace8abb750a58b50546c39e53d5d095820",
+      "defaultVariantId": "4493:9558",
+      "iconSlots": [],
+      "variants": [
+        {
+          "nodeId": "4493:9558",
+          "componentKey": "3315e762b7800bb982fac12eb497db9e93bc048d",
+          "properties": {
+            "state": "active"
+          }
+        },
+        {
+          "nodeId": "4493:9557",
+          "componentKey": "d034d9b518bab5c1f71d18f2895d53dab1459d53",
+          "properties": {
+            "state": "wait"
+          }
+        }
+      ],
+      "htmlMapping": {
+        "mode": "part",
+        "roots": [
+          "gj-step"
+        ],
+        "reason": "圆点由 progress_item/dot_cell 内部实例处理。",
+        "evidence": {
+          "nodeId": "4493:9558",
+          "verification": "figma-read",
+          "checkedAt": "2026-12-10"
+        }
+      }
+    }
   },
   "purpose": "显示具有明确先后顺序的多阶段任务进度。",
   "implementation": {
@@ -189,5 +914,23 @@
     "连接线生成代码用 1.4px inset 画 0 高度 stroke；契约按 1px 实线实现",
     "progress_item/dot（2026-09-10 前为 point）与 serial 的 start/end 在 track 层宽 142，单元格仍是 264",
     "Dot 轨道末项 published 名仍是 finished，Serial 末项是 process；实现都按同一视觉"
-  ]
+  ],
+  "htmlCoverage": {
+    "roots": [
+      "gj-step",
+      "gj-step-indicator",
+      "gj-steps"
+    ],
+    "compositions": [
+      {
+        "rootClass": "gj-step-indicator",
+        "reason": "序号由 progress_item/serial_cell 内部实例与 serial 文字覆盖处理。"
+      },
+      {
+        "rootClass": "gj-steps",
+        "reason": "母版包含固定的示例内容或槽位数量；按实际 DOM/SVG/图片和布局捕获，内部已登记组件独立映射，不使用默认示例替代业务内容。"
+      }
+    ],
+    "strategyVersion": 2
+  }
 }
