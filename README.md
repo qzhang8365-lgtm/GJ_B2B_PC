@@ -8,4 +8,6 @@
 
 解压后从 `SKILL.md` 开始，离线浏览请打开 `preview/index.html`。安装包合并图标和规范文件，网站保留单个 SVG 下载。
 
-SHA-256 `ddc26bf4d10f573c822db5550b13eef96e3b973c2ae0967f84d8365b6b422654`
+[下载 v1.3.0 安装包](https://raw.githubusercontent.com/qzhang8365-lgtm/GJ_B2B_PC/refs/heads/release-packages/v1.3.0/gj-b2b-pc-design-skill-v1.3.0.zip)。站点通过独立资源分支提供下载，已安装的 Skill 通过 GitHub Releases 检查更新。
+
+SHA-256 `fbdd42b7f799f4fdcf0fd6a9a7f78c3064aabf90a159488e671d7fee0e1d75d8`
