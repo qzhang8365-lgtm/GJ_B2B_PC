@@ -455,12 +455,12 @@
   "figmaStyleAudit": {
     "observedAt": "2026-12-29",
     "sourceFileKey": "8b01I1e3TzH1IhYlr3tJzd",
-    "localTextStyleCount": 20,
+    "localTextStyleCount": 17,
     "mappedStyleCount": 17,
     "localListMatches": 17,
     "componentReferenceMatches": [],
     "foreignComponentReferences": [],
     "noExactStyle": [],
-    "note": "17 general styles verified in the PC file. Three specialized heat map styles are excluded from registration. Historical cross-library keys are never used for delivery."
+    "note": "17 local text styles registered in the PC file. Historical cross-library keys are never used for delivery."
   }
 }

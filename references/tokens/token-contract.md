@@ -43,6 +43,6 @@ node scripts/validate-tokens.mjs
 
 ## Figma 文字样式交付元数据（2026-12-28）
 
-PC 本库 20 项中，通用排版 17 项已核实，另有 3 项热力图专用样式不登记。2026-12-29 重新读取时，数字/S6-NUM-S 对应 GJTypeDisplay Bold 14/22，Key 为 `f77286786fe551aaf6dd33f3044035230866f9ed`。原播放列表跨库 Key 不得用于交付。
+PC 本库保留 17 项通用排版样式，已全部核实登记。2026-12-29 重新读取时，数字/S6-NUM-S 对应 GJTypeDisplay Bold 14/22，Key 为 `f77286786fe551aaf6dd33f3044035230866f9ed`。原播放列表跨库 Key 不得用于交付。
 
 生成时使用原样式 CSS + 显式 data-gj-text-style，embed-icons 补入可靠的 data-figma-text-style-key；字体或源 Key 冲突不强绑。插件必须独立处理样式与变量，实际 Figma 绑定另验。

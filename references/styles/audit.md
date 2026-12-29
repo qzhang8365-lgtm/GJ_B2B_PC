@@ -132,4 +132,4 @@ Figma 另有未编目样式 `glass`（BACKGROUND_BLUR 4 + INNER_SHADOW），无�
 
 ### 2026-12-29 本库复核
 
-本库已有 20 个本地文字样式。17 个通用样式全部登记，3 个热力图专用样式按设计方要求不登记。数字/S6-NUM-S 已核实为 GJTypeDisplay Bold 14/22，登记本库 Key `f77286786fe551aaf6dd33f3044035230866f9ed`，旧外库引用只留历史记录。
+设计方确认，PC 本库保留 17 个本地文字样式，已全部登记。数字/S6-NUM-S 已核实为 GJTypeDisplay Bold 14/22，登记本库 Key `f77286786fe551aaf6dd33f3044035230866f9ed`，旧外库引用只留历史记录。
