@@ -25,8 +25,7 @@ def sources():
             if rel.parts[:3] == ('assets','icons','iconfont') and (
                     rel.name == 'demo.html' or rel.name.endswith(('.otf','.selection.json','.icomoon.json'))):
                 continue
-            if rel.as_posix() in {'scripts/skill-files.py','scripts/sync-ui-acceptance.cjs',
-                                  'scripts/migrate-semantic-colors.js'}:
+            if rel.as_posix() in {'scripts/skill-files.py'}:
                 continue
             if rel.as_posix() not in merged:
                 yield rel.as_posix()

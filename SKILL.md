@@ -86,6 +86,8 @@ bash scripts/check-update.sh
 
 ## 工作流
 
+**存量页面改造必做**。收到页面改造、局部标注或纠错请求时，先按下方索引读取 `aiWorkflow.core.designSystemRules` 中的「存量页面改造专项规则」。用户指出一处问题，必须在当前项目授权范围内全局排查并修复同类问题，覆盖隐藏和动态实例。仅在用户明确限定修改范围或存在已核实的业务差异时保留例外。交付前执行 `aiWorkflow.core.generationVerification` 中的「存量页面专项验收」。
+
 1. 明确页面目标、使用角色、核心任务和信息优先级。
 2. 读取 `references/library-index.json`，只从 `aiWorkflow` 分支按需解析规则、页面模式、Token、组件和图标入口；不把 `humanPreviewSite`、`scripts.previewRuntimes` 或 `scripts.deliveryRuntimes` 当作设计真值。
 3. 从 `aiWorkflow.core.pagePatterns` 选择最接近的页面骨架，并读取 `aiWorkflow.core.pagePatternMetadata` 中该模式的任务目标、布局骨架、必选/可选组件、状态、响应式、交互、数据口径和文案约束；再读取 `aiWorkflow.tokens.unified` 使用统一设计 Token。页面涉及已工程化组件时，按 `componentTokenPattern` 定位文件，并使用对应 `component.<name>.tokens` 和 `stateMatrix`，不得从文字规则临时猜测状态值。
