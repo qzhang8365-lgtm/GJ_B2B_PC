@@ -572,6 +572,11 @@ function resolve(b, tagText, inner, innerAt = 0) {
       if (t) { overrides[prop] = t; break; }
     }
   }
+  if (b.component==='Tabs' && b.setName.startsWith('Tabs_item/') && textMap && label) {
+    const field = b.setName==='Tabs_item/left-item' ? 'text:Tabs' : 'text:Tab';
+    if (Object.hasOwn(textMap,field) && !overrides[field])
+      return { props, composition: '页签业务文字覆盖目标未命中，保留 HTML', overrides: {}, problems: [], label, holes: [], children: [], nodes: [] };
+  }
   if (textMap) {}
   else if (h.label && label) overrides[h.label] = label;
   // 组件没有 TEXT 属性时，按文字图层名覆盖：键为 "text:<图层名>"，导入插件在实例内找同名 TEXT 图层直接改字

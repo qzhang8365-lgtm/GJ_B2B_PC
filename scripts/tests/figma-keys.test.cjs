@@ -364,3 +364,30 @@ test('Empty 整件的插图由 Type 承担，不误当成缺少的动作槽位',
   const r=roundTrip(file);assert.equal(r.items.length,1);assert.equal(r.items[0].props.Type,'Empty');assert.equal(r.items[0].props.Action,action?'Button':'None');
  });
 });
+
+test('第三方旧 DOM 兼容：左侧及卡片顶部 Ant div 页签不回退到默认文案，Key、顺序和状态保持', () => {
+  const labels=['业务甲','业务乙','业务丙','业务丁','业务戊','业务己'];
+  const top=['概要','明细','记录','设置'];
+  const list=(kind,items)=>'<div class="gj-tabs gj-tabs-'+kind+'">'+items.map((text,i)=>'<div class="ant-tabs-tab gj-tab'+(i?'':' gj-tab-active')+'"><div role="tab" class="ant-tabs-tab-btn">'+text+'</div></div>').join('')+'</div>';
+  fixture(list('left',labels)+list('highlight',top),file=>{
+    const {items}=roundTrip(file);
+    assert.deepEqual(items[0].children.map(c=>c.overrides['text:Tabs']),labels);
+    assert.deepEqual(items[1].children.map(c=>c.overrides['text:Tab']),top);
+    assert.equal(new Set(items[0].children.map(c=>c.targetNodeId)).size,6);
+    assert.equal(new Set(items[1].children.map(c=>c.targetNodeId)).size,4);
+    assert.equal(items[0].children[0].props.State,'active');
+    assert.equal(items[1].children[0].props.active,'true');
+    assert.ok(items.flatMap(i=>i.children).every(c=>/^[a-f0-9]{40}$/.test(c.key)));
+  });
+});
+
+test('未知页签文字结构不得生成只带默认文案的原生实例', () => {
+  fixture('<div class="gj-tabs gj-tabs-left"><div class="gj-tab gj-tab-active"><div class="unknown-business-label">业务甲</div></div><div class="gj-tab"><div class="unknown-business-label">业务乙</div></div></div>',file=>{
+    const result=roundTrip(file);
+    const out=fs.readFileSync(file,'utf8');
+    assert.match(out,/data-figma-compose=/);
+    assert.doesNotMatch(out,/data-figma-key=/);
+    assert.ok(result.compositions.length>0);
+    assert.match(out,/业务甲/); assert.match(out,/业务乙/);
+  });
+});

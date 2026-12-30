@@ -62,6 +62,11 @@
 - 自定义颜色必须引用语义颜色，不直接使用 Primitive 或临时 HEX。
 - 同一组 Tabs 保持统一配色逻辑，不让不同项使用不同 Active 颜色表达同一层级。
 
+### 业务文字覆盖与导入验收（2026-12-30）
+- 新生成标签优先采用标准业务文字节点；兼容迁移后的 `.ant-tabs-tab-btn`、`.gj-tab-label`、原生无 class 的 span 和直接文字。不得把 badge/数量/关闭图标混成标题。
+- PC 已登记的文字图层：`Tabs_item/left-item` 使用 `text:Tabs`（复数）；Highlight、Card、Pill、Button 单项使用 `text:Tab`。整组使用所属变体实际 `instanceSlots` 的 `targetNodeId` 递归写入每个子项的 Key、props、overrides；若层名或结构不唯一，按真实源节点地址。
+- 业务工作台回归：左侧6项与卡片顶部Highlight 4项原来因 classed div 而无覆盖指令；修复后每项拆分记录原始业务字符串，其他 Card 5项仍正确，原生 Key 不变。静态提取结果不等于实际 Figma 回读。
+
 #### 内容与数量
 
 - Tab 文案保持简短、单行和可区分，不使用完整句子；建议 2–6 个字。

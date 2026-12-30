@@ -495,7 +495,7 @@
           }
         },
         "textMap": {
-          "text:Tab": "span!class",
+          "text:Tab": [".ant-tabs-tab-btn", ".gj-tab-label", "span!class", "@own"],
           "text:number": ".gj-tab-badge"
         },
         "note": "徽标是嵌套实例 TabBadge：数字写入其 number 图层，一位数时切换 Single Digit=true。"
@@ -1132,7 +1132,7 @@
           }
         },
         "textMap": {
-          "text:Tab": "span!class"
+          "text:Tab": [".ant-tabs-tab-btn", ".gj-tab-label", "span!class", "@own"]
         },
         "unsupportedClasses": {},
         "note": "卡片页签在 Figma 中没有 disabled 变体。"
@@ -2105,7 +2105,7 @@
           }
         },
         "textMap": {
-          "text:Tabs": "span!class"
+          "text:Tabs": [".ant-tabs-tab-btn", ".gj-tab-label", "span!class", "@own"]
         }
       }
     },
@@ -2460,7 +2460,7 @@
           }
         },
         "textMap": {
-          "text:Tab": "span!class"
+          "text:Tab": [".ant-tabs-tab-btn", ".gj-tab-label", "span!class", "@own"]
         }
       }
     },
@@ -2584,7 +2584,7 @@
           }
         },
         "textMap": {
-          "text:Tab": "span!class"
+          "text:Tab": [".ant-tabs-tab-btn", ".gj-tab-label", "span!class", "@own"]
         }
       }
     },
