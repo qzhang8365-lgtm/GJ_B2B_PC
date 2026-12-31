@@ -2,6 +2,56 @@
 
 目的：生成的 HTML 在导入 Figma 时，能按 Key 还原成组件库里的实例（自动带上组件母版、变体属性和变量绑定），而不是一堆普通图层。
 
+## 生成前的来源与画幅
+
+以下命令和代码路径相对 Skill 根目录。写 HTML 前确定实际画幅、颜色、文字和属性来源。涉及原生组件时逐个核对实例、样式和文案覆盖；有固定区域时核对真实占位。交付时执行[验收清单](generation-verification.md)，覆盖检查与 Figma 实际回读分开记录。
+
+### HTML 设计画幅与 Figma 导入
+
+- 生成原型、验证页、独立 HTML 和静态导入版时，在根标签写入 `<html lang="zh-CN" data-gj-platform="pc" data-gj-width="1440">`。宽度为实际设计画板的 CSS 像素正整数，示例值仅用于没有其他依据的页面。不要使用内容区最大宽度、截图物理像素或当前浏览器窗口宽度。
+- 原样保留已有 viewport 和响应式布局。新建自适应页面使用 `width=device-width, initial-scale=1`。两个 data 属性仅供导入工具读取，禁止用它们设置 CSS 宽度或改变浏览器视口。
+- 交付时运行 `node scripts/embed-icons.cjs 页面.html --design-width=1440`，将示例数字换成约定画幅，再用同一命令加 `--check` 核对。不同画幅分别处理。未传参时依次沿用根标签宽度、canvas-manifest 的 page.viewport.width、已有数字 viewport 宽度，最后回退 1440。静态导出后也须保留根标签标记。插件需支持读取 data-gj-width 才能按此宽度导入。
+
+### 颜色变量与导入检查
+
+- 文字、背景、边框、图标按语义引用已登记的颜色 Token。优先单独写 color、background-color、border-color、fill、stroke。边框有单边差异时保留对应方向。自定义别名应能沿 var() 追溯到来源，不能按相同色值猜 Key。无母版绑定的间距和尺寸保留实测值。
+- 渐变逐个保留色标来源，阴影保留颜色引用，伪元素单独检查。涉及混色、透明度或多个来源时保留表达式，不能把结果强绑到其中一个变量。自定义业务色单列说明。
+- embed-icons.cjs 为内嵌样式和行内样式中可识别的边框、轮廓简写补齐独立颜色声明。--check 检查这些声明。外链样式和动态生成样式在源文件处理。交付时分别核查 CSS 来源、插件提取的各属性 token、Figma 实际绑定。组件 Key 命中或截图一致不能替代变量验收。插件未识别的来源列为待联调。
+- 可用 `node scripts/audit-colors.cjs 文件.json` 复核插件 extractPage 的单页结果或移动端图层快照。前者按 RGBA 记录列出缺少 Token 的路径，含备用图层和重复项。后者检查已声明的颜色来源是否有 Key，并列出待确认表达式。结果只用于复核，不能当成实际 Figma 绑定数。
+
+### 文字样式 Key 与静态导入验收
+
+- 选定本端已登记的完整文字样式时，在实际文字承载元素标记 `data-gj-text-style="<规范样式原名>"`；交付运行 `embed-icons.cjs` 会从本端统一 Token JSON 补充 `data-figma-text-style-key`。不得根据相同字号/字重、页面宽度或另一端样式猜 Key。已经明确标注的 Key 冲突由 `--check` 拒绝；未标注的文字不自动绑定。
+- TEXT Style Key 与独立字体变量 Key 是不同机制。样式 Key 命中不保证插件识别、库已发布、实际绑定或视觉一致。检查实际字号/行高/字重和字体来源；数字字体与源样式冲突时保留批准的网页样式，标记待核实。按 PC 实际目标画幅核实尺寸，禁止使用移动端画幅换算。
+- 静态导入的渐变优先逐个保留真实色标 `var()`，单边边框只在其他边视觉不受影响时补通用 `border-color`。伪元素的 Token 若插件丢失，仅对明确确认的装饰性静态状态可使用 `scripts/lib/color-source.cjs` 的 `prepareStaticColorPlan(page, plan, {baselineScreenshot})`：指定 selector/pseudo/count/Token 声明，严格对比同条件截图，失败撤销；正式序列化输出须重新加载复验。不要修改网页站点、交互源、图标/内容/触控伪元素。无来源的业务尺寸/圆角或混色结果保留实测值。
+- 验收分别报告声明来源、IR Key、Figma 实际绑定及视觉差异；明确区分有意固定值、无 Key、未提取、数值/字体冲突、未发布/无权限和未验证状态。不得将 IR 提取通过称为 Figma 绑定通过。
+
+### 属性级显式变量 Key 交付协议
+
+- 生成使用已登记语义变量的 HTML 时，将实际使用的属性和真实 Token 名在目标元素写入 `data-gj-variable-tokens='{"background-color":"--ds-background-container","border-radius":"<本端真实圆角 Token>"}'`。双端 `embed-icons.cjs` 通过本端变量登记表补出 `data-figma-variables`，每个属性为 `{token,key,type}`，其中 key 是真实 Figma Variable Key，type 是 COLOR/FLOAT；CSS 仍负责视觉。组件母版、文字样式原有 Key 协议不变，已有原生实例内部变量绑定优先保留。
+- 明示属性级来源，不以数值匹配推导变量。同一个颜色/数值可有多个语义 Key；按声明的本端语义选择，禁止跨端复用同名 Key。四边间距/边框、各角圆角、row-gap/column-gap 分别声明；渐变单层色标使用 `background-image.stop[0]` 等，装饰伪元素例如 `::after.background-color`。混色、非直接来源、复杂表达式、无登记业务值保持原 CSS 并记录待插件适配；不要制造 Key。如修改来源需同步更新/删除过期输出字段再生成。
+- `node scripts/embed-icons.cjs <页面.html> --check` 校验生成的属性 Key。可用 `node scripts/lib/variable-key.cjs <页面.html> --render --width=1440`（换成实际画幅）在 Chromium 对照明示 Token 的 CSS 实测值；这不等同于证明真实 CSS 胜出声明关联或 Figma 建图绑定。未声明属性、未观测状态和不匹配字段不可计入通过。动态 DOM 应在冻结/导入前明确生成标记并复验，不把初始静态标记扩展为未经验证的动态状态。
+
+### Figma 组件样式覆盖（所有原生实例）
+
+- 区分组件变体、实例样式与外层布局。保留原 Key 和内容属性。生成脚本读取行内样式、同节点变量和文字样式，并用 Playwright Chromium 自动比较当前导入画幅下业务类造成的实际差异。普通 CSS 类修改无需手写字段。调整业务 CSS、画幅或静态状态后重新生成并执行 --check。
+- 默认按冻结的静态 HTML 检测，支持内嵌样式和可离线读取的本地 CSS。浏览器中计算值未变但需要强制同步时，可选用 `data-gj-style-fields="gap border-bottom"`。未修改字段由母版管理。
+- 实例内层只在核实源节点地址后给相应 HTML 子元素加 `data-gj-style-target`，同一元素的业务类改动也会自动检测，有语义变量时继续声明变量。无地址时记录待核项，禁止按顺序或同色猜图层。外层业务容器、插槽与独立子实例分别处理。
+- 静态冻结后先运行 embed-icons.cjs，再运行 figma-keys.cjs。运行 `scripts/figma-keys.cjs` 生成独立的 `data-figma-style-overrides` v1，再加 `--check` 检查。不要把 CSS 写入 `data-figma-overrides`。详见[样式覆盖验收](generation-verification.md#组件样式覆盖验收)。插件 v2.67 尚未消费新增协议，声明写入与 Figma 实例回读分别记录。
+
+### 实例内容与状态
+
+- 原生组件绑定必须同时交付**变体身份、业务内容、状态**。页面可见的业务文字不得仅靠 CSS 类名、组件 Key、母版默认文案或插件位置猜测。按钮、Tab、Tag、菜单、导航、输入占位、表格标题/单元格等同样适用。
+- 有 TEXT 属性时按本端登记的准确属性名写入 `data-figma-overrides`；没有 TEXT 属性时使用经核实的文字图层名 `text:<图层名>`，同名或不唯一时使用源 `targetNodeId` 的 `data-figma-nodes`。组内每一项的 Key、状态和业务文案须按 DOM 顺序分别记录，禁止用整组默认文案、空覆盖对象或第一个同名节点代替。
+- 遵循正式组件结构，将业务 label 与徽标、计数、图标、关闭按钮分开读写；迁移旧页面/Ant 等第三方 DOM 时须同时适配内容提取，不只是换类名。没有可验证的覆盖地址或完整变体时，保留业务 DOM/组合结构并标明原因，不编造 Key/属性/地址；旧版插件的自动文字匹配仅属兼容兜底，未回读不得计为内容覆盖通过。
+- 最终静态页面和运行后各独立交互状态都需检查文案数量、顺序、完整字符串（含空值/计数）、变体及 Key。文案丢失、错位或回退为母版示例是阻断项；自动提取通过与真实 Figma 回读通过分开记录。详见 [生成验收](generation-verification.md#业务文字覆盖与导入验收2026-12-30)。
+
+### 固定区域占位与 Figma 导入验收（2026-12-30）
+- PC：顶部信息区、工具栏、导航和主体应在外层工作台的正常布局中按顺序排列；工作台固定画幅、内容区独立滚动时，无需给顶部信息区加 sticky。
+- 在 HTML→Figma 静态交付中，默认采用真实流内父子/兄弟结构表达固定区与主体位置。旧版插件会把 `position:sticky` 提升为绝对定位，导致原本占位消失；若固定区在独立滚动主体之外、相对定位不改变页面行为，优先使用 `position:relative` 或正常流，禁止无目的使用 sticky/fixed。
+- 确需吸顶、固定或浮层时，不得全局删除 position 或降低 z-index 掩盖问题。保留交互源码，按目标画幅冻结导入状态；对非覆盖型区域保留真实布局占位或将固定区与独立滚动区置于同一 Auto Layout 中，按实测高度和安全区只计算一次；真正的覆盖型弹层按其语义保留，避免重复占位。
+- 导入前必须验证顶部/底部实际占位、主体起止坐标、滚动边界与提取结果的父子层级和 FILL/HUG/FIXED 策略。内容被非覆盖型固定区遮挡或重叠是交付阻断项；不得仅靠浏览器正常、Key 命中或样式校验通过判断通过。详见[固定区域导入验收](generation-verification.md#固定区域占位与-figma-导入验收2026-12-30)。
+
 ## 生成页面时（每次交付必做）
 
 1. 按正常规则用共享 `gj-*` 组件类写 HTML。常用组件按类名自动匹配；不需要手写任何 Key。先查询 schema 的 htmlBinding 与 nativeTargets；存在整件绑定时优先覆盖真实内容，不能仅因母版含示例内容就登记为组合。新增身份类只供映射识别，仍需共享基座类/真实 SVG 提供外观，不是生产组件 API。
@@ -53,6 +103,11 @@ node --test scripts/tests/figma-keys.test.cjs scripts/tests/figma-native.test.cj
 `--coverage` 从 schema 现算整件类名绑定和全量处理策略，不复制 Key 清单。`automaticSets / automaticStandalone` 统计整件绑定；`classifiedSets / classifiedStandalone` 包含组合、内部部件和资源处理。`unresolved=0`、`registryProblems=[]` 表示登记完整，不表示每个母版都能整件还原。缺少处理策略、根类未登记、重复槽位地址缺失/冲突都会使覆盖检查失败。`references/coverage.json` 的 `figmaMapping` 由同一映射器派生，`nativeInstanceOnly` 单独说明是否全为整件绑定。
 
 Popover 的两枚同名 Button、资讯标题的左右 Tag 已使用真实源节点地址分别定位；Tag 缺省时隐藏对应槽位，同侧超过一枚时保留组合。表格加载骨架不属于 Empty 母版；标准矩形表格、有限日历、柱条/进度图已支持有容量边界的整件覆盖；曲线/扇区等动态路径仍保留真实图形。Metric 四种装饰插图继续引用 Icon schema 的独立母版 Key。
+
+### 业务文字覆盖与导入验收（2026-12-30）
+- 新生成标签优先采用标准业务文字节点；兼容迁移后的 `.ant-tabs-tab-btn`、`.gj-tab-label`、原生无 class 的 span 和直接文字。不得把 badge/数量/关闭图标混成标题。
+- PC 已登记的文字图层：`Tabs_item/left-item` 使用 `text:Tabs`（复数）；Highlight、Card、Pill、Button 单项使用 `text:Tab`。整组使用所属变体实际 `instanceSlots` 的 `targetNodeId` 递归写入每个子项的 Key、props、overrides；若层名或结构不唯一，按真实源节点地址。
+- 业务工作台回归：左侧6项与卡片顶部Highlight 4项原来因 classed div 而无覆盖指令；修复后每项拆分记录原始业务字符串，其他 Card 5项仍正确，原生 Key 不变。静态提取结果不等于实际 Figma 回读。
 
 ### 重复槽位与内部部件
 

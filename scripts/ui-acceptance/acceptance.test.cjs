@@ -159,3 +159,25 @@ test('块级与行内代码分开判定，局部扫描保留外层结构',{skip:
   const result=run({test:write('scoped.html',calibrationFixture(content,'#inline{padding-left:0}')),scope:'#inline'});
   assert.ok(result.runs[0].issues.some(i=>i.type==='property'&&i.selector==='#inline'&&i.detail==='paddingLeft'));
 });
+
+test('摘要与完整报告同判，离线按序号回查，失败和未完成保留退出码',()=>{
+  const target=write('compact-page.html',html());
+  const broken=write('compact-fail.html',html('#card{padding:0}'));
+  for(const [code,extra] of [[0,{}],[1,{test:broken}],[2,{requiredStates:['not-reached']}]]) {
+    const file=write('compact-plan.json',JSON.stringify({test:target,reference:target,
+      widths:[w],out:dir,wait:80,timeout:1200,...extra}));
+    const {json:view,code:actual}=exec('--plan',file,'--summary');
+    assert.equal(actual,code);
+    const report=JSON.parse(fs.readFileSync(path.join(view.directory,'report.json')));
+    assert.deepEqual(view.summary,report.summary);
+    assert.deepEqual(view.issues,report.coverage.issues);
+    assert.deepEqual(view.exceptions.map(x=>x.case),report.runs.flatMap((r,i)=>
+      r.status!=='pass'||r.changes.resolved.length||r.changes.unconfirmed.length?[i]:[]));
+    const read=(...args)=>spawnSync(process.execPath,[path.join(__dirname,'report.cjs'),view.directory,...args],{encoding:'utf8'});
+    assert.deepEqual(JSON.parse(read().stdout),view);
+    const index=report.runs.length-1;
+    const row=JSON.parse(read('--case',String(index)).stdout).cases[0];
+    assert.deepEqual(row,{case:index,...report.runs[index]});
+    assert.equal(read('--case','99999').status,2);
+  }
+});

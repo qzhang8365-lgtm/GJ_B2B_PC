@@ -35,3 +35,58 @@ function render(report){
     report.gaps.map(g=>'<p>'+esc(g)+'</p>').join('')+overview+'<h2>场景明细</h2>'+sections+'</html>';
 }
 module.exports={render};
+
+// A view over finished evidence. Do not infer a new verdict from issue counts.
+function summaryView(report,directory,baseline) {
+  const {platform,task,runId,summary,runs,checks,gaps,coverage}=report;
+  const exceptions=[],changes={},widths=new Set(),states=new Set(),scopes=new Set();
+  for(const [index,r] of runs.entries()){
+    widths.add(r.width);
+    states.add(r.state);
+    scopes.add(r.scope);
+    const diff={};
+    for(const k of ['added','persisting','resolved','unconfirmed']){
+      const count=r.changes?.[k]?.length;
+      if(count){diff[k]=count;changes[k]=(changes[k]||0)+count}
+    }
+    const before=baseline?.compare[index]?.before;
+    const changed=before!==undefined && before!==r.status;
+    const groups=new Map();
+    for(const issue of r.issues){
+      if(issue.level==='info')continue;
+      const key=[issue.level,issue.type].join('/');
+      groups.set(key,(groups.get(key)||0)+1);
+    }
+    if(r.status==='pass'&&!changed&&!groups.size&&!Object.keys(diff).length&&!r.changes?.ruleChange)continue;
+    exceptions.push({case:index,id:r.id,width:r.width,state:r.state,status:r.status,
+      before:changed?before:undefined,mode:r.test?.mode||'unavailable',reference:r.reference?.mode,
+      issues:groups.size?Object.fromEntries(groups):undefined,
+      changes:Object.keys(diff).length?diff:undefined,ruleChange:r.changes?.ruleChange});
+  }
+  const view={platform,task,runId,directory,summary,scope:{cases:runs.length,widths:[...widths],
+    states:[...states],regions:[...scopes]},issues:coverage.issues,pairs:coverage.pairs,changes,exceptions,
+    staticFailures:checks.filter(c=>!c.passed).map(c=>c.command),gaps};
+  if(baseline) view.comparison={baseline:baseline.baseline,targets:baseline.targets,
+    outsideBaselineScope:baseline.outsideBaselineScope,missing:baseline.missing,catalogGaps:baseline.catalogGaps};
+  return view;
+}
+module.exports.summaryView=summaryView;
+
+// Reading an archived report never launches a browser or rewrites evidence.
+if(require.main===module)try{
+  const fs=require('node:fs'),path=require('node:path');
+  const [input,option,value,...more]=process.argv.slice(2);
+  if(!input||more.length||option!==undefined&&(option!=='--case'||!/^\d+(,\d+)*$/.test(value||'')))
+    throw Error('用法 node scripts/ui-acceptance/report.cjs <运行目录> [--case 0,2]');
+  const dir=path.resolve(input);
+  const report=JSON.parse(fs.readFileSync(path.join(dir,'report.json'),'utf8'));
+  const file=path.join(dir,'baseline-comparison.json');
+  const base=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):undefined;
+  if(option){
+    const cases=[...new Set(value.split(',').map(Number))].map(index=>{
+      if(!report.runs[index])throw Error('不存在场景 '+index);
+      return {case:index,...report.runs[index],comparison:base?.compare[index]};
+    });
+    console.log(JSON.stringify({directory:dir,runId:report.runId,cases}));
+  }else console.log(JSON.stringify(summaryView(report,dir,base)));
+}catch(err){console.error(err.message);process.exitCode=2}

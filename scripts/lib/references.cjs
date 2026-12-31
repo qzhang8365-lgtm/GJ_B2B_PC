@@ -45,8 +45,6 @@ function readdirSync(input, options) {
 function json(input) {return JSON.parse(readFileSync(input,'utf8'));}
 module.exports = {readFileSync,existsSync,readdirSync,json,key,packed:!!directories.size};
 if (require.main === module) {
-  const input = process.argv[2];
-  if (!input || !/^(references|preview)\//.test(input) || input.includes('..'))
-    throw Error('用法 node scripts/lib/references.cjs references/components/button/rules.md 或 preview/button/index.html');
-  process.stdout.write(readFileSync(path.join(root,input)));
+  try { require('./component-query.cjs').main(process.argv.slice(2)); }
+  catch (err) { console.error(err.message); process.exitCode=2; }
 }

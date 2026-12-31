@@ -4,14 +4,14 @@ const fs=require('node:fs'),path=require('node:path'),{spawnSync}=require('node:
 const {history,hash,save}=require('./history.cjs');
 const {capture,remote}=require('./browser.cjs');
 const {compare}=require('./compare.cjs');
-const {render}=require('./report.cjs');
+const {render,summaryView}=require('./report.cjs');
 
 function parse(args){
   const options={},pos=[];
   for(let i=0;i<args.length;i++){
     if(!args[i].startsWith('--')){pos.push(args[i]);continue}
     const [k,v]=args[i].slice(2).split(/=(.*)/s);
-    if(['catalog','library','file','generated','force','json','http','stable'].includes(k))options[k]=true;
+    if(['catalog','library','file','generated','force','json','http','stable','summary'].includes(k))options[k]=true;
     else if(['plan','task','reference','width','widths','out','container','shots','only'].includes(k)){
       options[k]=v||args[++i];if(!options[k])throw Error('缺失参数 '+k);
     }else throw Error('未知参数 '+k);
@@ -222,7 +222,8 @@ async function main(args,adapter){
   fs.writeFileSync(path.join(log.runDir,'report.html'),render(report));
   log.commit();
   // A catalog scan alone cannot establish a complete release baseline.
-  console.log(JSON.stringify({summary:report.summary,directory:log.runDir},null,2));
+  if(cli.summary)console.log(JSON.stringify(summaryView(report,log.runDir)));
+  else console.log(JSON.stringify({summary:report.summary,directory:log.runDir},null,2));
   process.exitCode=statusCounts.fail||report.summary.staticFailures?1:statusCounts.incomplete||gaps.length?2:0;
   return report;
 }

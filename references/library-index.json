@@ -16,6 +16,9 @@
     "entry": "../SKILL.md",
     "core": {
       "designSystemRules": "design-system-rules.md",
+      "maintenance": "workflows/maintenance.md",
+      "componentUse": "workflows/component-use.md",
+      "figmaDelivery": "figma-key-delivery.md",
       "pagePatterns": "page-patterns.md",
       "pagePatternMetadata": "page-pattern-metadata.json",
       "coverage": "coverage.json",
@@ -74,7 +77,7 @@
     "updateCheck": {
       "path": "../scripts/check-update.sh",
       "audience": "agent-preflight",
-      "runWhen": "SKILL.md 第 0 步：有 bash 时进入工作流前运行一次；无 bash / 无网直接跳过，永不阻断。",
+      "runWhen": "安装版在 Bash 和网络可用时可自检一次，遵循 SKILL.md 的升级自检说明。",
       "outputs": []
     },
     "tokenBuild": {
@@ -114,7 +117,7 @@
       "path": "../scripts/verify-page.mjs",
       "audience": "maintenance-script",
       "runWhen": "生成或修改任一页面模式、组件预览页或业务原型之后，按 generation-verification.md 的协议执行；依赖 Playwright，已在仓库根目录 package.json 声明，首次使用前执行一次 npm install。涉及预览页/模式页或共享样式的提交还会被本地提交门禁（scripts/git-hooks/）自动调用一次。",
-      "usage": "node scripts/verify-page.mjs <html文件路径> [--width=1440,1280]"
+      "usage": "node scripts/verify-page.mjs <html文件路径> --task delivery"
     },
     "uiAcceptance": {
       "path": "../scripts/accept-ui.cjs",
@@ -307,8 +310,8 @@
     "Resolve components and icons through their single child indexes instead of duplicating their catalogs here.",
     "HTML/CSS prototypes load outputAssets.styles.loadOrder in order.",
     "Before delivering a generated or covered business page, stage only its referenced output assets and dependency closure into the target project's assets/ by following aiWorkflow.core.projectAssetDelivery.",
-    "After generating a prototype, validation page, or Figma web-import HTML, run scripts.figmaImportEmbedding and then rerun it with --check; do not use this delivery transform as production frontend source without user confirmation.",
-    "Run scripts.tokenBuild after Token sources change, scripts.coverageBuild after component coverage changes, and scripts.validation before delivery.",
+    "After generating a prototype, validation page, or Figma web-import HTML, run scripts.figmaImportEmbedding then scripts.figmaKeys. Verify both with --check. Production source requires user confirmation.",
+    "Run scripts.tokenBuild after Token sources change, scripts.coverageBuild after component coverage changes, and scripts.validation for the maintenance changes specified by scripts.validation.runWhen.",
     "Do not read humanPreviewSite, scripts.previewRuntimes, or scripts.deliveryRuntimes as design truth; use them only for their declared preview or delivery purpose."
   ]
 }

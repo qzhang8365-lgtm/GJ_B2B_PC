@@ -26,6 +26,17 @@ node scripts/ui-acceptance/incremental.cjs --stable tag
 
 选中的内置场景以 repair 运行，保留既有 quick 的宽度、滚动设置、状态及触发证据。默认实测。稳定模式首次仍会实测，后续按条件复用。增量结果在缓存根下的 incremental/<端>/<运行 ID>/，查看 report.html 与 baseline-comparison.json。before 来自官方基线，now 来自本次执行，mode 区分实测与个人复用。未运行项不计本次通过。原通过项转待核、同为待核但问题变化时要查看明细。基线摘要不包含维护者的截图、机器路径、原始业务报告或个人缓存。PC 的 Avatar 字母排版和 Chart 动态绘制继续单独跟踪。
 
+## 按场景查结果
+
+正式判定、退出码、截图及完整报告始终由原流程生成。增强入口默认打印计数和目录。需要定位异常时给 `--task` 或 `--plan` 命令加 `--summary`。日常增量验收用 `node scripts/ui-acceptance/incremental.cjs --summary tag`，省去逐条打印一致的通过场景。去掉该选项恢复原输出。不要为切换显示方式重测。
+
+```sh
+node scripts/ui-acceptance/report.cjs <运行目录>
+node scripts/ui-acceptance/report.cjs <运行目录> --case 0,2
+```
+
+离线查询只读已保存的报告，退出码只说明读取是否成功。用 `exceptions[].case` 定位原报告中从 0 开始的场景序号。按需读取对应场景的完整问题、数据和截图路径，路径相对运行目录。静态失败看 `report.json` 的 checks，缺测看 gaps 及增量对照的 missing、catalogGaps。按实际任务复核所有待核、未验证、未完成、变化或待复测项。摘要中的计数、宽度、区域与状态只描述已申报范围，不能据此推断交叉组合已全部覆盖。提交报告仍按本端的模板与手工检查要求。
+
 ## 一次选择任务，一次采集
 
 | 任务 | 使用范围 |

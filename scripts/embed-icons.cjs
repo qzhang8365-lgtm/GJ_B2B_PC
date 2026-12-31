@@ -96,6 +96,8 @@ for (const pageArgument of pages) {
     continue;
   }
   marked = withColors;
+  try { marked = require('./lib/fill-icon.cjs').fillIcons(marked, variableRegistry); }
+  catch (error) { console.error(file, error.message); failures++; continue; }
   const variableMetadata = markVariableKeys(marked, variableRegistry);
   if (variableMetadata.issues.length || (check && variableMetadata.html !== marked)) {
     console.error('变量 Key 检查失败：', file, variableMetadata.issues.join('; ') || '需要重新执行 embed-icons.cjs');
@@ -107,7 +109,7 @@ for (const pageArgument of pages) {
     failures++;
     continue;
   }
-  const source = original.replace(BLOCK, '');
+  const source = marked.replace(BLOCK, '');
   const pageDir = path.dirname(file);
   const localTexts = [{ file, text: source }];
 

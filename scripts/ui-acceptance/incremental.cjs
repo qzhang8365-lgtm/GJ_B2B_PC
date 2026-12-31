@@ -39,7 +39,7 @@ function select(base,pages,targets,root){
 
 function run(args){
   const base=baseline();
-  const options=new Set(['--check','--list','--stable','--force']);
+  const options=new Set(['--check','--list','--stable','--force','--summary']);
   const targets=args.filter(x=>!options.has(x));
   const check=args.includes('--check'), list=args.includes('--list');
   const cli=platform==='pc'?'scripts/verify-page.mjs':'scripts/verify-page.cjs';
@@ -94,7 +94,8 @@ function run(args){
   const missing=[...historical.values()].map(({id,width,state})=>({id,width,state}));
   const result={...scope,directory:data.directory,summary:data.summary,compare,missing,catalogGaps:gaps};
   save(path.join(data.directory,'baseline-comparison.json'),result);
-  console.log(JSON.stringify(result,null,2));
+  if(args.includes('--summary'))console.log(JSON.stringify(require('./report.cjs').summaryView(report,data.directory,result)));
+  else console.log(JSON.stringify(result,null,2));
   process.exitCode=code||(missing.length?2:0);
 }
 module.exports={select,baseline,run};

@@ -19,7 +19,7 @@
  *                         图标与变体默认图标相同时不写（重复设置同一图标会清掉颜色覆盖）。
  *
  * 用法：node scripts/figma-keys.cjs <页面.html> [更多页面.html] [--check] [--json] [--strict]
- *       node scripts/figma-keys.cjs --coverage [--json]
+ *       node scripts/figma-keys.cjs --coverage [--json|--summary]
  * 默认改写原文件；--check 只校验现有标记是否完整且与当前 schema 一致，不一致时退出码为 1。
  * 只处理静态 HTML；由脚本运行时动态生成的组件不在处理范围内。
  */
@@ -157,7 +157,11 @@ if (coverageOnly) {
   });
   const totals = Object.fromEntries(['sets', 'variants', 'standalone', 'automaticSets', 'automaticStandalone', 'classifiedSets', 'classifiedStandalone'].map(k => [k, components.reduce((n, c) => n + c[k], 0)]));
   const result = { components: components.length, ...totals, unresolved: components.reduce((n, c) => n + c.unresolved.length, 0), registryProblems, rows: components };
-  if (asJson) fs.writeSync(1, JSON.stringify(result, null, 2) + '\n');
+  if (args.includes('--summary') && !asJson) {
+    const {rows,...summary}=result;
+    const problems=rows.filter(r=>r.unresolved.length).map(({component,unresolved})=>({component,unresolved}));
+    fs.writeSync(1,JSON.stringify({...summary,problems})+'\n');
+  } else if (asJson) fs.writeSync(1, JSON.stringify(result, null, 2) + '\n');
   else {
     console.log(`${result.components} 个组件；整件实例映射 ${result.automaticSets}/${result.sets} 个组件集、${result.automaticStandalone}/${result.standalone} 个独立母版；自动处理登记 ${result.classifiedSets}/${result.sets} 个组件集、${result.classifiedStandalone}/${result.standalone} 个独立母版；未处理 ${result.unresolved} 个。组合/内部部件/资源不冒充整件实例。`);
     for (const c of components) console.log(`${c.component}: 组件集 ${c.automaticSets}/${c.sets}，独立母版 ${c.automaticStandalone}/${c.standalone}，组合根 ${c.composedRoots.length}${c.iconManifestLookup ? '，图标按 manifest' : ''}`);
@@ -605,6 +609,8 @@ function resolve(b, tagText, inner, innerAt = 0) {
 }
 
 // ---------- 主流程 ----------
+const {withClassStyles,closeStyles}=require('./lib/class-styles.cjs');
+async function generate() {
 let failed = false;
 const report = [];
 for (const page of pages) {
@@ -707,9 +713,13 @@ for (const page of pages) {
     if (item.problems.length) failed = true;
     items.push(item);
   }
-  if (!check && edits.length) {
-    for (const [at, len, text] of edits.reverse()) html = html.slice(0, at) + text + html.slice(at + len);
-    fs.writeFileSync(abs, html);
+  if (!check) for (const [at, len, text] of edits.reverse()) html = html.slice(0, at) + text + html.slice(at + len);
+  try {
+    const styled = await withClassStyles(html,'pc',abs);
+    if (check && styled !== html) throw Error('样式覆盖信息过期，请重新运行 figma-keys.cjs');
+    if (!check && (edits.length || styled!==html)) fs.writeFileSync(abs,styled);
+  } catch (e) {
+    items.push({line:1,component:'Style',label:'组件样式覆盖',problems:[e.message]});
   }
   if (items.some(i => i.problems.length)) failed = true;
   report.push({ page, total: items.length, keyed: items.filter(i => i.key).length, problems: items.filter(i => i.problems.length).length, compositions, items });
@@ -720,4 +730,6 @@ else for (const r of report) {
   console.log(`${r.page}：实例候选 ${r.total} 个，写入/校验 Key ${r.keyed} 个，组合容器 ${r.compositions.length} 个（子组件分别匹配），有问题 ${r.problems} 个${check ? '（--check）' : ''}`);
   for (const i of r.items.filter(i => i.problems.length)) console.log(`  第 ${i.line} 行 ${i.component}「${i.label}」：${i.problems.join('；')}`);
 }
-process.exit(failed ? 1 : 0);
+process.exitCode=failed ? 1 : 0;
+}
+generate().finally(closeStyles).catch(e=>{console.error(e.message);process.exitCode=1;});

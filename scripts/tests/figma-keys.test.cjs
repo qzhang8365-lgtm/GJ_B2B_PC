@@ -365,9 +365,22 @@ test('Empty 整件的插图由 Type 承担，不误当成缺少的动作槽位',
  });
 });
 
+test('PC 组件写入样式后仍保留内容 Key，修改 CSS 后 --check 拒绝旧声明',()=>{
+  fixture('<button class="gj-btn" style="border:0;padding:0 8px">确认</button>', file=>{
+    const r=roundTrip(file);
+    const html=fs.readFileSync(file,'utf8');
+    assert.ok(html.includes(r.items[0].key));
+    assert.match(html,/data-figma-style-overrides='[^']*"read":\["border","padding"\]/);
+    fs.writeFileSync(file,html.replace('0 8px','0 12px'));
+    assert.notEqual(invoke(file,'--check').status,0);
+    roundTrip(file);
+    assert.match(fs.readFileSync(file,'utf8'),/"padding":"0 12px"/);
+  });
+});
+
 test('第三方旧 DOM 兼容：左侧及卡片顶部 Ant div 页签不回退到默认文案，Key、顺序和状态保持', () => {
-  const labels=['业务甲','业务乙','业务丙','业务丁','业务戊','业务己'];
-  const top=['概要','明细','记录','设置'];
+  const labels=['客户信息','账户信息','资产负债信息','服务产品','服务信息','主题'];
+  const top=['客户基本信息','协议签署','客户特征','登录流水'];
   const list=(kind,items)=>'<div class="gj-tabs gj-tabs-'+kind+'">'+items.map((text,i)=>'<div class="ant-tabs-tab gj-tab'+(i?'':' gj-tab-active')+'"><div role="tab" class="ant-tabs-tab-btn">'+text+'</div></div>').join('')+'</div>';
   fixture(list('left',labels)+list('highlight',top),file=>{
     const {items}=roundTrip(file);
